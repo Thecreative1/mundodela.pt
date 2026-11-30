@@ -1,0 +1,341 @@
+// Diretório: configuração das cidades e páginas (fichas, cidades, hub com mapa) de cada tipo de espaço.
+// URLs (decisão do utilizador a 29/11, "uma pasta por tipo"): {pasta}/ (hub), {pasta}/{cidade}/, {pasta}/{slug}/.
+// Hoje só há cabeleireiros (cabeleireiros/…). Tipos em scripts/data/categorias.js; fichas em scripts/data/cabeleireiros.js.
+// cidades/{cidade}/ fica livre para um dia juntar todos os tipos de uma cidade.
+const H = require("./horario-utils.js");
+const { DIRETORIO } = require("../data/categorias.js");
+
+// cp = prefixos de código postal aceites; raioKm = distância máxima ao centro (validador);
+// regiao = NUTS II (Norte = distritos de Viana, Braga, Porto, Vila Real e Bragança, como nos homens).
+// A ordem aqui é a ordem das cidades no hub de cada tipo e na homepage.
+const CIDADES = {
+  Lisboa: { slug: "lisboa", centro: [38.7223, -9.1393], raioKm: 8, cp: ["1"], em: "em Lisboa", distrito: "Lisboa", regiao: "Lisboa" },
+  Porto: { slug: "porto", centro: [41.1579, -8.6291], raioKm: 8, cp: ["40", "41", "42", "43"], em: "no Porto", distrito: "Porto", regiao: "Norte" },
+  Braga: { slug: "braga", centro: [41.5503, -8.4201], raioKm: 12, cp: ["47"], em: "em Braga", distrito: "Braga", regiao: "Norte" },
+  Coimbra: { slug: "coimbra", centro: [40.2056, -8.4195], raioKm: 12, cp: ["30"], em: "em Coimbra", distrito: "Coimbra", regiao: "Centro" },
+  Aveiro: { slug: "aveiro", centro: [40.6405, -8.6538], raioKm: 10, cp: ["380", "381"], em: "em Aveiro", distrito: "Aveiro", regiao: "Centro" },
+  "Setúbal": { slug: "setubal", centro: [38.5244, -8.8882], raioKm: 10, cp: ["290", "291"], em: "em Setúbal", distrito: "Setúbal", regiao: "Lisboa" },
+  Viseu: { slug: "viseu", centro: [40.6566, -7.9125], raioKm: 10, cp: ["350", "351"], em: "em Viseu", distrito: "Viseu", regiao: "Centro" },
+  Leiria: { slug: "leiria", centro: [39.7436, -8.8071], raioKm: 10, cp: ["240", "241"], em: "em Leiria", distrito: "Leiria", regiao: "Centro" },
+  Faro: { slug: "faro", centro: [37.0194, -7.9304], raioKm: 10, cp: ["800"], em: "em Faro", distrito: "Faro", regiao: "Algarve" },
+  "Évora": { slug: "evora", centro: [38.5714, -7.9135], raioKm: 10, cp: ["700"], em: "em Évora", distrito: "Évora", regiao: "Alentejo" }
+};
+// No Norte pesquisa-se bem mais "cabeleireira" (Trends 12 meses, 27/11/2026: Braga ~26 e Porto ~22 por cada 100
+// "cabeleireiro", contra ~9 em Lisboa e ~2 em Coimbra). "Cabeleireiro" continua primeiro (4× mais) e o plural
+// "cabeleireiras" quase não se pesquisa. Os perfis ficam neutros: "cabeleireira" num salão como
+// "Cabeleireiro Pedro Ferreira" estaria errado.
+const usaFeminino = (cid) => cid.regiao === "Norte";
+// Só os tipos com `nomeNorte` (hoje, cabeleireiro) mudam no Norte.
+const rotulo = (cat, cid) => (usaFeminino(cid) && cat.nomeNorte ? cat.nomeNorte : cat.nome);
+const MIN_FICHAS_CIDADE = 3;
+
+// Tipos de cada ficha: `categorias` (o 1.º é o principal e decide a pasta da ficha). Sem o campo, é cabeleireiro.
+const categoriasDe = (c) => (Array.isArray(c.categorias) && c.categorias.length ? c.categorias : ["cabeleireiro"]);
+const principal = (c) => DIRETORIO[categoriasDe(c)[0]];
+const urlPerfil = (c) => `${principal(c).pasta}/${c.slug}/`;
+const maiuscula = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const dataPt = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${d} de ${MESES[m - 1]} de ${y}`; };
+const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const DIAS = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"];
+const SCHEMA_DIAS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+const hh = (t) => { const [h, m] = t.split(":"); return Number(h) + "h" + (m === "00" ? "" : m); };
+
+const { cabeca } = require("./layout.js");
+const ICO_PIN = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+const ICO_RELOGIO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg>';
+
+const km = (a, b) => {
+  const R = 6371, r = Math.PI / 180;
+  const dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
+  const x = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(x));
+};
+
+// ── Mapa (Leaflet + mosaicos Esri) ───────────────────────────────────
+const MAPA_HEAD = `  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
+`;
+function mapa(pontos, root, rotuloMapa) {
+  const dados = pontos.map((c) => [c.coords[0], c.coords[1], c.nome, `${root}${urlPerfil(c)}`, c.zone || c.city]);
+  return `<div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: ${esc(rotuloMapa)}"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
+<script>
+window.addEventListener("load", function () {
+  var el = document.getElementById("mapa");
+  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
+  var pts = ${JSON.stringify(dados)};
+  var map = L.map(el, { scrollWheelZoom: false });
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
+  }).addTo(map);
+  var bounds = [];
+  pts.forEach(function (p) {
+    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
+    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    m.bindPopup(d);
+    bounds.push([p[0], p[1]]);
+  });
+  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+});
+</script>`;
+}
+
+// ── Peças ───────────────────────────────────────────────────────────
+function semana(c) {
+  return c.horario ? H.parsePt(c.horario) : null;
+}
+function resumoHorario(c) {
+  return c.horario ? c.horario : "Horário ainda por confirmar";
+}
+function linksDoSalao(c) {
+  const out = [];
+  if (c.booking) out.push({ tipo: "booking", label: "Marcar online", href: c.booking });
+  if (c.instagram) out.push({ tipo: "instagram", label: "Instagram", href: c.instagram });
+  if (c.facebook) out.push({ tipo: "facebook", label: "Facebook", href: c.facebook });
+  if (c.website) out.push({ tipo: "website", label: "Site", href: c.website });
+  return out;
+}
+const mapsUrl = (c) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${c.nome}, ${c.morada}`);
+const telHref = (t) => "tel:" + t.replace(/\s+/g, "");
+
+function cartaoSalao(c, root) {
+  return `<article class="m-salon">
+  <h3><a href="${root}${urlPerfil(c)}">${esc(c.nome)}</a></h3>
+  ${c.zone ? `<p class="m-salon-zone">${esc(c.zone)}</p>` : ""}
+  <p class="m-salon-line m-salon-where">${ICO_PIN}<span>${esc(c.morada)}</span></p>
+  <p class="m-salon-line m-salon-hours">${ICO_RELOGIO}<span>${esc(resumoHorario(c))}</span></p>
+  ${abreSabadoTarde(c) ? `<p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>` : ""}
+  <div class="m-salon-actions">${c.telefone ? `<a class="m-chip" href="${telHref(c.telefone)}" data-oc-click="phone" data-oc-slug="${c.slug}">Ligar</a>` : ""}<a class="m-chip m-chip--ghost" href="${root}${urlPerfil(c)}">Ver ficha</a></div>
+</article>`;
+}
+
+// ── Perfil ──────────────────────────────────────────────────────────
+// comPerfil: só as fichas que têm página (os vizinhos têm de ter ficha para onde ligar).
+function perfil(c, comPerfil, CONFIG) {
+  const cid = CIDADES[c.city];
+  const catKey = categoriasDe(c)[0];
+  const cat = DIRETORIO[catKey];
+  const root = "../../";
+  const url = CONFIG.SITE_URL + urlPerfil(c);
+  const urlCidade = `${cat.pasta}/${cid.slug}/`;
+  const onde = c.zone ? `${c.zone}, ${c.city}` : c.city;
+  const sem = semana(c);
+  const links = linksDoSalao(c);
+  const vizinhos = comPerfil.filter((o) => o.city === c.city && o.slug !== c.slug && categoriasDe(o).includes(catKey))
+    .sort((a, b) => km(a.coords, c.coords) - km(b.coords, c.coords)).slice(0, 6);
+  const tipos = [...new Set(categoriasDe(c).map((k) => DIRETORIO[k].schema))];
+
+  const partes = ["morada"];
+  if (c.telefone) partes.push("telefone");
+  if (c.horario) partes.push("horário");
+  if (links.length) partes.push("redes sociais");
+  const lista = partes.length > 1 ? partes.slice(0, -1).join(", ") + " e " + partes[partes.length - 1] : partes[0];
+  const description = `${c.nome}, ${cat.singular} em ${onde}: ${lista}. Ficha confirmada a ${dataPt(c.ultima_validacao)}.`;
+
+  const horarioHtml = sem
+    ? `<table class="m-hours"><tbody>${sem.map((ivs, d) => `<tr data-d="${d}"><th scope="row">${DIAS[d]}</th><td>${ivs.length ? ivs.map((i) => `${hh(i[0])}–${hh(i[1])}`).join(" e ") : "Fechado"}</td></tr>`).join("")}</tbody></table>
+<p class="m-source">Segundo o ${esc(c.horario_fonte.nome)}, consultado a ${dataPt(c.horario_fonte.data)}. Confirma antes de ir.</p>
+<script>(function () { var d = (new Date().getDay() + 6) % 7, r = document.querySelector('.m-hours tr[data-d="' + d + '"]'); if (!r) return; r.classList.add("is-today"); var th = r.querySelector("th"), s = document.createElement("span"); s.className = "m-today"; s.textContent = "hoje"; th.appendChild(s); })();</script>`
+    : `<p>O horário ainda não está confirmado. Liga antes de ir${c.telefone ? "" : ` ou vê as redes do ${cat.casa}`}.</p>`;
+
+  const contactos = [
+    `<div><dt>Morada</dt><dd>${esc(c.morada)}<br /><a href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa">Abrir no Google Maps ↗</a></dd></div>`,
+    c.telefone ? `<div><dt>Telefone</dt><dd><a href="${telHref(c.telefone)}" data-oc-click="phone">${esc(c.telefone)}</a></dd></div>` : "",
+    ...links.map((l) => `<div><dt>${esc(l.label)}</dt><dd><a href="${esc(l.href)}" rel="nofollow noopener" target="_blank" data-oc-click="${l.tipo}">${esc(l.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))} ↗</a></dd></div>`)
+  ].join("");
+
+  const assunto = encodeURIComponent(`Ficha: ${c.nome} (${c.city})`);
+  const acoes = `<section class="m-pagehead-actions" aria-labelledby="pronto">
+      <h2 id="pronto">Pronta para marcar?</h2>
+      <div class="m-ready-actions">
+        ${c.telefone ? `<a class="btn btn-primary" href="${telHref(c.telefone)}" data-oc-click="phone-resumo">Ligar ${esc(c.telefone)}</a>` : ""}
+        ${links[0] ? `<a class="btn btn-secondary" href="${esc(links[0].href)}" rel="nofollow noopener" target="_blank" data-oc-click="${links[0].tipo}-resumo">${esc(links[0].label)} ↗</a>` : ""}
+        <a class="btn btn-secondary" href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa-resumo">Como chegar ↗</a>
+      </div>
+    </section>`;
+  const main = `${cabeca({
+    largura: "ficha",
+    crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [c.city, root + urlCidade], [c.nome]],
+    eyebrow: `${maiuscula(cat.singular)} ${c.zone ? `· ${c.zone}, ${c.city}` : cid.em}`,
+    h1: c.nome,
+    lead: `Morada${c.telefone ? ", telefone" : ""}${c.horario ? " e horário" : ""} de ${esc(c.nome)}, ${esc(c.zone ? `em ${c.zone}, ${c.city}` : cid.em)}.`,
+    extra: acoes
+  })}
+<div class="container m-article-wrap">
+<article class="m-article m-profile">
+  <div class="m-profile-grid">
+    <section class="m-section" aria-labelledby="contactos">
+      <h2 id="contactos">Contactos</h2>
+      <dl class="m-contacts">${contactos}</dl>
+    </section>
+
+    <section class="m-section" aria-labelledby="horario">
+      <h2 id="horario">Horário</h2>
+      ${horarioHtml}
+    </section>
+  </div>
+
+  <aside class="m-owner">
+    <h2>Trabalhas neste ${esc(cat.casa)}?</h2>
+    <p>Corrige ou completa esta ficha (horário, Instagram, marcação online): escreve-nos para <a href="mailto:${CONFIG.EMAIL}?subject=${assunto}">${CONFIG.EMAIL}</a>. É grátis.</p>
+  </aside>
+
+  ${vizinhos.length ? `<section class="m-section" aria-labelledby="perto">
+    <h2 id="perto">Mais ${esc(rotulo(cat, cid).toLowerCase())} ${esc(cid.em)}</h2>
+    <div class="m-salons">${vizinhos.map((v) => cartaoSalao(v, root)).join("\n")}</div>
+    <p><a class="m-card-link" href="${root}${urlCidade}">Ver todos os ${esc(cat.curto)} ${esc(cid.em)} →</a></p>
+  </section>` : ""}
+
+  <p class="m-source">Ficha confirmada a ${dataPt(c.ultima_validacao)}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
+</article>
+</div>`;
+
+  const ld = {
+    "@context": "https://schema.org", "@type": tipos.length > 1 ? tipos : tipos[0], name: c.nome, url,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: c.morada.replace(new RegExp(`,?\\s*${c.codigo_postal} ${c.city}$`), ""),
+      postalCode: c.codigo_postal, addressLocality: c.city, addressRegion: cid.distrito, addressCountry: "PT"
+    },
+    geo: { "@type": "GeoCoordinates", latitude: c.coords[0], longitude: c.coords[1] }
+  };
+  if (c.telefone) ld.telephone = c.telefone.replace(/\s+/g, "");
+  const specs = sem ? H.toSchemaSpecs(sem) : null;
+  if (specs) ld.openingHoursSpecification = specs;
+  const same = [c.instagram, c.facebook, c.website].filter(Boolean);
+  if (same.length) ld.sameAs = same;
+
+  return {
+    path: urlPerfil(c),
+    page: "profile",
+    slug: c.slug,
+    title: `${c.nome} – ${cat.singular} em ${c.city} | ${CONFIG.SITE_NAME}`,
+    description,
+    navCurrent: `${cat.pasta}/`,
+    main,
+    jsonLd: [ld, {
+      "@context": "https://schema.org", "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: CONFIG.SITE_URL },
+        { "@type": "ListItem", position: 2, name: cat.nome, item: `${CONFIG.SITE_URL}${cat.pasta}/` },
+        { "@type": "ListItem", position: 3, name: c.city, item: CONFIG.SITE_URL + urlCidade },
+        { "@type": "ListItem", position: 4, name: c.nome, item: url }
+      ]
+    }]
+  };
+}
+
+// ── Página de cidade ────────────────────────────────────────────────
+function abreSabadoTarde(c) { const s = semana(c); return !!(s && s[5].some(([, fecha]) => fecha > "13:30")); }
+function fechaSegunda(c) { const s = semana(c); return !!(s && !s[0].length); }
+
+// outros: [{ nome, url, n }] dos outros tipos com página nesta cidade (url relativa à raiz do site).
+function paginaCidade(nome, lista, catKey, CONFIG, outros = []) {
+  const cid = CIDADES[nome];
+  const cat = DIRETORIO[catKey];
+  const root = "../../";
+  const path = `${cat.pasta}/${cid.slug}/`;
+  const url = CONFIG.SITE_URL + path;
+  const fem = usaFeminino(cid) && cat.procuraNorte;
+  const rot = rotulo(cat, cid);
+  const n = lista.length;
+  const sabTarde = lista.filter(abreSabadoTarde).length;
+  const segunda = lista.filter(fechaSegunda).length;
+  const insta = lista.filter((c) => c.instagram).length;
+  const ultima = lista.map((c) => c.ultima_validacao).sort().pop();
+  const factos = [
+    sabTarde ? `${sabTarde} ${sabTarde === 1 ? "abre" : "abrem"} ao sábado à tarde` : "",
+    segunda ? `${segunda} ${segunda === 1 ? "fecha" : "fecham"} à segunda-feira` : "",
+    insta ? `${insta} ${insta === 1 ? "tem" : "têm"} Instagram` : ""
+  ].filter(Boolean);
+  const ordenada = lista.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
+
+  const main = `${cabeca({
+    crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [nome]],
+    eyebrow: `Diretório · ${nome}`,
+    h1: `${rot} ${cid.em}`,
+    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}${n} ${esc(cat.plural)} ${esc(cid.em)} confirmados um a um, com morada, telefone e horário${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
+  })}
+<div class="container m-hub">
+  ${mapa(lista, root, `${rot} ${cid.em}`)}
+  <section class="m-section" aria-labelledby="lista">
+    <h2 id="lista">Os ${n} ${esc(cat.curto)}</h2>
+    <div class="m-salons m-salons--grid">${ordenada.map((c) => cartaoSalao(c, root)).join("\n")}</div>
+  </section>
+  ${outros.length ? `<nav class="m-also" aria-label="Também ${esc(cid.em)}">
+    <h2>Também ${esc(cid.em)}</h2>
+    <div class="m-also-links">${outros.map((o) => `<a href="${root}${o.url}">${esc(o.nome)} <span>${o.n}</span></a>`).join("")}</div>
+  </nav>` : ""}
+  <aside class="m-owner">
+    <h2>Falta o teu ${esc(cat.casa)}?</h2>
+    <p>Estamos a juntar os ${esc(cat.procuraPlural)} ${esc(cid.em)} um a um. Se o teu ainda não está, escreve-nos para <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`Novo ${cat.casa} em ${nome}`)}">${CONFIG.EMAIL}</a> com o nome e a morada. É grátis.</p>
+  </aside>
+  <p class="m-source">Fichas confirmadas até ${dataPt(ultima)}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
+</div>`;
+
+  return {
+    path,
+    page: "city",
+    slug: cid.slug,
+    title: `${rot} ${cid.em}: ${n} ${cat.curto} com morada e horário | ${CONFIG.SITE_NAME}`,
+    description: `${fem ? `Procuras ${cat.procuraNorte} ${cid.em}? ` : ""}${n} ${fem ? cat.curto : `${cat.procuraPlural} ${cid.em}`} confirmados um a um: morada, telefone e horário${sabTarde ? `, ${sabTarde} abertos ao sábado à tarde` : ""}. Vê no mapa e liga para marcar.`,
+    navCurrent: `${cat.pasta}/`,
+    extraHead: MAPA_HEAD,
+    main,
+    jsonLd: [
+      {
+        "@context": "https://schema.org", "@type": "CollectionPage", name: `${rot} ${cid.em}`, url,
+        mainEntity: { "@type": "ItemList", numberOfItems: n, itemListElement: ordenada.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: CONFIG.SITE_URL + urlPerfil(c), name: c.nome })) }
+      },
+      {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Início", item: CONFIG.SITE_URL },
+          { "@type": "ListItem", position: 2, name: cat.nome, item: `${CONFIG.SITE_URL}${cat.pasta}/` },
+          { "@type": "ListItem", position: 3, name: nome, item: url }
+        ]
+      }
+    ]
+  };
+}
+
+// ── Hub de um tipo ({pasta}/): todas as cidades com página, com mapa ──────────────
+function hub(porCidade, todos, catKey, CONFIG) {
+  const cat = DIRETORIO[catKey];
+  const root = "../";
+  const nomes = Object.keys(porCidade);
+  const listaCidades = nomes.length > 1 ? nomes.slice(0, -1).join(", ") + " e " + nomes[nomes.length - 1] : nomes[0];
+  const main = `${cabeca({
+    crumbs: [["Início", root], [cat.nome]],
+    eyebrow: `Diretório · ${cat.nome}`,
+    h1: cat.hubH1,
+    lead: `${esc(maiuscula(cat.plural))} confirmados um a um, com morada, telefone e horário. ${nomes.length > 3 ? `Já estamos em ${nomes.length} cidades, com ${todos.length} ${esc(cat.curto)} até agora; vamos juntando mais.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
+  })}
+<div class="container m-hub">
+  <div class="m-cards">
+${nomes.map((nome) => `    <article class="m-card">
+      <span class="m-tag">${porCidade[nome].length} ${esc(cat.curto)}</span>
+      <h2><a href="${CIDADES[nome].slug}/">${esc(rotulo(cat, CIDADES[nome]))} ${esc(CIDADES[nome].em)}</a></h2>
+      <p>${esc(porCidade[nome].slice(0, 3).map((c) => c.nome).join(", "))} e mais.</p>
+    </article>`).join("\n")}
+  </div>
+  ${mapa(todos, root, cat.nome)}
+  <aside class="m-owner">
+    <h2>A tua cidade ainda não está?</h2>
+    <p>Vamos acrescentar cidades aos poucos, sempre com os ${esc(cat.curto)} confirmados. Diz-nos onde queres que comecemos: <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`${cat.nome} na minha cidade`)}">${CONFIG.EMAIL}</a>.</p>
+  </aside>
+</div>`;
+  return {
+    path: `${cat.pasta}/`,
+    page: "hub",
+    title: `${cat.nome} por cidade | ${CONFIG.SITE_NAME}`,
+    description: `${maiuscula(cat.plural)} confirmados um a um em ${listaCidades}, com morada, telefone e horário. Vê no mapa e encontra o teu.`,
+    navCurrent: `${cat.pasta}/`,
+    extraHead: MAPA_HEAD,
+    main
+  };
+}
+
+module.exports = { CIDADES, MIN_FICHAS_CIDADE, DIRETORIO, categoriasDe, principal, urlPerfil, perfil, paginaCidade, hub };

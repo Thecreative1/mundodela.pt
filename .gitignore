@@ -1,0 +1,5 @@
+node_modules/
+# Relatórios internos de pesquisa (não publicar)
+/radar/
+# Ficheiros de trabalho (candidatas OSM, filas de verificação) — não publicar
+/trabalho/

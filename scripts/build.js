@@ -1,0 +1,582 @@
+#!/usr/bin/env node
+// Build do site inteiro: homepage, revista (artigos de scripts/data/artigos/), loja (scripts/data/produtos.js),
+// 404, robots.txt e sitemaps. Idempotente: `node scripts/build.js` (o `npm test` corre-o antes do check.js).
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
+const { page, esc, cabeca, CONFIG } = require("./lib/layout.js");
+const PRODUTOS = require("./data/produtos.js");
+const DIR = require("./lib/diretorio.js");
+// Fichas do diretório (hoje só cabeleireiros; o tipo de cada uma vem de `categorias`, ver data/categorias.js).
+const FICHAS = require("./data/cabeleireiros.js").filter((c) => c.mostrar_no_mapa !== false && c.status === "confirmado");
+const { TEMAS } = require("./data/categorias.js");
+// Tema de um artigo ou de uma categoria da loja (sem o campo, é cabelo). Um tema que não existe pára o build.
+const temaDe = (x) => {
+  const t = x.tema || "cabelo";
+  if (!TEMAS[t]) throw new Error(`tema desconhecido "${t}" em ${x.slug || x.titulo} (temas em scripts/data/categorias.js)`);
+  return t;
+};
+// [[tema, itens]] pela ordem de TEMAS, só os temas com itens.
+const porTema = (itens) => Object.keys(TEMAS).map((t) => [t, itens.filter((x) => temaDe(x) === t)]).filter(([, xs]) => xs.length);
+
+const SITE = path.join(__dirname, "..", "site");
+const TODAY = new Date().toISOString().slice(0, 10);
+// Um índice (hub) só vai para o Google com pelo menos isto de itens; antes disso fica noindex,follow.
+const MIN_ITENS_INDEX = 3;
+
+const ARTIGOS = fs.readdirSync(path.join(__dirname, "data", "artigos"))
+  .filter((f) => f.endsWith(".js"))
+  .map((f) => require(path.join(__dirname, "data", "artigos", f)))
+  .sort((a, b) => b.publicado.localeCompare(a.publicado));
+// Categorias da loja. `tema` (data/categorias.js) agrupa a loja quando houver mais de um.
+// `plural` é como o fim de cada guia fala da categoria ("Queres ver só os secadores, lado a lado?").
+const CATEGORIAS = {
+  secadores: {
+    tema: "cabelo",
+    titulo: "Secadores de cabelo",
+    plural: "os secadores",
+    lead: "Sete secadores escolhidos pela procura em Portugal, cada um para uma situação: do mais simples ao de gama alta, com difusor ou de viagem.",
+    guia: "melhor-secador-de-cabelo"
+  },
+  "protetores-termicos": {
+    tema: "cabelo",
+    titulo: "Protetores térmicos",
+    plural: "os protetores térmicos",
+    lead: "Três protetores térmicos entre os mais comprados na Amazon.es: um para tudo, um para frizz e um leve para cabelo fino.",
+    guia: "melhor-protetor-termico"
+  },
+  pranchas: {
+    tema: "cabelo",
+    titulo: "Pranchas de cabelo",
+    plural: "as pranchas",
+    lead: "Cinco pranchas escolhidas pela procura em Portugal: com ecrã e sensor, de gama alta, leve para viajar, para cabelo grosso e de placas largas.",
+    guia: "melhor-prancha-de-cabelo"
+  },
+  "escovas-secadoras": {
+    tema: "cabelo",
+    titulo: "Escovas secadoras e modeladores de ar",
+    plural: "as escovas secadoras",
+    lead: "Cinco alternativas ao Dyson Airwrap: modeladores com caracóis automáticos e escovas secadoras simples, cada uma para um tipo de cabelo.",
+    guia: "alternativas-dyson-airwrap"
+  },
+  "oleos-de-cabelo": {
+    tema: "cabelo",
+    titulo: "Óleos de cabelo",
+    plural: "os óleos de cabelo",
+    lead: "Seis óleos de cabelo entre os mais comprados na Amazon.es: para todos os dias, para cabelo pintado, fino, seco ou para brilho.",
+    guia: "melhor-oleo-de-cabelo"
+  },
+  "mascaras-de-cabelo": {
+    tema: "cabelo",
+    titulo: "Máscaras de cabelo",
+    plural: "as máscaras de cabelo",
+    lead: "Cinco máscaras de cabelo entre as mais compradas na Amazon.es: para cabelo pintado, seco, que parte ou muito seco.",
+    guia: "melhor-mascara-de-cabelo"
+  },
+  modeladores: {
+    tema: "cabelo",
+    titulo: "Modeladores de caracóis e ondas",
+    plural: "os modeladores",
+    lead: "Seis modeladores de cabelo (o «babyliss»), um para cada tipo de caracol: de pinça, cónico, automático e de ondas.",
+    guia: "melhor-modelador-de-cabelo"
+  },
+  vernizes: {
+    tema: "unhas",
+    titulo: "Vernizes efeito gel",
+    plural: "os vernizes efeito gel",
+    lead: "Cinco vernizes efeito gel, sem lâmpada, entre os mais comprados na Amazon.es: de dois ou três passos, para todos os orçamentos.",
+    guia: "verniz-gel-em-casa"
+  },
+  retinol: {
+    tema: "pele",
+    titulo: "Retinol",
+    plural: "os sérums e cremes de retinol",
+    lead: "Quatro sérums e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).",
+    guia: "melhor-retinol"
+  }
+};
+const produto = (slug) => {
+  const p = PRODUTOS.find((x) => x.slug === slug);
+  if (!p) throw new Error("Produto não existe em produtos.js: " + slug);
+  return p;
+};
+
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const dataPt = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${d} de ${MESES[m - 1]} de ${y}`; };
+const listaPt = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0] || "");
+const amazonUrl = (asin) => `https://www.amazon.es/dp/${asin}` + (CONFIG.AMAZON_TAG ? `?tag=${CONFIG.AMAZON_TAG}` : "");
+const AMAZON_REL = 'rel="sponsored nofollow noopener noreferrer" target="_blank"';
+const AVISO_AFILIADO = "Como Afiliado da Amazon, recebemos por compras qualificadas, sem custo extra para ti.";
+
+const escritos = [];
+function write(rel, content) {
+  const file = path.join(SITE, rel);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  const old = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null;
+  escritos.push(rel);
+  if (old === content) return console.log("igual   " + rel);
+  fs.writeFileSync(file, content);
+  console.log((old === null ? "novo    " : "mudou   ") + rel);
+}
+
+// ── Peças ───────────────────────────────────────────────────
+function cartaoEscolha(p, nivelTitulo) {
+  const h = nivelTitulo || "h3";
+  const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  return `<article class="m-pick" id="${p.slug}">
+  <span class="m-pick-role">${esc(p.papel)}</span>
+  <${h} class="m-pick-name">${esc(p.nome)}</${h}>
+  <p>${esc(p.porque)}</p>
+  <dl class="m-facts">${factos}</dl>
+  <div class="m-decide">
+    <p class="m-yes"><strong>Compra este se</strong> ${esc(p.compraSe)}</p>
+    <p class="m-no"><strong>Evita este se</strong> ${esc(p.evitaSe)}</p>
+  </div>
+  <a class="btn btn-primary m-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es ↗</a>
+  <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>
+</article>`;
+}
+
+// ── Artigos ─────────────────────────────────────────────────
+function renderArtigo(a) {
+  const pathRel = `revista/${a.slug}/`;
+  const url = CONFIG.SITE_URL + pathRel;
+  // Sem capa (ainda sem foto aprovada): sem figura nem imagem no schema; o og:image fica o logótipo.
+  const imgAbs = a.capa ? CONFIG.SITE_URL + a.capa.src : null;
+  const escolhas = a.escolhas.map(produto);
+  if (!CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
+  const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
+
+  const main = `${cabeca({
+    largura: "texto",
+    cover: !!a.capa,
+    crumbs: [["Início", "../../"], ["Revista", "../"], [a.migalha || a.h1]],
+    eyebrow: a.eyebrow,
+    h1: a.h1,
+    lead: esc(a.lead),
+    meta: `Equipa ${esc(CONFIG.SITE_NAME)} · <time datetime="${a.publicado}">${dataPt(a.publicado)}</time> · ${esc(a.leitura)} de leitura`
+  })}
+<div class="container m-article-wrap">
+<article class="m-article">
+  ${a.capa ? `<figure class="m-cover m-cover--over">
+    <img src="../../${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="${esc(a.capa.alt)}" fetchpriority="high" />
+    <figcaption>${esc(a.capa.credito)}</figcaption>
+  </figure>` : ""}
+  <p class="m-disclosure">${AVISO_AFILIADO} Escolhemos pelo que mais se procura e compra em Portugal e pelos dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
+
+  <section class="m-quick" aria-labelledby="resposta-rapida">
+    <h2 id="resposta-rapida">Resposta rápida</h2>
+    <ul>${a.respostaRapida.map(([quando, slug]) => `<li><span>${esc(quando)}</span><a href="#${slug}">${esc(produto(slug).nome)}</a></li>`).join("")}</ul>
+  </section>
+
+  <nav class="m-toc" aria-label="Neste guia"><strong>Neste guia</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol></nav>
+
+  <section id="escolhas" class="m-section">
+    <h2>As ${escolhas.length} escolhas</h2>
+    <p>Os ${escolhas.length} estão à venda e são enviados pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}). Cada um resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
+    <div class="m-picks">${escolhas.map((p) => cartaoEscolha(p)).join("\n")}</div>
+  </section>
+
+${a.seccoes.map((s) => `  <section id="${s.id}" class="m-section">
+    <h2>${esc(s.titulo)}</h2>${s.html}
+  </section>`).join("\n\n")}
+
+  <section id="perguntas" class="m-section m-faq">
+    <h2>Perguntas frequentes</h2>
+${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join("\n")}
+  </section>
+
+  <section id="como-escolhemos" class="m-section m-method">
+    <h2>Como escolhemos</h2>
+    <p>Começamos pelo que as pessoas procuram em Portugal (sugestões do Google e Google Trends) e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica sobre os seus modelos, confirmamos que estão à venda e são enviados pela própria Amazon, e dizemos-te para quem serve cada um e onde fica aquém. Nenhuma marca paga para aparecer aqui. ${AVISO_AFILIADO}</p>
+  </section>
+
+  <aside class="m-next">
+    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
+    <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>
+  </aside>
+</article>
+</div>`;
+
+  return page({
+    path: pathRel,
+    page: "article",
+    slug: a.slug,
+    title: a.titulo + " | " + CONFIG.SITE_NAME,
+    description: a.description,
+    ogType: "article",
+    ogImage: imgAbs || undefined,
+    navCurrent: "revista/",
+    main,
+    jsonLd: [
+      {
+        "@context": "https://schema.org", "@type": "BlogPosting",
+        headline: a.h1, description: a.description, ...(imgAbs ? { image: imgAbs } : {}), mainEntityOfPage: url,
+        datePublished: a.publicado, dateModified: a.modificado, inLanguage: "pt-PT",
+        author: { "@type": "Organization", name: "Equipa " + CONFIG.SITE_NAME, url: CONFIG.SITE_URL },
+        publisher: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL, logo: { "@type": "ImageObject", url: CONFIG.SITE_URL + "imagens/logo-mundodela-512.png" } }
+      },
+      {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Início", item: CONFIG.SITE_URL },
+          { "@type": "ListItem", position: 2, name: "Revista", item: CONFIG.SITE_URL + "revista/" },
+          { "@type": "ListItem", position: 3, name: a.h1, item: url }
+        ]
+      },
+      {
+        "@context": "https://schema.org", "@type": "FAQPage",
+        mainEntity: a.faq.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: r } }))
+      }
+    ]
+  });
+}
+for (const a of ARTIGOS) write(`revista/${a.slug}/index.html`, renderArtigo(a));
+
+// ── Revista: índice ─────────────────────────────────────────
+const revistaIndexavel = ARTIGOS.length >= MIN_ITENS_INDEX;
+// Só com cabelo, a revista fala de cabelo; com mais temas (unhas, pele…), passa a secções por tema.
+const temasRevista = porTema(ARTIGOS);
+const revistaSoCabelo = temasRevista.length <= 1;
+const cartaoArtigo = (a, h) => `    <article class="m-card m-card--article">
+      ${a.capa ? `<img src="../${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" />` : ""}
+      <span class="m-tag">${esc(a.eyebrow)}</span>
+      <${h}><a href="${a.slug}/">${esc(a.h1)}</a></${h}>
+      <p>${esc(a.description)}</p>
+    </article>`;
+write("revista/index.html", page({
+  path: "revista/",
+  page: "hub",
+  noindex: !revistaIndexavel,
+  title: (revistaSoCabelo ? "Revista: guias para o teu cabelo" : "Revista: guias de beleza e cuidados") + " | " + CONFIG.SITE_NAME,
+  description: revistaSoCabelo
+    ? "Guias práticos para escolher aparelhos e cuidados para o teu cabelo, sem conversa de catálogo."
+    : `Guias práticos de ${listaPt(temasRevista.map(([t]) => TEMAS[t].nome.toLowerCase()))}, sem conversa de catálogo.`,
+  main: `${cabeca({
+    crumbs: [["Início", "../"], ["Revista"]],
+    eyebrow: "Revista",
+    h1: revistaSoCabelo ? "Guias para o teu cabelo" : "Guias para cuidares de ti",
+    lead: "Para decidires o que comprar e como usar, com o que cada opção faz bem e onde fica aquém."
+  })}
+<div class="container m-hub">
+${revistaSoCabelo
+    ? `  <div class="m-cards">\n${ARTIGOS.map((a) => cartaoArtigo(a, "h2")).join("\n")}\n  </div>`
+    : temasRevista.map(([t, xs]) => `  <section class="m-section" aria-labelledby="tema-${t}">
+    <h2 id="tema-${t}">${esc(TEMAS[t].nome)}</h2>
+    <div class="m-cards">\n${xs.map((a) => cartaoArtigo(a, "h3")).join("\n")}\n    </div>
+  </section>`).join("\n")}
+</div>`
+}));
+
+// ── Loja: categorias e índice ───────────────────────────────
+for (const [cat, info] of Object.entries(CATEGORIAS)) {
+  const itens = PRODUTOS.filter((p) => p.categoria === cat);
+  const guia = ARTIGOS.find((a) => a.slug === info.guia);
+  write(`loja/${cat}/index.html`, page({
+    path: `loja/${cat}/`,
+    page: "category",
+    slug: cat,
+    // As escolhas repetem as do guia: a página fica fora do Google até a loja ter conteúdo próprio.
+    noindex: true,
+    title: info.titulo + " | Loja " + CONFIG.SITE_NAME,
+    description: info.lead,
+    navCurrent: "loja/",
+    main: `${cabeca({
+    crumbs: [["Início", "../../"], ["Loja", "../"], [info.titulo]],
+    eyebrow: "Loja",
+    h1: info.titulo,
+    lead: esc(info.lead),
+    meta: guia ? `<a href="../../revista/${guia.slug}/">Não sabes qual escolher? Lê o guia →</a>` : ""
+  })}
+<div class="container m-hub">
+  <p class="m-disclosure">${AVISO_AFILIADO} Nenhuma marca paga para aparecer aqui.</p>
+  <div class="m-picks m-picks--grid">${itens.map((p) => cartaoEscolha(p, "h2")).join("\n")}</div>
+</div>`
+  }));
+}
+const temasLoja = porTema(Object.entries(CATEGORIAS).map(([cat, info]) => ({ ...info, cat })));
+const lojaSoCabelo = temasLoja.length <= 1;
+const cartaoCategoria = (info, h) => `    <article class="m-card">
+      <span class="m-tag">${PRODUTOS.filter((p) => p.categoria === info.cat).length} produtos</span>
+      <${h}><a href="${info.cat}/">${esc(info.titulo)}</a></${h}>
+      <p>${esc(info.lead)}</p>
+    </article>`;
+write("loja/index.html", page({
+  path: "loja/",
+  page: "store",
+  noindex: true,
+  title: "Loja | " + CONFIG.SITE_NAME,
+  description: lojaSoCabelo
+    ? "Produtos para o teu cabelo escolhidos pela procura em Portugal, com as limitações de cada um ditas às claras."
+    : `Produtos de ${listaPt(temasLoja.map(([t]) => TEMAS[t].nome.toLowerCase()))} escolhidos pela procura em Portugal, com as limitações de cada um ditas às claras.`,
+  main: `${cabeca({
+    crumbs: [["Início", "../"], ["Loja"]],
+    eyebrow: "Loja",
+    h1: lojaSoCabelo ? "Produtos para o teu cabelo" : "Produtos para cuidares de ti",
+    lead: "Só o que as pessoas procuram e compram, com o que cada produto não faz dito às claras. A loja está a começar: novas categorias em breve."
+  })}
+<div class="container m-hub">
+${lojaSoCabelo
+    ? `  <div class="m-cards">\n${temasLoja.flatMap(([, xs]) => xs).map((i) => cartaoCategoria(i, "h2")).join("\n")}\n  </div>`
+    : temasLoja.map(([t, xs]) => `  <section class="m-section" aria-labelledby="tema-${t}">
+    <h2 id="tema-${t}">${esc(TEMAS[t].nome)}</h2>
+    <div class="m-cards">\n${xs.map((i) => cartaoCategoria(i, "h3")).join("\n")}\n    </div>
+  </section>`).join("\n")}
+</div>`
+}));
+
+// ── Diretório: um bloco por tipo de espaço (data/categorias.js) ──────────────
+// Regras: a página de cidade de um tipo conta as fichas cujo tipo PRINCIPAL é esse (≥ MIN_FICHAS_CIDADE);
+// uma ficha só tem página quando o seu tipo principal tem página na cidade dela; as fichas com esse tipo
+// como secundário também aparecem na lista (ex.: cabeleireiro que também faz unhas). Sem fichas, nada.
+const principalDe = (c) => DIR.categoriasDe(c)[0];
+const cidadesComTipo = {}; // tipo → Set de cidades com página
+for (const tipo of Object.keys(DIR.DIRETORIO)) {
+  const conta = {};
+  for (const c of FICHAS) if (principalDe(c) === tipo) conta[c.city] = (conta[c.city] || 0) + 1;
+  cidadesComTipo[tipo] = new Set(Object.keys(conta).filter((n) => conta[n] >= DIR.MIN_FICHAS_CIDADE));
+}
+const comPerfil = FICHAS.filter((c) => cidadesComTipo[principalDe(c)].has(c.city));
+for (const c of comPerfil) write(`${DIR.urlPerfil(c)}index.html`, page(DIR.perfil(c, comPerfil, CONFIG)));
+const paginasDir = {}; // tipo → { cidade → fichas }, pela ordem de DIR.CIDADES (ordem do hub e da homepage)
+for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
+  paginasDir[tipo] = Object.fromEntries(Object.keys(DIR.CIDADES).filter((n) => cidadesComTipo[tipo].has(n))
+    .map((n) => [n, comPerfil.filter((c) => c.city === n && DIR.categoriasDe(c).includes(tipo))]));
+}
+for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
+  const cidades = paginasDir[tipo];
+  if (!Object.keys(cidades).length) continue;
+  for (const [nome, lista] of Object.entries(cidades)) {
+    const outros = Object.entries(DIR.DIRETORIO).filter(([t]) => t !== tipo && paginasDir[t][nome])
+      .map(([t, o]) => ({ nome: o.nome, url: `${o.pasta}/${DIR.CIDADES[nome].slug}/`, n: paginasDir[t][nome].length }));
+    write(`${cat.pasta}/${DIR.CIDADES[nome].slug}/index.html`, page(DIR.paginaCidade(nome, lista, tipo, CONFIG, outros)));
+  }
+  write(`${cat.pasta}/index.html`, page(DIR.hub(cidades, [...new Set(Object.values(cidades).flat())], tipo, CONFIG)));
+}
+// A homepage e a pesquisa mostram, por agora, os cabeleireiros.
+const PASTA_CAB = DIR.DIRETORIO.cabeleireiro.pasta;
+const cidadesComPagina = paginasDir.cabeleireiro;
+const noDiretorio = Object.values(cidadesComPagina).flat();
+
+// ── Homepage (direção aprovada a 29/11: hero ameixa com pesquisa, cidades, três pilares) ──
+const guiaDestaque = ARTIGOS.find((a) => a.destaque) || ARTIGOS[0];
+const nomesCidades = Object.keys(cidadesComPagina);
+// Atalhos do hero: as cidades com mais procura no Trends (Lisboa 47, Porto 38, Braga 7, Coimbra 1), se tiverem página.
+const CIDADES_ATALHO = ["Lisboa", "Porto", "Braga", "Coimbra"].filter((n) => cidadesComPagina[n]);
+const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
+// Pesquisa: cidades primeiro (ganham às fichas no "começa por"), depois os salões com perfil.
+const opcoesPesquisa = [
+  ...nomesCidades.map((n) => `<option value="${esc(n)}" data-url="${urlCidade(n)}"></option>`),
+  ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => `<option value="${esc(c.nome + " · " + c.city)}" data-url="${DIR.urlPerfil(c)}"></option>`)
+].join("");
+// "Perto de mim": a localização fica no browser; só se compara com o centro de cada cidade.
+const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c: DIR.CIDADES[n].centro }));
+// Foto do hero: opção B escolhida pelo utilizador a 29/11 entre 3 do Unsplash. Licença confirmada na página da
+// foto ("Free to use under the Unsplash License") a 29/11; https://unsplash.com/photos/lxsduAdWXy4 (ALMA).
+// Decorativa (alt vazio): o texto do hero já diz tudo. A de 600 px é a mesma foto reduzida, para telemóveis.
+const HERO_FOTO = { src: "imagens/home/hero-perfil-caracois.jpg", src600: "imagens/home/hero-perfil-caracois-600.jpg", largura: 1000, altura: 1327, credito: "Foto: ALMA / Unsplash" };
+const ICONE_PIN = '<svg class="m-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+const ICONE_ALVO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';
+
+write("index.html", page({
+  path: "",
+  page: "home",
+  title: "Mundo Dela: cabeleireiros e guias de cabelo, unhas e pele",
+  description: `${noDiretorio.length} cabeleireiros confirmados um a um em ${listaPt(nomesCidades)}, e guias práticos para escolheres secador, prancha e cuidados para o teu cabelo.`,
+  jsonLd: [{ "@context": "https://schema.org", "@type": "WebSite", name: CONFIG.SITE_NAME, alternateName: ["MundoDela.pt", "mundodela.pt"], url: CONFIG.SITE_URL, inLanguage: "pt-PT" }],
+  main: `<section class="m-home-hero" aria-labelledby="m-hero-title">
+  <div class="container m-home-hero-grid">
+    <div class="m-home-hero-copy">
+      <p class="m-home-eyebrow">Cabeleireiros, revista e loja</p>
+      <h1 id="m-hero-title">Descobre, inspira-te e <em>cuida de ti</em></h1>
+      <p class="m-home-lead">Cabeleireiros confirmados um a um, guias práticos e produtos escolhidos pelo que se procura em Portugal. Nenhuma marca ou salão paga para aparecer aqui.</p>
+      <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
+        <label class="sr-only" for="m-q">Procura por cidade ou nome do salão</label>
+        <span class="m-search-icon">${ICONE_PIN}</span>
+        <input id="m-q" name="q" type="search" list="m-q-lista" placeholder="Cidade ou salão" autocomplete="off" enterkeyhint="search" />
+        <button class="m-search-btn" type="submit">Procurar</button>
+        <datalist id="m-q-lista">${opcoesPesquisa}</datalist>
+      </form>
+      <p class="m-search-msg" role="status" aria-live="polite" data-m-search-msg></p>
+      <div class="m-home-chips">
+        <button class="m-home-chip" type="button" data-m-perto hidden>${ICONE_ALVO}Perto de mim</button>
+        ${CIDADES_ATALHO.map((n) => `<a class="m-home-chip" href="${urlCidade(n)}">${esc(n)}</a>`).join("\n        ")}
+      </div>
+    </div>
+    <div class="m-home-visual">
+      <figure class="m-home-photo">
+        <img src="${HERO_FOTO.src}" srcset="${HERO_FOTO.src600} 600w, ${HERO_FOTO.src} ${HERO_FOTO.largura}w" sizes="(max-width: 900px) 100vw, 540px" width="${HERO_FOTO.largura}" height="${HERO_FOTO.altura}" alt="" fetchpriority="high" decoding="async" />
+        <figcaption>${esc(HERO_FOTO.credito)}</figcaption>
+      </figure>
+      ${guiaDestaque ? `<a class="m-home-feature" href="revista/${guiaDestaque.slug}/">
+        <span class="m-home-feature-body">
+          <span class="m-home-feature-tag">Guia em destaque</span>
+          <strong>${esc(guiaDestaque.h1)}</strong>
+          <span>${guiaDestaque.escolhas.length} escolhas, com o que cada uma faz bem e onde fica aquém.</span>
+        </span>
+      </a>` : ""}
+    </div>
+  </div>
+</section>
+<nav class="m-home-cities" aria-label="Cabeleireiros por cidade">
+  <div class="container">
+    <span class="m-home-cities-label">Cabeleireiros por cidade</span>
+    <ul>
+      ${nomesCidades.map((n) => `<li><a href="${urlCidade(n)}">${esc(n)} <span class="m-n">${cidadesComPagina[n].length}<span class="sr-only"> salões</span></span></a></li>`).join("\n      ")}
+    </ul>
+    <a class="m-home-cities-all" href="${PASTA_CAB}/">Todas no mapa →</a>
+  </div>
+</nav>
+<div class="container m-home-body">
+  <div class="m-grid m-pillars">
+    <article class="m-card">
+      <span class="m-tag">Diretório</span>
+      <h2>Cabeleireiros perto de ti</h2>
+      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um, com morada, telefone e horário.</p>
+      <a class="btn btn-primary" href="${PASTA_CAB}/">Ver no mapa</a>
+    </article>
+    <article class="m-card">
+      <span class="m-tag">Revista</span>
+      <h2>Guias para decidir</h2>
+      <p>Secadores, pranchas, escovas secadoras e tratamentos: o que muda entre eles e qual serve para o teu cabelo.</p>
+      <a class="btn btn-secondary" href="revista/">Ler a revista</a>
+    </article>
+    <article class="m-card">
+      <span class="m-tag">Loja</span>
+      <h2>Escolhas pela procura</h2>
+      <p>Só o que se procura e compra em Portugal, cada produto com «compra este se» e «evita este se».</p>
+      <a class="btn btn-secondary" href="loja/">Ver a loja</a>
+    </article>
+  </div>
+</div>
+<script>
+(function () {
+  var form = document.querySelector("[data-m-search]");
+  var msg = document.querySelector("[data-m-search-msg]");
+  if (!form || !msg) return;
+  var input = form.querySelector("input");
+  function norm(s) { return String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/\\s+/g, " ").trim(); }
+  var opcoes = Array.prototype.map.call(form.querySelectorAll("datalist option"), function (o) {
+    return { v: norm(o.value), url: o.getAttribute("data-url") };
+  });
+  function procura(q) {
+    var testes = [
+      function (o) { return o.v === q; },
+      function (o) { return o.v.indexOf(q) === 0; },
+      function (o) { return o.v.indexOf(q) !== -1; }
+    ];
+    for (var t = 0; t < testes.length; t++) for (var i = 0; i < opcoes.length; i++) if (testes[t](opcoes[i])) return opcoes[i];
+    return null;
+  }
+  function aviso(texto, nome, url) {
+    msg.textContent = texto;
+    if (url) { var a = document.createElement("a"); a.href = url; a.textContent = nome; msg.appendChild(a); msg.appendChild(document.createTextNode(".")); }
+  }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var q = norm(input.value);
+    if (!q) { input.focus(); return; }
+    var hit = procura(q);
+    if (hit) { location.href = hit.url; return; }
+    aviso("Ainda não temos \\u201c" + input.value.trim() + "\\u201d. Vê ", "todas as cidades onde já estamos", form.getAttribute("action"));
+  });
+
+  var perto = document.querySelector("[data-m-perto]");
+  var CIDADES = ${JSON.stringify(centrosCidades)};
+  if (!perto || !("geolocation" in navigator)) return;
+  perto.hidden = false;
+  function km(a, b) {
+    var r = Math.PI / 180, dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
+    var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return 12742 * Math.asin(Math.sqrt(h));
+  }
+  perto.addEventListener("click", function () {
+    msg.textContent = "A procurar a cidade mais perto de ti\\u2026";
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      var aqui = [pos.coords.latitude, pos.coords.longitude], melhor = null;
+      CIDADES.forEach(function (c) { var d = km(aqui, c.c); if (!melhor || d < melhor.d) melhor = { d: d, nome: c.nome, url: c.url }; });
+      if (melhor && melhor.d <= 25) { location.href = melhor.url; return; }
+      if (melhor) aviso("Ainda não temos salões perto de ti. A cidade mais perto onde já estamos é ", melhor.nome + " (a " + Math.round(melhor.d) + " km)", melhor.url);
+    }, function () {
+      msg.textContent = "Não deu para saber onde estás. Escolhe a tua cidade aqui em baixo.";
+    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
+  });
+})();
+</script>`
+}));
+
+// ── Páginas institucionais (Sobre, Privacidade) ─────────────
+for (const p of require("./data/paginas.js")) {
+  write(p.path + "index.html", page({
+    path: p.path,
+    page: p.page,
+    title: p.titulo + " | " + CONFIG.SITE_NAME,
+    description: p.description,
+    main: `${cabeca({
+    largura: "texto",
+    crumbs: [["Início", "../"], [p.titulo]],
+    eyebrow: p.eyebrow,
+    h1: p.h1,
+    lead: esc(p.lead),
+    meta: p.atualizado ? `Última atualização: <time datetime="${p.atualizado}">${dataPt(p.atualizado)}</time>` : ""
+  })}
+<div class="container m-article-wrap">
+<article class="m-article m-prose">
+${p.seccoes.map(([t, html]) => `  <section class="m-section">
+    <h2>${esc(t)}</h2>
+    ${html}
+  </section>`).join("\n")}
+</article>
+</div>`
+  }));
+}
+
+// ── 404 (links absolutos: é servida em qualquer caminho) ────
+write("404.html", page({
+  path: "404.html",
+  root: "/",
+  page: "page",
+  noindex: true,
+  title: "Página não encontrada | " + CONFIG.SITE_NAME,
+  description: "Esta página não existe.",
+  main: cabeca({
+    eyebrow: "Erro 404",
+    h1: "Esta página não existe",
+    lead: "Pode ter mudado de sítio. Experimenta começar pelo início ou procurar um cabeleireiro na tua cidade.",
+    extra: `<div class="m-ready-actions m-pagehead-cta"><a class="btn btn-primary" href="/">Ir para o início</a><a class="btn btn-secondary" href="/${PASTA_CAB}/">Ver cabeleireiros</a></div>`
+  })
+}));
+
+// ── Páginas que o build já não gera: avisar (nunca apagar sozinho) ──
+const geradas = new Set(escritos);
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+for (const f of walk(SITE).filter((f) => f.endsWith("index.html") || f.endsWith("404.html"))) {
+  const rel = path.relative(SITE, f).replace(/\\/g, "/");
+  if (!geradas.has(rel)) console.log("ÓRFÃ   " + rel + " (não vem dos dados — apagar à mão se for para sair)");
+}
+
+// ── robots.txt e sitemaps (só páginas indexáveis; lastmod muda só com o conteúdo) ──
+write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.SITE_URL}sitemap.xml\n`);
+const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
+const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
+const lastmodOf = (file) => {
+  const hash = crypto.createHash("sha1").update(fs.readFileSync(path.join(SITE, file))).digest("hex");
+  if (!lastmods[file] || lastmods[file].hash !== hash) lastmods[file] = { hash, date: TODAY };
+  return lastmods[file].date;
+};
+const indexaveis = escritos
+  .filter((rel) => rel.endsWith(".html") && rel !== "404.html")
+  .filter((rel) => !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(path.join(SITE, rel), "utf8")))
+  .map((rel) => ({ file: rel, loc: CONFIG.SITE_URL + rel.replace(/index\.html$/, "") }));
+write("sitemap-pages.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${indexaveis.map((p) => `  <url><loc>${p.loc}</loc><lastmod>${lastmodOf(p.file)}</lastmod></url>`).join("\n")}
+</urlset>
+`);
+fs.mkdirSync(path.dirname(LASTMOD_FILE), { recursive: true });
+fs.writeFileSync(LASTMOD_FILE, JSON.stringify(lastmods, null, 2) + "\n");
+write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>${CONFIG.SITE_URL}sitemap-pages.xml</loc></sitemap>
+</sitemapindex>
+`);

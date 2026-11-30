@@ -1,0 +1,2372 @@
+// Fonte única dos dados do diretório de cabeleireiros (salões para mulheres; sem barbearias).
+// Cada ficha foi confirmada uma a uma (existe, categoria, morada com código postal) a 2026-11-27.
+// Base: OpenStreetMap (© contribuidores do OpenStreetMap, ODbL) — esta base, por derivar do OSM, fica sob ODbL.
+// Regras: CP é a fonte de verdade; não mudar city/coords sem confirmar a morada; nada de fichas inventadas;
+// página de cidade só com ≥3 fichas confirmadas. Gerado a 2026-11-27; daqui para a frente edita-se à mão.
+module.exports = [
+  {
+    "nome": "Iva Cabeleireira",
+    "slug": "iva-cabeleireira",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua do Brasil 404, 3030-775 Coimbra",
+    "codigo_postal": "3030-775",
+    "telefone": "+351 965 189 980",
+    "website": null,
+    "instagram": "https://www.instagram.com/ivahairstudio",
+    "facebook": null,
+    "coords": [
+      40.20079,
+      -8.4071879
+    ],
+    "horario": "Ter 9h-12h e 13h-19h; Qua 9h-17h; Qui-Sáb 9h-12h e 13h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/2295681445",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Iva Cabeleireira"
+  },
+  {
+    "nome": "S. A. Cabeleireiros (Salão Azul)",
+    "slug": "s-a-cabeleireiros-salao-azul",
+    "city": "Coimbra",
+    "zone": "Celas",
+    "morada": "Rua Dr. António José de Almeida 335, 3000-045 Coimbra",
+    "codigo_postal": "3000-045",
+    "telefone": "+351 239 822 534",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.2136636,
+      -8.4142905
+    ],
+    "horario": "Seg-Sex 9h30-19h; Sáb 9h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/7302417777",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Azul"
+  },
+  {
+    "nome": "Paulo's Hairstyling",
+    "slug": "paulos-hairstyling",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Gomes Freire 8, r/c superior esquerdo, 3000-204 Coimbra",
+    "codigo_postal": "3000-204",
+    "telefone": "+351 916 918 925",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.2131757,
+      -8.4130658
+    ],
+    "horario": "Seg-Sáb 9h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/8815230008",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Paulo's Hairstyling"
+  },
+  {
+    "nome": "Ártemis",
+    "slug": "artemis",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Avenida Fernão de Magalhães 610, 3000-317 Coimbra",
+    "codigo_postal": "3000-317",
+    "telefone": "+351 938 787 799",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/%C3%81rtemis-Cabeleireiro-196380777635043",
+    "coords": [
+      40.2162107,
+      -8.4360762
+    ],
+    "horario": "Seg-Sáb 8h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9555208284",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Ártemis"
+  },
+  {
+    "nome": "Ana Carolina Hairstyle",
+    "slug": "ana-carolina-hairstyle",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua do Carmo 54, loja 1, 3000-098 Coimbra",
+    "codigo_postal": "3000-098",
+    "telefone": "+351 914 916 548",
+    "website": null,
+    "instagram": "https://www.instagram.com/anacarolina.hairstyle",
+    "facebook": null,
+    "coords": [
+      40.21224,
+      -8.4315793
+    ],
+    "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9564599461",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Carolina Hairstyle"
+  },
+  {
+    "nome": "Katy Cabeleireiros e Estética",
+    "slug": "katy-cabeleireiros-e-estetica",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua da Sota 28, 3000-382 Coimbra",
+    "codigo_postal": "3000-382",
+    "telefone": "+351 239 821 005",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Katy-Cabeleireiros-Est%C3%A9tica-115344060020",
+    "coords": [
+      40.2079994,
+      -8.4303774
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9925731100",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Katy"
+  },
+  {
+    "nome": "Salão Maria Teresa",
+    "slug": "salao-maria-teresa",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua da Sofia 118, 3000-389 Coimbra",
+    "codigo_postal": "3000-389",
+    "telefone": "+351 239 835 735",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/mariateresa.salaobeleza",
+    "coords": [
+      40.213132,
+      -8.4306537
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9928001265",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Maria Teresa"
+  },
+  {
+    "nome": "Still Cabeleireiro",
+    "slug": "still-cabeleireiro",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Augusto Marques Bom 15, 3030-218 Coimbra",
+    "codigo_postal": "3030-218",
+    "telefone": "+351 239 093 479",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.195747,
+      -8.4048069
+    ],
+    "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9946021389",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Still Hair"
+  },
+  {
+    "nome": "Ancora Piu Bella Beauty Center",
+    "slug": "ancora-piu-bella-beauty-center",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Luís António Duarte Santos, lote 12, loja 2, 3030-403 Coimbra",
+    "codigo_postal": "3030-403",
+    "telefone": "+351 910 036 675",
+    "website": null,
+    "instagram": "https://www.instagram.com/novopiubella",
+    "facebook": null,
+    "coords": [
+      40.1954746,
+      -8.4044186
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9946058057",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Ancora Piu Bella"
+  },
+  {
+    "nome": "Doryarte Cabeleireiros",
+    "slug": "doryarte-cabeleireiros",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Augusto Marques Bom 7, loja 15A, 3030-218 Coimbra",
+    "codigo_postal": "3030-218",
+    "telefone": "+351 239 714 016",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.1958642,
+      -8.4034467
+    ],
+    "horario": "Ter-Sex 9h-13h e 14h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9946066342",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Doryarte"
+  },
+  {
+    "nome": "Eric Stipa by Nela Cabeleireiros",
+    "slug": "eric-stipa-by-nela-cabeleireiros",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua General Humberto Delgado 402, loja 404, 3030-327 Coimbra",
+    "codigo_postal": "3030-327",
+    "telefone": "+351 239 701 464",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/pages/Eric-Stipa-by-Nela-Cabeleireiros/116332",
+    "coords": [
+      40.2044704,
+      -8.413171
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/10093873254",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Eric Stipa by Nela Cabeleireiros"
+  },
+  {
+    "nome": "Isabel Lemos Cabeleireiro",
+    "slug": "isabel-lemos-cabeleireiro",
+    "city": "Coimbra",
+    "zone": "Alto de São João",
+    "morada": "Rua Câmara Pestana 25, 3030-163 Coimbra",
+    "codigo_postal": "3030-163",
+    "telefone": "+351 962 996 863",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.1928705,
+      -8.4057948
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/10156178468",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Isabel Lemos"
+  },
+  {
+    "nome": "Cabeleireiro Paula Simões",
+    "slug": "cabeleireiro-paula-simoes",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Paulo Quintela 196, 3030-193 Coimbra",
+    "codigo_postal": "3030-193",
+    "telefone": "+351 239 716 898",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.1966098,
+      -8.408499
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/10734238666",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Paula Simões"
+  },
+  {
+    "nome": "Salão Isabel Marques",
+    "slug": "salao-isabel-marques",
+    "city": "Coimbra",
+    "zone": "Fonte da Cheira",
+    "morada": "Rua João de Deus Ramos 146, 3030-329 Coimbra",
+    "codigo_postal": "3030-329",
+    "telefone": "+351 239 193 704",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/bemarques1967",
+    "coords": [
+      40.2036249,
+      -8.4049705
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/10910523918",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Isabel Marques"
+  },
+  {
+    "nome": "Novolook Cabeleireiro Estética",
+    "slug": "novolook-cabeleireiro-estetica",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua da Feitoria dos Linhos 13, 3040-252 Coimbra",
+    "codigo_postal": "3040-252",
+    "telefone": "+351 239 811 001",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.2023015,
+      -8.4348886
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/11024275305",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Novolook"
+  },
+  {
+    "nome": "Salão Zénite",
+    "slug": "salao-zenite",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Dr. António José de Almeida 28B, 3000-040 Coimbra",
+    "codigo_postal": "3000-040",
+    "telefone": "+351 239 403 077",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.2136722,
+      -8.4266699
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11297275357",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Zénite"
+  },
+  {
+    "nome": "Orlanda Rodrigues Cabeleireiros",
+    "slug": "orlanda-rodrigues-cabeleireiros",
+    "city": "Braga",
+    "zone": "Tenões",
+    "morada": "Rua dos Padres Carmelitas 5, 4715-595 Braga",
+    "codigo_postal": "4715-595",
+    "telefone": "+351 253 467 923",
+    "website": "https://orlandarodrigues.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5625727,
+      -8.3829933
+    ],
+    "horario": "Seg 9h-19h; Qua-Sex 9h-19h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/3871125052",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Orlanda Rodrigues"
+  },
+  {
+    "nome": "Cabeleireiro Pedro Ferreira",
+    "slug": "cabeleireiro-pedro-ferreira",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Avenida Antero de Quental 14A, 4710-353 Braga",
+    "codigo_postal": "4710-353",
+    "telefone": "+351 960 020 253",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5591194,
+      -8.4049706
+    ],
+    "horario": "Seg-Ter 9h30-20h; Qui-Sex 9h30-20h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11758979662",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro Pedro Ferreira"
+  },
+  {
+    "nome": "Espaço A - Cabeleireiro e Estética",
+    "slug": "espaco-a-cabeleireiro-e-estetica",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Rua de Barreiros 70, 4715-166 Braga",
+    "codigo_postal": "4715-166",
+    "telefone": "+351 912 653 352",
+    "website": null,
+    "instagram": "https://www.instagram.com/espaco_a_cabeleireiro_estetica",
+    "facebook": null,
+    "coords": [
+      41.5303964,
+      -8.4102786
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 8h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/13931235648",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Espaço A"
+  },
+  {
+    "nome": "Studio FAM Cabeleireiro & Estética",
+    "slug": "studio-fam-cabeleireiro-e-estetica",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Rua Nova de Santa Cruz 409, 4710-409 Braga",
+    "codigo_postal": "4710-409",
+    "telefone": "+351 253 172 651",
+    "website": "http://www.cabeleireiroestetica.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5548865,
+      -8.4054179
+    ],
+    "horario": "Seg-Ter 9h-19h30; Qui-Sex 9h-19h30; Sáb 8h-16h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/3761368034",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Studio FAM"
+  },
+  {
+    "nome": "Kombeleza - Cabeleireiro e Estética",
+    "slug": "kombeleza-cabeleireiro-e-estetica",
+    "city": "Braga",
+    "zone": "Palmeira",
+    "morada": "Rua Professor Mota Leite 4, 4700-752 Braga",
+    "codigo_postal": "4700-752",
+    "telefone": "+351 253 058 721",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5862795,
+      -8.4287907
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/8324934997",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Kombeleza"
+  },
+  {
+    "nome": "Zeduardo Cabeleireiro",
+    "slug": "zeduardo-cabeleireiro",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Rua da Devesa 30, 4715-015 Braga",
+    "codigo_postal": "4715-015",
+    "telefone": "+351 938 525 472",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5424259,
+      -8.4155456
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/13423150098",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Zeduardo Cabeleireiro"
+  },
+  {
+    "nome": "Slash",
+    "slug": "slash",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua de Dona Estefânia 87A, 1000-153 Lisboa",
+    "codigo_postal": "1000-153",
+    "telefone": "+351 215 841 697",
+    "website": "https://www.slash.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7301314,
+      -9.1407231
+    ],
+    "horario": "Ter-Sex 11h-20h; Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/4839836039",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Slash"
+  },
+  {
+    "nome": "Dendaflore",
+    "slug": "dendaflore",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua da Penha de França 148A, 1170-307 Lisboa",
+    "codigo_postal": "1170-307",
+    "telefone": "+351 966 758 860",
+    "website": "https://linktr.ee/Dendaflore",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7254288,
+      -9.1297357
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/9212385045",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Dendaflore"
+  },
+  {
+    "nome": "&SoWhat Organic Hair Concept",
+    "slug": "sowhat-organic-hair-concept",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Nova da Trindade 8, 1200-302 Lisboa",
+    "codigo_postal": "1200-302",
+    "telefone": "+351 960 365 681",
+    "website": "http://www.andsowhatlisbon.com",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7113529,
+      -9.1422263
+    ],
+    "horario": "Seg-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/9481760094",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "&SoWhat"
+  },
+  {
+    "nome": "Lúcia Piloto Avenida Luxury Concept Store",
+    "slug": "lucia-piloto-avenida-luxury-concept-store",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Rosa Araújo 25, 1250-098 Lisboa",
+    "codigo_postal": "1250-098",
+    "telefone": "+351 212 400 360",
+    "website": "http://www.luciapiloto.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7220993,
+      -9.1484951
+    ],
+    "horario": "Seg-Sáb 8h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/12144224577",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Lúcia Piloto - Avenida Luxury Concept Store"
+  },
+  {
+    "nome": "Beauty Shop",
+    "slug": "beauty-shop",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Avenida Sacadura Cabral 5C, 1000-297 Lisboa",
+    "codigo_postal": "1000-297",
+    "telefone": "+351 217 933 030",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7446837,
+      -9.1402753
+    ],
+    "horario": "Seg-Sex 8h30-19h; Sáb 8h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/4312018189",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Beauty Shop"
+  },
+  {
+    "nome": "Sónia Louro",
+    "slug": "sonia-louro",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua de Infantaria 16, n.º 57A, 1350-162 Lisboa",
+    "codigo_postal": "1350-162",
+    "telefone": "+351 211 388 954",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7182859,
+      -9.1658349
+    ],
+    "horario": "Seg-Sex 8h30-19h; Sáb 8h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/8687870023",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sónia Louro"
+  },
+  {
+    "nome": "Sala Criativa",
+    "slug": "sala-criativa",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Vicente Borga 96, 1200-865 Lisboa",
+    "codigo_postal": "1200-865",
+    "telefone": "+351 215 943 988",
+    "website": "https://www.salacriativa.hair",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7085837,
+      -9.1558156
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/10221671377",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sala Criativa"
+  },
+  {
+    "nome": "Rolos e Rolinhos Cabeleireiros",
+    "slug": "rolos-e-rolinhos-cabeleireiros",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Avenida de Roma 70, 1700-330 Lisboa",
+    "codigo_postal": "1700-330",
+    "telefone": "+351 932 419 242",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7508188,
+      -9.1423117
+    ],
+    "horario": "Seg-Sex 8h-20h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/12369638792",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Rolos e Rolinhos cabeleireiros"
+  },
+  {
+    "nome": "Boutique Angellós Salon",
+    "slug": "boutique-angellos-salon",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Martins Sarmento 14, 1170-226 Lisboa",
+    "codigo_postal": "1170-226",
+    "telefone": "+351 934 076 143",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7296366,
+      -9.1288042
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/14159301310",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Boutique Angellós Salon"
+  },
+  {
+    "nome": "Touch by Renata Hair Salon",
+    "slug": "touch-by-renata-hair-salon",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Estrada de Benfica 182, 1500-093 Lisboa",
+    "codigo_postal": "1500-093",
+    "telefone": "+351 915 531 451",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/touchbyrenata.2021",
+    "coords": [
+      38.7431669,
+      -9.1740352
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/8660673037",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Touch by Renata"
+  },
+  {
+    "nome": "Sandra Santos Cabeleireiro",
+    "slug": "sandra-santos-cabeleireiro",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Cândido de Figueiredo 91D, 1500-133 Lisboa",
+    "codigo_postal": "1500-133",
+    "telefone": "+351 926 732 811",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7455235,
+      -9.1760717
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/8664721277",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sandra Santos Cabeleireiro"
+  },
+  {
+    "nome": "Cabeleireiro Sónia e Natacha",
+    "slug": "cabeleireiro-sonia-e-natacha",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Pedro Nunes 14D, 1050-010 Lisboa",
+    "codigo_postal": "1050-010",
+    "telefone": "+351 213 160 425",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7320135,
+      -9.1481879
+    ],
+    "horario": "Seg-Sex 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/13652830701",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro Sónia e Natacha"
+  },
+  {
+    "nome": "Sublime Tentação Cabeleireiros",
+    "slug": "sublime-tentacao-cabeleireiros",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Avenida Almirante Reis 94, 1170-140 Lisboa",
+    "codigo_postal": "1170-140",
+    "telefone": "+351 210 986 928",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.7300529,
+      -9.1343296
+    ],
+    "horario": "Seg-Sáb 9h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5070395746",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sublime Tentação"
+  },
+  {
+    "nome": "Sílvia Dias Cabeleireiro",
+    "slug": "silvia-dias-cabeleireiro",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua do Sacramento a Alcântara 40-42, 1350-279 Lisboa",
+    "codigo_postal": "1350-279",
+    "telefone": "+351 213 975 541",
+    "website": null,
+    "instagram": "https://www.instagram.com/silvia_dias_cabeleireiro",
+    "facebook": null,
+    "coords": [
+      38.7047623,
+      -9.1684602
+    ],
+    "horario": "Seg-Sex 8h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11882012660",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sílvia Dias Cabeleireiro"
+  },
+  {
+    "nome": "Raquel & Branca Hairlovers",
+    "slug": "raquel-e-branca-hairlovers",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Avenida Infante Santo 70F, 1350-180 Lisboa",
+    "codigo_postal": "1350-180",
+    "telefone": "+351 918 479 147",
+    "website": null,
+    "instagram": "https://www.instagram.com/raquelebrancahairlovers",
+    "facebook": null,
+    "coords": [
+      38.7103266,
+      -9.1652583
+    ],
+    "horario": "Seg-Sex 9h30-19h; Sáb 9h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11876709713",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Raquel & Branca Hairlovers"
+  },
+  {
+    "nome": "Oporto Look",
+    "slug": "oporto-look",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Avenida do Doutor Antunes Guimarães 24, 4100-071 Porto",
+    "codigo_postal": "4100-071",
+    "telefone": "+351 932 420 004",
+    "website": "http://oportolook.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1638552,
+      -8.6623641
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/7058526772",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Oporto Look"
+  },
+  {
+    "nome": "Estúdio 541",
+    "slug": "estudio-541",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua da Boavista 541, 4050-104 Porto",
+    "codigo_postal": "4050-104",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1562146,
+      -8.6196495
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/6082437719",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Estúdio 541"
+  },
+  {
+    "nome": "Salão Bello Capelli",
+    "slug": "salao-bello-capelli",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua do Capitão Pombeiro 269, 4250-372 Porto",
+    "codigo_postal": "4250-372",
+    "telefone": "+351 220 991 431",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.166816,
+      -8.6123573
+    ],
+    "horario": "Seg-Sex 9h-19h30; Sáb 8h30-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/8990072017",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Bello Capelli"
+  },
+  {
+    "nome": "Creative Porto",
+    "slug": "creative-porto",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua da Constituição 344, 1.º D, 4200-198 Porto",
+    "codigo_postal": "4200-198",
+    "telefone": null,
+    "website": null,
+    "instagram": "https://www.instagram.com/creativeporto",
+    "facebook": null,
+    "coords": [
+      41.1616861,
+      -8.602281
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/13705518801",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Creative Porto"
+  },
+  {
+    "nome": "Ana Raquel 4Hair",
+    "slug": "ana-raquel-4hair",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Avenida de Fernão de Magalhães 2976, 4350-162 Porto",
+    "codigo_postal": "4350-162",
+    "telefone": "+351 919 965 542",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Ana-Raquel-4Hair-2201373153480337",
+    "coords": [
+      41.1748789,
+      -8.5839902
+    ],
+    "horario": "Ter-Sex 9h-18h30; Sáb 8h30-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/4393940274",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Ana Raquel"
+  },
+  {
+    "nome": "Talento Cabeleireiros",
+    "slug": "talento-cabeleireiros",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua da Natária 134, 4250-347 Porto",
+    "codigo_postal": "4250-347",
+    "telefone": "+351 914 037 310",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1673646,
+      -8.6235546
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/10007408820",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Talento Cabeleireiros"
+  },
+  {
+    "nome": "Cabeleireiro Arte D'Ouro",
+    "slug": "cabeleireiro-arte-douro",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua do Comércio do Porto 133, 4050-211 Porto",
+    "codigo_postal": "4050-211",
+    "telefone": "+351 910 855 180",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1421207,
+      -8.616367
+    ],
+    "horario": "Ter-Sex 9h30-19h; Sáb 9h-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/12068784080",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Arte D'Ouro"
+  },
+  {
+    "nome": "Hair Identity",
+    "slug": "hair-identity",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua de Miguel Bombarda 295, loja 1A, 4050-381 Porto",
+    "codigo_postal": "4050-381",
+    "telefone": "+351 934 528 072",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.149644,
+      -8.6204554
+    ],
+    "horario": "Ter-Sex 10h-20h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/7063262674",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Hair Identity"
+  },
+  {
+    "nome": "Palmeiras Foz Cabeleireiros",
+    "slug": "palmeiras-foz-cabeleireiros",
+    "city": "Porto",
+    "zone": "Foz",
+    "morada": "Rua da Quinta 587, 4150-628 Porto",
+    "codigo_postal": "4150-628",
+    "telefone": "+351 226 180 967",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1500569,
+      -8.6647367
+    ],
+    "horario": "Ter-Sex 10h-18h; Sáb 10h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/7070748489",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro Palmeiras-Foz"
+  },
+  {
+    "nome": "Ricardo Meireles Hair Stylist",
+    "slug": "ricardo-meireles-hair-stylist",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua do Bonjardim 504, 4000-118 Porto",
+    "codigo_postal": "4000-118",
+    "telefone": "+351 938 489 459",
+    "website": null,
+    "instagram": "https://www.instagram.com/ricardomeireles.hair",
+    "facebook": null,
+    "coords": [
+      41.1506739,
+      -8.6079943
+    ],
+    "horario": "Ter-Sex 9h30-19h; Sáb 9h-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap way/288954164",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Ricardo Meireles"
+  },
+  {
+    "nome": "George's Cabeleireiros",
+    "slug": "georges-cabeleireiros",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua de Oliveira Martins 249, 4200-429 Porto",
+    "codigo_postal": "4200-429",
+    "telefone": "+351 225 093 278",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1628632,
+      -8.593877
+    ],
+    "horario": "Seg-Sex 9h-19h30; Sáb 8h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/13911872101",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "George's cabeleireiros"
+  },
+  {
+    "nome": "Salão Magui",
+    "slug": "salao-magui",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua da Boavista 461, 4050-020 Porto",
+    "codigo_postal": "4050-020",
+    "telefone": "+351 223 233 020",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.1561222,
+      -8.6187661
+    ],
+    "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/6082330085",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Magui Unisexo"
+  },
+  {
+    "nome": "Félix Cabeleireiros",
+    "slug": "felix-cabeleireiros",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Rua da República 91, 3810-551 Aveiro",
+    "codigo_postal": "3810-551",
+    "telefone": "+351 234 313 569",
+    "website": "http://www.felixcabeleireiros.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6402601,
+      -8.610884
+    ],
+    "horario": "Ter-Sex 9h-20h; Sáb 8h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1479237455",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Félix Cabeleireiros"
+  },
+  {
+    "nome": "Corinne Grego Cabeleireiro",
+    "slug": "corinne-grego-cabeleireiro",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Travessa da Rua do Brejo 8, r/c A, 3810-402 Aveiro",
+    "codigo_postal": "3810-402",
+    "telefone": "+351 916 898 849",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6253646,
+      -8.6443841
+    ],
+    "horario": "Ter-Sex 9h-13h e 14h-19h; Sáb 8h30-13h e 13h30-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1410585658",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Corinne Grego Cabeleireiro"
+  },
+  {
+    "nome": "Espelho Mágico Cabeleireiros",
+    "slug": "espelho-magico-cabeleireiros",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Viela da Fonte dos Amores 9, 3810-107 Aveiro",
+    "codigo_postal": "3810-107",
+    "telefone": "+351 234 426 610",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6331776,
+      -8.6481992
+    ],
+    "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1699881431",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Espelho Mágico"
+  },
+  {
+    "nome": "Sector C",
+    "slug": "sector-c",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Rua de Ciudad Rodrigo 6, 3810-164 Aveiro",
+    "codigo_postal": "3810-164",
+    "telefone": "+351 234 428 098",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/sectorc.cabeleireiros",
+    "coords": [
+      40.6337992,
+      -8.6470353
+    ],
+    "horario": "Seg-Sáb 9h-13h e 14h30-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1699881442",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sector C"
+  },
+  {
+    "nome": "Salão Flor de Liz",
+    "slug": "salao-flor-de-liz",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Rua da Palmeira 13, 3800-239 Aveiro",
+    "codigo_postal": "3800-239",
+    "telefone": "+351 918 638 406",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Sal%C3%A3o-Flor-de-Liz-103256994468870",
+    "coords": [
+      40.6430522,
+      -8.6539301
+    ],
+    "horario": "Ter-Sáb 9h-12h e 14h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1799520978",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro e Estética - Flor de Liz"
+  },
+  {
+    "nome": "Magic Golden Hair",
+    "slug": "magic-golden-hair",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Travessa de Santa Maria da Feira 10, 3810-104 Aveiro",
+    "codigo_postal": "3810-104",
+    "telefone": "+351 964 463 390",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6316085,
+      -8.6491875
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/14382478037",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Magic Golden Hair"
+  },
+  {
+    "nome": "Helder Reis Studio Art",
+    "slug": "helder-reis-studio-art",
+    "city": "Aveiro",
+    "zone": "Esgueira",
+    "morada": "Hiper Pingo Doce, Estrada Nacional 109, 3800-012 Aveiro",
+    "codigo_postal": "3800-012",
+    "telefone": "+351 234 306 094",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6503474,
+      -8.6210126
+    ],
+    "horario": "Seg-Qui 10h-20h; Sex 10h-21h; Sáb 9h-21h; Dom 10h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11439357705",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Hélder Reis Studio Art"
+  },
+  {
+    "nome": "Salão Imagem",
+    "slug": "salao-imagem",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Rua de Espinho 20, 3810-193 Aveiro",
+    "codigo_postal": "3810-193",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6291359,
+      -8.6504043
+    ],
+    "horario": "Ter-Sáb 9h30-12h30 e 14h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1699716430",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro Salão Imagem"
+  },
+  {
+    "nome": "Mariana Castro Cabeleireiros",
+    "slug": "mariana-castro-cabeleireiros",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Rua do Brasil 40, 3800-009 Aveiro",
+    "codigo_postal": "3800-009",
+    "telefone": "+351 926 136 644",
+    "website": null,
+    "instagram": "https://www.instagram.com/marianacastro_cabeleireiros",
+    "facebook": null,
+    "coords": [
+      40.6379312,
+      -8.6349259
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/2533512721",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Mariana Castro Cabeleireiros"
+  },
+  {
+    "nome": "Hairtz",
+    "slug": "hairtz",
+    "city": "Aveiro",
+    "zone": null,
+    "morada": "Travessa do Dispensário 11-13, 3800-140 Aveiro",
+    "codigo_postal": "3800-140",
+    "telefone": "+351 910 529 165",
+    "website": "http://www.hairtz.com",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6418887,
+      -8.6473632
+    ],
+    "horario": "Seg-Ter 9h30-19h; Qua-Sex 9h30-20h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/2541249493",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Hairtz"
+  },
+  {
+    "nome": "Fátima Afonso Cabeleireiro",
+    "slug": "fatima-afonso-cabeleireiro",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Vasco da Gama 15, 2900-180 Setúbal",
+    "codigo_postal": "2900-180",
+    "telefone": "+351 265 232 983",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/FatimaAfonsoCabeleireiro",
+    "coords": [
+      38.5235112,
+      -8.8990904
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/4073590422",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro Fátima Afonso"
+  },
+  {
+    "nome": "Dolores Diogo",
+    "slug": "dolores-diogo",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida 5 de Outubro 34, 2900-308 Setúbal",
+    "codigo_postal": "2900-308",
+    "telefone": "+351 265 535 686",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5254706,
+      -8.8888942
+    ],
+    "horario": "Ter-Sex 10h-19h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/4770024238",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Dolores Diogo Cabeleireiros"
+  },
+  {
+    "nome": "Zé Nunes Cabeleireiros",
+    "slug": "ze-nunes-cabeleireiros",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Dom Manuel I 47, 2910-640 Setúbal",
+    "codigo_postal": "2910-640",
+    "telefone": "+351 965 747 297",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5245872,
+      -8.8751358
+    ],
+    "horario": "Seg-Sex 9h-13h e 15h-19h; Sáb 8h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11042601192",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Zé Nunes Cabeleireiros"
+  },
+  {
+    "nome": "Salão de Vanicelos",
+    "slug": "salao-de-vanicelos",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Engenheiro Henri Perron 6B, 2900-379 Setúbal",
+    "codigo_postal": "2900-379",
+    "telefone": "+351 966 223 564",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.538872,
+      -8.8966184
+    ],
+    "horario": "Seg-Ter 9h-13h e 15h-19h; Qui-Sex 9h-13h e 15h-19h; Sáb 9h-14h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/1581851404",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Salão Vanicelos"
+  },
+  {
+    "nome": "Neia Cabeleireiro",
+    "slug": "neia-cabeleireiro",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Antão Girão 17, 2900-229 Setúbal",
+    "codigo_postal": "2900-229",
+    "telefone": "+351 969 284 810",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5241774,
+      -8.8894623
+    ],
+    "horario": "Seg-Sex 9h-13h e 14h30-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5606415765",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Neia"
+  },
+  {
+    "nome": "Cidália Cabeleireiros (Alegro Setúbal)",
+    "slug": "cidalia-cabeleireiros-alegro-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Alegro Setúbal, Avenida Antero de Quental 2, loja 0.011A, 2910-394 Setúbal",
+    "codigo_postal": "2910-394",
+    "telefone": "+351 265 533 056",
+    "website": "https://www.cidalia-cabeleireiros.com/pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.537543,
+      -8.8776808
+    ],
+    "horario": "Seg-Dom 9h-23h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/10243293261",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cidália Cabeleireiros"
+  },
+  {
+    "nome": "Cabeleireiro Avelino",
+    "slug": "cabeleireiro-avelino",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Praça do Brasil 25, 2900-314 Setúbal",
+    "codigo_postal": "2900-314",
+    "telefone": "+351 265 419 457",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5312329,
+      -8.8858376
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11031975919",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Cabeleireiro Avelino"
+  },
+  {
+    "nome": "Secretas Vaidades Cabeleireiro e Estética",
+    "slug": "secretas-vaidades-cabeleireiro-e-estetica",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Infante Dom Henrique 26, 2910-414 Setúbal",
+    "codigo_postal": "2910-414",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5280615,
+      -8.8750565
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/11035383768",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Secretas Vaidades"
+  },
+  {
+    "nome": "Imagem Perfeita",
+    "slug": "imagem-perfeita",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Pedro Álvares Cabral 4, 2910-640 Setúbal",
+    "codigo_postal": "2910-640",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5307723,
+      -8.8751718
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/11053382017",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Imagem Perfeita"
+  },
+  {
+    "nome": "Isabel Caldeira Cabeleireiro",
+    "slug": "isabel-caldeira-cabeleireiro",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Estrada Municipal 542, n.º 10, 2910-279 Setúbal",
+    "codigo_postal": "2910-279",
+    "telefone": "+351 925 457 216",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5361494,
+      -8.8674785
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/11205540735",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Isabel Caldeira Cabelereiro"
+  },
+  {
+    "nome": "Beldet Cabeleireiros",
+    "slug": "beldet-cabeleireiros",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Projetada à Rua 21 de Agosto, 3510-120 Viseu",
+    "codigo_postal": "3510-120",
+    "telefone": "+351 232 424 609",
+    "website": "http://www.beldet.com",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6586164,
+      -7.9158648
+    ],
+    "horario": "Seg 8h30-19h; Qua-Sáb 8h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5862379973",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Beldet Cabeleireiros"
+  },
+  {
+    "nome": "Karol Cabeleireiros",
+    "slug": "karol-cabeleireiros",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Mendonça 3-5, 3500-156 Viseu",
+    "codigo_postal": "3500-156",
+    "telefone": "+351 927 962 233",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.653989,
+      -7.9142184
+    ],
+    "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/11363231415",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Karol Cabeleireiros"
+  },
+  {
+    "nome": "Forlife Cabeleireiro",
+    "slug": "forlife-cabeleireiro",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Palácio do Gelo, Rua do Palácio do Gelo 3, piso -2, 3504-526 Viseu",
+    "codigo_postal": "3504-526",
+    "telefone": "+351 232 483 919",
+    "website": "http://forlife.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6432571,
+      -7.9118601
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/5002433950",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Forlife Cabeleireiro"
+  },
+  {
+    "nome": "Olga Sobral Clínica de Beleza e Cabeleireiro",
+    "slug": "olga-sobral-clinica-de-beleza-e-cabeleireiro",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua 21 de Agosto 184, r/c, 3510-119 Viseu",
+    "codigo_postal": "3510-119",
+    "telefone": "+351 967 953 719",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6593639,
+      -7.9177077
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5862132738",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Olga Sobral"
+  },
+  {
+    "nome": "Guida Cabeleireiros Unissexo",
+    "slug": "guida-cabeleireiros-unissexo",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Serpa Pinto 70, 3500-155 Viseu",
+    "codigo_postal": "3500-155",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6607936,
+      -7.9137009
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "OpenStreetMap node/5863014889",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Guida"
+  },
+  {
+    "nome": "Inédito Cabeleireiros",
+    "slug": "inedito-cabeleireiros",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Avenida Dr. António José de Almeida 3, 3510-046 Viseu",
+    "codigo_postal": "3510-046",
+    "telefone": "+351 232 421 528",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6611924,
+      -7.9151783
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5863119188",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Inédito"
+  },
+  {
+    "nome": "Rostos Simétricos",
+    "slug": "rostos-simetricos",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Comandante António Góis Guerreiro, lote 184, loja C, 3510-223 Viseu",
+    "codigo_postal": "3510-223",
+    "telefone": "+351 232 429 259",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/rsimetricos",
+    "coords": [
+      40.6544442,
+      -7.9232307
+    ],
+    "horario": "Seg-Qua 8h-19h; Sex 8h-19h; Sáb 8h-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5883025979",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Rostos Simétricos"
+  },
+  {
+    "nome": "Inspire Cabeleireiros",
+    "slug": "inspire-cabeleireiros",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Dr. Joaquim Guerra de Oliveira Alfaia, lote 112, 3500-454 Viseu",
+    "codigo_postal": "3500-454",
+    "telefone": "+351 964 972 409",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6467509,
+      -7.9158871
+    ],
+    "horario": "Ter-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5893491738",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Inspire Cabeleireiros"
+  },
+  {
+    "nome": "Carly Cabeleireiro",
+    "slug": "carly-cabeleireiro",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Frei Joaquim de Santa Rosa, lote 95, fração D, 3500-223 Viseu",
+    "codigo_postal": "3500-223",
+    "telefone": "+351 964 422 592",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6481013,
+      -7.9147234
+    ],
+    "horario": "Ter-Sáb 9h-13h e 14h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/5893518012",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Carly Cabeleireiro"
+  },
+  {
+    "nome": "Cabeleireiro Reflextendência",
+    "slug": "cabeleireiro-reflextendencia",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Avenida Capitão Silva Pereira 51, 3500-137 Viseu",
+    "codigo_postal": "3500-137",
+    "telefone": "+351 232 425 273",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6590492,
+      -7.9078493
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/6070656347",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Reflextendência"
+  },
+  {
+    "nome": "Beleza 32 Cabeleireiro & Estética",
+    "slug": "beleza-32-cabeleireiro-e-estetica",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Bairro de Santa Eugénia, lote 22A, loja 5, 3500-034 Viseu",
+    "codigo_postal": "3500-034",
+    "telefone": "+351 965 874 868",
+    "website": null,
+    "instagram": "https://www.instagram.com/beleza.32",
+    "facebook": null,
+    "coords": [
+      40.6558254,
+      -7.8953354
+    ],
+    "horario": "Seg-Sáb 9h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/6126296660",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Beleza 32"
+  },
+  {
+    "nome": "Epicus Hairstudio",
+    "slug": "epicus-hairstudio",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Deficientes das Forças Armadas, lote 10A, r/c, 3510-059 Viseu",
+    "codigo_postal": "3510-059",
+    "telefone": "+351 232 096 690",
+    "website": "http://www.epicushairstudio.pt",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6539354,
+      -7.9258344
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/12495912885",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Epicus"
+  },
+  {
+    "nome": "Talo HairStudio by Tânia Lopes",
+    "slug": "talo-hairstudio-by-tania-lopes",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Dr. Asdrúbal Moreira 152, 3500-003 Viseu",
+    "codigo_postal": "3500-003",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6551698,
+      -7.8970324
+    ],
+    "horario": "Ter-Sáb 9h30-12h30 e 14h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/13125487011",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Talo HairStudio by Tânia Lopes"
+  },
+  {
+    "nome": "Vanessa Ferreira Cabeleireiro & Estética",
+    "slug": "vanessa-ferreira-cabeleireiro-e-estetica",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Coronel António Gonçalves Alvarenga, 3500-401 Viseu",
+    "codigo_postal": "3500-401",
+    "telefone": "+351 961 411 979",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.6468162,
+      -7.9089704
+    ],
+    "horario": "Seg 9h-19h; Qua-Sex 9h-19h; Sáb 10h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-11-27"
+    },
+    "fontes": [
+      "OpenStreetMap node/13158708475",
+      "Google Maps (confirmado a 2026-11-27)"
+    ],
+    "ultima_validacao": "2026-11-27",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Vanessa Ferreira"
+  }
+];

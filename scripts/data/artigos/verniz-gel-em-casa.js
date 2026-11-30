@@ -1,0 +1,108 @@
+// Guia: verniz gel em casa (1.º guia do tema unhas; aprovado a 2026-11-30).
+// Procura: Trends PT 12 meses (secador de cabelo = 46): "unhas de gel" 107,9 (sobretudo serviço), "verniz gel" 63,7,
+// "gelinho" 31,7, "kit unhas de gel" 0,8; "lâmpada unhas", "verniz efeito gel", "verniz semipermanente" ~0.
+// Amazon.es (12 primeiros, compras/mês, 30/11): esmalte semipermanente 5 050, lámpara uñas 3 900, kit uñas gel 1 950,
+// esmalte efecto gel 1 850.
+// Sugestões do Google PT: verniz gel (andreia, inocos, wells, branco leitoso, castanho, purple), kit unhas de gel
+// (iniciante, completo, em casa, andreia, wells, pluricosmética, worten), lâmpada unhas (LED, UV, Lidl), como tirar verniz
+// gel em casa (sem acetona, sem broca, da pele), verniz efeito gel (sem lâmpada, essie, kiko, mercadona, longa duração),
+// unhas gel outono/verão 2026.
+// Decisão do utilizador (30/11): as escolhas são só efeito gel (vendidos pela Amazon); o guia explica o gel com lâmpada
+// e diz às claras porque não recomendamos kits nem lâmpadas. Saúde: alergia e pele → dermatologista.
+module.exports = {
+  slug: "verniz-gel-em-casa",
+  tema: "unhas",
+  titulo: "Verniz gel em casa: com lâmpada ou efeito gel, e os 5 melhores vernizes de 2026",
+  description: "Verniz gel em casa: a diferença entre o gel com lâmpada (gelinho) e o efeito gel, como tirar sem estragar a unha e os 5 melhores vernizes efeito gel da Amazon.es.",
+  h1: "Verniz gel em casa: com lâmpada ou efeito gel?",
+  migalha: "Verniz gel em casa",
+  botaoHome: "Ler o guia: verniz gel em casa",
+  eyebrow: "Guia de compra · Unhas",
+  lead: "Há duas formas de ter unhas \"de gel\" em casa: o verniz gel a sério, que endurece numa lâmpada, e os vernizes efeito gel, que secam ao ar. Explicamos as duas, como tirar o gel sem estragar a unha e escolhemos os cinco vernizes efeito gel que mais se compram na Amazon.es.",
+  publicado: "2026-11-30",
+  modificado: "2026-11-30",
+  leitura: "8 min",
+  capa: {
+    src: "imagens/revista/pintar-unhas-casa.jpg",
+    largura: 1200,
+    altura: 675,
+    alt: "Mãos a pintar as unhas de cor-de-rosa com um verniz de brilhos, sobre mármore branco",
+    credito: "Foto: Element5 Digital / Unsplash" // https://unsplash.com/photos/Xf7o2W7qgP0, licença confirmada a 30/11; cortada para 16:9
+  },
+  escolhas: [
+    "essie-gel-couture-top-coat",
+    "sally-hansen-miracle-gel-top-coat",
+    "opi-infinite-shine-base-top-coat",
+    "rimmel-super-gel-top-coat",
+    "revlon-colorstay-gel-envy-top-coat"
+  ],
+  respostaRapida: [
+    ["Queres o mais simples, em 2 passos", "essie-gel-couture-top-coat"],
+    ["Queres tirar com o removedor que já tens", "sally-hansen-miracle-gel-top-coat"],
+    ["Queres cores de marca de salão", "opi-infinite-shine-base-top-coat"],
+    ["Queres experimentar numa marca acessível", "rimmel-super-gel-top-coat"],
+    ["Queres um top coat com óleos", "revlon-colorstay-gel-envy-top-coat"]
+  ],
+  seccoes: [
+    {
+      id: "com-ou-sem-lampada",
+      titulo: "Gel com lâmpada (gelinho) ou efeito gel?",
+      html: `
+<ul>
+<li><strong>Verniz gel com lâmpada</strong> (semipermanente, o "gelinho"): o verniz só endurece debaixo de uma lâmpada UV ou LED. Dura mais, mas precisas da lâmpada, de base e de top coat próprios, e tirá-lo dá mais trabalho.</li>
+<li><strong>Verniz efeito gel</strong>: seca ao ar, sem lâmpada. O brilho e a espessura lembram o gel, mas dura menos e tira-se com removedor, como um verniz normal.</li>
+</ul>
+<p>Se pintas as unhas em casa de vez em quando e não queres equipamento, o efeito gel é o mais simples. Se queres a duração do gel, a lâmpada faz parte do pacote.</p>`
+    },
+    {
+      id: "kits-lampadas",
+      titulo: "E os kits com lâmpada?",
+      html: `
+<p>As marcas de verniz gel mais procuradas em Portugal (Andreia, Inocos, Wells) vendem-se sobretudo em lojas portuguesas. Na Amazon.es, os kits e as lâmpadas mais comprados são de marcas genéricas e de vendedores terceiros, não da própria Amazon.</p>
+<p>Aqui só recomendamos produtos vendidos e enviados pela Amazon, para que a devolução e a garantia sejam simples. As lâmpadas são aparelhos elétricos: se comprares uma, confirma a marcação CE, as instruções em português e a política de devolução de quem vende.</p>`
+    },
+    {
+      id: "como-aplicar",
+      titulo: "Como aplicar o verniz efeito gel",
+      html: `
+<ol>
+<li>Unhas limpas e secas, sem restos de creme ou óleo.</li>
+<li>Se o sistema pede base (como o OPI Infinite Shine), aplica uma camada fina.</li>
+<li>Duas camadas <strong>finas</strong> de cor, deixando secar um pouco entre elas.</li>
+<li>Uma camada de top coat, a cobrir também a ponta da unha.</li>
+<li>Deixa secar bem antes de mexer nas mãos.</li>
+</ol>
+<p>Camadas grossas demoram a secar e marcam com facilidade. Usa sempre a cor e o top coat da mesma linha: os sistemas são pensados para funcionar juntos.</p>`
+    },
+    {
+      id: "como-tirar",
+      titulo: "Como tirar o verniz gel em casa",
+      html: `
+<p><strong>Efeito gel</strong>: com removedor de verniz, como um verniz normal (alguns pedem removedor com acetona: vê o rótulo).</p>
+<p><strong>Gel com lâmpada</strong>: dá mais trabalho e é onde se estragam mais unhas.</p>
+<ul>
+<li>lima só a camada de brilho de cima, sem chegar à unha;</li>
+<li>põe algodão com acetona em cima de cada unha e embrulha em papel de alumínio durante o tempo que a marca indica;</li>
+<li>retira o gel amolecido com um pau de laranjeira, com cuidado;</li>
+<li><strong>não arranques nem raspes à força</strong>: levas camadas da tua unha com o gel.</li>
+</ul>
+<p>No fim, hidrata as unhas e a pele à volta. Se não te sentes à vontade, tira-o num salão.</p>`
+    },
+    {
+      id: "cuidados",
+      titulo: "Alergias e cuidados",
+      html: `
+<p>Os vernizes gel (os que vão à lâmpada) podem causar alergia em algumas pessoas. Se a pele à volta das unhas ficar vermelha, inchada ou com comichão, para de usar e fala com um dermatologista.</p>
+<p>Evita que o gel toque na pele e segue as instruções da lâmpada quanto ao tempo de cada aplicação. Se as tuas unhas estão a descamar ou a partir, dá-lhes uns dias sem verniz.</p>`
+    }
+  ],
+  faq: [
+    ["Qual é a diferença entre verniz gel e verniz efeito gel?", "O verniz gel endurece numa lâmpada UV ou LED e dura mais. O efeito gel seca ao ar, sem lâmpada: lembra o gel no brilho, mas dura menos e tira-se com removedor."],
+    ["Preciso de lâmpada para o verniz efeito gel?", "Não. Os cinco vernizes desta lista dizem na página que não precisam de lâmpada UV."],
+    ["Quanto tempo dura o verniz efeito gel?", "Depende das tuas mãos e do que fazes com elas. As marcas falam em até 11 dias (OPI) ou até 14 dias (Sally Hansen)."],
+    ["Como tiro o verniz gel em casa sem estragar a unha?", "Lima só o brilho de cima, põe algodão com acetona embrulhado em alumínio, espera o tempo indicado e retira com cuidado. Nunca arranques o gel à força."],
+    ["Posso usar o top coat de efeito gel com qualquer verniz?", "Os sistemas são pensados para funcionar com a cor da mesma linha. Com outros vernizes pode resultar, mas sem a duração prometida."],
+    ["O verniz gel faz mal às unhas?", "Tirá-lo à força estraga a unha. E há quem tenha alergia aos componentes do gel: se a pele à volta da unha ficar vermelha ou com comichão, para e fala com um dermatologista."],
+    ["Qual é o verniz efeito gel mais vendido?", "Nas pesquisas de vernizes efeito gel da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o top coat Essie Gel Couture."]
+  ]
+};

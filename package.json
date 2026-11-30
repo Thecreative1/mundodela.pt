@@ -1,0 +1,10 @@
+{
+  "name": "mundodela",
+  "private": true,
+  "description": "Mundo Dela (mundodela.pt) — revista, loja e diretório de cabeleireiros. Site estático.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node scripts/validar-dados.js && node scripts/build.js && node scripts/check.js",
+    "publicar": "node scripts/validar-dados.js && node scripts/build.js && node scripts/check.js --publicar"
+  }
+}

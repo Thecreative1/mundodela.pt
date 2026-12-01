@@ -1,0 +1,50 @@
+# Mundo Dela
+
+> Site de beleza para mulheres em Portugal, em português europeu: diretório de cabeleireiros confirmados um a um, revista de guias práticos de cabelo, unhas e pele e loja com links de afiliado da Amazon.es.
+
+- Os salões são confirmados um a um (existência, morada com código postal, horário com fonte e data). Nenhum salão paga para aparecer.
+- Os produtos são escolhidos pela procura em Portugal (Google, Google Trends) e pelas compras na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
+- Como Afiliado da Amazon, o site recebe por compras qualificadas.
+
+## Revista
+- [Que escova de cabelo escolher?](https://mundodela.pt/revista/melhor-escova-de-cabelo/): Desembaraçadora, esqueleto, javali, raquete ou redonda: que escova de cabelo serve para o teu cabelo e 5 escovas vendidas pela Amazon.es, cada uma para um uso.
+- [Alternativas ao Dyson Airwrap: qual escolher?](https://mundodela.pt/revista/alternativas-dyson-airwrap/): As 5 melhores alternativas ao Dyson Airwrap à venda na Amazon.es: modeladores com caracóis automáticos e escovas secadoras, para que cabelo serve cada uma e o que não faz.
+- [As 5 melhores máscaras de cabelo: qual é a certa para ti?](https://mundodela.pt/revista/melhor-mascara-de-cabelo/): As 5 melhores máscaras de cabelo à venda na Amazon.es, de Pantene a Kérastase: para cabelo seco, pintado, fino ou que parte, e como usar para resultar.
+- [Os 6 melhores modeladores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-modelador-de-cabelo/): Os 6 melhores modeladores de cabelo (o «babyliss») à venda na Amazon.es: de pinça, cónico, automático e de ondas, para cabelo curto ou comprido, e como fazer caracóis.
+- [Os 6 melhores óleos de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-oleo-de-cabelo/): Os 6 melhores óleos de cabelo à venda na Amazon.es, de Elvive a Kérastase: para cabelo seco, fino, pintado ou com frizz, como se usam e o que não fazem.
+- [As 5 melhores pranchas de cabelo: qual é a certa para ti?](https://mundodela.pt/revista/melhor-prancha-de-cabelo/): As 5 melhores pranchas de cabelo à venda na Amazon.es: para que cabelo serve cada uma, o que não faz e como escolher (temperatura, placas, largura) sem estragar o cabelo.
+- [Qual é o melhor protetor térmico para o teu cabelo?](https://mundodela.pt/revista/melhor-protetor-termico/): Para que serve o protetor térmico, como se usa antes do secador e da prancha e 3 escolhas entre os mais comprados na Amazon.es, para cabelo fino, com frizz ou para tudo.
+- [Retinol: para que serve e qual escolher?](https://mundodela.pt/revista/melhor-retinol/): Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 sérums e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.
+- [Verniz gel em casa: com lâmpada ou efeito gel?](https://mundodela.pt/revista/verniz-gel-em-casa/): Verniz gel em casa: a diferença entre o gel com lâmpada (gelinho) e o efeito gel, como tirar sem estragar a unha e os 5 melhores vernizes efeito gel da Amazon.es.
+- [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo à venda na Amazon.es, do mais simples ao de viagem: para que cabelo serve cada um, o que não faz e como escolher (watts, iões, difusor).
+
+## Cabeleireiros por cidade
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 108 salões em 10 cidades
+- [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 15 salões
+- [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 12 salões
+- [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 12 salões
+- [Cabeleireiros em Coimbra](https://mundodela.pt/cabeleireiros/coimbra/): 19 salões
+- [Cabeleireiros em Aveiro](https://mundodela.pt/cabeleireiros/aveiro/): 10 salões
+- [Cabeleireiros em Setúbal](https://mundodela.pt/cabeleireiros/setubal/): 10 salões
+- [Cabeleireiros em Viseu](https://mundodela.pt/cabeleireiros/viseu/): 17 salões
+- [Cabeleireiros em Leiria](https://mundodela.pt/cabeleireiros/leiria/): 4 salões
+- [Cabeleireiros em Faro](https://mundodela.pt/cabeleireiros/faro/): 4 salões
+- [Cabeleireiros em Évora](https://mundodela.pt/cabeleireiros/evora/): 5 salões
+
+## Loja
+- [Secadores de cabelo](https://mundodela.pt/loja/secadores/): Sete secadores escolhidos pela procura em Portugal, cada um para uma situação: do mais simples ao de gama alta, com difusor ou de viagem.
+- [Protetores térmicos](https://mundodela.pt/loja/protetores-termicos/): Três protetores térmicos entre os mais comprados na Amazon.es: um para tudo, um para frizz e um leve para cabelo fino.
+- [Pranchas de cabelo](https://mundodela.pt/loja/pranchas/): Cinco pranchas escolhidas pela procura em Portugal: com ecrã e sensor, de gama alta, leve para viajar, para cabelo grosso e de placas largas.
+- [Escovas secadoras e modeladores de ar](https://mundodela.pt/loja/escovas-secadoras/): Cinco alternativas ao Dyson Airwrap: modeladores com caracóis automáticos e escovas secadoras simples, cada uma para um tipo de cabelo.
+- [Óleos de cabelo](https://mundodela.pt/loja/oleos-de-cabelo/): Seis óleos de cabelo entre os mais comprados na Amazon.es: para todos os dias, para cabelo pintado, fino, seco ou para brilho.
+- [Máscaras de cabelo](https://mundodela.pt/loja/mascaras-de-cabelo/): Cinco máscaras de cabelo entre as mais compradas na Amazon.es: para cabelo pintado, seco, que parte ou muito seco.
+- [Modeladores de caracóis e ondas](https://mundodela.pt/loja/modeladores/): Seis modeladores de cabelo (o «babyliss»), um para cada tipo de caracol: de pinça, cónico, automático e de ondas.
+- [Escovas de cabelo](https://mundodela.pt/loja/escovas/): Cinco escovas de cabelo vendidas pela Amazon.es, uma para cada uso: desembaraçar, caracóis, brilho, alisar com o secador e brushing.
+- [Vernizes efeito gel](https://mundodela.pt/loja/vernizes/): Cinco vernizes efeito gel, sem lâmpada, entre os mais comprados na Amazon.es: de dois ou três passos, para todos os orçamentos.
+- [Retinol](https://mundodela.pt/loja/retinol/): Quatro sérums e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).
+
+## Sobre o site
+- [Sobre](https://mundodela.pt/sobre/): quem faz o site e como escolhe os temas e os produtos
+- [Perguntas frequentes](https://mundodela.pt/perguntas-frequentes/)
+- [Privacidade](https://mundodela.pt/privacidade/)
+- Contacto: contacto@mundodela.pt

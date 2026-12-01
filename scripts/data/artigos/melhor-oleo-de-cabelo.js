@@ -9,6 +9,8 @@
 // Saúde: "crescer" e "alecrim" respondem-se só com o que se sabe e remetem para dermatologista (regra do site).
 module.exports = {
   slug: "melhor-oleo-de-cabelo",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["melhor-mascara-de-cabelo", "melhor-protetor-termico", "melhor-secador-de-cabelo"],
   tema: "cabelo",
   titulo: "Os 6 melhores óleos de cabelo de 2026: qual escolher e como usar",
   description: "Os 6 melhores óleos de cabelo à venda na Amazon.es, de Elvive a Kérastase: para cabelo seco, fino, pintado ou com frizz, como se usam e o que não fazem.",

@@ -49,6 +49,16 @@ for (const c of DADOS) {
   for (const k of ["website", "instagram", "facebook", "booking"]) if (c[k] && !/^https?:\/\//.test(c[k])) e(`${k} não é um link`);
   if (c.instagram && !/instagram\.com\//.test(c.instagram)) e("instagram não aponta para instagram.com");
   if (c.facebook && !/facebook\.com\//.test(c.facebook)) e("facebook não aponta para facebook.com");
+  // Salões confirmados sem o Google Maps (pedido do utilizador a 01/12: salões só com redes sociais):
+  // `confirmada_em` diz onde ("Instagram", "Facebook" ou "site"); essa página tem de estar na ficha e em `fontes`.
+  if (c.sem_maps) {
+    const onde = { Instagram: "instagram", Facebook: "facebook", site: "website" }[c.confirmada_em];
+    if (!onde) e('sem_maps: confirmada_em tem de ser "Instagram", "Facebook" ou "site"');
+    else {
+      if (!c[onde]) e(`sem_maps: confirmada em ${c.confirmada_em}, mas a ficha não tem o link (${onde})`);
+      if (!(c.fontes || []).some((f) => f.toLowerCase().includes(c.confirmada_em.toLowerCase()))) e(`sem_maps: falta "${c.confirmada_em}" (com a data) em fontes`);
+    }
+  }
   if (c.horario && !H.parsePt(c.horario)) e(`horário que o build não percebe: "${c.horario}"`);
   if (c.horario && !(c.horario_fonte && c.horario_fonte.nome && c.horario_fonte.data)) e("horário sem horario_fonte (nome e data)");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(c.ultima_validacao || "")) e("ultima_validacao em falta");

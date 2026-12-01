@@ -9,11 +9,11 @@ module.exports = [
     titulo: "Sobre o Mundo Dela",
     description: "Quem faz o Mundo Dela, como escolhemos os temas e os produtos, como o site se financia e como nos contactas.",
     eyebrow: "Sobre o projeto",
-    h1: "Guias e produtos para o teu cabelo, feitos com critério",
-    lead: "O Mundo Dela junta um diretório de cabeleireiros confirmados um a um, uma revista de guias práticos sobre cabelo e uma loja de produtos escolhidos pela procura real em Portugal.",
+    h1: "Cabeleireiros, guias e produtos, escolhidos com critério",
+    lead: "O Mundo Dela junta um diretório de cabeleireiros confirmados um a um, uma revista de guias práticos sobre cabelo, unhas e pele e uma loja de produtos escolhidos pela procura real em Portugal.",
     seccoes: [
-      ["O que é o Mundo Dela", `<p>É um site sobre cabelo feito para mulheres em Portugal, com regras simples: só entram salões confirmados um a um e só recomendamos produtos que se procuram e compram cá. O objetivo é simples: ajudar-te a encontrar cabeleireiro perto de ti, a decidir o que comprar para o teu cabelo e a usá-lo bem.</p>`],
-      ["O diretório", `<p>As fichas dos salões partem de informação pública (OpenStreetMap, fichas do Google Maps, site e redes de cada salão) e são confirmadas uma a uma: se o salão existe, se é mesmo um cabeleireiro e se a morada e o código postal batem certo. O serviço é gratuito para os salões e para quem pesquisa. Começámos por Coimbra e Braga e vamos acrescentando cidades aos poucos.</p>`],
+      ["O que é o Mundo Dela", `<p>É um site de beleza feito para mulheres em Portugal, a começar pelo cabelo, com regras simples: só entram salões confirmados um a um e só recomendamos produtos que se procuram e compram cá. O objetivo é simples: ajudar-te a encontrar cabeleireiro perto de ti, a decidir o que comprar para o teu cabelo, as tuas unhas e a tua pele e a usá-lo bem.</p>`],
+      ["O diretório", `<p>As fichas dos salões partem de informação pública (OpenStreetMap, fichas do Google Maps, site e redes de cada salão) e são confirmadas uma a uma: se o salão existe, se é mesmo um cabeleireiro e se a morada e o código postal batem certo. O serviço é gratuito para os salões e para quem pesquisa. Começámos por Coimbra e Braga e vamos acrescentando cidades aos poucos: vê no <a href="../cabeleireiros/">mapa</a> onde já estamos.</p>`],
       ["01 · A revista", `<p>Cada guia nasce de uma pergunta que as pessoas fazem de facto: partimos das pesquisas no Google em Portugal, do Google Trends e do que mais se compra na Amazon.es. O título, as secções e as perguntas frequentes saem dessas pesquisas, não de uma ideia nossa.</p>`],
       ["02 · Como escolhemos os produtos", `<p>Escolhemos os modelos que mais se procuram e compram, lemos o que cada marca publica e confirmamos que estão à venda e são enviados pela própria Amazon. Para cada um dizemos, às claras, para quem serve e onde fica aquém: o "Compra este se" e o "Evita este se". Quando experimentarmos um produto, dizemo-lo no artigo.</p>`],
       ["03 · O que garantimos", `<ul>

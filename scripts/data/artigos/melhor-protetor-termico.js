@@ -6,6 +6,8 @@
 // Porquê agora: o guia dos secadores recomenda protetor térmico e a loja ainda não o tem (regra loja ↔ revista).
 module.exports = {
   slug: "melhor-protetor-termico",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["melhor-secador-de-cabelo", "melhor-prancha-de-cabelo", "melhor-modelador-de-cabelo"],
   tema: "cabelo",
   titulo: "Melhor protetor térmico para o cabelo: qual escolher e como usar",
   description: "Para que serve o protetor térmico, como se usa antes do secador e da prancha e 3 escolhas entre os mais comprados na Amazon.es, para cabelo fino, com frizz ou para tudo.",

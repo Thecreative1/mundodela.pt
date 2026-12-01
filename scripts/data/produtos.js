@@ -835,5 +835,95 @@ module.exports = [
     compraSe: "tens pele oleosa ou mista e o que te incomoda são os poros e as marcas que as borbulhas deixam.",
     evitaSe: "tens acne ativa ou inflamada: aí o caminho é um dermatologista, não um sérum.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
+  },
+  // 2026-12-01: entram 5 escovas de cabelo (guia das escovas), verificadas a 01/12: em stock, vendidas e enviadas pela
+  // Amazon. Fora: Termix redonda (vendida por AVANDEZA), FRAMAR javali (Framar Store), Denman D3 (loja da Denman).
+  {
+    slug: "tangle-teezer-ultimate-detangler",
+    asin: "B07D395945",
+    nome: "Tangle Teezer The Ultimate Detangler",
+    categoria: "escovas",
+    papel: "Para desembaraçar, seco ou molhado",
+    porque: "É a escova desembaraçadora mais conhecida e uma das mais compradas na Amazon.es. As cerdas flexíveis, de duas alturas, passam pelos nós com menos puxões, com o cabelo seco ou acabado de lavar.",
+    factos: [
+      ["Tipo", "desembaraçadora, para cabelo seco ou molhado"],
+      ["Cerdas", "325, flexíveis, de duas alturas"],
+      ["Cabelo", "liso, ondulado e encaracolado; também extensões e perucas, segundo a marca"],
+      ["Comprimento", "24,3 cm"]
+    ],
+    compraSe: "o teu problema são os nós, sobretudo depois de lavar, e queres uma escova que também sirva para espalhar o amaciador ou a máscara.",
+    evitaSe: "queres alisar ou dar volume enquanto secas: é uma escova para desembaraçar, não para modelar com o secador. Para isso, uma raquete ou uma redonda.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "beter-escova-esqueleto-fibras-trigo",
+    asin: "B07PZ2H67L",
+    nome: "Beter escova esqueleto antipuxões (fibras de trigo)",
+    categoria: "escovas",
+    papel: "A mais comprada, leve e para caracóis",
+    porque: "É a escova mais comprada nas pesquisas de escovas da Amazon.es. Pesa 30 g e tem palhetas espaçadas de 20 mm, que desembaraçam sem desfazer as ondas; a Beter indica-a sobretudo para cabelo encaracolado ou fino.",
+    factos: [
+      ["Tipo", "esqueleto, desembaraçadora"],
+      ["Palhetas", "20 mm, flexíveis e espaçadas"],
+      ["Peso", "30 g"],
+      ["Material", "fibras de trigo, casca de arroz e resina"],
+      ["Cabelo", "húmido ou seco"]
+    ],
+    compraSe: "tens caracóis ou ondas e queres desembaraçar sem os desfazer, ou procuras uma escova leve e barata para levar na mala.",
+    evitaSe: "queres usá-la com o secador: a própria Beter diz para não a usar com secador.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "olivia-garden-fingerbrush-care-iconic",
+    asin: "B00N9506RA",
+    nome: "Olivia Garden Fingerbrush Care Iconic",
+    categoria: "escovas",
+    papel: "Javali e nylon, para brilho",
+    porque: "Mistura cerdas de javali e de nylon: o nylon desembaraça e o javali alisa e dá brilho. A base é muito flexível, o que ajuda a puxar menos, e é das escovas mais compradas na Amazon.es.",
+    factos: [
+      ["Cerdas", "javali e nylon"],
+      ["Base", "extra-flexível"],
+      ["Cabelo", "liso ou ondulado, de fino a grosso, segundo a marca"],
+      ["Extra", "ponta no cabo para separar madeixas"],
+      ["Peso", "90 g"]
+    ],
+    compraSe: "tens cabelo liso ou ondulado e queres uma escova para o dia a dia que deixe o cabelo mais polido e com brilho.",
+    evitaSe: "tens caracóis definidos: escovar caracóis secos desfaz a forma, e a marca indica-a para cabelo liso ou ondulado.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "ghd-the-all-rounder",
+    asin: "B0C37FH3ZC",
+    nome: "ghd The All Rounder (escova raquete)",
+    categoria: "escovas",
+    papel: "Raquete para secar liso",
+    porque: "Escova raquete de gama alta, antiestática, pensada para usar com o secador: a ghd indica secar o cabelo até cerca de 80% e só depois passar a escova da raiz às pontas, com o secador a acompanhar.",
+    factos: [
+      ["Tipo", "raquete (paddle)"],
+      ["Cerdas", "resistentes, com efeito antiestático"],
+      ["Uso", "com o secador, no fim da secagem"],
+      ["Cabo", "antiderrapante"],
+      ["Tamanho", "26,5 cm, 100 g"]
+    ],
+    compraSe: "secas o cabelo em casa e queres um resultado liso e polido sem passar a prancha, sobretudo se tens cabelo comprido.",
+    evitaSe: "tens cabelo curto ou queres volume na raiz e pontas viradas: para isso, uma escova redonda.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "beter-escova-termica-ceramica-43",
+    asin: "B00U8QX8IW",
+    nome: "Beter escova térmica de cerâmica 43 mm",
+    categoria: "escovas",
+    papel: "Redonda, para brushing e volume",
+    porque: "Escova redonda de 43 mm com tubo de alumínio coberto de cerâmica, que aquece com o ar do secador. É a escova do brushing: dá volume à raiz e curva às pontas.",
+    factos: [
+      ["Tipo", "redonda térmica"],
+      ["Diâmetro", "43 mm"],
+      ["Tubo", "alumínio com cerâmica; segundo a Beter, espalha o calor por igual e reduz a eletricidade estática"],
+      ["Cabelo", "húmido ou seco, com secador"]
+    ],
+    compraSe: "queres fazer brushing em casa, com volume na raiz e pontas para dentro, em cabelo médio ou comprido.",
+    evitaSe: "tens cabelo muito curto (43 mm é grande para cabelo acima do queixo) ou nunca fizeste brushing: pede prática com as duas mãos, e uma escova secadora é mais fácil.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
   }
 ];

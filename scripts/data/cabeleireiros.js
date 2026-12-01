@@ -2368,5 +2368,727 @@ module.exports = [
     "status": "confirmado",
     "mostrar_no_mapa": true,
     "nome_osm": "Vanessa Ferreira"
+  },
+  // ── Faro (01/12/2026) ──
+  // Pedido do utilizador a 01/12: juntar também salões sem site nem ficha no Google Maps, só com redes sociais.
+  // `sem_maps: true` + `confirmada_em`: a ficha foi confirmada na página do próprio salão (Instagram, Facebook ou
+  // site), ativa (publicações recentes), com a morada e o código postal. Coords: OSM (ponto do salão ou, sem ele,
+  // centro do código postal ou da rua no Nominatim). Sem horário publicado pelo salão → horario null.
+  {
+    "nome": "MJ Essência",
+    "slug": "mj-essencia",
+    "city": "Faro",
+    "zone": null,
+    "morada": "Avenida Heróis da Pátria, lote 17, 8005-103 Faro",
+    "codigo_postal": "8005-103",
+    "telefone": "+351 918 714 899",
+    "website": null,
+    "instagram": "https://www.instagram.com/mjessencia/",
+    "facebook": "https://www.facebook.com/MJEssencia/",
+    "coords": [
+      37.0268893,
+      -7.9358441
+    ],
+    "horario": null,
+    "sem_maps": true,
+    "confirmada_em": "Instagram",
+    "fontes": [
+      "Instagram @mjessencia (morada e telefone na bio; publicação da semana anterior; confirmado a 2026-12-01)",
+      "Facebook MJEssencia (telefone; a morada do Facebook, R. Dr. José Neves Júnior 13, é a antiga)",
+      "OpenStreetMap: centro do código postal 8005-103 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "MJ Essência"
+  },
+  {
+    "nome": "Cabeleireiro Susana Ribeiro",
+    "slug": "cabeleireiro-susana-ribeiro",
+    "city": "Faro",
+    "zone": null,
+    "morada": "Rua Jornal Folha de Domingo 21, r/c esq., 8005-248 Faro",
+    "codigo_postal": "8005-248",
+    "telefone": "+351 289 863 142",
+    "website": "https://susanacabeleireiro.pt/",
+    "instagram": "https://www.instagram.com/susana.ribeiro_cabeleireiro/",
+    "facebook": "https://www.facebook.com/cabestspa",
+    "coords": [
+      37.0263802,
+      -7.9270979
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "site do salão",
+      "data": "2026-12-01"
+    },
+    "sem_maps": true,
+    "confirmada_em": "site",
+    "fontes": [
+      "OpenStreetMap node/13397816039",
+      "site susanacabeleireiro.pt (morada, telefones e horário; confirmado a 2026-12-01)",
+      "Facebook cabestspa (Susana Cabeleireiro e Estética)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Susana Cabeleireiro e Estética"
+  },
+  {
+    "nome": "Glamour Cabeleireiro & Estética",
+    "slug": "glamour-cabeleireiro-e-estetica",
+    "city": "Faro",
+    "zone": null,
+    "morada": "Rua Jornal Folha de Domingo, loja 10B, 8005-249 Faro",
+    "codigo_postal": "8005-249",
+    "telefone": "+351 912 708 938",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/byCarlaVentura/",
+    "coords": [
+      37.0265305,
+      -7.9269952
+    ],
+    "horario": null,
+    "sem_maps": true,
+    "confirmada_em": "Facebook",
+    "fontes": [
+      "OpenStreetMap node/13397816040",
+      "Facebook byCarlaVentura (morada, telefone, unissexo; última publicação a 2026-01-27; confirmado a 2026-12-01)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Glamour Cabeleireiro"
+  },
+  {
+    "nome": "Carol Rocha Salão de Beleza",
+    "slug": "carol-rocha-salao-de-beleza",
+    "city": "Faro",
+    "zone": null,
+    "morada": "Praceta Agostinho Ferreira Chaves 5, 8005-328 Faro",
+    "codigo_postal": "8005-328",
+    "telefone": "+351 938 237 978",
+    "website": "https://carolrocha.pt/",
+    "instagram": "https://www.instagram.com/carolrochastylist/",
+    "facebook": "https://www.facebook.com/carolrochastylist",
+    "coords": [
+      37.0270417,
+      -7.9404258
+    ],
+    "horario": "Ter-Sex 10h-19h30; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Google Maps (salão de beleza; confirmado a 2026-12-01)",
+      "site carolrocha.pt (cabeleireira especialista em caracóis; no site: Ter-Sex 10h-19h, Sáb 9h-18h)",
+      "OpenStreetMap: Praceta Agostinho Ferreira Chaves (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  // ── Évora (01/12/2026): confirmados no Google Maps (método de 27/11). Telefone só quando o Maps o mostra
+  // (o do OSM não confirmado fica de fora). Coords do OSM; sem ponto no OSM, centro do código postal (Nominatim).
+  {
+    "nome": "Hair Studio Elisabete & Maria José",
+    "slug": "hair-studio-elisabete-e-maria-jose",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua do Teatro 10, fração BE, 7000-528 Évora",
+    "codigo_postal": "7000-528",
+    "telefone": "+351 961 656 346",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5739569,
+      -7.9129764
+    ],
+    "horario": "Ter-Sex 8h30-19h; Sáb 8h30-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 7000-528 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Espaço C.M Cabeleireiro e Estética",
+    "slug": "espaco-c-m-cabeleireiro-e-estetica",
+    "city": "Évora",
+    "zone": "Malagueira",
+    "morada": "Avenida da Malagueira 13, 7000-705 Évora",
+    "codigo_postal": "7000-705",
+    "telefone": "+351 966 281 760",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5703541,
+      -7.9282433
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Google Maps (cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 7000-705 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Dora Cabeleireiros",
+    "slug": "dora-cabeleireiros",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua de Timor 27, 7005-161 Évora",
+    "codigo_postal": "7005-161",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5648506,
+      -7.8977178
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "OpenStreetMap node/12201421714",
+      "Google Maps (cabeleireiro; confirmado a 2026-12-01)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Dora Cabeleireiros"
+  },
+  {
+    "nome": "MJC Cabeleireiros",
+    "slug": "mjc-cabeleireiros",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Avenida de Lisboa 5, 7000-531 Évora",
+    "codigo_postal": "7000-531",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5718225,
+      -7.9155081
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "OpenStreetMap node/12766828814 (rua e número; o Maps só mostra o código postal, igual ao do OSM)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "MJC Cabeleireiros"
+  },
+  {
+    "nome": "H.M. Hair & Body Concepts",
+    "slug": "hm-hair-and-body-concepts",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua de Serpa Pinto 107A, 7000-537 Évora",
+    "codigo_postal": "7000-537",
+    "telefone": "+351 266 094 354",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5706435,
+      -7.9125139
+    ],
+    "horario": null,
+    "fontes": [
+      "OpenStreetMap node/6137442108",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Hair & Body Concepts"
+  },
+  // ── Leiria (01/12/2026): confirmados no Google Maps; coords do OSM.
+  {
+    "nome": "Gracinda Cabeleireiros",
+    "slug": "gracinda-cabeleireiros",
+    "city": "Leiria",
+    "zone": null,
+    "morada": "Rua Vale de Lobos, lote 3, n.º 26, 2410-078 Leiria",
+    "codigo_postal": "2410-078",
+    "telefone": "+351 244 826 930",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      39.734252,
+      -8.7994815
+    ],
+    "horario": "Seg 9h-19h; Qua-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "OpenStreetMap node/9670348999 (Rua Vale de Lobos 20; o Maps diz lote 3, n.º 26, mesma rua e mesmo telefone)",
+      "Google Maps (cabeleireiro; confirmado a 2026-12-01)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Gracinda Cabeleireiros"
+  },
+  {
+    "nome": "Sara Salgueiro Cabeleireiros Unisexo",
+    "slug": "sara-salgueiro-cabeleireiros-unisexo",
+    "city": "Leiria",
+    "zone": null,
+    "morada": "Avenida Marquês de Pombal 5, r/c, 2410-152 Leiria",
+    "codigo_postal": "2410-152",
+    "telefone": "+351 914 968 045",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Sara-Salgueiro-Cabeleireiros-Unisexo-801588519961966/",
+    "coords": [
+      39.7395328,
+      -8.8067817
+    ],
+    "horario": "Seg 9h-19h; Qua-Sex 9h-19h; Sáb 8h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "OpenStreetMap node/6871391260",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Sara Salgueiro Cabeleireiros"
+  },
+  {
+    "nome": "Angela Lopes Cabeleireiro e Estética",
+    "slug": "angela-lopes-cabeleireiro-e-estetica",
+    "city": "Leiria",
+    "zone": null,
+    "morada": "Praça Rodrigues Lobo 50, 2400-217 Leiria",
+    "codigo_postal": "2400-217",
+    "telefone": "+351 244 821 057",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      39.7448602,
+      -8.8078724
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "OpenStreetMap node/3092357129",
+      "Google Maps (cabeleireiro; confirmado a 2026-12-01; o link do Maps é um perfil pessoal do Facebook, fica de fora)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Angela Lopes"
+  },
+  {
+    "nome": "Elisabete Fonseca Cabeleireiro",
+    "slug": "elisabete-fonseca-cabeleireiro",
+    "city": "Leiria",
+    "zone": null,
+    "morada": "Rua João de Deus, 2400-120 Leiria",
+    "codigo_postal": "2400-120",
+    "telefone": "+351 964 621 507",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      39.7565657,
+      -8.8236089
+    ],
+    "horario": null,
+    "fontes": [
+      "OpenStreetMap node/11013113656",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01; ponto do Maps a <10 m do OSM)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true,
+    "nome_osm": "Elisabete Fonseca"
+  },
+  // ── Braga, reforço (01/12/2026): salões encontrados pelo Instagram (bio com morada e CP, publicações recentes);
+  // 5 também confirmados no Google Maps (horário do Maps), o Relive só existe no Instagram (sem_maps).
+  {
+    "nome": "Espaço Ellegance",
+    "slug": "espaco-ellegance",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Rua António Marinho 15, 4700-357 Braga",
+    "codigo_postal": "4700-357",
+    "telefone": "+351 253 052 445",
+    "website": null,
+    "instagram": "https://www.instagram.com/espacoellegance_pt/",
+    "facebook": null,
+    "coords": [
+      41.5579634,
+      -8.4188506
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @espacoellegance_pt (cabeleireiro, unhas e estética; publicações em março de 2026)",
+      "Google Maps (salão de beleza; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 4700-357 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cabeleireiros Benvinda",
+    "slug": "cabeleireiros-benvinda",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Largo do Barão de São Martinho 48, 4700-306 Braga",
+    "codigo_postal": "4700-306",
+    "telefone": "+351 253 268 110",
+    "website": null,
+    "instagram": "https://www.instagram.com/benvindacabeleireiros/",
+    "facebook": null,
+    "coords": [
+      41.5511854,
+      -8.4242057
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-17h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @benvindacabeleireiros (morada e telefone na bio; publicação a 2025-12-24)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Largo do Barão de São Martinho (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Skorpius Cabeleireiro e Estética Unissexo",
+    "slug": "skorpius-cabeleireiro-e-estetica",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Travessa da Praça do Comércio 84, 4700-404 Braga",
+    "codigo_postal": "4700-404",
+    "telefone": "+351 963 747 456",
+    "website": null,
+    "instagram": "https://www.instagram.com/skorpius.braga/",
+    "facebook": null,
+    "coords": [
+      41.5549973,
+      -8.4265975
+    ],
+    "horario": "Ter-Sáb 8h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @skorpius.braga (morada e marcações na bio; publicação a 2025-11-29)",
+      "Google Maps (salão de beleza, cabeleireiro e estética unissexo; confirmado a 2026-12-01)",
+      "OpenStreetMap: Travessa da Praça do Comércio (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Relive Cabeleireiro",
+    "slug": "relive-cabeleireiro",
+    "city": "Braga",
+    "zone": "São Vicente",
+    "morada": "Avenida General Norton de Matos 82, 4700-387 Braga",
+    "codigo_postal": "4700-387",
+    "telefone": "+351 913 008 313",
+    "website": null,
+    "instagram": "https://www.instagram.com/relive_2026/",
+    "facebook": null,
+    "coords": [
+      41.5555231,
+      -8.4254729
+    ],
+    "horario": null,
+    "sem_maps": true,
+    "confirmada_em": "Instagram",
+    "fontes": [
+      "Instagram @relive_2026 (morada e telefone na bio; publicações a 2026-10-13 e 2026-10-21; confirmado a 2026-12-01; sem ficha no Google Maps)",
+      "OpenStreetMap: centro do código postal 4700-387 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "A & M Cabeleireiro e Estética",
+    "slug": "a-e-m-cabeleireiro-e-estetica",
+    "city": "Braga",
+    "zone": "Lamaçães",
+    "morada": "Praça Manuel Fernandes da Silva 12, r/c, 4715-244 Braga",
+    "codigo_postal": "4715-244",
+    "telefone": "+351 253 261 320",
+    "website": null,
+    "instagram": "https://www.instagram.com/andremarisacabeleireiros/",
+    "facebook": null,
+    "coords": [
+      41.5439012,
+      -8.4007625
+    ],
+    "horario": "Seg-Ter 10h-19h30; Qui-Sex 10h-19h30; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @andremarisacabeleireiros (morada e telefone na bio; publicação a 2026-08-16)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Praça Manuel Fernandes da Silva (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Art & Style Cabeleireiro e Tattoo",
+    "slug": "art-e-style-cabeleireiro",
+    "city": "Braga",
+    "zone": "Palmeira",
+    "morada": "Avenida do Cávado 273-A, 4700-709 Braga",
+    "codigo_postal": "4700-709",
+    "telefone": "+351 964 578 002",
+    "website": null,
+    "instagram": "https://www.instagram.com/artestyle/",
+    "facebook": null,
+    "coords": [
+      41.5929792,
+      -8.4282508
+    ],
+    "horario": "Ter-Sáb 9h-12h30 e 14h-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @artestyle (morada na bio; publicação a 2026-11-13)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Avenida do Cávado, perto do n.º 232 (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  // ── Coimbra e Viseu, reforço (01/12/2026): salões encontrados pelo Instagram (bio com morada e CP, publicações
+  // recentes); os que também estão no Google Maps levam o horário do Maps. Zita Pantaleão Alho só no Instagram.
+  {
+    "nome": "Glamstudio by Daniela Marques",
+    "slug": "glamstudio-by-daniela-marques",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua Carlos Seixas 273, 3030-177 Coimbra",
+    "codigo_postal": "3030-177",
+    "telefone": "+351 910 767 746",
+    "website": "http://www.danielamarques.pt/",
+    "instagram": "https://www.instagram.com/glamstudiobydanielamarques/",
+    "facebook": null,
+    "coords": [
+      40.1937954,
+      -8.4197622
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @glamstudiobydanielamarques (morada na bio; publicação a 2026-11-30)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Rua Carlos Seixas 273 (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Isabel Ferreira Cabeleireiro e Estética",
+    "slug": "isabel-ferreira-cabeleireiro-e-estetica",
+    "city": "Coimbra",
+    "zone": null,
+    "morada": "Rua da Casa Branca 95, r/c frente, 3030-109 Coimbra",
+    "codigo_postal": "3030-109",
+    "telefone": "+351 239 165 844",
+    "website": null,
+    "instagram": "https://www.instagram.com/isabelferreira.cabeleireiro/",
+    "facebook": null,
+    "coords": [
+      40.1993816,
+      -8.4022325
+    ],
+    "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @isabelferreira.cabeleireiro (morada na bio; publicação a 2026-11-23)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Rua da Casa Branca 95 (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Zita Pantaleão Alho Cabeleireira",
+    "slug": "zita-pantaleao-alho-cabeleireira",
+    "city": "Coimbra",
+    "zone": "Baixa",
+    "morada": "Largo da Portagem 11, 1.º andar, 3000-337 Coimbra",
+    "codigo_postal": "3000-337",
+    "telefone": "+351 912 069 592",
+    "website": null,
+    "instagram": "https://www.instagram.com/zita.cabeleireira/",
+    "facebook": null,
+    "coords": [
+      40.2072272,
+      -8.4294635
+    ],
+    "horario": null,
+    "sem_maps": true,
+    "confirmada_em": "Instagram",
+    "fontes": [
+      "Instagram @zita.cabeleireira (cabeleireiro e estética; morada e telefone na bio; publicação a 2026-10-28; confirmado a 2026-12-01)",
+      "OpenStreetMap: Largo da Portagem (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Sofia Costa Cabeleireiros",
+    "slug": "sofia-costa-cabeleireiros",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Avenida da Quinta da Alagoa 223, loja A, 3500-606 Viseu",
+    "codigo_postal": "3500-606",
+    "telefone": "+351 967 144 755",
+    "website": null,
+    "instagram": "https://www.instagram.com/sofia_costa_cabeleireiros/",
+    "facebook": null,
+    "coords": [
+      40.644953,
+      -7.9127959
+    ],
+    "horario": "Ter-Sex 9h30-19h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @sofia_costa_cabeleireiros (morada na bio; publicação a 2026-11-30)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Avenida Quinta da Alagoa (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "MarcAntónio Estúdio de Beleza",
+    "slug": "marcantonio-estudio-de-beleza",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Centro Comercial Ecovil, Rua Dr. Luís Ferreira 58, loja 21, 3500-110 Viseu",
+    "codigo_postal": "3500-110",
+    "telefone": "+351 935 502 922",
+    "website": null,
+    "instagram": "https://www.instagram.com/marcantonio_estudiodbeleza/",
+    "facebook": null,
+    "booking": "https://noona.pt/marcantonioestudiodebeleza",
+    "coords": [
+      40.6580656,
+      -7.9119816
+    ],
+    "horario": "Ter-Sex 9h-20h; Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @marcantonio_estudiodbeleza (morada e marcações na bio; publicação a 2026-11-14)",
+      "Google Maps (cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: Ecovil (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Exótico Cabeleireiro e Estética",
+    "slug": "exotico-cabeleireiro-e-estetica",
+    "city": "Viseu",
+    "zone": "Repeses",
+    "morada": "Rua da Senhora da Graça, 3500-719 Viseu",
+    "codigo_postal": "3500-719",
+    "telefone": "+351 934 556 533",
+    "website": null,
+    "instagram": "https://www.instagram.com/exotico.estetica/",
+    "facebook": null,
+    "coords": [
+      40.6383689,
+      -7.92792
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @exotico.estetica (cabeleireiro e estética, por marcação; morada na bio, junto à Casa Arouquesa; publicação a 2026-11-24)",
+      "Google Maps (salão de beleza; confirmado a 2026-12-01)",
+      "OpenStreetMap: Casa Arouquesa (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
   }
 ];

@@ -8,6 +8,8 @@
 // Ignoradas (Brasil): ressecado, cacheado, pós química, morte súbita, eudora, skala, custo benefício, caseira com maizena.
 module.exports = {
   slug: "melhor-mascara-de-cabelo",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["melhor-oleo-de-cabelo", "melhor-protetor-termico", "melhor-secador-de-cabelo"],
   tema: "cabelo",
   titulo: "As 5 melhores máscaras de cabelo de 2026: qual escolher e como usar",
   description: "As 5 melhores máscaras de cabelo à venda na Amazon.es, de Pantene a Kérastase: para cabelo seco, pintado, fino ou que parte, e como usar para resultar.",

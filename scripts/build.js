@@ -80,6 +80,13 @@ const CATEGORIAS = {
     lead: "Seis modeladores de cabelo (o «babyliss»), um para cada tipo de caracol: de pinça, cónico, automático e de ondas.",
     guia: "melhor-modelador-de-cabelo"
   },
+  escovas: {
+    tema: "cabelo",
+    titulo: "Escovas de cabelo",
+    plural: "as escovas",
+    lead: "Cinco escovas de cabelo vendidas pela Amazon.es, uma para cada uso: desembaraçar, caracóis, brilho, alisar com o secador e brushing.",
+    guia: "melhor-escova-de-cabelo"
+  },
   vernizes: {
     tema: "unhas",
     titulo: "Vernizes efeito gel",
@@ -138,6 +145,35 @@ function cartaoEscolha(p, nivelTitulo) {
 }
 
 // ── Artigos ─────────────────────────────────────────────────
+// Guias relacionados (fim de cada artigo): primeiro os de `relacionados` no artigo, depois os do mesmo tema
+// (mais recentes primeiro) e por fim os outros, até 3. Liga a revista por dentro sem depender do índice.
+const RELACIONADOS_MAX = 3;
+function relacionados(a) {
+  const outros = ARTIGOS.filter((x) => x.slug !== a.slug);
+  const pedidos = (a.relacionados || []).map((slug) => {
+    const r = outros.find((x) => x.slug === slug);
+    if (!r) throw new Error(`${a.slug}: relacionado "${slug}" não existe em scripts/data/artigos/`);
+    return r;
+  });
+  const mesmoTema = outros.filter((x) => temaDe(x) === temaDe(a));
+  const resto = outros.filter((x) => temaDe(x) !== temaDe(a));
+  return [...new Set([...pedidos, ...mesmoTema, ...resto])].slice(0, RELACIONADOS_MAX);
+}
+function relacionadosHtml(a) {
+  const rs = relacionados(a);
+  if (!rs.length) return "";
+  return `  <section class="m-section m-rel" aria-labelledby="continua">
+    <h2 id="continua">Continua a ler</h2>
+    <div class="m-rel-list">
+${rs.map((r) => `      <a class="m-rel-item" href="../${r.slug}/">
+        ${r.capa ? `<img src="../../${r.capa.src}" width="${r.capa.largura}" height="${r.capa.altura}" alt="" loading="lazy" />` : ""}
+        <span class="m-tag">${esc(r.eyebrow)}</span>
+        <strong>${esc(r.h1)}</strong>
+      </a>`).join("\n")}
+    </div>
+    <p><a class="m-card-link" href="../">Ver todos os guias da revista →</a></p>
+  </section>`;
+}
 function renderArtigo(a) {
   const pathRel = `revista/${a.slug}/`;
   const url = CONFIG.SITE_URL + pathRel;
@@ -173,7 +209,7 @@ function renderArtigo(a) {
 
   <section id="escolhas" class="m-section">
     <h2>As ${escolhas.length} escolhas</h2>
-    <p>Os ${escolhas.length} estão à venda e são enviados pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}). Cada um resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
+    <p>Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}). Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
     <div class="m-picks">${escolhas.map((p) => cartaoEscolha(p)).join("\n")}</div>
   </section>
 
@@ -195,6 +231,7 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${esc(r)}</
     <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
     <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>
   </aside>
+${relacionadosHtml(a)}
 </article>
 </div>`;
 
@@ -251,7 +288,7 @@ write("revista/index.html", page({
   title: (revistaSoCabelo ? "Revista: guias para o teu cabelo" : "Revista: guias de beleza e cuidados") + " | " + CONFIG.SITE_NAME,
   description: revistaSoCabelo
     ? "Guias práticos para escolher aparelhos e cuidados para o teu cabelo, sem conversa de catálogo."
-    : `Guias práticos de ${listaPt(temasRevista.map(([t]) => TEMAS[t].nome.toLowerCase()))}, sem conversa de catálogo.`,
+    : `Guias práticos de ${listaPt(temasRevista.map(([t]) => TEMAS[t].nome.toLowerCase()))}: o que comprar, como usar e o que cada opção faz bem e onde fica aquém.`,
   main: `${cabeca({
     crumbs: [["Início", "../"], ["Revista"]],
     eyebrow: "Revista",
@@ -269,6 +306,16 @@ ${revistaSoCabelo
 }));
 
 // ── Loja: categorias e índice ───────────────────────────────
+// "Mais na loja": as outras categorias, primeiro as do mesmo tema. Liga a loja por dentro.
+function maisNaLoja(cat, info) {
+  const outras = Object.entries(CATEGORIAS).filter(([c]) => c !== cat);
+  const ordem = [...outras.filter(([, i]) => temaDe(i) === temaDe(info)), ...outras.filter(([, i]) => temaDe(i) !== temaDe(info))];
+  if (!ordem.length) return "";
+  return `  <section class="m-section m-rel" aria-labelledby="mais-loja">
+    <h2 id="mais-loja">Mais na loja</h2>
+    <ul class="m-rel-cats">${ordem.map(([c, i]) => `<li><a href="../${c}/">${esc(i.titulo)}</a></li>`).join("")}</ul>
+  </section>`;
+}
 for (const [cat, info] of Object.entries(CATEGORIAS)) {
   const itens = PRODUTOS.filter((p) => p.categoria === cat);
   const guia = ARTIGOS.find((a) => a.slug === info.guia);
@@ -291,6 +338,7 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
 <div class="container m-hub">
   <p class="m-disclosure">${AVISO_AFILIADO} Nenhuma marca paga para aparecer aqui.</p>
   <div class="m-picks m-picks--grid">${itens.map((p) => cartaoEscolha(p, "h2")).join("\n")}</div>
+${maisNaLoja(cat, info)}
 </div>`
   }));
 }
@@ -375,6 +423,15 @@ const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c:
 // foto ("Free to use under the Unsplash License") a 29/11; https://unsplash.com/photos/lxsduAdWXy4 (ALMA).
 // Decorativa (alt vazio): o texto do hero já diz tudo. A de 600 px é a mesma foto reduzida, para telemóveis.
 const HERO_FOTO = { src: "imagens/home/hero-perfil-caracois.jpg", src600: "imagens/home/hero-perfil-caracois-600.jpg", largura: 1000, altura: 1327, credito: "Foto: ALMA / Unsplash" };
+// Pilar "Revista": diz os temas que já têm guias (só cabelo → aparelhos; com unhas e pele, junta-os).
+const NOME_TEMA_PILAR = { unhas: "verniz para as unhas", pele: "cuidados de pele", maquilhagem: "maquilhagem", "bem-estar": "bem-estar" };
+const textoPilarRevista = porTema(ARTIGOS).length > 1
+  ? `Secadores, pranchas e tratamentos para o cabelo, ${listaPt(porTema(ARTIGOS).filter(([t]) => t !== "cabelo").map(([t]) => NOME_TEMA_PILAR[t] || TEMAS[t].nome.toLowerCase()))}: o que muda entre eles e qual serve para ti.`
+  : "Secadores, pranchas, escovas secadoras e tratamentos: o que muda entre eles e qual serve para o teu cabelo.";
+// "Últimos guias": 3, sem repetir o guia em destaque do hero. Primeiro o mais recente de cada tema (para se ver
+// que a revista não é só cabelo), depois os mais recentes que faltarem.
+const semDestaque = ARTIGOS.filter((a) => a !== guiaDestaque);
+const ultimosGuias = [...new Set([...porTema(semDestaque).map(([, xs]) => xs[0]).reverse(), ...semDestaque])].slice(0, 3);
 const ICONE_PIN = '<svg class="m-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
 const ICONE_ALVO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';
 
@@ -382,7 +439,7 @@ write("index.html", page({
   path: "",
   page: "home",
   title: "Mundo Dela: cabeleireiros e guias de cabelo, unhas e pele",
-  description: `${noDiretorio.length} cabeleireiros confirmados um a um em ${listaPt(nomesCidades)}, e guias práticos para escolheres secador, prancha e cuidados para o teu cabelo.`,
+  description: `${noDiretorio.length} cabeleireiros confirmados um a um em ${listaPt(nomesCidades)}, e guias práticos de ${listaPt(porTema(ARTIGOS).map(([t]) => TEMAS[t].nome.toLowerCase()))}.`,
   jsonLd: [{ "@context": "https://schema.org", "@type": "WebSite", name: CONFIG.SITE_NAME, alternateName: ["MundoDela.pt", "mundodela.pt"], url: CONFIG.SITE_URL, inLanguage: "pt-PT" }],
   main: `<section class="m-home-hero" aria-labelledby="m-hero-title">
   <div class="container m-home-hero-grid">
@@ -438,7 +495,7 @@ write("index.html", page({
     <article class="m-card">
       <span class="m-tag">Revista</span>
       <h2>Guias para decidir</h2>
-      <p>Secadores, pranchas, escovas secadoras e tratamentos: o que muda entre eles e qual serve para o teu cabelo.</p>
+      <p>${esc(textoPilarRevista)}</p>
       <a class="btn btn-secondary" href="revista/">Ler a revista</a>
     </article>
     <article class="m-card">
@@ -448,6 +505,20 @@ write("index.html", page({
       <a class="btn btn-secondary" href="loja/">Ver a loja</a>
     </article>
   </div>
+${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-latest-title">
+    <div class="m-home-latest-head">
+      <h2 id="m-latest-title">Últimos guias da revista</h2>
+      <a class="m-card-link" href="revista/">Ver todos →</a>
+    </div>
+    <div class="m-cards">
+${ultimosGuias.map((a) => `    <article class="m-card m-card--article">
+      ${a.capa ? `<img src="${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" />` : ""}
+      <span class="m-tag">${esc(a.eyebrow)}</span>
+      <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
+      <p>${esc(a.description)}</p>
+    </article>`).join("\n")}
+    </div>
+  </section>` : ""}
 </div>
 <script>
 (function () {
@@ -531,6 +602,36 @@ ${p.seccoes.map(([t, html]) => `  <section class="m-section">
   }));
 }
 
+// ── Perguntas frequentes (01/12; dados em data/faq.js) ──────
+const FAQ = require("./data/faq.js");
+const faqTodas = FAQ.grupos.flatMap((g) => g.perguntas);
+write("perguntas-frequentes/index.html", page({
+  path: "perguntas-frequentes/",
+  page: "page",
+  title: "Perguntas frequentes | " + CONFIG.SITE_NAME,
+  description: "Como confirmamos os salões, como juntas ou corriges o teu, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns.",
+  main: `${cabeca({
+    largura: "texto",
+    crumbs: [["Início", "../"], ["Perguntas frequentes"]],
+    eyebrow: "Ajuda",
+    h1: "Perguntas frequentes",
+    lead: "O que mais nos perguntam sobre os cabeleireiros, os guias e a loja. Não encontras a tua? Escreve-nos.",
+    meta: `Última atualização: <time datetime="${FAQ.atualizado}">${dataPt(FAQ.atualizado)}</time>`
+  })}
+<div class="container m-article-wrap">
+<article class="m-article m-prose">
+${FAQ.grupos.map((g, i) => `  <section class="m-section m-faq" aria-labelledby="faq-${i}">
+    <h2 id="faq-${i}">${esc(g.titulo)}</h2>
+${g.perguntas.map(([q, r, html]) => `    <details><summary>${esc(q)}</summary><p>${html || esc(r)}</p></details>`).join("\n")}
+  </section>`).join("\n")}
+</article>
+</div>`,
+  jsonLd: [{
+    "@context": "https://schema.org", "@type": "FAQPage",
+    mainEntity: faqTodas.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: r } }))
+  }]
+}));
+
 // ── 404 (links absolutos: é servida em qualquer caminho) ────
 write("404.html", page({
   path: "404.html",
@@ -557,6 +658,31 @@ for (const f of walk(SITE).filter((f) => f.endsWith("index.html") || f.endsWith(
 
 // ── robots.txt e sitemaps (só páginas indexáveis; lastmod muda só com o conteúdo) ──
 write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.SITE_URL}sitemap.xml\n`);
+// llms.txt (llmstxt.org): resumo do site para assistentes de IA, gerado dos mesmos dados das páginas.
+write("llms.txt", `# ${CONFIG.SITE_NAME}
+
+> Site de beleza para mulheres em Portugal, em português europeu: diretório de cabeleireiros confirmados um a um, revista de guias práticos de ${listaPt(porTema(ARTIGOS).map(([t]) => TEMAS[t].nome.toLowerCase()))} e loja com links de afiliado da Amazon.es.
+
+- Os salões são confirmados um a um (existência, morada com código postal, horário com fonte e data). Nenhum salão paga para aparecer.
+- Os produtos são escolhidos pela procura em Portugal (Google, Google Trends) e pelas compras na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
+- Como Afiliado da Amazon, o site recebe por compras qualificadas.
+
+## Revista
+${ARTIGOS.map((a) => `- [${a.h1}](${CONFIG.SITE_URL}revista/${a.slug}/): ${a.description}`).join("\n")}
+
+## Cabeleireiros por cidade
+- [Todas as cidades, com mapa](${CONFIG.SITE_URL}${PASTA_CAB}/): ${noDiretorio.length} salões em ${nomesCidades.length} cidades
+${nomesCidades.map((n) => `- [Cabeleireiros ${DIR.CIDADES[n].em}](${CONFIG.SITE_URL}${urlCidade(n)}): ${cidadesComPagina[n].length} salões`).join("\n")}
+
+## Loja
+${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.SITE_URL}loja/${cat}/): ${info.lead}`).join("\n")}
+
+## Sobre o site
+- [Sobre](${CONFIG.SITE_URL}sobre/): quem faz o site e como escolhe os temas e os produtos
+- [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
+- [Privacidade](${CONFIG.SITE_URL}privacidade/)
+- Contacto: ${CONFIG.EMAIL}
+`);
 const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
 const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
 const lastmodOf = (file) => {

@@ -16,6 +16,7 @@ const FOOTER_LINKS = [
   { label: "Revista", path: "revista/" },
   { label: "Loja", path: "loja/" },
   { label: "Sobre", path: "sobre/" },
+  { label: "Perguntas frequentes", path: "perguntas-frequentes/" },
   { label: "Privacidade", path: "privacidade/" }
 ];
 

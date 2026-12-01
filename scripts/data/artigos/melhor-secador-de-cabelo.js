@@ -10,6 +10,8 @@
 // faz mal secar todos os dias, ar frio, como limpar.
 module.exports = {
   slug: "melhor-secador-de-cabelo",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["melhor-protetor-termico", "melhor-escova-de-cabelo", "alternativas-dyson-airwrap"],
   tema: "cabelo",
   destaque: true, // o guia em destaque na homepage
   titulo: "Os 7 melhores secadores de cabelo de 2026: qual escolher",
@@ -112,7 +114,7 @@ module.exports = {
 <li>tira o excesso de água com a toalha antes de ligar o secador;</li>
 <li>usa a temperatura média e guarda a alta para quando tens pressa;</li>
 <li>mantém o secador a um palmo do cabelo e em movimento;</li>
-<li>se secas com escova ou usas prancha a seguir, um protetor térmico ajuda;</li>
+<li>se secas com escova (vê <a href="../melhor-escova-de-cabelo/">que escova escolher</a>) ou usas prancha a seguir, um <a href="../melhor-protetor-termico/">protetor térmico</a> ajuda;</li>
 <li>termina com ar frio.</li>
 </ul>
 <p>Se notas o cabelo a partir ou o couro cabeludo irritado, fala com um cabeleireiro ou um dermatologista.</p>`

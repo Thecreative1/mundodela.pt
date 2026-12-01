@@ -34,6 +34,8 @@ const categoriasDe = (c) => (Array.isArray(c.categorias) && c.categorias.length 
 const principal = (c) => DIRETORIO[categoriasDe(c)[0]];
 const urlPerfil = (c) => `${principal(c).pasta}/${c.slug}/`;
 const maiuscula = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+// "a", "a e b", "a, b e c"
+const listaE = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0] || "");
 
 const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
 const dataPt = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${d} de ${MESES[m - 1]} de ${y}`; };
@@ -97,7 +99,16 @@ function linksDoSalao(c) {
   if (c.website) out.push({ tipo: "website", label: "Site", href: c.website });
   return out;
 }
-const mapsUrl = (c) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${c.nome}, ${c.morada}`);
+// Salões sem ficha no Google Maps (confirmados pelas redes sociais, `sem_maps: true`): procurar só a morada,
+// senão o Maps mostrava outro sítio com nome parecido.
+const mapsUrl = (c) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(c.sem_maps ? c.morada : `${c.nome}, ${c.morada}`);
+// De onde vêm os dados da ficha, dito na página, quando não vêm do Google Maps (`confirmada_em`: a página do
+// próprio salão no Instagram, no Facebook ou no site dele).
+const confirmadaEm = (c) => {
+  if (!c.sem_maps) return "";
+  const casa = DIRETORIO[categoriasDe(c)[0]].casa;
+  return c.confirmada_em === "site" ? ` no site do ${casa}` : ` na página do ${casa} no ${c.confirmada_em}`;
+};
 const telHref = (t) => "tel:" + t.replace(/\s+/g, "");
 
 function cartaoSalao(c, root) {
@@ -160,7 +171,7 @@ function perfil(c, comPerfil, CONFIG) {
     crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [c.city, root + urlCidade], [c.nome]],
     eyebrow: `${maiuscula(cat.singular)} ${c.zone ? `· ${c.zone}, ${c.city}` : cid.em}`,
     h1: c.nome,
-    lead: `Morada${c.telefone ? ", telefone" : ""}${c.horario ? " e horário" : ""} de ${esc(c.nome)}, ${esc(c.zone ? `em ${c.zone}, ${c.city}` : cid.em)}.`,
+    lead: `${maiuscula(listaE(["morada", c.telefone && "telefone", c.horario && "horário"].filter(Boolean)))} de ${esc(c.nome)}, ${esc(c.zone ? `em ${c.zone}, ${c.city}` : cid.em)}.`,
     extra: acoes
   })}
 <div class="container m-article-wrap">
@@ -188,7 +199,7 @@ function perfil(c, comPerfil, CONFIG) {
     <p><a class="m-card-link" href="${root}${urlCidade}">Ver todos os ${esc(cat.curto)} ${esc(cid.em)} →</a></p>
   </section>` : ""}
 
-  <p class="m-source">Ficha confirmada a ${dataPt(c.ultima_validacao)}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
+  <p class="m-source">Ficha confirmada a ${dataPt(c.ultima_validacao)}${esc(confirmadaEm(c))}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </article>
 </div>`;
 
@@ -251,12 +262,20 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = []) {
     insta ? `${insta} ${insta === 1 ? "tem" : "têm"} Instagram` : ""
   ].filter(Boolean);
   const ordenada = lista.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
+  // O que as fichas têm, dito com rigor (01/12): nem todas têm telefone ou horário confirmado.
+  const comTel = lista.filter((c) => c.telefone).length;
+  const comHor = lista.filter((c) => c.horario).length;
+  const comQue = comTel === n && comHor === n
+    ? "com morada, telefone e horário"
+    : comTel === n ? `todos com morada e telefone, ${comHor} com horário`
+      : comHor === n ? `todos com morada e horário, ${comTel} com telefone`
+        : `todos com morada, ${comTel} com telefone e ${comHor} com horário`;
 
   const main = `${cabeca({
     crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [nome]],
     eyebrow: `Diretório · ${nome}`,
     h1: `${rot} ${cid.em}`,
-    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}${n} ${esc(cat.plural)} ${esc(cid.em)} confirmados um a um, com morada, telefone e horário${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
+    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}${n} ${esc(cat.plural)} ${esc(cid.em)} confirmados um a um, ${comQue}${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
   })}
 <div class="container m-hub">
   ${mapa(lista, root, `${rot} ${cid.em}`)}

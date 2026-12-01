@@ -157,7 +157,12 @@ body[data-page] {
 .m-checked { font-size: 0.78rem; color: var(--muted-soft); margin: 10px 0 0; }
 
 .m-faq details { border: 1px solid var(--border-soft); border-radius: var(--radius-sm); background: var(--bg-surface); margin: 0 0 10px; padding: 0 16px; }
-.m-faq summary { cursor: pointer; font-weight: 700; color: var(--ink-strong); padding: 14px 0; list-style-position: outside; }
+/* Marcador próprio à direita (01/12): o ▶ do browser, "outside", ficava em cima da borda da caixa. */
+.m-faq summary { cursor: pointer; font-weight: 700; color: var(--ink-strong); padding: 14px 30px 14px 0; list-style: none; position: relative; }
+.m-faq summary::-webkit-details-marker { display: none; }
+.m-faq summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.35rem; font-weight: 600; line-height: 1; color: var(--green-primary); }
+.m-faq details[open] summary::after { content: "\2212"; }
+.m-faq summary:focus-visible { outline: 2px solid var(--green-primary); outline-offset: 3px; border-radius: 4px; }
 .m-faq details[open] summary { border-bottom: 1px solid var(--border-soft); margin-bottom: 10px; }
 .m-faq details p { margin: 0 0 14px; }
 .m-method { padding: 18px 20px; border: 1px dashed var(--border-strong); border-radius: var(--radius-md); }
@@ -168,7 +173,7 @@ body[data-page] {
 /* ── Revista e loja: índices ──────────────────────────────── */
 .m-hub { padding: 20px 0 72px; }
 .m-cards { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.m-card--article img { display: block; width: calc(100% + 48px); height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: -26px -24px 14px; border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+.m-card--article img { display: block; width: calc(100% + 48px); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: -26px -24px 14px; border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
 .m-card h2 a, .m-card h3 a { color: var(--ink-strong); text-decoration: none; }
 .m-card h2 a:hover, .m-card h3 a:hover { color: var(--green-primary); text-decoration: underline; }
 
@@ -441,3 +446,25 @@ main:has(> .m-pagehead:first-child) { padding-top: 0; }
 .m-also-links a:hover { border-color: var(--border-strong); color: var(--green-primary); }
 .m-also-links span { color: var(--green-primary); font-weight: 700; font-size: 0.9rem; }
 .m-hub > .m-section + .m-section { margin-top: 10px; }
+
+/* ── Ligações internas (01/12): "Continua a ler" nos guias, "Mais na loja", últimos guias na homepage ── */
+.m-rel-list { display: grid; gap: 14px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 6px 0 14px; }
+.m-rel-item { display: flex; flex-direction: column; gap: 6px; padding: 0 0 14px; border: 1px solid var(--border-soft); border-radius: var(--radius-md); background: var(--bg-surface); overflow: hidden; text-decoration: none; color: var(--ink-strong); box-shadow: var(--shadow-soft); }
+.m-rel-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.m-rel-item .m-tag, .m-rel-item strong { padding: 0 14px; }
+.m-rel-item strong { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.05rem; line-height: 1.3; }
+.m-section a.m-rel-item { color: var(--ink-strong); text-decoration: none; }
+.m-section a.m-rel-item:hover strong { color: var(--green-primary); text-decoration: underline; }
+.m-rel-cats { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 6px 0 0; padding: 0; }
+.m-rel-cats a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border: 1px solid var(--border-soft); border-radius: 999px; background: var(--bg-surface); color: var(--ink-strong); font-weight: 600; text-decoration: none; }
+.m-rel-cats a:hover { border-color: var(--green-primary); color: var(--green-primary); }
+.m-home-latest { margin-top: 44px; }
+.m-home-latest-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; margin-bottom: 16px; }
+.m-home-latest-head h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin: 0; color: var(--ink-strong); }
+.m-home-latest .m-card h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.25rem; margin: 10px 0 8px; color: var(--ink-strong); }
+@media (max-width: 860px) {
+  .m-rel-list { grid-template-columns: 1fr; }
+  .m-rel-item { flex-direction: row; flex-wrap: wrap; align-items: center; padding: 0; gap: 0 12px; }
+  .m-rel-item img { width: 112px; flex: 0 0 112px; align-self: stretch; aspect-ratio: auto; height: 84px; }
+  .m-rel-item > span, .m-rel-item > strong { flex: 1 1 calc(100% - 140px); padding: 0; }
+}

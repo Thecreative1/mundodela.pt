@@ -9,6 +9,8 @@
 // Regra de saúde do site: só factos do fabricante; gravidez, irritação forte, acne ativa → médico/dermatologista.
 module.exports = {
   slug: "melhor-retinol",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["verniz-gel-em-casa", "melhor-mascara-de-cabelo", "melhor-oleo-de-cabelo"],
   tema: "pele",
   titulo: "Retinol: para que serve, como usar e os 4 melhores de 2026",
   description: "Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 sérums e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.",

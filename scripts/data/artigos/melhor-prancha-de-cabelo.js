@@ -5,6 +5,8 @@
 // para uso doméstico, qualidade preço. Ignoradas (Brasil): progressiva, custo benefício.
 module.exports = {
   slug: "melhor-prancha-de-cabelo",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["melhor-protetor-termico", "melhor-secador-de-cabelo", "alternativas-dyson-airwrap"],
   tema: "cabelo",
   titulo: "As 5 melhores pranchas de cabelo de 2026: qual escolher",
   description: "As 5 melhores pranchas de cabelo à venda na Amazon.es: para que cabelo serve cada uma, o que não faz e como escolher (temperatura, placas, largura) sem estragar o cabelo.",

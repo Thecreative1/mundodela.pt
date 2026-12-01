@@ -8,6 +8,8 @@
 // "cepillo secador" 6 700. O Dyson Airwrap i.d. tem mil+ compras nas pesquisas de "airwrap".
 module.exports = {
   slug: "alternativas-dyson-airwrap",
+  // Guias no fim do artigo ("Continua a ler"), por esta ordem.
+  relacionados: ["melhor-secador-de-cabelo", "melhor-modelador-de-cabelo", "melhor-protetor-termico"],
   tema: "cabelo",
   titulo: "Alternativas ao Dyson Airwrap: as 5 melhores escovas secadoras e modeladores de 2026",
   description: "As 5 melhores alternativas ao Dyson Airwrap à venda na Amazon.es: modeladores com caracóis automáticos e escovas secadoras, para que cabelo serve cada uma e o que não faz.",

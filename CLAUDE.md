@@ -13,7 +13,8 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 - O utilizador (01/12, à noite): "vamos pôr tudo online". **No ar em https://mundodela.pt/ desde 01/12/2026.**
 - **Publicar = commit + push para `main`.** O workflow `.github/workflows/publicar.yml` (GitHub Actions) corre `validar-dados.js` e `check.js` sobre o `site/` do commit (sem voltar a gerar) e publica **só a pasta `site/`** no GitHub Pages; o resto do repositório não vai para o site. O domínio está nas definições do Pages (`cname` pela API), não num ficheiro CNAME.
 - DNS no dominios.pt (painel SoluteDNS, mesma conta do ondecortar.pt; os NS `dns1–4.host-redirect.com` ficam como estão): `mundodela.pt` A `185.199.108.153`, `.109`, `.110`, `.111`; AAAA `2606:50c0:8000::153` a `8003::153`; `www` CNAME `thecreative1.github.io`; TTL 1 hora. Sem MX nem TXT.
-- **Foi para o ar sem as três contas:** links da Amazon sem tag (as compras não contam), GoatCounter desligado, `contacto@mundodela.pt` sem caixa (o domínio não tem MX). `npm run publicar` continua a falhar só nisso: é o primeiro a tratar.
+- Foi para o ar sem as três contas; duas ficaram ligadas na mesma noite, no Chrome do utilizador e com o OK dele: **tracking ID `mundodela-21`** (conta de Afiliados dos homens, com `https://mundodela.pt` na lista de sites) e **GoatCounter `mundodela`** (https://mundodela.goatcounter.com, site novo na mesma conta do `ondecortar`, "Your site" = mundodela.pt). A troca da tag só mudou hashes em `lastmod.json`, sem datas novas.
+- **Falta o email** `contacto@mundodela.pt` (o domínio não tem MX): `npm run publicar` só falha nisso.
 - O controlo semanal do OndeCortar não teve a semana de base antes do lançamento: a base sai do histórico do Search Console dos homens (as 4 semanas antes de 01/12, perfis + cidades).
 
 ### 01/12: trabalho autónomo (o utilizador deixou o Claude a trabalhar sozinho; relatório em `radar/2026-12-01-relatorio.md`)
@@ -117,12 +118,11 @@ O utilizador (27/11): "este subdomínio vai ter a mesma forma do OndeCortar, mas
 | `scripts/data/lastmod.json` | Hash e data de cada página indexável: o `lastmod` do sitemap só muda quando o conteúdo muda |
 | `PRODUCT.md` | Público, tom e identidade visual |
 
-## Por decidir antes de publicar
+## Por fazer (o site está no ar desde 01/12)
 
-- Tracking ID próprio na Amazon Associates (o utilizador cria; `mundodela.pt` tem de entrar na lista de sites da conta).
-- Domínio `mundodela.pt` registado em nome do utilizador; caixa `contacto@mundodela.pt` criada e testada → `EMAIL_ATIVO: true`.
+- ~~Tracking ID próprio na Amazon~~ (`mundodela-21`, 01/12). ~~Site próprio no GoatCounter~~ (`mundodela`, 01/12).
+- Domínio `mundodela.pt`: está na conta do utilizador no dominios.pt (o painel DNS abre com a sessão dele). Falta a caixa `contacto@mundodela.pt` criada e testada → `EMAIL_ATIVO: true`.
 - Logótipo próprio (o de 29/11 é provisório).
-- Site próprio no GoatCounter (o utilizador cria) → `GOATCOUNTER_CODE`.
 - Identidade visual (`mulher.css` é um rascunho de 27/11).
 - `scripts/check.js` tem de passar (links internos, frase de afiliado da Amazon, nenhuma menção ao OndeCortar nos ficheiros publicados).
 

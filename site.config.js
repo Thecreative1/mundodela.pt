@@ -8,10 +8,10 @@ module.exports = {
   EMAIL_ATIVO: false,
   // Site próprio no GoatCounter (o utilizador cria). Vazio = medição desligada.
   // NUNCA usar "ondecortar": é o site dos homens e misturava os números.
-  GOATCOUNTER_CODE: "",
+  GOATCOUNTER_CODE: "mundodela",
   // Tracking ID próprio na Amazon Associates (o utilizador cria). Vazio = check.js falha se houver links Amazon.
   // NUNCA usar o dos homens (ondecortar27-21): as vendas deixavam de se poder separar.
-  AMAZON_TAG: "",
+  AMAZON_TAG: "mundodela-21",
   // Site dos homens (projeto à parte): links para lá só com autorização (ver CLAUDE.md, regra n.º 1).
   MENS_SITE: "https://ondecortar.pt/"
 };

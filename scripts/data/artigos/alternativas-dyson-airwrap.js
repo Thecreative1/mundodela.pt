@@ -17,7 +17,7 @@ module.exports = {
   migalha: "Alternativas ao Airwrap",
   botaoHome: "Ler o guia: alternativas ao Airwrap",
   eyebrow: "Guia de compra · Aparelhos",
-  lead: "O Airwrap tornou conhecida a ideia de secar e modelar com ar, mas não é a única forma de lá chegar. Escolhemos as cinco alternativas que mais se procuram e compram em Portugal, das que fazem caracóis sozinhas às escovas secadoras simples, com o que cada uma faz bem e onde fica aquém.",
+  lead: "O Airwrap tornou conhecida a ideia de secar e modelar com ar, mas não é a única forma de lá chegar. Escolhemos a dedo cinco alternativas, das que fazem caracóis sozinhas às escovas secadoras simples, com o que cada uma faz bem e onde fica aquém.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "8 min",

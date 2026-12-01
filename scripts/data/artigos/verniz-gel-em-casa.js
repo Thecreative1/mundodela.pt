@@ -20,7 +20,7 @@ module.exports = {
   migalha: "Verniz gel em casa",
   botaoHome: "Ler o guia: verniz gel em casa",
   eyebrow: "Guia de compra · Unhas",
-  lead: "Há duas formas de ter unhas \"de gel\" em casa: o verniz gel a sério, que endurece numa lâmpada, e os vernizes efeito gel, que secam ao ar. Explicamos as duas, como tirar o gel sem estragar a unha e escolhemos os cinco vernizes efeito gel que mais se compram na Amazon.es.",
+  lead: "Há duas formas de ter unhas \"de gel\" em casa: o verniz gel a sério, que endurece numa lâmpada, e os vernizes efeito gel, que secam ao ar. Explicamos as duas, como tirar o gel sem estragar a unha e escolhemos a dedo cinco vernizes efeito gel.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "8 min",

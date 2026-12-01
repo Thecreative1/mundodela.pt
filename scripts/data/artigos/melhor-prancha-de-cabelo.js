@@ -14,7 +14,7 @@ module.exports = {
   migalha: "Prancha de cabelo",
   botaoHome: "Ler o guia: as 5 melhores pranchas",
   eyebrow: "Guia de compra · Aparelhos",
-  lead: "A prancha certa depende do teu cabelo: fino ou grosso, curto ou comprido, liso ou com frizz. Escolhemos as cinco que mais se procuram e compram em Portugal, cada uma para uma situação, com o que faz bem e onde fica aquém. A seguir, como escolher a temperatura e as placas e como alisar sem estragar o cabelo.",
+  lead: "A prancha certa depende do teu cabelo: fino ou grosso, curto ou comprido, liso ou com frizz. Escolhemos a dedo cinco pranchas, uma para cada situação, com o que cada uma faz bem e onde fica aquém. A seguir, como escolher a temperatura e as placas e como alisar sem estragar o cabelo.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "8 min",
@@ -81,7 +81,7 @@ module.exports = {
       titulo: "E os testes da DECO?",
       html: `
 <p>A DECO PROteste testa pranchas em laboratório e publica os resultados no site, parte deles só para assinantes. Se queres resultados de laboratório, é lá que os encontras.</p>
-<p>Aqui fazemos outra coisa: partimos das pranchas que mais se procuram e compram em Portugal, lemos o que cada marca publica e dizemos-te para quem serve cada uma e onde fica aquém.</p>`
+<p>Aqui fazemos outra coisa: partimos das pranchas mais vendidas, escolhemos a dedo, lemos o que cada marca publica e dizemos-te para quem serve cada uma e onde fica aquém.</p>`
     }
   ],
   faq: [

@@ -35,21 +35,21 @@ const CATEGORIAS = {
     tema: "cabelo",
     titulo: "Secadores de cabelo",
     plural: "os secadores",
-    lead: "Sete secadores escolhidos pela procura em Portugal, cada um para uma situação: do mais simples ao de gama alta, com difusor ou de viagem.",
+    lead: "Sete secadores escolhidos a dedo, cada um para uma situação: do mais simples ao de gama alta, com difusor ou de viagem.",
     guia: "melhor-secador-de-cabelo"
   },
   "protetores-termicos": {
     tema: "cabelo",
     titulo: "Protetores térmicos",
     plural: "os protetores térmicos",
-    lead: "Três protetores térmicos entre os mais comprados na Amazon.es: um para tudo, um para frizz e um leve para cabelo fino.",
+    lead: "Três protetores térmicos escolhidos a dedo: um para tudo, um para frizz e um leve para cabelo fino.",
     guia: "melhor-protetor-termico"
   },
   pranchas: {
     tema: "cabelo",
     titulo: "Pranchas de cabelo",
     plural: "as pranchas",
-    lead: "Cinco pranchas escolhidas pela procura em Portugal: com ecrã e sensor, de gama alta, leve para viajar, para cabelo grosso e de placas largas.",
+    lead: "Cinco pranchas escolhidas a dedo: com ecrã e sensor, de gama alta, leve para viajar, para cabelo grosso e de placas largas.",
     guia: "melhor-prancha-de-cabelo"
   },
   "escovas-secadoras": {
@@ -63,14 +63,14 @@ const CATEGORIAS = {
     tema: "cabelo",
     titulo: "Óleos de cabelo",
     plural: "os óleos de cabelo",
-    lead: "Seis óleos de cabelo entre os mais comprados na Amazon.es: para todos os dias, para cabelo pintado, fino, seco ou para brilho.",
+    lead: "Seis óleos de cabelo escolhidos a dedo: para todos os dias, para cabelo pintado, fino, seco ou para brilho.",
     guia: "melhor-oleo-de-cabelo"
   },
   "mascaras-de-cabelo": {
     tema: "cabelo",
     titulo: "Máscaras de cabelo",
     plural: "as máscaras de cabelo",
-    lead: "Cinco máscaras de cabelo entre as mais compradas na Amazon.es: para cabelo pintado, seco, que parte ou muito seco.",
+    lead: "Cinco máscaras de cabelo escolhidas a dedo: para cabelo pintado, seco, que parte ou muito seco.",
     guia: "melhor-mascara-de-cabelo"
   },
   modeladores: {
@@ -91,7 +91,7 @@ const CATEGORIAS = {
     tema: "unhas",
     titulo: "Vernizes efeito gel",
     plural: "os vernizes efeito gel",
-    lead: "Cinco vernizes efeito gel, sem lâmpada, entre os mais comprados na Amazon.es: de dois ou três passos, para todos os orçamentos.",
+    lead: "Cinco vernizes efeito gel, sem lâmpada, escolhidos a dedo: de dois ou três passos, para todos os orçamentos.",
     guia: "verniz-gel-em-casa"
   },
   "protetores-solares": {
@@ -205,7 +205,7 @@ function renderArtigo(a) {
     <img src="../../${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="${esc(a.capa.alt)}" fetchpriority="high" />
     <figcaption>${esc(a.capa.credito)}</figcaption>
   </figure>` : ""}
-  <p class="m-disclosure">${AVISO_AFILIADO} Escolhemos pelo que mais se procura e compra em Portugal e pelos dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
+  <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
 
   <section class="m-quick" aria-labelledby="resposta-rapida">
     <h2 id="resposta-rapida">Resposta rápida</h2>
@@ -362,13 +362,13 @@ write("loja/index.html", page({
   noindex: true,
   title: "Loja | " + CONFIG.SITE_NAME,
   description: lojaSoCabelo
-    ? "Produtos para o teu cabelo escolhidos pela procura em Portugal, com as limitações de cada um ditas às claras."
-    : `Produtos de ${listaPt(temasLoja.map(([t]) => TEMAS[t].nome.toLowerCase()))} escolhidos pela procura em Portugal, com as limitações de cada um ditas às claras.`,
+    ? "Produtos para o teu cabelo escolhidos a dedo, com as limitações de cada um ditas às claras."
+    : `Produtos de ${listaPt(temasLoja.map(([t]) => TEMAS[t].nome.toLowerCase()))} escolhidos a dedo, com as limitações de cada um ditas às claras.`,
   main: `${cabeca({
     crumbs: [["Início", "../"], ["Loja"]],
     eyebrow: "Loja",
     h1: lojaSoCabelo ? "Produtos para o teu cabelo" : "Produtos para cuidares de ti",
-    lead: "Só o que as pessoas procuram e compram, com o que cada produto não faz dito às claras. A loja está a começar: novas categorias em breve."
+    lead: "Produtos escolhidos a dedo, com o que cada um não faz dito às claras. A loja está a começar: novas categorias em breve."
   })}
 <div class="container m-hub">
 ${lojaSoCabelo
@@ -453,7 +453,7 @@ write("index.html", page({
     <div class="m-home-hero-copy">
       <p class="m-home-eyebrow">Cabeleireiros, revista e loja</p>
       <h1 id="m-hero-title">Descobre, inspira-te e <em>cuida de ti</em></h1>
-      <p class="m-home-lead">Cabeleireiros confirmados um a um, guias práticos e produtos escolhidos pelo que se procura em Portugal. Nenhuma marca ou salão paga para aparecer aqui.</p>
+      <p class="m-home-lead">Cabeleireiros confirmados um a um, guias práticos e produtos escolhidos a dedo para ti. Nenhuma marca ou salão paga para aparecer aqui.</p>
       <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
         <label class="sr-only" for="m-q">Procura por cidade ou nome do salão</label>
         <span class="m-search-icon">${ICONE_PIN}</span>
@@ -507,8 +507,8 @@ write("index.html", page({
     </article>
     <article class="m-card">
       <span class="m-tag">Loja</span>
-      <h2>Escolhas pela procura</h2>
-      <p>Só o que se procura e compra em Portugal, cada produto com «compra este se» e «evita este se».</p>
+      <h2>Escolhidos a dedo</h2>
+      <p>Cada produto com «compra este se» e «evita este se», para saberes logo se é para ti.</p>
       <a class="btn btn-secondary" href="loja/">Ver a loja</a>
     </article>
   </div>

@@ -19,7 +19,7 @@ module.exports = {
   migalha: "Modelador de cabelo",
   botaoHome: "Ler o guia: os 6 melhores modeladores",
   eyebrow: "Guia de compra · Aparelhos",
-  lead: "Em Portugal, muita gente chama «babyliss» a qualquer modelador de caracóis. Há vários tipos, e o certo depende do caracol que queres e do comprimento do teu cabelo. Escolhemos os seis que mais se compram, um para cada situação, e explicamos que diâmetro escolher e como fazer caracóis sem estragar o cabelo.",
+  lead: "Em Portugal, muita gente chama «babyliss» a qualquer modelador de caracóis. Há vários tipos, e o certo depende do caracol que queres e do comprimento do teu cabelo. Escolhemos a dedo seis modeladores, um para cada situação, e explicamos que diâmetro escolher e como fazer caracóis sem estragar o cabelo.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "8 min",

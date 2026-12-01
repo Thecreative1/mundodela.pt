@@ -17,7 +17,7 @@ module.exports = {
   migalha: "Máscara de cabelo",
   botaoHome: "Ler o guia: as 5 melhores máscaras",
   eyebrow: "Guia de compra · Cuidados",
-  lead: "Uma máscara é o tratamento mais fácil de fazer em casa, mas só resulta se for a certa para o teu cabelo e se a usares bem. Escolhemos as cinco que mais se compram em Portugal, cada uma para um problema, e explicamos como e quando as usar.",
+  lead: "Uma máscara é o tratamento mais fácil de fazer em casa, mas só resulta se for a certa para o teu cabelo e se a usares bem. Escolhemos a dedo cinco máscaras, uma para cada problema, e explicamos como e quando as usar.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "6 min",

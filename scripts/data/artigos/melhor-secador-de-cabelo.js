@@ -20,7 +20,7 @@ module.exports = {
   migalha: "Secador de cabelo",
   botaoHome: "Ler o guia: os 7 melhores secadores",
   eyebrow: "Guia de compra · Aparelhos",
-  lead: "Não há um secador melhor para toda a gente: há o que serve o teu cabelo e a forma como o secas. Escolhemos os sete que mais se procuram e compram em Portugal, cada um para uma situação, com o que faz bem e onde fica aquém. A seguir, o que olhar (potência, iões, difusor, motor) e as respostas às dúvidas que mais se pesquisam.",
+  lead: "Não há um secador melhor para toda a gente: há o que serve o teu cabelo e a forma como o secas. Escolhemos a dedo sete secadores, um para cada situação, com o que cada um faz bem e onde fica aquém. A seguir, o que olhar (potência, iões, difusor, motor) e as respostas às dúvidas que mais se pesquisam.",
   publicado: "2026-11-27",
   modificado: "2026-11-30",
   leitura: "10 min",
@@ -103,7 +103,7 @@ module.exports = {
       titulo: "E os testes da DECO?",
       html: `
 <p>Muita gente pesquisa "melhor secador DECO". A DECO PROteste testa secadores em laboratório e tem um <a href="https://www.deco.proteste.pt/saude/beleza-cuidados-pele/testes/comparador-secadores-de-cabelo" rel="noopener">comparador de secadores</a> no site, com parte dos resultados só para assinantes. Se queres resultados de laboratório, é lá que os encontras.</p>
-<p>Aqui fazemos outra coisa: partimos dos secadores que mais se procuram e compram em Portugal, lemos o que cada marca publica e dizemos-te, sem rodeios, para quem serve cada um e onde fica aquém.</p>`
+<p>Aqui fazemos outra coisa: partimos dos secadores mais vendidos, escolhemos a dedo, lemos o que cada marca publica e dizemos-te, sem rodeios, para quem serve cada um e onde fica aquém.</p>`
     },
     {
       id: "cuidados",

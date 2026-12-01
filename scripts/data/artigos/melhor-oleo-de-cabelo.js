@@ -18,7 +18,7 @@ module.exports = {
   migalha: "Óleo de cabelo",
   botaoHome: "Ler o guia: os 6 melhores óleos",
   eyebrow: "Guia de compra · Cuidados",
-  lead: "Um óleo bem escolhido dá brilho, disciplina o frizz e protege as pontas; mal escolhido, deixa o cabelo pesado. Escolhemos os seis que mais se procuram e compram em Portugal, cada um para um tipo de cabelo, e explicamos como se usa e o que um óleo não faz.",
+  lead: "Um óleo bem escolhido dá brilho, disciplina o frizz e protege as pontas; mal escolhido, deixa o cabelo pesado. Escolhemos a dedo seis óleos, um para cada tipo de cabelo, e explicamos como se usa e o que um óleo não faz.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "7 min",

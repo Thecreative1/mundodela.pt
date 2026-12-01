@@ -3090,5 +3090,181 @@ module.exports = [
     "ultima_validacao": "2026-12-01",
     "status": "confirmado",
     "mostrar_no_mapa": true
+  },
+  // ── Porto e Lisboa, reforço (01/12/2026): salões encontrados pelo Instagram (bio com morada e CP, publicações
+  // recentes) e confirmados no Google Maps (horário do Maps).
+  {
+    "nome": "Fernanda Pascoal Cabeleireiro",
+    "slug": "fernanda-pascoal-cabeleireiro",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua de Damião de Góis 425, 4050-228 Porto",
+    "codigo_postal": "4050-228",
+    "telefone": "+351 225 400 857",
+    "website": null,
+    "instagram": "https://www.instagram.com/fernandapascoalcabeleireiro/",
+    "facebook": "https://www.facebook.com/fernandapascoalcabeleireiro/",
+    "coords": [
+      41.1620082,
+      -8.6148298
+    ],
+    "horario": "Seg-Ter 9h-19h30; Qui-Sáb 9h-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @fernandapascoalcabeleireiro (morada e telefones na bio; publicação a 2026-11-25)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 4050-228 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Loft Hair",
+    "slug": "loft-hair",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua José Gomes Ferreira 310, 4150-441 Porto",
+    "codigo_postal": "4150-441",
+    "telefone": "+351 221 141 736",
+    "website": null,
+    "instagram": "https://www.instagram.com/cabeleireiro_loft_hair/",
+    "facebook": null,
+    "coords": [
+      41.1626233,
+      -8.6664173
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @cabeleireiro_loft_hair (morada e telefone na bio; publicação a 2026-11-26)",
+      "Google Maps (salão de cabeleireiro; código postal 4150-441, igual ao da bio; confirmado a 2026-12-01)",
+      "OpenStreetMap: Rua de José Gomes Ferreira (Photon)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Rodrigo Toledo Hairstylist",
+    "slug": "rodrigo-toledo-hairstylist",
+    "city": "Porto",
+    "zone": null,
+    "morada": "Rua Aurélia de Sousa 49, 4000-099 Porto",
+    "codigo_postal": "4000-099",
+    "telefone": "+351 912 513 198",
+    "website": null,
+    "instagram": "https://www.instagram.com/rodrigotoledoporto/",
+    "facebook": null,
+    "coords": [
+      41.1562221,
+      -8.6013228
+    ],
+    "horario": "Ter-Sáb 9h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @rodrigotoledoporto (morada e WhatsApp na bio; publicação a 2026-11-18)",
+      "Google Maps (salão de beleza; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 4000-099 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "The Loft",
+    "slug": "the-loft-lisboa",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Avenida Sidónio Pais 4, loja 1, 1050-214 Lisboa",
+    "codigo_postal": "1050-214",
+    "telefone": "+351 919 090 060",
+    "website": null,
+    "instagram": "https://www.instagram.com/theloft.lisboa/",
+    "facebook": null,
+    "coords": [
+      38.7284219,
+      -9.1496796
+    ],
+    "horario": "Ter-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @theloft.lisboa (morada na bio; publicação a 2026-10-28)",
+      "Google Maps (salão de cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 1050-214 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Studio13 Hairconcept",
+    "slug": "studio13-hairconcept",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Rua Dr. Pereira Bernardes 13C, 1500-247 Lisboa",
+    "codigo_postal": "1500-247",
+    "telefone": "+351 211 647 083",
+    "website": null,
+    "instagram": "https://www.instagram.com/studio13hairconcept/",
+    "facebook": null,
+    "coords": [
+      38.7513122,
+      -9.1976439
+    ],
+    "horario": "Seg-Sex 8h30-19h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @studio13hairconcept (morada na bio; publicação a 2026-11-21)",
+      "Google Maps (cabeleireiro; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 1500-247 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "CKamura Lisboa",
+    "slug": "ckamura-lisboa",
+    "city": "Lisboa",
+    "zone": null,
+    "morada": "Avenida Marquês de Tomar 76B, 1050-053 Lisboa",
+    "codigo_postal": "1050-053",
+    "telefone": "+351 926 084 227",
+    "website": "https://www.ckamuralisboa.com/",
+    "instagram": "https://www.instagram.com/ckamuralisboa/",
+    "facebook": null,
+    "coords": [
+      38.7358693,
+      -9.1498442
+    ],
+    "horario": "Seg 12h-18h; Ter-Sex 9h-20h; Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-01"
+    },
+    "fontes": [
+      "Instagram @ckamuralisboa (morada na bio; publicação a 2026-11-29; a bio diz 1050-157 e a morada do perfil 1050-053)",
+      "Google Maps (salão de beleza; 1050-053; confirmado a 2026-12-01)",
+      "OpenStreetMap: centro do código postal 1050-053 (Nominatim)"
+    ],
+    "ultima_validacao": "2026-12-01",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
   }
 ];

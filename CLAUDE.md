@@ -8,11 +8,20 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 - Tudo foi copiado de `E:\Git Projects\GIT_HUB\OndeCortar-Mulher` a 29/11 (139 ficheiros, iguais byte a byte; `npm test` com 0 erros e o build sem mudar nada). Essa pasta foi para a Reciclagem do Windows a 29/11, a pedido do utilizador (estava igual à cópia e o git dela não tinha commits). Git novo aqui. **Repositório no GitHub criado a 30/11, a pedido do utilizador: `Thecreative1/mundodela.pt`, PRIVADO** (só para guardar; 1.º commit cfd4c2f). Nada publicado: GitHub Pages grátis exige repositório público e o repositório leva as notas internas, por isso a forma de publicar (repositório público só com `site/`, ou GitHub Pro) decide-se quando houver as contas da Amazon, do GoatCounter e o email.
 - **Nome e domínio (decisão do utilizador, 29/11): Mundo Dela, `mundodela.pt`.** No texto e nos títulos escreve-se "Mundo Dela" (`SITE_NAME`); no logótipo de texto "MundoDela" + `<sup>.pt</sup>`; o `WebSite` tem `alternateName` "MundoDela.pt" e "mundodela.pt". Trocado a 29/11 em todo o site (scripts, páginas, Sobre, Privacidade, logótipo e favicon). O site **não menciona nem liga ao OndeCortar**: `check.js` falha se "ondecortar" aparecer num ficheiro publicado. Por confirmar: que o domínio `mundodela.pt` está registado em nome do utilizador (não verificado) e a caixa `contacto@mundodela.pt` (`EMAIL_ATIVO` em `site.config.js`; até lá, `npm run publicar` falha). Com domínio próprio, o DNS de `ondecortar.pt` **não leva nenhum toque**.
 
-### Onde o trabalho parou (27/11, noite)
+### 01/12: trabalho autónomo (o utilizador deixou o Claude a trabalhar sozinho; relatório em `radar/2026-12-01-relatorio.md`)
 
-- **83 salões em 7 cidades**: Coimbra 16, Lisboa 15, Viseu 14, Porto 12, Aveiro 10, Setúbal 10, Braga 6. A onda 1 (Lisboa, Porto, Aveiro, Setúbal, Viseu: 61 salões, cada um visto no Google Maps) entrou com `trabalho/gerar-onda1.js`; os motivos de exclusão estão por chave em `trabalho/onda1-confirmados.js`.
-- Faro, Leiria e Évora já estão em `CIDADES`, sem fichas. **Falta:** Faro (Luísa Atraca confirmada, por gravar), Leiria, Évora, reforço de Braga (só 6), Jean Louis David de Coimbra, ver as páginas no browser.
-- Parou porque, com o painel do browser escondido, o Google Maps não mostra as fichas: manter o painel visível durante a confirmação.
+- Pedido do utilizador: "a por artigos, produtos, linkar tudo e procurar bugs", juntar **cabeleireiros/as sem site nem Google Maps, só com redes sociais**, e "quando voltar o projeto tem que ter qualidade suficiente para pôr online".
+- **114 salões em 10 cidades** (eram 83 em 7): Coimbra 19, Lisboa 18, Viseu 17, Porto 15, Braga 12, Aveiro 10, Setúbal 10, Évora 5, Faro 4, Leiria 4 (Faro, Évora e Leiria ganharam página).
+- **Fichas confirmadas sem o Google Maps** (novo a 01/12): `sem_maps: true` + `confirmada_em: "Instagram" | "Facebook" | "site"`; o validador exige essa página na ficha e em `fontes`; a ficha diz "Ficha confirmada … na página do salão no Instagram" e o "Abrir no Google Maps" procura só a morada. Regras usadas: perfil **ativo** (publicação nos últimos ~12 meses; a data sai do código do link `/p/<código>/`), morada com CP na bio ou no site, salão para mulheres ou unissexo. Coordenadas do OSM (ponto do salão, ou rua/CP no Nominatim ou no Photon). Fora: perfis parados (Salão Africano Maria Paquete, 2018; Helcorte, 2023), moradas que não batem (MJ Essência mudou de morada: vale a do Instagram).
+- Método rápido que funcionou: Google `site:instagram.com cabeleireira <Cidade> "<prefixo do CP>"` → bio com morada → Maps para o horário.
+- Novo no site: `perguntas-frequentes/` (dados em `scripts/data/faq.js`, FAQPage), `llms.txt`, "Continua a ler" no fim dos guias (`relacionados` em cada artigo), "Mais na loja" nas categorias, "Últimos guias da revista" na homepage (um por tema).
+- **Guias novos, POR APROVAR:** `melhor-escova-de-cabelo` (5 escovas, categoria `escovas`) e `melhor-protetor-solar-rosto` (6 protetores SPF 50, categoria `protetores-solares`, tema pele). Números da procura no topo de cada ficheiro e no relatório.
+- **Falta:** Jean Louis David de Coimbra; mais páginas de resultados do Instagram (só se viu a 1.ª página por cidade; Aveiro e Setúbal por fazer); Luísa Atraca (Faro) fica de fora (Maps sem telefone nem horário).
+
+### Onda 1 (27/11)
+
+- A onda 1 (Lisboa, Porto, Aveiro, Setúbal, Viseu: 61 salões, cada um visto no Google Maps) entrou com `trabalho/gerar-onda1.js`; os motivos de exclusão estão por chave em `trabalho/onda1-confirmados.js`.
+- Com o painel do browser escondido, o Google Maps não mostra as fichas: manter o painel visível durante a confirmação (a 01/12 usou-se o Chrome do utilizador, sem esse problema).
 - Também na onda 1: hub e homepage listam as cidades pela ordem de `CIDADES`; a lista de cidades da homepage lê-se "A, B e C"; o hub diz "Já estamos em N cidades".
 
 ### Pesquisa de mercado já feita (27/11)
@@ -52,7 +61,7 @@ Começa uma semana **antes** do lançamento (para ter a base) e corre todas as s
 
 ## Forma do site
 
-O utilizador (27/11): "este subdomínio vai ter a mesma forma do OndeCortar, mas virado para mulheres". Mesmas peças e regras do OndeCortar.pt — revista, loja, diretório (mapa, perfis, páginas de cidade), Sobre, Privacidade, FAQ, formulário de registo, `llms.txt` — com textos, identidade e temas para mulheres. Feito a 27/11: homepage, revista (1 guia), loja (secadores), Sobre, Privacidade e o **diretório piloto** (Coimbra 16 + Braga 6 = 22 salões; com a onda 1, 83 salões em 7 cidades — ver "Onde o trabalho parou"). Falta: FAQ, formulário de registo, `llms.txt`.
+O utilizador (27/11): "este subdomínio vai ter a mesma forma do OndeCortar, mas virado para mulheres". Mesmas peças e regras do OndeCortar.pt — revista, loja, diretório (mapa, perfis, páginas de cidade), Sobre, Privacidade, FAQ, formulário de registo, `llms.txt` — com textos, identidade e temas para mulheres. Feito a 27/11: homepage, revista (1 guia), loja (secadores), Sobre, Privacidade e o **diretório piloto** (Coimbra 16 + Braga 6 = 22 salões; com a onda 1, 83 salões em 7 cidades; a 01/12, 114 em 10 — ver "01/12: trabalho autónomo"). FAQ (`perguntas-frequentes/`) e `llms.txt` feitos a 01/12. Falta: formulário de registo.
 
 ### Design aprovado a 29/11
 

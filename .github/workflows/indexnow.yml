@@ -1,0 +1,24 @@
+name: IndexNow
+
+# Avisa o Bing (e os outros motores IndexNow) das páginas novas ou alteradas depois de cada publicação.
+# Só corre quando algum sitemap muda; espera que o GitHub Pages já sirva os sitemaps novos antes de enviar.
+# A Google não usa IndexNow (para a Google: Search Console). Script e chave: scripts/indexnow.js.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/sitemap*.xml"
+  workflow_dispatch:
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Enviar ao IndexNow os URLs com lastmod recente
+        run: node scripts/indexnow.js --days 2 --send --wait

@@ -10,7 +10,7 @@
 module.exports = {
   slug: "melhor-retinol",
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
-  relacionados: ["verniz-gel-em-casa", "melhor-mascara-de-cabelo", "melhor-oleo-de-cabelo"],
+  relacionados: ["melhor-protetor-solar-rosto", "verniz-gel-em-casa", "melhor-mascara-de-cabelo"],
   tema: "pele",
   titulo: "Retinol: para que serve, como usar e os 4 melhores de 2026",
   description: "Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 sérums e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.",
@@ -58,7 +58,7 @@ module.exports = {
 <li><strong>Vai devagar</strong>: duas noites na primeira semana, depois noite sim, noite não, e só depois todas as noites, se a pele aguentar (é o que indica a L'Oréal no Revitalift).</li>
 <li>Aplica <strong>à noite</strong>, no rosto limpo e seco, em pouca quantidade, longe do contorno dos olhos e dos cantos do nariz e da boca.</li>
 <li>Por cima, um <strong>creme hidratante</strong> simples.</li>
-<li><strong>De manhã, protetor solar</strong>, todos os dias, mesmo no inverno. Todas as marcas desta lista o pedem.</li>
+<li><strong>De manhã, protetor solar</strong>, todos os dias, mesmo no inverno. Todas as marcas desta lista o pedem (vê <a href="../melhor-protetor-solar-rosto/">que protetor solar de rosto escolher</a>).</li>
 </ol>
 <p>No início é comum a pele ficar um pouco seca, vermelha ou a descamar. Se a irritação for forte, não passar em poucos dias ou a pele arder, para e fala com um dermatologista.</p>`
     },

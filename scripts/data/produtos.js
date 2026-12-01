@@ -925,5 +925,115 @@ module.exports = [
     compraSe: "queres fazer brushing em casa, com volume na raiz e pontas para dentro, em cabelo médio ou comprido.",
     evitaSe: "tens cabelo muito curto (43 mm é grande para cabelo acima do queixo) ou nunca fizeste brushing: pede prática com as duas mãos, e uma escova secadora é mais fácil.",
     fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  // 2026-12-01: entram 6 protetores solares de rosto (2.º guia de pele), verificados a 01/12: em stock, vendidos e
+  // enviados pela Amazon. Fora: d'alba Waterfull (o mais comprado, 10 mil+, vendido pela loja da marca). Tema de saúde:
+  // só SPF, filtros, textura e tipo de pele que a marca indica; nada de promessas (manchas, envelhecimento, ADN).
+  {
+    slug: "neutrogena-hydro-boost-fluido-spf50",
+    asin: "B0D9NL89YN",
+    nome: "Neutrogena Hydro Boost Fluido Hidratante SPF 50",
+    categoria: "protetores-solares",
+    papel: "O mais comprado, hidratante e sem perfume",
+    porque: "É o protetor de rosto mais comprado entre os vendidos pela própria Amazon.es. Junta proteção alta a um fluido hidratante leve, sem perfume, que a Neutrogena indica como último passo da rotina da manhã.",
+    factos: [
+      ["Proteção", "SPF 50, UVA, UVB e UVA longos"],
+      ["Com", "ácido hialurónico, provitamina B5, niacinamida e vitaminas C e E"],
+      ["Textura", "fluido leve, não pegajoso; sem perfume e não comedogénico, segundo a marca"],
+      ["Pele", "todos os tipos"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "queres um protetor para todos os dias que também hidrate, sem perfume, e não gostas de texturas pesadas.",
+    evitaSe: "vais para a praia ou fazer desporto: a marca não o apresenta como resistente à água.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "cerave-locao-hidratante-rosto-spf50",
+    asin: "B09XN22JBT",
+    nome: "CeraVe Loção Hidratante de Rosto SPF 50",
+    categoria: "protetores-solares",
+    papel: "Hidratante de dia para pele normal a seca",
+    porque: "É um creme hidratante de dia com SPF 50, com as ceramidas da CeraVe e niacinamida. Para quem quer um só produto de manhã, no rosto e no pescoço, e tem pele normal ou seca.",
+    factos: [
+      ["Proteção", "SPF 50, UVA e UVB"],
+      ["Com", "3 ceramidas, niacinamida e vitamina E"],
+      ["Textura", "loção não oleosa; sem perfume e não comedogénica, segundo a marca"],
+      ["Pele", "normal a seca"],
+      ["Volume", "52 ml"]
+    ],
+    compraSe: "tens pele normal ou seca e queres trocar o creme hidratante da manhã por um que já traga proteção alta.",
+    evitaSe: "vais estar muito tempo ao sol: a própria CeraVe diz que, para exposição solar intensa, deves usar um protetor solar.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "isdin-fusion-water-magic-spf50",
+    asin: "B00Z72U6JQ",
+    nome: "ISDIN Fusion Water MAGIC SPF 50",
+    categoria: "protetores-solares",
+    papel: "Textura de água, para pele mista a oleosa",
+    porque: "Um dos protetores de rosto mais procurados em Portugal. A textura é aquosa e absorve logo, deixa a pele mate e a ISDIN diz que não irrita os olhos, o que ajuda a quem usa todos os dias.",
+    factos: [
+      ["Proteção", "SPF 50, UVA, UVB, luz azul e IR-A, segundo a marca"],
+      ["Textura", "fluida, de base aquosa, com acabamento mate e sedoso"],
+      ["Olhos", "não irrita os olhos, segundo a ISDIN (Safe Eye Tech)"],
+      ["Com", "ácido hialurónico e vitamina E"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "tens pele mista ou oleosa, não suportas o brilho de alguns protetores e queres uma textura que desapareça logo.",
+    evitaSe: "tens pele muito seca: o acabamento mate pode saber a pouco, e um protetor mais hidratante (CeraVe, Neutrogena) faz mais sentido.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "eucerin-oil-control-dry-touch-fps50",
+    asin: "B01598S1OY",
+    nome: "Eucerin Sun Gel-Creme Oil Control Dry Touch FPS 50+",
+    categoria: "protetores-solares",
+    papel: "Para pele oleosa e com tendência para borbulhas",
+    porque: "É o protetor que a Eucerin faz para pele oleosa e com tendência acneica: textura gel-creme, toque seco e efeito matificante, pensado para não deixar a pele a brilhar ao fim do dia.",
+    factos: [
+      ["Proteção", "FPS 50+, UVA, UVB e luz visível de alta energia, segundo a marca"],
+      ["Textura", "gel-creme de toque seco, matificante; não comedogénica, segundo a marca"],
+      ["Pele", "oleosa e com tendência acneica"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "tens pele oleosa ou borbulhas e fugias do protetor por te deixar a cara a brilhar.",
+    evitaSe: "tens acne inflamada ou estás a fazer tratamento para a acne: aí, a escolha do protetor deve ser feita com o dermatologista.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "la-roche-posay-anthelios-uvmune-400-fluido",
+    asin: "B09SLF5ZH8",
+    nome: "La Roche-Posay Anthelios UVMune 400 Fluido Invisível SPF 50+",
+    categoria: "protetores-solares",
+    papel: "Para praia, desporto e dias longos ao sol",
+    porque: "O protetor de rosto da La Roche-Posay para quando estás mesmo ao sol: muito alta proteção, resistente à água, ao suor e à areia, e com acabamento invisível, sem marcas brancas.",
+    factos: [
+      ["Proteção", "SPF 50+, UVA (incluindo UVA longos), UVB e IR-A, segundo a marca"],
+      ["Resistência", "à água, ao suor e à areia"],
+      ["Textura", "fluido leve, acabamento invisível"],
+      ["Pele", "todos os tipos, segundo a marca"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "precisas de um protetor de rosto para a praia, a piscina, a neve ou o desporto, que aguente o suor sem escorrer para os olhos.",
+    evitaSe: "procuras um creme que também hidrate a pele seca no dia a dia: é um fluido de proteção, não um hidratante.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  {
+    slug: "isdin-fusion-water-magic-color-spf50",
+    asin: "B07B9KD2JF",
+    nome: "ISDIN Fusion Water MAGIC Color SPF 50",
+    categoria: "protetores-solares",
+    papel: "Com cor, em vez da base",
+    porque: "A versão com cor do Fusion Water: a mesma proteção e textura leve, com uma cobertura natural que uniformiza o tom. É o que muita gente procura quando escreve \"protetor solar com cor\".",
+    factos: [
+      ["Proteção", "SPF 50, UVA, UVB, luz azul e IR-A, segundo a marca"],
+      ["Cor", "3 tons, cobertura natural"],
+      ["Textura", "ultraleve, acabamento sedoso"],
+      ["Olhos", "não irrita os olhos, segundo a ISDIN (Safe Eye Tech)"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "queres proteção e um pouco de cor num só passo, nos dias em que não te apetece base.",
+    evitaSe: "precisas de cobertura de base a sério ou tens pele muito clara ou muito escura: só há 3 tons, por isso confirma o tom antes de comprar.",
+    fonte: { data: "2026-12-01", vendedor: "Amazon" }
   }
 ];

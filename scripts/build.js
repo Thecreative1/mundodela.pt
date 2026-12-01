@@ -94,6 +94,13 @@ const CATEGORIAS = {
     lead: "Cinco vernizes efeito gel, sem lâmpada, entre os mais comprados na Amazon.es: de dois ou três passos, para todos os orçamentos.",
     guia: "verniz-gel-em-casa"
   },
+  "protetores-solares": {
+    tema: "pele",
+    titulo: "Protetores solares de rosto",
+    plural: "os protetores solares de rosto",
+    lead: "Seis protetores solares de rosto vendidos pela Amazon.es, todos SPF 50: hidratantes, para pele oleosa, para a praia e com cor.",
+    guia: "melhor-protetor-solar-rosto"
+  },
   retinol: {
     tema: "pele",
     titulo: "Retinol",

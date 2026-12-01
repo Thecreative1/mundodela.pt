@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "f227182803b40fb8c0b9e1262e9cf3f60d3bad43",
+    "hash": "54ce98e6630190f10ab8f13e20e1b778e1b8d8ca",
     "date": "2026-12-01"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -376,7 +376,7 @@
     "date": "2026-12-01"
   },
   "cabeleireiros/index.html": {
-    "hash": "1a2cb2d1d28ef4e931c90f735b0a9b082f973bef",
+    "hash": "25017bd9c1052bee84a1853e08bbd5c23f60216b",
     "date": "2026-12-01"
   },
   "revista/melhor-prancha-de-cabelo/index.html": {
@@ -388,7 +388,7 @@
     "date": "2026-12-01"
   },
   "revista/index.html": {
-    "hash": "0d89663beff012045d19f5fb8ab93e95e2e04815",
+    "hash": "d322b54b3226fd28e7916fcd6370c8c6b7b605d3",
     "date": "2026-12-01"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
@@ -408,11 +408,11 @@
     "date": "2026-12-01"
   },
   "revista/verniz-gel-em-casa/index.html": {
-    "hash": "328086c207791b185f04faf220bb0f03321f8c24",
+    "hash": "81d66f366b40ae4bd910a5f73c0302e9ca036ca7",
     "date": "2026-12-01"
   },
   "revista/melhor-retinol/index.html": {
-    "hash": "0401f3694c3a4ccc718352c13b08e29f9823919b",
+    "hash": "a811e7c20b63056e2be9e466d90c0b971b73609d",
     "date": "2026-12-01"
   },
   "perguntas-frequentes/index.html": {
@@ -533,6 +533,10 @@
   },
   "revista/melhor-escova-de-cabelo/index.html": {
     "hash": "e2d0d73c8e9d5ef5f7aceb6f8624a0a5b65a3729",
+    "date": "2026-12-01"
+  },
+  "revista/melhor-protetor-solar-rosto/index.html": {
+    "hash": "6c53376f135947ade6cc11a3a38d8a9537a436f3",
     "date": "2026-12-01"
   }
 }

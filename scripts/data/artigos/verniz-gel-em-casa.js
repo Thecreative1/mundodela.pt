@@ -12,7 +12,7 @@
 module.exports = {
   slug: "verniz-gel-em-casa",
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
-  relacionados: ["melhor-retinol", "melhor-oleo-de-cabelo", "melhor-mascara-de-cabelo"],
+  relacionados: ["melhor-retinol", "melhor-protetor-solar-rosto", "melhor-oleo-de-cabelo"],
   tema: "unhas",
   titulo: "Verniz gel em casa: com lâmpada ou efeito gel, e os 5 melhores vernizes de 2026",
   description: "Verniz gel em casa: a diferença entre o gel com lâmpada (gelinho) e o efeito gel, como tirar sem estragar a unha e os 5 melhores vernizes efeito gel da Amazon.es.",

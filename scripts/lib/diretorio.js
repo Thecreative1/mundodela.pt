@@ -350,7 +350,7 @@ ${nomes.map((nome) => `    <article class="m-card">
     path: `${cat.pasta}/`,
     page: "hub",
     title: `${cat.nome} por cidade | ${CONFIG.SITE_NAME}`,
-    description: `${maiuscula(cat.plural)} confirmados um a um em ${listaCidades}, com morada, telefone e horário. Vê no mapa e encontra o teu.`,
+    description: `${maiuscula(cat.plural)} confirmados um a um em ${nomes.length > 4 ? `${nomes.length} cidades, entre elas ${nomes.slice(0, 3).join(", ")} e ${nomes[3]}` : listaCidades}, com morada, telefone e horário. Vê no mapa e encontra o teu.`,
     navCurrent: `${cat.pasta}/`,
     extraHead: MAPA_HEAD,
     main

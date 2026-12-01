@@ -18,12 +18,11 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Dois jobs, como no modelo do GitHub: com o envio e a publicação no mesmo job, o deploy-pages
+# às vezes ainda não via o artefacto ("No artifacts named github-pages", 2 vezes em 4 a 01/12).
 jobs:
-  publicar:
+  verificar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -35,5 +34,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+
+  publicar:
+    needs: verificar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5

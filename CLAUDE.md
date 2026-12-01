@@ -5,8 +5,16 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 ## 📁 Projeto próprio desde 2026-11-29
 
 - O utilizador (29/11): o trabalho do lado feminino **é um projeto novo**, nesta pasta (`E:\Git Projects\GIT_HUB\mundodela.pt`). O OndeCortar dos homens **continua na pasta dele e não se toca** daqui.
-- Tudo foi copiado de `E:\Git Projects\GIT_HUB\OndeCortar-Mulher` a 29/11 (139 ficheiros, iguais byte a byte; `npm test` com 0 erros e o build sem mudar nada). Essa pasta foi para a Reciclagem do Windows a 29/11, a pedido do utilizador (estava igual à cópia e o git dela não tinha commits). Git novo aqui. **Repositório no GitHub criado a 30/11, a pedido do utilizador: `Thecreative1/mundodela.pt`, PRIVADO** (só para guardar; 1.º commit cfd4c2f). Nada publicado: GitHub Pages grátis exige repositório público e o repositório leva as notas internas, por isso a forma de publicar (repositório público só com `site/`, ou GitHub Pro) decide-se quando houver as contas da Amazon, do GoatCounter e o email.
+- Tudo foi copiado de `E:\Git Projects\GIT_HUB\OndeCortar-Mulher` a 29/11 (139 ficheiros, iguais byte a byte; `npm test` com 0 erros e o build sem mudar nada). Essa pasta foi para a Reciclagem do Windows a 29/11, a pedido do utilizador (estava igual à cópia e o git dela não tinha commits). Git novo aqui. **Repositório no GitHub `Thecreative1/mundodela.pt`** (criado a 30/11; 1.º commit cfd4c2f), **público desde 01/12** por decisão do utilizador ("o github é só pôr público"): este ficheiro e os scripts ficam visíveis no GitHub; `radar/` e `trabalho/` estão no `.gitignore` e não sobem. Ver "01/12: site no ar".
 - **Nome e domínio (decisão do utilizador, 29/11): Mundo Dela, `mundodela.pt`.** No texto e nos títulos escreve-se "Mundo Dela" (`SITE_NAME`); no logótipo de texto "MundoDela" + `<sup>.pt</sup>`; o `WebSite` tem `alternateName` "MundoDela.pt" e "mundodela.pt". Trocado a 29/11 em todo o site (scripts, páginas, Sobre, Privacidade, logótipo e favicon). O site **não menciona nem liga ao OndeCortar**: `check.js` falha se "ondecortar" aparecer num ficheiro publicado. Por confirmar: que o domínio `mundodela.pt` está registado em nome do utilizador (não verificado) e a caixa `contacto@mundodela.pt` (`EMAIL_ATIVO` em `site.config.js`; até lá, `npm run publicar` falha). Com domínio próprio, o DNS de `ondecortar.pt` **não leva nenhum toque**.
+
+### 01/12: site no ar
+
+- O utilizador (01/12, à noite): "vamos pôr tudo online". **No ar em https://mundodela.pt/ desde 01/12/2026.**
+- **Publicar = commit + push para `main`.** O workflow `.github/workflows/publicar.yml` (GitHub Actions) corre `validar-dados.js` e `check.js` sobre o `site/` do commit (sem voltar a gerar) e publica **só a pasta `site/`** no GitHub Pages; o resto do repositório não vai para o site. O domínio está nas definições do Pages (`cname` pela API), não num ficheiro CNAME.
+- DNS no dominios.pt (painel SoluteDNS, mesma conta do ondecortar.pt; os NS `dns1–4.host-redirect.com` ficam como estão): `mundodela.pt` A `185.199.108.153`, `.109`, `.110`, `.111`; AAAA `2606:50c0:8000::153` a `8003::153`; `www` CNAME `thecreative1.github.io`; TTL 1 hora. Sem MX nem TXT.
+- **Foi para o ar sem as três contas:** links da Amazon sem tag (as compras não contam), GoatCounter desligado, `contacto@mundodela.pt` sem caixa (o domínio não tem MX). `npm run publicar` continua a falhar só nisso: é o primeiro a tratar.
+- O controlo semanal do OndeCortar não teve a semana de base antes do lançamento: a base sai do histórico do Search Console dos homens (as 4 semanas antes de 01/12, perfis + cidades).
 
 ### 01/12: trabalho autónomo (o utilizador deixou o Claude a trabalhar sozinho; relatório em `radar/2026-12-01-relatorio.md`)
 
@@ -37,7 +45,7 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 
 ## ⚠️ Regra n.º 0 — não publicar antes de estar bem feito
 
-O utilizador (27/11): **"não o vamos pôr online até termos algo bem construído e testado"**. Nada de repositório no GitHub, DNS ou GitHub Pages sem ordem explícita dele. E **sem perder o foco no diretório principal** (o OndeCortar dos homens): os pendentes de lá vêm primeiro.
+O utilizador (27/11): **"não o vamos pôr online até termos algo bem construído e testado"**. Nada de repositório no GitHub, DNS ou GitHub Pages sem ordem explícita dele (ordem dada a 01/12: ver "01/12: site no ar"). E **sem perder o foco no diretório principal** (o OndeCortar dos homens): os pendentes de lá vêm primeiro.
 
 ## ⚠️ Regra n.º 1 — não pode afetar o OndeCortar dos homens
 

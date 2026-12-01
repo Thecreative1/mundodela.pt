@@ -1,4 +1,4 @@
-// Guia: escovas de cabelo (2026-12-01, escrito em trabalho autónomo; POR APROVAR pelo utilizador).
+// Guia: escovas de cabelo (2026-12-01, escrito em trabalho autónomo; aprovado pelo utilizador a 2026-12-01).
 // Procura: Trends PT 12 meses (29/11; secador de cabelo = 46): "escova de cabelo" 25, com pico no Natal.
 // Sugestões do Google PT (01/12): melhor escova de cabelo (do mundo, para desembaraçar, anti frizz, elétrica, rotativa,
 // para alisar, secadora, profissional, para cabelo liso e fino); escova de cabelo (elétrica, tangle teezer,

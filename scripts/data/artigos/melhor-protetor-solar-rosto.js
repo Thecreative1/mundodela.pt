@@ -1,4 +1,4 @@
-// Guia: protetor solar de rosto (2.º guia de pele; 2026-12-01, escrito em trabalho autónomo; POR APROVAR).
+// Guia: protetor solar de rosto (2.º guia de pele; 2026-12-01, escrito em trabalho autónomo; aprovado pelo utilizador a 2026-12-01).
 // Tema de saúde: só SPF, filtros, textura e tipo de pele publicados pela marca; manchas, sinais e acne → dermatologista.
 // Procura: Trends PT 12 meses (29/11; secador de cabelo = 46): "protetor solar rosto" 13, pico em março–abril;
 // Amazon.es "protector solar facial" 24 000 compras/mês nos 12 primeiros (29/11).

@@ -8,6 +8,9 @@
  *     amazon/<tipo de página>/<slug>/<ASIN>        clique de afiliado
  *     amazon/product-foto/<slug>                   foto do produto ligada à Amazon
  *     para-loja/<tipo>/<slug>/produto/<slug>       artigo → loja
+ *     amazon/store/<secção>/<ASIN>                 clique de afiliado na página da loja, por secção (01/12)
+ *     loja-para-revista/<tipo>/<secção>/<guia>     loja → guia da revista (01/12)
+ *     loja-categoria/<tipo>/<secção>/<categoria>   loja → categoria da loja (01/12)
  */
 (function () {
   "use strict";
@@ -62,7 +65,10 @@
 
   function classify(link) {
     var href = link.href || "";
-    var source = PAGE.type + "/" + (PAGE.slug || "inicio");
+    // Na loja, a secção do link (prendas, mais-comprados, uma coleção…) entra no caminho: amazon/store/prendas/<ASIN>.
+    var secaoEl = link.closest("[data-oc-secao]");
+    var secao = secaoEl ? secaoEl.getAttribute("data-oc-secao") : "";
+    var source = PAGE.type + "/" + (secao || PAGE.slug || "inicio");
     // Contactos dos salões (perfil e cartões das cidades): clique-phone/<slug>, clique-instagram-resumo/<slug>…
     var contact = link.getAttribute("data-oc-click");
     if (contact && contact !== "product-foto" && (PAGE.type === "profile" || PAGE.type === "city" || PAGE.type === "hub")) {
@@ -71,6 +77,13 @@
     if (/amazon\.[a-z.]+\//i.test(href) || /amzn\.to\//i.test(href)) {
       if (link.getAttribute("data-oc-click") === "product-foto") return "amazon/product-foto/" + (PAGE.slug || asin(href) || "sem-asin");
       return "amazon/" + source + "/" + (asin(href) || "sem-asin");
+    }
+    // Loja → revista e loja → categoria: mostra que secções da loja encaminham para onde se decide.
+    if (PAGE.type === "store" || PAGE.type === "category") {
+      var guia = slugFrom(href, "revista");
+      if (guia) return "loja-para-revista/" + source + "/" + guia;
+      var categoria = slugFrom(href, "loja");
+      if (categoria && categoria !== PAGE.slug) return "loja-categoria/" + source + "/" + categoria;
     }
     if (PAGE.type === "article" || PAGE.type === "hub") {
       var produto = slugFrom(href, "produto");

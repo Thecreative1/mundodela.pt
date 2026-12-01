@@ -141,12 +141,12 @@ function cartaoEscolha(p, nivelTitulo) {
   <span class="m-pick-role">${esc(p.papel)}</span>
   <${h} class="m-pick-name">${esc(p.nome)}</${h}>
   <p>${esc(p.porque)}</p>
-  <dl class="m-facts">${factos}</dl>
   <div class="m-decide">
     <p class="m-yes"><strong>Compra este se</strong> ${esc(p.compraSe)}</p>
     <p class="m-no"><strong>Evita este se</strong> ${esc(p.evitaSe)}</p>
   </div>
   <a class="btn btn-primary m-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es ↗</a>
+  <dl class="m-facts">${factos}</dl>
   <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>
 </article>`;
 }
@@ -616,13 +616,15 @@ write("perguntas-frequentes/index.html", page({
   path: "perguntas-frequentes/",
   page: "page",
   title: "Perguntas frequentes | " + CONFIG.SITE_NAME,
-  description: "Como confirmamos os salões, como juntas ou corriges o teu, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns.",
+  description: CONFIG.EMAIL_ATIVO
+    ? "Como confirmamos os salões, como juntas ou corriges o teu, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns."
+    : "Como confirmamos os salões, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns.",
   main: `${cabeca({
     largura: "texto",
     crumbs: [["Início", "../"], ["Perguntas frequentes"]],
     eyebrow: "Ajuda",
     h1: "Perguntas frequentes",
-    lead: "O que mais nos perguntam sobre os cabeleireiros, os guias e a loja. Não encontras a tua? Escreve-nos.",
+    lead: "O que mais nos perguntam sobre os cabeleireiros, os guias e a loja." + (CONFIG.EMAIL_ATIVO ? " Não encontras a tua? Escreve-nos." : ""),
     meta: `Última atualização: <time datetime="${FAQ.atualizado}">${dataPt(FAQ.atualizado)}</time>`
   })}
 <div class="container m-article-wrap">
@@ -688,8 +690,7 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 - [Sobre](${CONFIG.SITE_URL}sobre/): quem faz o site e como escolhe os temas e os produtos
 - [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
 - [Privacidade](${CONFIG.SITE_URL}privacidade/)
-- Contacto: ${CONFIG.EMAIL}
-`);
+${CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
 const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
 const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
 const lastmodOf = (file) => {

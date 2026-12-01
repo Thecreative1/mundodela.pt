@@ -188,10 +188,10 @@ function perfil(c, comPerfil, CONFIG) {
     </section>
   </div>
 
-  <aside class="m-owner">
+  ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>Trabalhas neste ${esc(cat.casa)}?</h2>
     <p>Corrige ou completa esta ficha (horário, Instagram, marcação online): escreve-nos para <a href="mailto:${CONFIG.EMAIL}?subject=${assunto}">${CONFIG.EMAIL}</a>. É grátis.</p>
-  </aside>
+  </aside>` : ""}
 
   ${vizinhos.length ? `<section class="m-section" aria-labelledby="perto">
     <h2 id="perto">Mais ${esc(rotulo(cat, cid).toLowerCase())} ${esc(cid.em)}</h2>
@@ -287,10 +287,10 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = []) {
     <h2>Também ${esc(cid.em)}</h2>
     <div class="m-also-links">${outros.map((o) => `<a href="${root}${o.url}">${esc(o.nome)} <span>${o.n}</span></a>`).join("")}</div>
   </nav>` : ""}
-  <aside class="m-owner">
+  ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>Falta o teu ${esc(cat.casa)}?</h2>
     <p>Estamos a juntar os ${esc(cat.procuraPlural)} ${esc(cid.em)} um a um. Se o teu ainda não está, escreve-nos para <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`Novo ${cat.casa} em ${nome}`)}">${CONFIG.EMAIL}</a> com o nome e a morada. É grátis.</p>
-  </aside>
+  </aside>` : ""}
   <p class="m-source">Fichas confirmadas até ${dataPt(ultima)}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>`;
 
@@ -341,10 +341,10 @@ ${nomes.map((nome) => `    <article class="m-card">
     </article>`).join("\n")}
   </div>
   ${mapa(todos, root, cat.nome)}
-  <aside class="m-owner">
+  ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>A tua cidade ainda não está?</h2>
     <p>Vamos acrescentar cidades aos poucos, sempre com os ${esc(cat.curto)} confirmados. Diz-nos onde queres que comecemos: <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`${cat.nome} na minha cidade`)}">${CONFIG.EMAIL}</a>.</p>
-  </aside>
+  </aside>` : ""}
 </div>`;
   return {
     path: `${cat.pasta}/`,

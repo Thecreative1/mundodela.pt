@@ -38,7 +38,7 @@ module.exports = [
     nome: "Remington PROluxe",
     categoria: "secadores",
     papel: "Para cabelo comprido e grosso",
-    porque: "Motor AC de 2400 W, o mais potente dos quatro, e três acessórios (dois concentradores e um difusor). É o que faz mais sentido se secas muito cabelo todos os dias.",
+    porque: "Motor AC de 2400 W, o mais potente dos sete, e três acessórios (dois concentradores e um difusor). É o que faz mais sentido se secas muito cabelo todos os dias.",
     factos: [
       ["Potência", "2400 W"],
       ["Motor", "AC"],

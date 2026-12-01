@@ -1,5 +1,6 @@
 // Páginas institucionais (Sobre, Privacidade).
-const { EMAIL } = require("../../site.config.js");
+const { EMAIL, EMAIL_ATIVO } = require("../../site.config.js");
+// Sem caixa criada (EMAIL_ATIVO false), o endereço não aparece; a Privacidade remete para o responsável.
 // Privacidade: texto neutro (legal). Tem de descrever SÓ o que o site faz hoje: ao abrir o diretório
 // (formulário, mapa, fichas) ou ao mudar de serviços, atualizar aqui e a data `atualizado`.
 module.exports = [
@@ -7,7 +8,9 @@ module.exports = [
     path: "sobre/",
     page: "page",
     titulo: "Sobre o Mundo Dela",
-    description: "Quem faz o Mundo Dela, como escolhemos os temas e os produtos, como o site se financia e como nos contactas.",
+    description: EMAIL_ATIVO
+      ? "Quem faz o Mundo Dela, como escolhemos os temas e os produtos, como o site se financia e como nos contactas."
+      : "Quem faz o Mundo Dela, como escolhemos os temas e os produtos e como o site se financia.",
     eyebrow: "Sobre o projeto",
     h1: "Cabeleireiros, guias e produtos, escolhidos com critério",
     lead: "O Mundo Dela junta um diretório de cabeleireiros confirmados um a um, uma revista de guias práticos sobre cabelo, unhas e pele e uma loja de produtos escolhidos a dedo.",
@@ -24,7 +27,7 @@ module.exports = [
 </ul>`],
       ["04 · Atualização", `<p>Cada guia mostra a data de publicação. Quando um produto deixa de estar à venda ou deixa de fazer sentido, é substituído ou retirado, e o guia é revisto.</p>`],
       ["Links de afiliado", `<p>Os links para a Amazon.es são links de afiliado. Como Afiliado da Amazon, recebemos por compras qualificadas, sem custo extra para ti. É isto que financia o site. Os links abrem na Amazon.es, onde vês o preço e a disponibilidade do momento.</p>`],
-      ["Contacto", `<p>Para correções, sugestões ou pedidos de remoção: <a href="mailto:${EMAIL}">${EMAIL}</a>. Mais detalhes na <a href="../privacidade/">política de privacidade</a>.</p>`]
+      ...(EMAIL_ATIVO ? [["Contacto", `<p>Para correções, sugestões ou pedidos de remoção: <a href="mailto:${EMAIL}">${EMAIL}</a>. Mais detalhes na <a href="../privacidade/">política de privacidade</a>.</p>`]] : [])
     ]
   },
   {
@@ -37,8 +40,8 @@ module.exports = [
     lead: "Esta página explica quem trata os dados no Mundo Dela (mundodela.pt), que serviços externos o site usa e como pedir o acesso, a correção ou a remoção de dados.",
     atualizado: "2026-11-29",
     seccoes: [
-      ["Quem é o responsável", `<p>O Mundo Dela (mundodela.pt) é um projeto independente de Flávio Martins, que é o responsável pelo tratamento dos dados descritos nesta página. O site é desenvolvido pelo Estúdio Flávio Martins.</p>
-<p>Contacto para qualquer assunto de privacidade: <a href="mailto:${EMAIL}">${EMAIL}</a>.</p>`],
+      ["Quem é o responsável", `<p>O Mundo Dela (mundodela.pt) é um projeto independente de Flávio Martins, que é o responsável pelo tratamento dos dados descritos nesta página. O site é desenvolvido pelo Estúdio Flávio Martins.</p>${EMAIL_ATIVO ? `
+<p>Contacto para qualquer assunto de privacidade: <a href="mailto:${EMAIL}">${EMAIL}</a>.</p>` : ""}`],
       ["Que dados o site recolhe", `<p>O site não tem contas, nem formulários, nem comentários. Não são pedidos o nome nem o email de quem o visita.</p>
 <p>Se usares o botão «Perto de mim» na página inicial, o browser pede-te autorização para saber onde estás. A localização é usada só no teu dispositivo, para escolher a cidade mais perto, e não é enviada ao Mundo Dela nem a mais ninguém.</p>`],
       ["Dados dos cabeleireiros no diretório", `<p>Cada ficha mostra informação profissional do salão: nome comercial, morada, localização no mapa, telefone, horário e links para o site e as redes sociais. Quando o salão é de um empresário em nome individual, alguns destes dados (como o telefone ou o nome comercial) podem ser dados pessoais.</p>
@@ -57,7 +60,7 @@ module.exports = [
       ["Links de afiliado", `<p>Algumas páginas têm links de afiliado para a Amazon.es. Como Afiliado da Amazon, o Mundo Dela obtém rendimentos com as compras elegíveis feitas através desses links, sem custo adicional para quem compra. Ao abrir um desses links, a Amazon pode usar cookies próprios para atribuir a compra, de acordo com a política de privacidade da Amazon.</p>`],
       ["Transferências para fora da União Europeia", `<p>O GitHub, a Cloudflare e a Esri estão sediados nos Estados Unidos. Os dados técnicos dos pedidos podem, por isso, ser tratados fora da União Europeia, com as garantias que o serviço indica, como o Quadro de Privacidade de Dados UE-EUA ou cláusulas contratuais-tipo.</p>`],
       ["Durante quanto tempo", `<p>As fichas do diretório mantêm-se enquanto o salão estiver ativo, ou até ser pedida a remoção. As estatísticas do GoatCounter são agregadas. Os emails recebidos são guardados enquanto forem precisos para tratar o pedido e, no máximo, 12 meses depois do último contacto.</p>`],
-      ["Direitos e reclamações", `<p>É possível pedir o acesso aos dados, a sua correção ou apagamento, a limitação do tratamento e a portabilidade, ou opor-se ao tratamento, escrevendo para <a href="mailto:${EMAIL}">${EMAIL}</a>. A resposta é dada no prazo máximo de um mês.</p>
+      ["Direitos e reclamações", `<p>É possível pedir o acesso aos dados, a sua correção ou apagamento, a limitação do tratamento e a portabilidade, ou opor-se ao tratamento, ${EMAIL_ATIVO ? `escrevendo para <a href="mailto:${EMAIL}">${EMAIL}</a>` : "junto do responsável indicado acima"}. A resposta é dada no prazo máximo de um mês.</p>
 <p>Quem considerar que os seus dados não foram tratados corretamente pode apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD).</p>`]
     ]
   }

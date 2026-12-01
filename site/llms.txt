@@ -49,4 +49,3 @@
 - [Sobre](https://mundodela.pt/sobre/): quem faz o site e como escolhe os temas e os produtos
 - [Perguntas frequentes](https://mundodela.pt/perguntas-frequentes/)
 - [Privacidade](https://mundodela.pt/privacidade/)
-- Contacto: contacto@mundodela.pt

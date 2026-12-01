@@ -39,7 +39,7 @@ else {
 if (!CONFIG.AMAZON_TAG) blocking("AMAZON_TAG vazio em site.config.js — criar tracking ID próprio na Amazon (os links saem sem tag)");
 if (CONFIG.AMAZON_TAG === "ondecortar27-21") errors.push("AMAZON_TAG é o tracking ID dos homens");
 if (!CONFIG.EMAIL_ATIVO) blocking(`email ${CONFIG.EMAIL} ainda não existe (EMAIL_ATIVO false em site.config.js) — criar a caixa e testar antes de publicar`);
-// Sem caixa, o endereço não pode aparecer no site (02/12: estava em 129 ficheiros e os emails voltavam para trás).
+// Sem caixa, o endereço não pode aparecer no site (01/12: estava em 129 ficheiros e os emails voltavam para trás).
 if (!CONFIG.EMAIL_ATIVO) {
   for (const f of files.filter((f) => /\.(html|txt|xml|json)$/.test(f))) {
     if (fs.readFileSync(f, "utf8").includes(CONFIG.EMAIL)) errors.push(`${rel(f)}: mostra ${CONFIG.EMAIL}, que ainda não existe (EMAIL_ATIVO false)`);

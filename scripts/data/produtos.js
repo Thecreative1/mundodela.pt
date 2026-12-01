@@ -390,7 +390,7 @@ module.exports = [
     nome: "L'Oréal Paris Elvive Óleo Extraordinário",
     categoria: "oleos-de-cabelo",
     papel: "O mais comprado, para todos os dias",
-    porque: "É o óleo de cabelo com mais compras nas pesquisas da Amazon.es e uma das marcas que mais se procuram em Portugal. Fórmula leve, com óleos de flores, que se usa no cabelo húmido ou seco.",
+    porque: "É o óleo de cabelo com mais compras nas pesquisas da Amazon.es: um clássico leve, com óleos de flores, que se usa no cabelo húmido ou seco.",
     factos: [
       ["Volume", "100 ml"],
       ["Para", "cabelo seco, segundo a L'Oréal"],
@@ -971,7 +971,7 @@ module.exports = [
     nome: "ISDIN Fusion Water MAGIC SPF 50",
     categoria: "protetores-solares",
     papel: "Textura de água, para pele mista a oleosa",
-    porque: "Um dos protetores de rosto mais procurados em Portugal. A textura é aquosa e absorve logo, deixa a pele mate e a ISDIN diz que não irrita os olhos, o que ajuda a quem usa todos os dias.",
+    porque: "Leve como água: a textura é aquosa, absorve logo e deixa a pele mate. A ISDIN diz que não irrita os olhos, o que ajuda a quem usa todos os dias.",
     factos: [
       ["Proteção", "SPF 50, UVA, UVB, luz azul e IR-A, segundo a marca"],
       ["Textura", "fluida, de base aquosa, com acabamento mate e sedoso"],

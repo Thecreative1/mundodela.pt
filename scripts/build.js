@@ -123,6 +123,13 @@ const CATEGORIAS = {
     plural: "os cremes hidratantes de rosto",
     lead: "Cinco cremes hidratantes de rosto vendidos pela Amazon.es, um para cada pele: normal, mista, oleosa, seca e a partir dos 50.",
     guia: "melhor-creme-hidratante-rosto"
+  },
+  "contorno-de-olhos": {
+    tema: "pele",
+    titulo: "Contorno de olhos",
+    plural: "os cremes de olhos",
+    lead: "Seis cremes e sérums de olhos escolhidos a dedo: para os olhos inchados de manhã, papos, olheiras, pele sensível, primeiras rugas e firmeza.",
+    guia: "melhor-creme-de-olhos"
   }
 };
 const produto = (slug) => {
@@ -639,7 +646,7 @@ const filaProdutos = (ps) => `    <div class="m-shop-row m-bq-row">
     </div>`;
 const capaHero = ["secadores", "vernizes", "retinol"].map(fotoCategoria).filter(Boolean);
 const guiasLoja = ARTIGOS.slice(0, 4);
-const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, cremes hidratantes, retinol, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
+const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, cremes hidratantes, contorno de olhos, retinol, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
 write("loja/index.html", page({
   path: "loja/",
   page: "store",

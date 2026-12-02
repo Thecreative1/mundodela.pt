@@ -1257,5 +1257,113 @@ module.exports = [
     compraSe: "queres um creme de dia antirrugas que também proteja do sol, para simplificar a rotina da manhã.",
     evitaSe: "vais passar o dia ao sol, na praia ou a fazer desporto: aí, um protetor próprio e resistente à água, como o [[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay UVMune 400]].",
     fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "loreal-revitalift-filler-serum-olhos",
+    asin: "B09R89BLYH",
+    nome: "L'Oréal Paris Revitalift Filler sérum de olhos com cafeína",
+    categoria: "contorno-de-olhos",
+    papel: "Para as manhãs de olhos inchados",
+    porque: "Um sérum com ácido hialurónico, cafeína e niacinamida, num aplicador de três bolas de aço que fica fresco na pele. Para as manhãs em que acordas com os olhos inchados e cansados.",
+    factos: [
+      ["Ingredientes", "ácido hialurónico, cafeína e niacinamida, segundo a L'Oréal"],
+      ["Para", "rugas finas, olheiras e sinais de cansaço, segundo a marca"],
+      ["Aplicador", "três bolas de aço inoxidável, para massajar"],
+      ["Como", "de manhã e à noite, na pele limpa, com movimentos circulares do canto interno para a têmpora"],
+      ["Pele", "adequado a pele sensível, segundo a marca"],
+      ["Volume", "20 ml"]
+    ],
+    compraSe: "acordas com os olhos inchados e gostas de um gesto fresco de manhã, que também hidrate as rugas finas.",
+    evitaSe: "procuras só um creme reparador e simples para pele sensível: aí, o [[cerave-creme-reparador-olhos|CeraVe reparador]].",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "the-ordinary-caffeine-solution-5-egcg",
+    asin: "B09N6Z61GL",
+    nome: "The Ordinary Caffeine Solution 5% + EGCG",
+    categoria: "contorno-de-olhos",
+    papel: "Para papos e olheiras, sem complicar",
+    porque: "Um sérum aquoso com cafeína a 5% e EGCG, do chá verde, para olhos cansados e papos. Uma gota de manhã e à noite, sozinho ou antes do creme.",
+    factos: [
+      ["Ingredientes", "cafeína a 5%, EGCG (extrato de chá verde), ácido hialurónico e extrato de soja, segundo a The Ordinary"],
+      ["Para", "inchaço e olheiras, segundo a marca"],
+      ["Textura", "sérum aquoso"],
+      ["Como", "uma pequena quantidade no contorno dos olhos, de manhã e à noite"],
+      ["Pele", "todos os tipos de pele"],
+      ["Volume", "30 ml"]
+    ],
+    compraSe: "queres começar com uma fórmula simples para papos e olheiras, que podes usar sozinha ou por baixo de um creme.",
+    evitaSe: "a pele à volta dos teus olhos é seca e pede creme: o sérum sozinho hidrata pouco; junta-lhe um creme, ou escolhe o [[cerave-creme-reparador-olhos|CeraVe reparador]]. A marca pede um teste numa pequena zona antes de usar.",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "cerave-creme-reparador-olhos",
+    asin: "B07C5T3DKW",
+    nome: "CeraVe creme reparador de contorno de olhos",
+    categoria: "contorno-de-olhos",
+    papel: "Para a pele sensível, todos os dias",
+    porque: "Um creme leve, sem perfume e de absorção rápida, com ceramidas, niacinamida e ácido hialurónico. Pensado para a pele que reage a tudo, de manhã por baixo da maquilhagem ou à noite.",
+    factos: [
+      ["Ingredientes", "ceramidas, niacinamida, ácido hialurónico e extratos marinhos e botânicos, segundo a CeraVe"],
+      ["Para", "olheiras e bolsas, e reparar a barreira da pele, segundo a marca"],
+      ["Pele", "todos os tipos; sem perfume e não comedogénico"],
+      ["Como", "à volta dos olhos, de manhã e/ou à noite, a massajar até absorver"],
+      ["Volume", "14 ml"]
+    ],
+    compraSe: "tens a pele sensível e queres um creme de olhos simples, sem perfume, para usar todos os dias.",
+    evitaSe: "a tua prioridade são as rugas marcadas e a firmeza: aí, o [[eucerin-hyaluron-filler-elasticity-olhos|Eucerin Hyaluron-Filler + Elasticity]].",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "eucerin-hyaluron-filler-elasticity-olhos",
+    asin: "B0812B24TR",
+    nome: "Eucerin Hyaluron-Filler + Elasticity contorno de olhos",
+    categoria: "contorno-de-olhos",
+    papel: "Para rugas e firmeza, depois dos 50",
+    porque: "Um creme de olhos antienvelhecimento com ácido hialurónico, que a Eucerin apresenta para rugas profundas e para a perda de firmeza. Sem perfume e testado em quem usa lentes de contacto.",
+    factos: [
+      ["Ingredientes", "ácido hialurónico, segundo a Eucerin"],
+      ["Para", "rugas profundas, linhas finas, firmeza e olheiras, segundo a marca"],
+      ["Pele", "todos os tipos, incluindo sensível; sem fragrância"],
+      ["Testes", "dermatológico e oftalmológico; adequado a quem usa lentes de contacto, segundo a marca"],
+      ["Volume", "15 ml"]
+    ],
+    compraSe: "passaste os 50, as rugas à volta dos olhos estão mais marcadas e queres um creme que trate também a firmeza.",
+    evitaSe: "tens 20 e poucos anos e só queres hidratar: é mais do que precisas; o [[cerave-creme-reparador-olhos|CeraVe reparador]] chega.",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "cerave-skin-renewing-olhos",
+    asin: "B0FJLXQYDF",
+    nome: "CeraVe Skin Renewing creme reafirmante de olhos",
+    categoria: "contorno-de-olhos",
+    papel: "Para as primeiras rugas",
+    porque: "Um creme leve com um complexo de péptidos, que a CeraVe apresenta para os primeiros sinais de idade: linhas de expressão, firmeza e luminosidade à volta dos olhos.",
+    factos: [
+      ["Ingredientes", "complexo de péptidos, segundo a CeraVe"],
+      ["Para", "primeiros sinais de envelhecimento, linhas de expressão e firmeza, segundo a marca"],
+      ["Textura", "creme leve"],
+      ["Pele", "desenvolvido com dermatologistas; repara a barreira da pele, segundo a marca"]
+    ],
+    compraSe: "começas a ver as primeiras linhas à volta dos olhos e queres um creme leve que trate disso desde já.",
+    evitaSe: "o teu problema são os papos de manhã: um sérum com cafeína, como o [[the-ordinary-caffeine-solution-5-egcg|The Ordinary 5% + EGCG]], está mais pensado para isso.",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "isdin-k-ox-eyes",
+    asin: "B01BMLQ4JQ",
+    nome: "ISDIN K-Ox Eyes",
+    categoria: "contorno-de-olhos",
+    papel: "Para olheiras roxas e bolsas",
+    porque: "O creme de olhos da ISDIN com vitamina K oxidada e ácido hialurónico, que a marca indica para bolsas e para atenuar, aos poucos, a cor roxa ou pigmentada das olheiras.",
+    factos: [
+      ["Ingredientes", "óxido de vitamina K e ácido hialurónico, segundo a ISDIN"],
+      ["Para", "bolsas e olheiras roxas ou pigmentadas, segundo a marca"],
+      ["Pele", "todos os tipos; testado dermatológica e oftalmologicamente"],
+      ["Volume", "15 g"]
+    ],
+    compraSe: "as tuas olheiras são arroxeadas ou escuras e queres um creme pensado sobretudo para elas e para as bolsas.",
+    evitaSe: "procuras um creme antirrugas: a ISDIN apresenta-o sobretudo para olheiras e bolsas; para rugas, o [[eucerin-hyaluron-filler-elasticity-olhos|Eucerin Hyaluron-Filler]]. Olheiras de família ou muito fundas pedem mais do que um creme: fala com um dermatologista.",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
   }
 ];

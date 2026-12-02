@@ -81,10 +81,18 @@ function imagem(o) {
   return url && width && height ? { url, width, height } : null;
 }
 
+// Para perceber um "invalid_client" sem nunca escrever o segredo: fim do ID (o ID não é secreto, aparece na
+// página da Creators API), tamanhos e se o formato é o esperado (como no script dos homens).
+function descreverCredencial(id, secret) {
+  console.log(`ID: termina em …${id.slice(-6)}, ${id.length} caracteres, começa por "amzn1.application-oa2-client.": ${id.startsWith("amzn1.application-oa2-client.") ? "sim" : "não"}`);
+  console.log(`Segredo: ${secret.length} caracteres, começa por "amzn1.oa2-cs.v1.": ${secret.startsWith("amzn1.oa2-cs.v1.") ? "sim" : "não"}, espaços no meio: ${/\s/.test(secret) ? "sim" : "não"}`);
+}
+
 async function getToken() {
   const id = String(process.env.AMAZON_CREATORS_ID || "").trim().replace(/^["']+|["']+$/g, "").trim();
   const secret = String(process.env.AMAZON_CREATORS_SECRET || "").trim().replace(/^["']+|["']+$/g, "").trim();
   if (!id || !secret) return null;
+  descreverCredencial(id, secret);
   let ultimo = "";
   for (const url of TOKEN_URLS) {
     const res = await fetch(url, {

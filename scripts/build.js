@@ -141,24 +141,141 @@ const linkGuiaProduto = (p, root) => {
   const g = guiaDaCategoria(p.categoria);
   return g ? `<a class="m-shop-guide" href="${root}revista/${g.slug}/#${p.slug}">Guia: ${esc(CATEGORIAS[p.categoria].titulo.toLowerCase())} →</a>` : "";
 };
+// Botão de compra (cartões, teste e comparação): o mesmo texto em todo o lado, a seta é só decoração.
+const botaoAmazon = (p, cls = "") => `<a class="btn btn-primary m-buy${cls ? " " + cls : ""}" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es <span class="m-buy-arrow" aria-hidden="true">↗</span></a>`;
 // opts.guiaRoot: na loja, junta "Guia: … →" no fim do cartão (nos guias não, o cartão já está no guia).
+// opts.numero: posição no guia (01, 02…), como numa revista. Na loja não há número.
+// 02/12 (template editorial): o "porquê" e o "Compra/Evita" à vista, o botão logo a seguir e a ficha técnica
+// dobrada (no telemóvel o cartão ficava com ~930 px); a ficha continua no HTML, só fechada.
 function cartaoEscolha(p, nivelTitulo, opts = {}) {
   const h = nivelTitulo || "h3";
   const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  const num = opts.numero ? String(opts.numero).padStart(2, "0") : "";
   return `<article class="m-pick" id="${p.slug}">
-  <span class="m-pick-role">${esc(p.papel)}</span>
+  <header class="m-pick-head">${num ? `<span class="m-pick-num" aria-hidden="true">${num}</span>` : ""}<span class="m-pick-role">${esc(p.papel)}</span></header>
   <${h} class="m-pick-name">${esc(p.nome)}</${h}>
-  <p>${esc(p.porque)}</p>
+  <p class="m-pick-why">${esc(p.porque)}</p>
   <div class="m-decide">
     <p class="m-yes"><strong>Compra este se</strong> ${esc(p.compraSe)}</p>
     <p class="m-no"><strong>Evita este se</strong> ${esc(p.evitaSe)}</p>
   </div>
-  <a class="btn btn-primary m-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es ↗</a>
-  <dl class="m-facts">${factos}</dl>
-  <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>${opts.guiaRoot ? `
+  ${botaoAmazon(p)}
+  <details class="m-spec">
+    <summary class="m-spec-sum">Ficha técnica <span>dados da marca</span></summary>
+    <dl class="m-facts">${factos}</dl>
+    <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>
+  </details>${opts.guiaRoot ? `
   ${linkGuiaProduto(p, opts.guiaRoot)}` : ""}
 </article>`;
 }
+
+// ── Peças editoriais dos guias (02/12), todas opcionais e ligadas pelos dados do artigo ──
+// Teste de 2 perguntas (`quiz`): as respostas vêm do que já está no guia (Compra este se, Para cada tipo de
+// cabelo, factos da marca). O HTML traz todos os resultados, escondidos; guia.js mostra o que bate.
+// Sem JavaScript o teste não aparece e fica a "Resposta rápida".
+function testeHtml(a) {
+  const q = a.quiz;
+  if (!q) return "";
+  const ids = q.perguntas.map((p) => p.id);
+  q.regras.forEach((r, i) => {
+    if (!a.escolhas.includes(r.produto)) throw new Error(`${a.slug}: quiz, regra ${i + 1}: "${r.produto}" não está nas escolhas do guia`);
+    for (const [k, v] of Object.entries(r.se)) {
+      const pergunta = q.perguntas.find((p) => p.id === k);
+      if (!pergunta || !pergunta.opcoes.some(([id]) => id === v)) throw new Error(`${a.slug}: quiz, regra ${i + 1}: "${k}: ${v}" não é uma resposta possível`);
+    }
+  });
+  // Todas as combinações de respostas têm de dar um resultado.
+  const combos = q.perguntas.reduce((acc, p) => acc.flatMap((c) => p.opcoes.map(([id]) => ({ ...c, [p.id]: id }))), [{}]);
+  for (const c of combos) {
+    if (!q.regras.some((r) => Object.entries(r.se).every(([k, v]) => c[k] === v))) throw new Error(`${a.slug}: quiz sem resultado para ${JSON.stringify(c)}`);
+  }
+  const perguntas = q.perguntas.map((p, i) => `      <fieldset class="m-quiz-q" data-q="${p.id}">
+        <legend><span class="m-quiz-step" aria-hidden="true">${i + 1}</span>${esc(p.texto)}</legend>
+        <div class="m-quiz-opts">${p.opcoes.map(([id, txt]) => `<label class="m-quiz-opt"><input type="radio" name="${p.id}" value="${id}" /><span>${esc(txt)}</span></label>`).join("")}</div>
+      </fieldset>`).join("\n");
+  const resultados = q.regras.map((r, i) => {
+    const p = produto(r.produto);
+    const n = a.escolhas.indexOf(p.slug) + 1;
+    return `        <div class="m-quiz-result" data-r="${i}" data-produto="${p.slug}" hidden>
+          <p class="m-quiz-result-kicker">${esc(q.resultado)} <span aria-hidden="true">· n.º ${n} do guia</span></p>
+          <h3>${esc(p.nome)}</h3>
+          <p>${esc(r.porque)}</p>
+          <div class="m-quiz-actions">${botaoAmazon(p)}<a class="m-quiz-more" href="#${p.slug}">Ler a ficha completa <span aria-hidden="true">↓</span></a></div>
+        </div>`;
+  }).join("\n");
+  return `  <section class="m-quiz" id="teste" aria-labelledby="teste-titulo" data-oc-secao="teste" data-quiz="${esc(JSON.stringify(q.regras.map((r) => r.se)))}" hidden>
+    <p class="m-quiz-kicker">${esc(q.kicker)}</p>
+    <h2 id="teste-titulo">${esc(q.titulo)}</h2>
+    <form class="m-quiz-form" action="#" novalidate>
+${perguntas}
+    </form>
+    <div class="m-quiz-results" aria-live="polite">
+${resultados}
+    </div>
+    <button class="m-quiz-reset" type="button" data-quiz-reset hidden>Recomeçar o teste</button>
+  </section>`;
+}
+
+// Comparação lado a lado (`comparar`): para que cabelo é cada escolha (só o que a marca indica ou o nosso
+// "Compra este se") e, com `volume: true`, o volume da ficha. No telemóvel, cada linha passa a um bloco.
+function ladoALadoHtml(a, escolhas) {
+  const c = a.comparar;
+  if (!c) return "";
+  const colunas = c.colunas.map(([id]) => id);
+  for (const [slug, marcas] of Object.entries(c.marcas)) {
+    if (!a.escolhas.includes(slug)) throw new Error(`${a.slug}: comparar: "${slug}" não está nas escolhas do guia`);
+    for (const m of marcas) if (!colunas.includes(m)) throw new Error(`${a.slug}: comparar: coluna "${m}" não existe`);
+  }
+  const vol = (p) => (p.factos.find(([k]) => k === "Volume") || [])[1] || "";
+  const ml = (s) => { const m = /([\d.,]+)\s*ml/i.exec(s); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
+  const maxMl = Math.max(...escolhas.map((p) => ml(vol(p))));
+  const datas = escolhas.map((p) => p.fonte.data).sort();
+  const linhas = escolhas.map((p, i) => {
+    const marcas = c.marcas[p.slug] || [];
+    const celulas = c.colunas.map(([id, nome]) => marcas.includes(id)
+      ? `<td class="is-yes" data-label="${esc(nome)}"><span class="m-dot" aria-hidden="true"></span><span class="sr-only">Sim</span></td>`
+      : `<td class="is-no"><span aria-hidden="true">·</span><span class="sr-only">Não</span></td>`).join("");
+    const v = vol(p);
+    const volume = c.volume ? (v
+      ? `<td class="m-compare-vol" data-label="Volume"><span>${esc(v)}</span><span class="m-vol-bar" style="--v:${(ml(v) / maxMl).toFixed(2)}" aria-hidden="true"></span></td>`
+      : `<td class="m-compare-vol is-none" data-label="Volume"><span>não indicado</span></td>`) : "";
+    return `        <tr>
+          <th scope="row"><a href="#${p.slug}"><span class="m-compare-num" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>${esc(p.nome)}</a></th>${celulas}${volume}
+          <td class="m-compare-buy"><a class="m-compare-link" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço <span aria-hidden="true">↗</span></a></td>
+        </tr>`;
+  }).join("\n");
+  return `  <section id="lado-a-lado" class="m-section m-section--n m-compare" data-oc-secao="lado-a-lado">
+    <h2>${esc(c.titulo)}</h2>
+    <p>${esc(c.intro)}</p>
+    <div class="m-compare-wrap">
+      <table>
+        <caption class="sr-only">${esc(c.titulo)}: ${esc(c.colunas.map(([, n]) => n).join(", "))}${c.volume ? " e volume" : ""}</caption>
+        <thead><tr><th scope="col">${esc(c.cabecalho)}</th>${c.colunas.map(([, n]) => `<th scope="col">${esc(n)}</th>`).join("")}${c.volume ? '<th scope="col">Volume</th>' : ""}<th scope="col"><span class="sr-only">Amazon.es</span></th></tr></thead>
+        <tbody>
+${linhas}
+        </tbody>
+      </table>
+    </div>
+    <p class="m-compare-note">${esc(c.nota)} ${c.volume ? `Volumes da página de cada produto na Amazon.es, consultada a ${dataPt(datas[datas.length - 1])}.` : ""}</p>
+  </section>`;
+}
+
+// Secções do guia: `foto` (fotografia editorial no topo), `destaque` (frase do próprio texto, em grande, a seguir)
+// e `estilo: "nota"` (caixa, para saúde e avisos).
+// `src600`: versão de 600 px para o telemóvel (srcset); o build recusa se o ficheiro não existir.
+const fotoSeccao = (f) => {
+  if (f.src600 && !fs.existsSync(path.join(SITE, f.src600))) throw new Error("Foto em falta: site/" + f.src600);
+  const srcset = f.src600 ? ` srcset="../../${f.src600} 600w, ../../${f.src} ${f.largura}w" sizes="(max-width: 820px) calc(100vw - 32px), 780px"` : "";
+  return `
+    <figure class="m-figure">
+      <img src="../../${f.src}"${srcset} width="${f.largura}" height="${f.altura}" alt="${esc(f.alt)}" loading="lazy" decoding="async" />
+      <figcaption>${esc(f.credito)}</figcaption>
+    </figure>`;
+};
+const seccaoHtml = (s) => `  <section id="${s.id}" class="m-section m-section--n${s.estilo ? " m-section--" + s.estilo : ""}">
+    <h2>${esc(s.titulo)}</h2>${s.foto ? fotoSeccao(s.foto) : ""}${s.html}
+  </section>${s.destaque ? `
+  <aside class="m-pull" aria-hidden="true"><p>${esc(s.destaque)}</p></aside>` : ""}`;
 
 // ── Artigos ─────────────────────────────────────────────────
 // Guias relacionados (fim de cada artigo): primeiro os de `relacionados` no artigo, depois os do mesmo tema
@@ -197,7 +314,7 @@ function renderArtigo(a) {
   const imgAbs = a.capa ? CONFIG.SITE_URL + a.capa.src : null;
   const escolhas = a.escolhas.map(produto);
   if (!CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
-  const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
+  const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
 
   const main = `${cabeca({
     largura: "texto",
@@ -218,22 +335,24 @@ function renderArtigo(a) {
 
   <section class="m-quick" aria-labelledby="resposta-rapida">
     <h2 id="resposta-rapida">Resposta rápida</h2>
-    <ul>${a.respostaRapida.map(([quando, slug]) => `<li><span>${esc(quando)}</span><a href="#${slug}">${esc(produto(slug).nome)}</a></li>`).join("")}</ul>
+    <ul class="m-quick-list">${a.respostaRapida.map(([quando, slug]) => `<li><a href="#${slug}"><span class="m-quick-if">${esc(quando)}</span><span class="m-quick-pick">${esc(produto(slug).nome)}</span></a></li>`).join("")}</ul>
   </section>
+
+${testeHtml(a)}
 
   <nav class="m-toc" aria-label="Neste guia"><strong>Neste guia</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol></nav>
 
-  <section id="escolhas" class="m-section">
+  <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
     <p>Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}). Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
-    <div class="m-picks">${escolhas.map((p) => cartaoEscolha(p)).join("\n")}</div>
+    <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1 })).join("\n")}</div>
   </section>
 
-${a.seccoes.map((s) => `  <section id="${s.id}" class="m-section">
-    <h2>${esc(s.titulo)}</h2>${s.html}
-  </section>`).join("\n\n")}
+${ladoALadoHtml(a, escolhas)}
 
-  <section id="perguntas" class="m-section m-faq">
+${a.seccoes.map(seccaoHtml).join("\n\n")}
+
+  <section id="perguntas" class="m-section m-section--n m-faq">
     <h2>Perguntas frequentes</h2>
 ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join("\n")}
   </section>
@@ -263,6 +382,8 @@ ${relacionadosHtml(a)}
     ogType: "article",
     ogImage: imgAbs || undefined,
     navCurrent: "revista/",
+    // guia.js só nos guias com teste.
+    extraHead: a.quiz ? '  <script defer src="../../guia.js"></script>\n' : "",
     main,
     jsonLd: [
       {
@@ -777,9 +898,14 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 ${CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
 const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
 const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
+// MANTER_DATAS=1 (02/12): para mudanças só de apresentação (CSS, template, marcação) que mudam o HTML de muitas
+// páginas sem mudar o conteúdo. Guarda os hashes novos e deixa as datas como estavam; páginas novas levam a de hoje.
+const MANTER_DATAS = process.env.MANTER_DATAS === "1";
+if (MANTER_DATAS) console.log("MANTER_DATAS=1: hashes atualizados, lastmod das páginas existentes sem mudar");
 const lastmodOf = (file) => {
   const hash = crypto.createHash("sha1").update(fs.readFileSync(path.join(SITE, file))).digest("hex");
-  if (!lastmods[file] || lastmods[file].hash !== hash) lastmods[file] = { hash, date: TODAY };
+  if (!lastmods[file]) lastmods[file] = { hash, date: TODAY };
+  else if (lastmods[file].hash !== hash) lastmods[file] = { hash, date: MANTER_DATAS ? lastmods[file].date : TODAY };
   return lastmods[file].date;
 };
 const indexaveis = escritos

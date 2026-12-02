@@ -45,46 +45,135 @@ module.exports = {
     ["Tens cabelo fino ou claro", "moroccanoil-treatment-light"],
     ["Queres sobretudo brilho", "wella-oil-reflections"]
   ],
+  // Teste de 2 perguntas (02/12, template editorial). Cada resposta sai do que o guia já diz: "Para cada tipo de
+  // cabelo", o "Compra este se" e os factos da marca. A primeira regra que bate ganha; a última apanha o resto.
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre o teu óleo",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["fino", "Fino ou claro"],
+        ["seco", "Seco, ondulado ou com frizz"],
+        ["pintado", "Pintado, descolorado ou com madeixas"],
+        ["oleoso", "Fica oleoso depressa"],
+        ["normal", "Sem queixas de maior"]
+      ] },
+      { id: "quero", texto: "O que mais queres de um óleo?", opcoes: [
+        ["brilho", "Mais brilho"],
+        ["frizz", "Menos frizz"],
+        ["calor", "Usar antes do secador"],
+        ["simples", "Algo simples, para todos os dias"]
+      ] }
+    ],
+    regras: [
+      // Só a Kérastase diz que protege do calor (ver "Para que serve" e os factos).
+      { se: { quero: "calor" }, produto: "kerastase-elixir-ultime-huile-originale",
+        porque: "É o único dos seis que a marca descreve como termoprotetor: usa-se no cabelo húmido, antes de secar, e no seco, como acabamento." },
+      { se: { cabelo: "fino" }, produto: "moroccanoil-treatment-light",
+        porque: "É a versão leve do óleo da Moroccanoil, pensada para cabelo fino ou claro, sem o peso da versão original. Usa muito pouco." },
+      { se: { cabelo: "oleoso" }, produto: "moroccanoil-treatment-light",
+        porque: "Um óleo leve, em pouca quantidade e só nas pontas. Se o cabelo fica oleoso logo no dia seguinte, usa menos." },
+      { se: { cabelo: "pintado" }, produto: "olaplex-n7-bonding-oil",
+        porque: "É o óleo da Olaplex, a marca conhecida pelos tratamentos de cabelo pintado e descolorado, que o apresenta como reparador de ligações." },
+      { se: { cabelo: "seco", quero: "simples" }, produto: "loreal-elvive-oleo-extraordinario",
+        porque: "Um óleo leve e fácil de encontrar, que a L'Oréal indica para cabelo seco: serve para brilho e frizz no dia a dia." },
+      { se: { cabelo: "seco" }, produto: "ogx-argan-oil-of-morocco",
+        porque: "Óleo de argão que a OGX indica para cabelo seco e danificado, num frasco de 100 ml que dura. Em caracóis, aplica no cabelo húmido e amarrota." },
+      { se: { quero: "brilho" }, produto: "wella-oil-reflections",
+        porque: "Um óleo de marca de cabeleireiro focado no brilho, com óleo de camélia e extrato de chá branco." },
+      { se: {}, produto: "loreal-elvive-oleo-extraordinario",
+        porque: "É o óleo de cabelo com mais compras nas pesquisas da Amazon.es: simples, leve e fácil de encontrar, para brilho e frizz no dia a dia." }
+    ]
+  },
+  // Lado a lado (02/12): só se marca o que a marca indica ou o que diz o nosso "Compra este se" de cada óleo.
+  comparar: {
+    titulo: "Os seis lado a lado",
+    intro: "Para que cabelo é cada óleo, segundo a marca e o nosso \"Compra este se\". Toca no nome para ver a ficha.",
+    cabecalho: "Óleo",
+    colunas: [["fino", "Fino ou claro"], ["seco", "Seco ou com frizz"], ["danificado", "Pintado ou danificado"], ["brilho", "Sobretudo brilho"], ["calor", "Antes do secador"]],
+    marcas: {
+      "loreal-elvive-oleo-extraordinario": ["seco", "brilho"],
+      "olaplex-n7-bonding-oil": ["danificado"],
+      "kerastase-elixir-ultime-huile-originale": ["danificado", "calor"],
+      "ogx-argan-oil-of-morocco": ["seco", "danificado"],
+      "moroccanoil-treatment-light": ["fino"],
+      "wella-oil-reflections": ["brilho"]
+    },
+    volume: true,
+    nota: "Um ponto quer dizer que a marca o indica para esse caso ou que é para isso que o escolhemos."
+  },
   seccoes: [
     {
       id: "para-que-serve",
       titulo: "Para que serve um óleo de cabelo (e o que não faz)",
+      // Fotos editoriais (02/12, escolhidas pelo utilizador): Unsplash License confirmada na página a 02/12; cortadas
+      // para 3:2 (1200 e 600 px). Não repetir noutros artigos.
+      foto: {
+        src: "imagens/revista/ondas-acobreadas-grande-plano.jpg",
+        src600: "imagens/revista/ondas-acobreadas-grande-plano-600.jpg",
+        largura: 1200,
+        altura: 800,
+        alt: "Pontas de cabelo castanho acobreado e ondulado, em grande plano",
+        credito: "Foto: Paul Siewert / Unsplash" // https://unsplash.com/photos/dnpa8k6TGRE
+      },
       html: `
 <p>Os óleos de cabelo assentam na superfície do fio. É por isso que dão <strong>brilho</strong>, ajudam a <strong>disciplinar o frizz</strong>, facilitam o pentear e deixam as pontas com melhor aspeto.</p>
 <p>O que não fazem:</p>
-<ul>
+<ul class="m-list-no">
 <li><strong>Colar pontas espigadas.</strong> Uma ponta aberta não volta a fechar: o óleo disfarça, mas só o corte resolve.</li>
 <li><strong>Fazer crescer o cabelo.</strong> Nenhum dos óleos desta lista o promete (ver mais abaixo, sobre o alecrim).</li>
 <li><strong>Substituir um protetor térmico</strong>, a não ser que a marca diga que protege do calor, como a Kérastase no Elixir Ultime.</li>
-</ul>`
+</ul>`,
+      // Frase do próprio texto, repetida em grande (02/12).
+      destaque: "Uma ponta aberta não volta a fechar: o óleo disfarça, mas só o corte resolve."
     },
     {
       id: "como-usar",
       titulo: "Como se usa",
+      foto: {
+        src: "imagens/revista/frasco-conta-gotas-ambar.jpg",
+        src600: "imagens/revista/frasco-conta-gotas-ambar-600.jpg",
+        largura: 1200,
+        altura: 800,
+        alt: "Frasco de vidro âmbar com conta-gotas, pousado num pé de madeira, com sombras de folhas na parede",
+        credito: "Foto: Kadarius Seegars / Unsplash" // https://unsplash.com/photos/0FHNXqyqgg4
+      },
       html: `
-<ul>
+<ul class="m-tips">
 <li><strong>Pouco</strong>: começa com uma ou duas gotas, esfrega nas mãos e só depois põe no cabelo. É mais fácil juntar do que tirar.</li>
 <li><strong>Meios e pontas</strong>, longe da raiz, sobretudo se o teu cabelo fica oleoso depressa.</li>
 <li><strong>No cabelo húmido</strong>, antes de secar, ajuda a desembaraçar e a controlar o frizz.</li>
 <li><strong>No cabelo seco</strong>, no fim, dá brilho e assenta os cabelos soltos.</li>
 </ul>
-<p>Se vais usar secador ou prancha, aplica antes um <a href="../melhor-protetor-termico/">protetor térmico</a>, a não ser que o teu óleo diga que também protege do calor.</p>`
+<aside class="m-tip"><p><strong>Dica</strong> Se vais usar secador ou prancha, aplica antes um <a href="../melhor-protetor-termico/">protetor térmico</a>, a não ser que o teu óleo diga que também protege do calor.</p></aside>`
     },
     {
       id: "por-tipo",
       titulo: "Para cada tipo de cabelo",
+      foto: {
+        src: "imagens/revista/caracois-compridos-costas.jpg",
+        src600: "imagens/revista/caracois-compridos-costas-600.jpg",
+        largura: 1200,
+        altura: 800,
+        alt: "Cabelo comprido com caracóis definidos, visto de costas, contra uma parede clara",
+        credito: "Foto: Irina Chishkova / Unsplash" // https://unsplash.com/photos/u9A65nCgA9Y
+      },
       html: `
-<h3>Fino ou claro</h3>
-<p>Óleos leves e muito pouca quantidade. O Moroccanoil Light é pensado para isto.</p>
-<h3>Seco, ondulado ou com frizz</h3>
-<p>Aqui um óleo mais rico faz sentido, como o OGX de argão ou o Elvive. Em caracóis, aplica no cabelo húmido e amarrota em vez de pentear.</p>
-<h3>Pintado, descolorado ou com madeixas</h3>
-<p>Cabelo que passou por químicos costuma ficar mais seco e baço. A Olaplex e a Kérastase têm óleos pensados para cabelo danificado. Para cuidados de cor específicos, pergunta ao teu cabeleireiro.</p>
-<h3>Oleoso</h3>
-<p>Pode usar óleo, mas só nas pontas e em pouca quantidade. Se o cabelo fica oleoso logo no dia seguinte, usa menos.</p>`
+<div class="m-types">
+<div class="m-type"><h3>Fino ou claro</h3>
+<p>Óleos leves e muito pouca quantidade. O <a href="#moroccanoil-treatment-light">Moroccanoil Light</a> é pensado para isto.</p></div>
+<div class="m-type"><h3>Seco, ondulado ou com frizz</h3>
+<p>Aqui um óleo mais rico faz sentido, como o <a href="#ogx-argan-oil-of-morocco">OGX de argão</a> ou o <a href="#loreal-elvive-oleo-extraordinario">Elvive</a>. Em caracóis, aplica no cabelo húmido e amarrota em vez de pentear.</p></div>
+<div class="m-type"><h3>Pintado, descolorado ou com madeixas</h3>
+<p>Cabelo que passou por químicos costuma ficar mais seco e baço. A <a href="#olaplex-n7-bonding-oil">Olaplex</a> e a <a href="#kerastase-elixir-ultime-huile-originale">Kérastase</a> têm óleos pensados para cabelo danificado. Para cuidados de cor específicos, pergunta ao teu cabeleireiro.</p></div>
+<div class="m-type"><h3>Oleoso</h3>
+<p>Pode usar óleo, mas só nas pontas e em pouca quantidade. Se o cabelo fica oleoso logo no dia seguinte, usa menos.</p></div>
+</div>`
     },
     {
       id: "crescer",
+      estilo: "nota",
       titulo: "Óleo para o cabelo crescer? E o alecrim?",
       html: `
 <p>Muita gente pesquisa óleo de alecrim ou de rícino para o cabelo crescer. Nenhum dos óleos desta lista o promete, e não temos forma de confirmar esse efeito. Um óleo melhora o aspeto do cabelo que já tens; não é um tratamento.</p>

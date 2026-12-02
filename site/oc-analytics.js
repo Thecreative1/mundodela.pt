@@ -11,6 +11,8 @@
  *     amazon/store/<secção>/<ASIN>                 clique de afiliado na página da loja, por secção (01/12)
  *     loja-para-revista/<tipo>/<secção>/<guia>     loja → guia da revista (01/12)
  *     loja-categoria/<tipo>/<secção>/<categoria>   loja → categoria da loja (01/12)
+ *     amazon/article/<guia>/<secção>/<ASIN>        clique de afiliado no teste ou na comparação de um guia (02/12)
+ *     teste/article/<guia>/<produto>               resultado do teste de 2 perguntas de um guia (guia.js, 02/12)
  */
 (function () {
   "use strict";
@@ -68,7 +70,10 @@
     // Na loja, a secção do link (prendas, mais-comprados, uma coleção…) entra no caminho: amazon/store/prendas/<ASIN>.
     var secaoEl = link.closest("[data-oc-secao]");
     var secao = secaoEl ? secaoEl.getAttribute("data-oc-secao") : "";
-    var source = PAGE.type + "/" + (secao || PAGE.slug || "inicio");
+    // Nos guias, a secção junta-se ao slug (02/12): amazon/article/<guia>/teste/<ASIN>, …/lado-a-lado/<ASIN>.
+    var source = PAGE.type === "article" && secao
+      ? PAGE.type + "/" + (PAGE.slug || "inicio") + "/" + secao
+      : PAGE.type + "/" + (secao || PAGE.slug || "inicio");
     // Contactos dos salões (perfil e cartões das cidades): clique-phone/<slug>, clique-instagram-resumo/<slug>…
     var contact = link.getAttribute("data-oc-click");
     if (contact && contact !== "product-foto" && (PAGE.type === "profile" || PAGE.type === "city" || PAGE.type === "hub")) {

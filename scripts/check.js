@@ -81,7 +81,8 @@ for (const f of html) {
     }
   }
 
-  // FAQPage = as mesmas perguntas visíveis, pela mesma ordem
+  // FAQPage = as mesmas perguntas visíveis, pela mesma ordem. As perguntas são <summary> sem atributos; os outros
+  // <details> (ex.: "Ficha técnica" dos cartões, 02/12) levam classe no <summary> e ficam fora da conta.
   const faqLd = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
     .map((m) => { try { return JSON.parse(m[1]); } catch (e) { errors.push(`${name}: JSON-LD inválido`); return null; } })
     .find((o) => o && o["@type"] === "FAQPage");

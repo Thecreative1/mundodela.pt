@@ -51,6 +51,7 @@ module.exports = {
   prendas: {
     de: "2026-12-01", ate: "2026-12-24",
     titulo: "Prendas de beleza para o Natal",
+    guia: "prendas-de-natal-para-mulher", // o guia completo (link no fim da secção)
     texto: "Para quem gosta de cuidar do cabelo e de si: aparelhos de marca que se usam todos os dias e cuidados que são um mimo. Confirma o preço e o prazo de entrega na Amazon.es antes de encomendar.",
     produtos: [
       "ghd-helios",

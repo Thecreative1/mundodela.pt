@@ -244,8 +244,11 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${esc(r)}</
   </section>
 
   <aside class="m-next">
-    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
-    <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>
+${a.fimLoja
+    ? `    <p>${esc(a.fimLoja.texto)}</p>
+    <a class="btn btn-secondary" href="../../${a.fimLoja.href}">${esc(a.fimLoja.botao)}</a>`
+    : `    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
+    <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>`}
   </aside>
 ${relacionadosHtml(a)}
 </article>
@@ -441,7 +444,8 @@ write("loja/index.html", page({
 </header>
 <div class="container m-shop">
   <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. Nenhuma marca paga para aparecer aqui.</p>
-${prendasAtivas ? secaoLoja("prendas", "Natal", LOJA.prendas.titulo, esc(LOJA.prendas.texto), filaProdutos(produtosDe(LOJA.prendas.produtos))) : ""}
+${prendasAtivas ? secaoLoja("prendas", "Natal", LOJA.prendas.titulo, esc(LOJA.prendas.texto), filaProdutos(produtosDe(LOJA.prendas.produtos)),
+    LOJA.prendas.guia && ARTIGOS.some((a) => a.slug === LOJA.prendas.guia) ? `    <p class="m-shop-more"><a class="m-card-link" href="../revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal →</a></p>` : "") : ""}
 ${secaoLoja("mais-comprados", `Pesquisas da Amazon.es, ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Os mais comprados de cada categoria",
     "O produto com mais compras nas pesquisas de cada categoria, entre os vendidos e enviados pela própria Amazon.", filaProdutos(produtosDe(LOJA.maisComprados)))}
 ${secaoLoja("categorias", "", "Explora por categoria", "", temasLoja.map(([t, xs]) => `    <div class="m-tiles-group" id="tema-${t}">

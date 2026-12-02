@@ -1,7 +1,7 @@
 {
   "index.html": {
-    "hash": "a55fe17fc00a5f0e4d73d6b2ab66facce8be4e88",
-    "date": "2026-12-01"
+    "hash": "b3b159dbbc27aabf59dfb8cbfc94c159f8ff97ef",
+    "date": "2026-12-02"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
     "hash": "806aeb90f5b96079479094b609231bb8fcd6c7d1",
@@ -388,8 +388,8 @@
     "date": "2026-12-01"
   },
   "revista/index.html": {
-    "hash": "43da3185e9d5ed2cacd8c0d8153ec575570cae71",
-    "date": "2026-12-01"
+    "hash": "f101fd4cb7fb1f83f09e5d669a9a3320508704bd",
+    "date": "2026-12-02"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
     "hash": "dda351b7efeedb5e51f81618f976a7567a790d8d",
@@ -564,7 +564,11 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "eb65828ce504029872da62eac6d2092f428b947c",
-    "date": "2026-12-01"
+    "hash": "92aea891c0c420c26722c3b038ad9b6268d5745c",
+    "date": "2026-12-02"
+  },
+  "revista/prendas-de-natal-para-mulher/index.html": {
+    "hash": "c61de69897ba3779c426447ac84004d779795aa4",
+    "date": "2026-12-02"
   }
 }

@@ -1,12 +1,20 @@
 # Publica a pasta site/ (e só ela) no GitHub Pages, em https://mundodela.pt/.
 # O resto do repositório (notas, scripts, dados) não vai para o site.
 # Antes de publicar, valida os dados e verifica o site como no `npm test`
-# (sem voltar a gerar: publica exatamente o que está no commit).
+# (sem voltar a gerar: publica o que está no commit).
+#
+# Fotos dos produtos (02/12): depois da verificação, scripts/fotos-amazon.js pede as fotos à Creators API e
+# põe-nas no lugar que o build deixou. O endereço de uma foto só pode ser guardado até 24 horas (regras da
+# Amazon), por isso o site volta a ser publicado a cada 12 horas, com fotos frescas. Sem credenciais ou sem
+# acesso à API, o site sai sem fotos (como antes) e o resumo do job diz porquê.
+# Nota: o GitHub desliga os horários de um repositório público ao fim de 60 dias sem commits.
 name: Publicar no GitHub Pages
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "23 5,17 * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,6 +38,13 @@ jobs:
           node-version: 22
       - name: Validar dados e verificar o site
         run: node scripts/validar-dados.js && node scripts/check.js
+      - name: Fotos dos produtos (Creators API da Amazon)
+        env:
+          AMAZON_CREATORS_ID: ${{ secrets.AMAZON_CREATORS_ID }}
+          AMAZON_CREATORS_SECRET: ${{ secrets.AMAZON_CREATORS_SECRET }}
+        run: node scripts/fotos-amazon.js
+      - name: Verificar o site com as fotos
+        run: node scripts/check.js --fotos-amazon
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

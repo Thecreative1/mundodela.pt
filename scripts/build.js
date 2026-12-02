@@ -119,8 +119,8 @@ const produto = (slug) => {
 const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
 const dataPt = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${d} de ${MESES[m - 1]} de ${y}`; };
 const listaPt = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0] || "");
-const amazonUrl = (asin) => `https://www.amazon.es/dp/${asin}` + (CONFIG.AMAZON_TAG ? `?tag=${CONFIG.AMAZON_TAG}` : "");
-const AMAZON_REL = 'rel="sponsored nofollow noopener noreferrer" target="_blank"';
+// Links Amazon e lugar das fotos dos produtos (as fotos só entram na publicação: scripts/fotos-amazon.js).
+const { amazonUrl, AMAZON_REL, marcaFoto } = require("./lib/amazon.js");
 const AVISO_AFILIADO = "Como Afiliado da Amazon, recebemos por compras qualificadas, sem custo extra para ti.";
 
 const escritos = [];
@@ -147,14 +147,18 @@ const botaoAmazon = (p, cls = "") => `<a class="btn btn-primary m-buy${cls ? " "
 // opts.numero: posição no guia (01, 02…), como numa revista. Na loja não há número.
 // 02/12 (template editorial): o "porquê" e o "Compra/Evita" à vista, o botão logo a seguir e a ficha técnica
 // dobrada (no telemóvel o cartão ficava com ~930 px); a ficha continua no HTML, só fechada.
+// A foto do produto (Creators API) fica ao lado do nome e do "porquê"; sem foto, o cartão fica como era.
 function cartaoEscolha(p, nivelTitulo, opts = {}) {
   const h = nivelTitulo || "h3";
   const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
   const num = opts.numero ? String(opts.numero).padStart(2, "0") : "";
   return `<article class="m-pick" id="${p.slug}">
   <header class="m-pick-head">${num ? `<span class="m-pick-num" aria-hidden="true">${num}</span>` : ""}<span class="m-pick-role">${esc(p.papel)}</span></header>
-  <${h} class="m-pick-name">${esc(p.nome)}</${h}>
-  <p class="m-pick-why">${esc(p.porque)}</p>
+  <div class="m-pick-intro">
+    <${h} class="m-pick-name">${esc(p.nome)}</${h}>
+    <p class="m-pick-why">${esc(p.porque)}</p>
+    ${marcaFoto(p.asin, "escolha")}
+  </div>
   <div class="m-decide">
     <p class="m-yes"><strong>Compra este se</strong> ${esc(p.compraSe)}</p>
     <p class="m-no"><strong>Evita este se</strong> ${esc(p.evitaSe)}</p>
@@ -494,6 +498,7 @@ const miniatura = (src) => src.replace(/\.jpg$/, "-480.jpg");
 const produtosDe = (slugs) => slugs.map(produto);
 // Cartão curto da montra: para quem serve, porque o escolhemos, Amazon e o guia (onde está o resto).
 const cartaoLoja = (p, h) => `<article class="m-shop-card">
+      ${marcaFoto(p.asin, "loja")}
       <span class="m-pick-role">${esc(p.papel)}</span>
       <${h} class="m-shop-name">${esc(p.nome)}</${h}>
       <p class="m-shop-why">${esc(p.porque)}</p>

@@ -5,14 +5,19 @@
 //  - GoatCounter igual ao site.config.js e nunca "ondecortar";
 //  - páginas com links Amazon têm a frase de afiliado, rel sponsored e o tag próprio;
 //  - sem Google Fonts; canonical no domínio deste site;
-//  - nenhuma menção ao OndeCortar nos ficheiros publicados (marca antiga) e email de contacto ativo antes de publicar.
+//  - nenhuma menção ao OndeCortar nos ficheiros publicados (marca antiga) e email de contacto ativo antes de publicar;
+//  - fotos da Amazon (02/12): nunca no commit; na publicação, só pelo endereço da Amazon e dentro de um link para o produto.
 const fs = require("fs");
 const path = require("path");
 const CONFIG = require("../site.config.js");
 
-const SITE = path.join(__dirname, "..", "site");
+// --site <pasta>: verificar outra pasta (ex.: uma cópia com fotos de teste).
+const SITE = process.argv.includes("--site") ? path.resolve(process.argv[process.argv.indexOf("--site") + 1]) : path.join(__dirname, "..", "site");
 // --publicar: o que só é aceitável antes do lançamento (GoatCounter, tracking ID) passa a erro.
 const PUBLICAR = process.argv.includes("--publicar");
+// --fotos-amazon: o site já com as fotos da Creators API (publicação, depois de scripts/fotos-amazon.js).
+const COM_FOTOS = process.argv.includes("--fotos-amazon");
+const AMAZON_IMG = /m\.media-amazon\.com|images-amazon\.com/;
 const errors = [];
 const warnings = [];
 const blocking = (msg) => (PUBLICAR ? errors : warnings).push("BLOQUEIA PUBLICAÇÃO: " + msg);
@@ -50,7 +55,10 @@ if (!CONFIG.EMAIL_ATIVO) {
 for (const f of files) {
   if (/ondecortar/i.test(rel(f))) { errors.push(`${rel(f)}: ficheiro com o nome do OndeCortar`); continue; }
   if (!/.(html|css|js|xml|txt|json|webmanifest)$/.test(f)) continue;
-  if (/ondecortar/i.test(fs.readFileSync(f, "utf8"))) errors.push(`${rel(f)}: menciona o OndeCortar (marca antiga ou site dos homens)`);
+  const texto = fs.readFileSync(f, "utf8");
+  if (/ondecortar/i.test(texto)) errors.push(`${rel(f)}: menciona o OndeCortar (marca antiga ou site dos homens)`);
+  // Endereços de fotos da Amazon só nas páginas, e só na publicação (o endereço vale 24 horas).
+  if (!f.endsWith(".html") && AMAZON_IMG.test(texto)) errors.push(`${rel(f)}: endereço de foto da Amazon fora das páginas (só se mostra pela Creators API, até 24 horas)`);
 }
 
 const MENS = /https?:\/\/(www\.)?ondecortar\.pt(\/|["'\s<])/i;
@@ -79,6 +87,18 @@ for (const f of html) {
       // Sem tag configurado, os links saem sem tag: já está no aviso "BLOQUEIA PUBLICAÇÃO".
       if (CONFIG.AMAZON_TAG ? t !== CONFIG.AMAZON_TAG : !!t) errors.push(`${name}: link Amazon com tag "${t || "nenhum"}" (esperado "${CONFIG.AMAZON_TAG || "nenhum até haver tracking ID"}")`);
     }
+  }
+
+  // Fotos da Amazon (02/12): o commit só tem o lugar delas (<!--foto-amazon:…-->); scripts/fotos-amazon.js põe-nas
+  // na publicação. Cada uma tem de estar dentro de um link para o produto e vir do endereço da Amazon.
+  if (AMAZON_IMG.test(h)) {
+    if (!COM_FOTOS) errors.push(`${name}: endereço de foto da Amazon no HTML do commit (as fotos só entram na publicação, com scripts/fotos-amazon.js; correr npm run build)`);
+    const fotos = [...h.matchAll(/<img\b[^>]*>/g)].filter(([img]) => AMAZON_IMG.test(img)).length;
+    const ligadas = [...h.matchAll(/<a\b[^>]*href="https:\/\/www\.amazon\.es\/dp\/[A-Z0-9]{10}[^"]*"[^>]*><img\b[^>]*src="https:\/\/m\.media-amazon\.com\/images\/I\/[^"]+"[^>]*><\/a>/g)].length;
+    const usos = (h.match(/m\.media-amazon\.com|images-amazon\.com/g) || []).length;
+    const nosImg = [...h.matchAll(/<img\b[^>]*>/g)].map(([img]) => (img.match(/m\.media-amazon\.com|images-amazon\.com/g) || []).length).reduce((a, b) => a + b, 0);
+    if (fotos !== ligadas) errors.push(`${name}: ${fotos - ligadas} foto(s) da Amazon sem link para o produto ou fora de m.media-amazon.com`);
+    if (usos !== nosImg) errors.push(`${name}: endereço de foto da Amazon fora de uma <img> (og:image, CSS, JSON-LD…)`);
   }
 
   // FAQPage = as mesmas perguntas visíveis, pela mesma ordem. As perguntas são <summary> sem atributos; os outros

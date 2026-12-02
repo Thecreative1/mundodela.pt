@@ -13,6 +13,7 @@
  *     loja-categoria/<tipo>/<secção>/<categoria>   loja → categoria da loja (01/12)
  *     amazon/article/<guia>/<secção>/<ASIN>        clique de afiliado no teste ou na comparação de um guia (02/12)
  *     teste/article/<guia>/<produto>               resultado do teste de 2 perguntas de um guia (guia.js, 02/12)
+ *     amazon/<tipo>/<slug ou secção>/foto/<ASIN>   clique na foto do produto (Creators API, 02/12)
  */
 (function () {
   "use strict";
@@ -76,6 +77,8 @@
       : PAGE.type + "/" + (secao || PAGE.slug || "inicio");
     // Contactos dos salões (perfil e cartões das cidades): clique-phone/<slug>, clique-instagram-resumo/<slug>…
     var contact = link.getAttribute("data-oc-click");
+    // Foto do produto (fotos-amazon.js): amazon/article/<guia>/foto/<ASIN>, amazon/store/prendas/foto/<ASIN>…
+    if (contact === "foto" && /amazon\.[a-z.]+\//i.test(href)) return "amazon/" + source + "/foto/" + (asin(href) || "sem-asin");
     if (contact && contact !== "product-foto" && (PAGE.type === "profile" || PAGE.type === "city" || PAGE.type === "hub")) {
       return "clique-" + contact + "/" + (link.getAttribute("data-oc-slug") || PAGE.slug || "sem-slug");
     }

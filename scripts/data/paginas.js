@@ -38,7 +38,7 @@ module.exports = [
     eyebrow: "Privacidade",
     h1: "Privacidade",
     lead: "Esta página explica quem trata os dados no Mundo Dela (mundodela.pt), que serviços externos o site usa e como pedir o acesso, a correção ou a remoção de dados.",
-    atualizado: "2026-11-29",
+    atualizado: "2026-12-02",
     seccoes: [
       ["Quem é o responsável", `<p>O Mundo Dela (mundodela.pt) é um projeto independente de Flávio Martins, que é o responsável pelo tratamento dos dados descritos nesta página. O site é desenvolvido pelo Estúdio Flávio Martins.</p>${EMAIL_ATIVO ? `
 <p>Contacto para qualquer assunto de privacidade: <a href="mailto:${EMAIL}">${EMAIL}</a>.</p>` : ""}`],
@@ -54,11 +54,12 @@ module.exports = [
 <li>GitHub Pages (alojamento do site, das imagens e dos tipos de letra, que são servidos pelo próprio site);</li>
 <li>cdnjs / Cloudflare (biblioteca do mapa, Leaflet), nas páginas com mapa;</li>
 <li>Esri ArcGIS (imagens do mapa), nas páginas com mapa;</li>
+<li>Amazon (fotografias dos produtos, servidas pelos servidores da Amazon), nas páginas da revista e da loja;</li>
 <li>GoatCounter (medição de audiência, descrita acima).</li>
 </ul>
 <p>Os links para outros sites (por exemplo, o Google Maps, o Instagram, o Facebook, a Amazon.es ou a DECO PROteste) só enviam dados a esses serviços quando são abertos. A partir daí aplica-se a política de privacidade de cada um.</p>`],
       ["Links de afiliado", `<p>Algumas páginas têm links de afiliado para a Amazon.es. Como Afiliado da Amazon, o Mundo Dela obtém rendimentos com as compras elegíveis feitas através desses links, sem custo adicional para quem compra. Ao abrir um desses links, a Amazon pode usar cookies próprios para atribuir a compra, de acordo com a política de privacidade da Amazon.</p>`],
-      ["Transferências para fora da União Europeia", `<p>O GitHub, a Cloudflare e a Esri estão sediados nos Estados Unidos. Os dados técnicos dos pedidos podem, por isso, ser tratados fora da União Europeia, com as garantias que o serviço indica, como o Quadro de Privacidade de Dados UE-EUA ou cláusulas contratuais-tipo.</p>`],
+      ["Transferências para fora da União Europeia", `<p>O GitHub, a Cloudflare, a Esri e a Amazon estão sediados nos Estados Unidos. Os dados técnicos dos pedidos podem, por isso, ser tratados fora da União Europeia, com as garantias que o serviço indica, como o Quadro de Privacidade de Dados UE-EUA ou cláusulas contratuais-tipo.</p>`],
       ["Durante quanto tempo", `<p>As fichas do diretório mantêm-se enquanto o salão estiver ativo, ou até ser pedida a remoção. As estatísticas do GoatCounter são agregadas. Os emails recebidos são guardados enquanto forem precisos para tratar o pedido e, no máximo, 12 meses depois do último contacto.</p>`],
       ["Direitos e reclamações", `<p>É possível pedir o acesso aos dados, a sua correção ou apagamento, a limitação do tratamento e a portabilidade, ou opor-se ao tratamento, ${EMAIL_ATIVO ? `escrevendo para <a href="mailto:${EMAIL}">${EMAIL}</a>` : "junto do responsável indicado acima"}. A resposta é dada no prazo máximo de um mês.</p>
 <p>Quem considerar que os seus dados não foram tratados corretamente pode apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD).</p>`]

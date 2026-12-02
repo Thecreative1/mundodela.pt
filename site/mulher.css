@@ -298,6 +298,26 @@ a.m-quiz-more:hover { text-decoration: underline; text-underline-offset: 3px; }
 .m-facts dd { margin: 3px 0 0; color: var(--text-main); font-size: 0.95rem; line-height: 1.45; }
 .m-pick .m-checked { font-size: 0.8rem; line-height: 1.5; color: var(--muted-soft); margin: 10px 0 0; }
 
+/* Fotos dos produtos (02/12): vêm da Creators API e só entram na publicação (scripts/fotos-amazon.js); sem foto,
+   o cartão fica como era. Prato branco, porque as fotos da Amazon têm fundo branco, e a proporção da foto
+   mantida (contain): as regras da Amazon deixam mudar o tamanho, mas não cortar. */
+.m-foto { display: block; aspect-ratio: 1; padding: 10px; background: #fff; border: 1px solid var(--border-soft); border-radius: 18px; }
+.m-foto img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.m-pick-intro:has(.m-foto) {
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(96px, 26%, 172px); grid-template-areas: "name foto" "why foto";
+  column-gap: clamp(16px, 3vw, 28px); align-items: start;
+}
+.m-pick-intro .m-pick-name { grid-area: name; }
+.m-pick-intro .m-pick-why { grid-area: why; }
+.m-pick-intro .m-foto { grid-area: foto; max-width: 172px; margin: 0 0 20px; } /* max-width: browsers sem :has() */
+@media (max-width: 560px) {
+  /* No telemóvel, a foto fica ao lado do nome e o "porquê" passa para baixo, a toda a largura. */
+  .m-pick-intro:has(.m-foto) { grid-template-columns: minmax(0, 1fr) 96px; grid-template-areas: "name foto" "why why"; }
+  .m-pick-intro:has(.m-foto) .m-pick-name { align-self: center; }
+  .m-pick-intro .m-foto { margin-bottom: 14px; padding: 6px; border-radius: 14px; }
+}
+.m-shop-card .m-foto { aspect-ratio: auto; height: clamp(132px, 40vw, 168px); margin: 0 0 12px; padding: 12px; border-radius: 14px; }
+
 /* Lado a lado: tabela no computador, um bloco por produto no telemóvel. */
 .m-compare-wrap { margin: 18px 0 12px; overflow-x: auto; border-top: 1px solid var(--rule); }
 .m-compare table { width: 100%; border-collapse: collapse; }

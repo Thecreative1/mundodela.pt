@@ -50,8 +50,8 @@ module.exports = {
 <p>O Dyson Airwrap seca e modela só com ar. Para os caracóis, a Dyson diz que usa o <strong>efeito Coanda</strong>: o ar a passar à volta do cilindro puxa o cabelo e enrola-o sozinho, sem pinças nem placas.</p>
 <p>Há dois tipos de alternativas, e convém saber qual queres antes de comprar:</p>
 <ul>
-<li><strong>Modeladores multifunções "tipo Airwrap"</strong>: várias cabeças, incluindo cilindros que, segundo as marcas, enrolam o cabelo com o mesmo efeito. Nesta lista, a Cecotec CeramicCare 14 in1 e o Shark FlexStyle.</li>
-<li><strong>Escovas secadoras</strong>: uma escova com ar quente que seca e dá forma ao mesmo tempo. Não fazem caracóis sozinhas, mas são mais simples e leves. Nesta lista, a BaByliss Air Wand, a BaByliss Smooth Finish e a Revlon One-Step.</li>
+<li><strong>Modeladores multifunções "tipo Airwrap"</strong>: várias cabeças, incluindo cilindros que, segundo as marcas, enrolam o cabelo com o mesmo efeito. Nesta lista, a [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] e o [[shark-flexstyle|Shark FlexStyle]].</li>
+<li><strong>Escovas secadoras</strong>: uma escova com ar quente que seca e dá forma ao mesmo tempo. Não fazem caracóis sozinhas, mas são mais simples e leves. Nesta lista, a [[babyliss-air-wand|BaByliss Air Wand]], a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] e a [[revlon-salon-one-step|Revlon One-Step]].</li>
 </ul>
 <p>Se o que queres é sobretudo um <strong>brushing liso com volume</strong>, uma escova secadora chega. Se queres <strong>caracóis e ondas</strong> sem modelador de placas, procura cilindros "Coanda".</p>`
     },
@@ -64,12 +64,12 @@ module.exports = {
 <h3>Cabeças e acessórios</h3>
 <p>Mais cabeças dão mais opções, mas também mais coisas para guardar. Pensa no que vais usar de facto: para a maioria, um cilindro de caracóis, uma escova redonda e uma de alisar chegam.</p>
 <h3>Peso</h3>
-<p>Vais segurar o aparelho com o braço levantado. As escovas desta lista pesam entre 426 g (BaByliss Smooth Finish) e 730 g (Revlon One-Step).</p>
+<p>Vais segurar o aparelho com o braço levantado. As escovas desta lista pesam entre 426 g ([[babyliss-smooth-finish-1200|BaByliss Smooth Finish]]) e 730 g ([[revlon-salon-one-step|Revlon One-Step]]).</p>
 <h3>Para o teu tipo de cabelo</h3>
 <ul>
 <li><strong>Fino ou curto</strong>: escovas mais pequenas e temperaturas baixas. A Smooth Finish traz escovas de 20 e 25 mm.</li>
 <li><strong>Comprido e grosso</strong>: mais potência e escovas grandes, como a escova oval da Revlon.</li>
-<li><strong>Para caracóis e ondas</strong>: cilindros com efeito Coanda (Cecotec ou Shark), com o cabelo húmido e não encharcado.</li>
+<li><strong>Para caracóis e ondas</strong>: cilindros com efeito Coanda ([[cecotec-ceramiccare-14in1-airglisse|Cecotec]] ou [[shark-flexstyle|Shark]]), com o cabelo húmido e não encharcado.</li>
 </ul>`
     },
     {
@@ -84,7 +84,7 @@ module.exports = {
       titulo: "Como usar sem estragar o cabelo",
       html: `
 <ul>
-<li>tira o excesso de água com a toalha: a maioria funciona melhor com o cabelo húmido do que encharcado (a Air Wand é pensada para começar no molhado; confirma no manual do teu);</li>
+<li>tira o excesso de água com a toalha: a maioria funciona melhor com o cabelo húmido do que encharcado (a [[babyliss-air-wand|Air Wand]] é pensada para começar no molhado; confirma no manual do teu);</li>
 <li>aplica um <a href="../melhor-protetor-termico/">protetor térmico</a> antes;</li>
 <li>começa com a temperatura média e só sobe se for preciso;</li>
 <li>faz madeixas pequenas e acaba com ar frio para fixar.</li>
@@ -93,11 +93,11 @@ module.exports = {
     }
   ],
   faq: [
-    ["Qual é a melhor alternativa ao Dyson Airwrap?", "Depende do que queres. Para o \"tipo Airwrap\" completo, com caracóis automáticos, a Cecotec CeramicCare 14 in1 é a mais comprada na Amazon.es. Para secador e modelador num só, o Shark FlexStyle. Se só queres secar e dar forma, uma escova secadora como a BaByliss Smooth Finish chega."],
+    ["Qual é a melhor alternativa ao Dyson Airwrap?", "Depende do que queres. Para o \"tipo Airwrap\" completo, com caracóis automáticos, a [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] é a mais comprada na Amazon.es. Para secador e modelador num só, o [[shark-flexstyle|Shark FlexStyle]]. Se só queres secar e dar forma, uma escova secadora como a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] chega."],
     ["O que é o efeito Coanda?", "É a tendência de um fluxo de ar para seguir uma superfície curva. A Dyson e algumas alternativas usam-no para o ar enrolar o cabelo à volta do cilindro sozinho, sem pinças nem placas."],
     ["Uma escova secadora estraga o cabelo?", "Como qualquer aparelho de calor, pode estragar se usares muito calor todos os dias. Usa protetor térmico, temperatura média e acaba com ar frio."],
     ["Escova secadora ou secador?", "O secador seca mais depressa o cabelo todo; a escova secadora seca e dá forma ao mesmo tempo, o que poupa um passo se gostas de brushing. Há quem use os dois: secador até quase seco, escova no fim."],
-    ["Posso usar uma escova secadora no cabelo molhado?", "Algumas, como a BaByliss Air Wand, são pensadas para começar no molhado. A maioria funciona melhor com o cabelo húmido, depois da toalha. Confirma no manual da tua."],
-    ["Qual é a escova secadora mais vendida?", "Nas pesquisas da Amazon.es a 30 de novembro de 2026, as alternativas ao Airwrap com mais compras no último mês eram a Cecotec CeramicCare 14 in1 e a BaByliss Smooth Finish 1200, ambas com mais de mil compras."]
+    ["Posso usar uma escova secadora no cabelo molhado?", "Algumas, como a [[babyliss-air-wand|BaByliss Air Wand]], são pensadas para começar no molhado. A maioria funciona melhor com o cabelo húmido, depois da toalha. Confirma no manual da tua."],
+    ["Qual é a escova secadora mais vendida?", "Nas pesquisas da Amazon.es a 30 de novembro de 2026, as alternativas ao Airwrap com mais compras no último mês eram a [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] e a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish 1200]], ambas com mais de mil compras."]
   ]
 };

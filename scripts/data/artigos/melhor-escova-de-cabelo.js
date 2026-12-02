@@ -50,7 +50,7 @@ module.exports = {
       titulo: "Os tipos de escova e para que serve cada um",
       html: `
 <ul>
-<li><strong>Desembaraçadora</strong> (a da Tangle Teezer, por exemplo): cerdas flexíveis, de plástico, que passam pelos nós com menos puxões. Serve com o cabelo seco ou molhado.</li>
+<li><strong>Desembaraçadora</strong> (a da [[tangle-teezer-ultimate-detangler|Tangle Teezer]], por exemplo): cerdas flexíveis, de plástico, que passam pelos nós com menos puxões. Serve com o cabelo seco ou molhado.</li>
 <li><strong>Esqueleto</strong>: palhetas espaçadas e base aberta. Desembaraça sem apertar o cabelo, por isso é a mais usada em ondas e caracóis.</li>
 <li><strong>Javali</strong> (ou javali e nylon): as cerdas naturais alisam a superfície do cabelo e dão-lhe brilho. Funciona melhor em cabelo liso ou ondulado.</li>
 <li><strong>Raquete</strong>: base larga e plana. Para desembaraçar cabelo comprido e para alisar no fim da secagem, com o secador.</li>
@@ -85,7 +85,7 @@ module.exports = {
       titulo: "Escova de javali: vale a pena?",
       html: `
 <p>As cerdas de javali são naturais e mais macias do que as de plástico. Ajudam a alisar a superfície do cabelo e a espalhar a oleosidade natural da raiz às pontas, por isso o cabelo fica mais polido e com brilho.</p>
-<p>Em troca, desembaraçam pior os nós fortes e não são para caracóis secos. É por isso que muitas escovas, como a Olivia Garden desta lista, misturam javali com nylon: o nylon desembaraça, o javali dá o brilho.</p>`
+<p>Em troca, desembaraçam pior os nós fortes e não são para caracóis secos. É por isso que muitas escovas, como a [[olivia-garden-fingerbrush-care-iconic|Olivia Garden]] desta lista, misturam javali com nylon: o nylon desembaraça, o javali dá o brilho.</p>`
     },
     {
       id: "limpar",
@@ -101,13 +101,13 @@ module.exports = {
     }
   ],
   faq: [
-    ["Qual é a melhor escova de cabelo?", "Depende do uso: para desembaraçar, uma desembaraçadora como a Tangle Teezer; para caracóis, uma esqueleto; para brilho, javali; para alisar com o secador, uma raquete; e para brushing, uma redonda térmica."],
-    ["Qual é a melhor escova para desembaraçar?", "Uma desembaraçadora de cerdas flexíveis, como a Tangle Teezer The Ultimate Detangler, que serve com o cabelo seco ou molhado. Começa sempre pelas pontas."],
+    ["Qual é a melhor escova de cabelo?", "Depende do uso: para desembaraçar, uma desembaraçadora como a [[tangle-teezer-ultimate-detangler|Tangle Teezer]]; para caracóis, uma esqueleto; para brilho, javali; para alisar com o secador, uma raquete; e para brushing, uma redonda térmica."],
+    ["Qual é a melhor escova para desembaraçar?", "Uma desembaraçadora de cerdas flexíveis, como a [[tangle-teezer-ultimate-detangler|Tangle Teezer The Ultimate Detangler]], que serve com o cabelo seco ou molhado. Começa sempre pelas pontas."],
     ["Posso escovar o cabelo molhado?", "Podes, com cuidado: o cabelo molhado parte mais facilmente. Usa uma escova desembaraçadora, amaciador e começa pelas pontas."],
     ["Que escova usar em cabelo com caracóis?", "Uma escova esqueleto ou uma desembaraçadora, só com o cabelo molhado e com amaciador. Escovar caracóis secos desfaz a forma."],
     ["A escova de javali serve para todos os cabelos?", "Serve sobretudo para cabelo liso ou ondulado, para dar brilho. Em nós fortes ou em caracóis secos não é a melhor escolha."],
     ["Que escova usar para alisar com o secador?", "Uma escova raquete, no fim da secagem, para liso e polido; ou uma escova redonda térmica, se também queres volume e pontas viradas."],
-    ["Qual é a escova de cabelo mais vendida?", "Nas pesquisas de escovas da Amazon.es, a 1 de dezembro de 2026, a mais comprada era a escova esqueleto de fibras de trigo da Beter, seguida da Olivia Garden Fingerbrush e da Tangle Teezer."],
+    ["Qual é a escova de cabelo mais vendida?", "Nas pesquisas de escovas da Amazon.es, a 1 de dezembro de 2026, a mais comprada era a [[beter-escova-esqueleto-fibras-trigo|escova esqueleto de fibras de trigo da Beter]], seguida da [[olivia-garden-fingerbrush-care-iconic|Olivia Garden Fingerbrush]] e da [[tangle-teezer-ultimate-detangler|Tangle Teezer]]."],
     ["Quando devo trocar de escova?", "Quando as cerdas estiverem tortas, partidas ou sem as pontas: nessa altura puxam e partem mais o cabelo."]
   ]
 };

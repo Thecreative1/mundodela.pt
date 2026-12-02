@@ -69,7 +69,7 @@ module.exports = {
       html: `
 <ol>
 <li>Unhas limpas e secas, sem restos de creme ou óleo.</li>
-<li>Se o sistema pede base (como o OPI Infinite Shine), aplica uma camada fina.</li>
+<li>Se o sistema pede base (como o [[opi-infinite-shine-base-top-coat|OPI Infinite Shine]]), aplica uma camada fina.</li>
 <li>Duas camadas <strong>finas</strong> de cor, deixando secar um pouco entre elas.</li>
 <li>Uma camada de top coat, a cobrir também a ponta da unha.</li>
 <li>Deixa secar bem antes de mexer nas mãos.</li>
@@ -101,10 +101,10 @@ module.exports = {
   faq: [
     ["Qual é a diferença entre verniz gel e verniz efeito gel?", "O verniz gel endurece numa lâmpada UV ou LED e dura mais. O efeito gel seca ao ar, sem lâmpada: lembra o gel no brilho, mas dura menos e tira-se com removedor."],
     ["Preciso de lâmpada para o verniz efeito gel?", "Não. Os cinco vernizes desta lista dizem na página que não precisam de lâmpada UV."],
-    ["Quanto tempo dura o verniz efeito gel?", "Depende das tuas mãos e do que fazes com elas. As marcas falam em até 11 dias (OPI) ou até 14 dias (Sally Hansen)."],
+    ["Quanto tempo dura o verniz efeito gel?", "Depende das tuas mãos e do que fazes com elas. As marcas falam em até 11 dias ([[opi-infinite-shine-base-top-coat|OPI]]) ou até 14 dias ([[sally-hansen-miracle-gel-top-coat|Sally Hansen]])."],
     ["Como tiro o verniz gel em casa sem estragar a unha?", "Lima só o brilho de cima, põe algodão com acetona embrulhado em alumínio, espera o tempo indicado e retira com cuidado. Nunca arranques o gel à força."],
     ["Posso usar o top coat de efeito gel com qualquer verniz?", "Os sistemas são pensados para funcionar com a cor da mesma linha. Com outros vernizes pode resultar, mas sem a duração prometida."],
     ["O verniz gel faz mal às unhas?", "Tirá-lo à força estraga a unha. E há quem tenha alergia aos componentes do gel: se a pele à volta da unha ficar vermelha ou com comichão, para e fala com um dermatologista."],
-    ["Qual é o verniz efeito gel mais vendido?", "Nas pesquisas de vernizes efeito gel da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o top coat Essie Gel Couture."]
+    ["Qual é o verniz efeito gel mais vendido?", "Nas pesquisas de vernizes efeito gel da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o [[essie-gel-couture-top-coat|top coat Essie Gel Couture]]."]
   ]
 };

@@ -57,15 +57,15 @@ module.exports = {
       html: `
 <h3>Potência: quantos watts?</h3>
 <p>A potência diz quanto calor o secador consegue produzir. Entre <strong>1800 e 2400 W</strong> está a maioria dos secadores de casa, e é o intervalo que faz sentido para quase toda a gente. Mais watts ajudam quem tem muito cabelo, comprido ou grosso; para cabelo curto ou fino, 1800–2000 W chegam e dão-te mais controlo.</p>
-<p>Os watts não contam a história toda. Os secadores de alta velocidade, como o DryNova desta lista, têm menos watts (1600 W) e apostam num ar mais rápido em vez de mais quente.</p>
+<p>Os watts não contam a história toda. Os secadores de alta velocidade, como o [[cecotec-drynova-3in1|DryNova]] desta lista, têm menos watts (1600 W) e apostam num ar mais rápido em vez de mais quente.</p>
 <h3>Iónico: o que faz e o que não faz</h3>
 <p>Quase todos os secadores atuais dizem ser "iónicos". As marcas afirmam que os iões negativos reduzem o frizz e dão brilho. Encara-o como um extra que hoje vem quase sempre incluído, não como a razão para escolheres um modelo: a potência, os ajustes e os acessórios pesam mais no dia a dia.</p>
 <h3>Temperaturas e o botão de ar frio</h3>
 <p>Procura pelo menos <strong>duas velocidades e três temperaturas</strong>. O botão de ar frio serve para acabar: um jato frio no fim ajuda o penteado a fixar. Os sete secadores desta lista têm ar frio.</p>
 <h3>Motor AC, DC ou sem escovas</h3>
 <ul>
-<li><strong>AC</strong>: o motor dos secadores "de cabeleireiro". Potente, mas o secador fica maior. É o caso do Remington PROluxe.</li>
-<li><strong>DC</strong>: mais compacto e comum nos secadores de casa, como o Cecotec IoniCare 5200.</li>
+<li><strong>AC</strong>: o motor dos secadores "de cabeleireiro". Potente, mas o secador fica maior. É o caso do [[remington-proluxe|Remington PROluxe]].</li>
+<li><strong>DC</strong>: mais compacto e comum nos secadores de casa, como o [[cecotec-bamba-ionicare-5200-aura|Cecotec IoniCare 5200]].</li>
 <li><strong>Sem escovas (brushless)</strong>: o motor dos secadores de alta velocidade. Pequeno, rápido e normalmente mais silencioso. É o do DryNova.</li>
 </ul>
 <h3>Peso, cabo e filtro</h3>
@@ -75,27 +75,27 @@ module.exports = {
       id: "difusor-caracois",
       titulo: "Com difusor: para caracóis e ondas",
       html: `
-<p>O difusor é a peça larga, com "dedos", que se encaixa na ponta. Espalha o ar em vez de o concentrar, por isso seca os caracóis sem os desfazer e dá volume na raiz. Seis dos sete secadores desta lista trazem difusor na caixa (o de viagem, um mais pequeno); na página do ghd Helios não aparece difusor. Para caracóis, o Remington Professional ONE é o que dá mais opções: traz dois difusores diferentes.</p>
+<p>O difusor é a peça larga, com "dedos", que se encaixa na ponta. Espalha o ar em vez de o concentrar, por isso seca os caracóis sem os desfazer e dá volume na raiz. Seis dos sete secadores desta lista trazem difusor na caixa (o [[remington-secador-viagem-d1500|de viagem]], um mais pequeno); o [[ghd-helios|ghd Helios]] não é indicado para secar com difusor. Para caracóis, o [[remington-professional-one|Remington Professional ONE]] é o que dá mais opções: traz dois difusores diferentes.</p>
 <p>Para usar: velocidade baixa, temperatura média, e aproxima o difusor da cabeça pousando os caracóis lá dentro em vez de mexeres no cabelo. Termina com ar frio.</p>`
     },
     {
       id: "tipo-dyson",
       titulo: "Secador \"tipo Dyson\": o que estás a comprar",
       html: `
-<p>O Dyson Supersonic tornou conhecidos os secadores de <strong>alta velocidade</strong>: motor pequeno e sem escovas, a rodar muito depressa, que empurra muito ar com menos calor. Hoje há várias marcas com a mesma ideia a preços bem mais baixos, como o Cecotec DryNova desta lista.</p>
+<p>O Dyson Supersonic tornou conhecidos os secadores de <strong>alta velocidade</strong>: motor pequeno e sem escovas, a rodar muito depressa, que empurra muito ar com menos calor. Hoje há várias marcas com a mesma ideia a preços bem mais baixos, como o [[cecotec-drynova-3in1|Cecotec DryNova]] desta lista.</p>
 <p>O que ganhas: um secador mais leve e compacto, normalmente mais silencioso. O que não deves esperar: que seja igual a um Dyson. A comparação é pela tecnologia, não pelo resultado.</p>`
     },
     {
       id: "profissional",
       titulo: "Secador profissional em casa: vale a pena?",
       html: `
-<p>"Profissional" não é uma categoria oficial: cada marca usa a palavra como quer. Na prática, quer dizer motor AC, mais potência e mais acessórios, como no Remington PROluxe, ou ajustes mais finos e um fluxo de ar mais concentrado, como no ghd Helios. Vale a pena se tens muito cabelo e o secas quase todos os dias. Se tens cabelo curto, é tamanho e peso de que não precisas.</p>`
+<p>"Profissional" não é uma categoria oficial: cada marca usa a palavra como quer. Na prática, quer dizer motor AC, mais potência e mais acessórios, como no [[remington-proluxe|Remington PROluxe]], ou ajustes mais finos e um fluxo de ar mais concentrado, como no [[ghd-helios|ghd Helios]]. Vale a pena se tens muito cabelo e o secas quase todos os dias. Se tens cabelo curto, é tamanho e peso de que não precisas.</p>`
     },
     {
       id: "viagem",
       titulo: "Secador de viagem",
       html: `
-<p>Procura três coisas: <strong>pega dobrável</strong>, <strong>pouco peso</strong> e <strong>dupla voltagem</strong> se vais sair da Europa (nos Estados Unidos e no Canadá, por exemplo, a corrente é diferente). O Remington D1500 tem as três.</p>
+<p>Procura três coisas: <strong>pega dobrável</strong>, <strong>pouco peso</strong> e <strong>dupla voltagem</strong> se vais sair da Europa (nos Estados Unidos e no Canadá, por exemplo, a corrente é diferente). O [[remington-secador-viagem-d1500|Remington D1500]] tem as três.</p>
 <p>Na mala de mão, os secadores com fio podem, regra geral, ir na cabine, mas cada companhia aérea tem as suas regras: confirma antes de voar. Os secadores sem fio, com bateria de lítio, têm regras próprias.</p>`
     },
     {
@@ -126,8 +126,8 @@ module.exports = {
     ["Para que serve o difusor do secador?", "Espalha o ar em vez de o concentrar. Serve para secar caracóis e ondas sem os desfazer e para dar volume na raiz. Usa-se com velocidade baixa e temperatura média."],
     ["Faz mal secar o cabelo com secador todos os dias?", "O calor em excesso estraga o cabelo. Se secas todos os dias, tira primeiro o excesso de água com a toalha, usa a temperatura média, mantém o secador afastado e em movimento e termina com ar frio."],
     ["Posso levar o secador de cabelo na mala de mão?", "Regra geral, os secadores com fio podem ir na cabine, mas cada companhia aérea tem as suas regras: confirma antes de voar. Os secadores sem fio com bateria de lítio têm regras próprias."],
-    ["Qual é o secador de cabelo mais vendido?", "Nas pesquisas de secadores da Amazon.es, os dois com mais compras no último mês eram, a 29 de novembro de 2026, o Remington Ionic Dry 2200 e o Cecotec IoniCare 5200, ambos com mais de 3 mil compras."],
-    ["Qual é o melhor secador de cabelo qualidade-preço?", "Depende do teu cabelo, mas para o dia a dia o Cecotec IoniCare 5200 e o Remington Ionic Dry 2200 fazem o essencial: boa potência, ar frio e difusor na caixa, sem extras que não vais usar."],
+    ["Qual é o secador de cabelo mais vendido?", "Nas pesquisas de secadores da Amazon.es, os dois com mais compras no último mês eram, a 29 de novembro de 2026, o [[remington-ionic-dry-2200|Remington Ionic Dry 2200]] e o [[cecotec-bamba-ionicare-5200-aura|Cecotec IoniCare 5200]], ambos com mais de 3 mil compras."],
+    ["Qual é o melhor secador de cabelo qualidade-preço?", "Depende do teu cabelo, mas para o dia a dia o [[cecotec-bamba-ionicare-5200-aura|Cecotec IoniCare 5200]] e o [[remington-ionic-dry-2200|Remington Ionic Dry 2200]] fazem o essencial: boa potência, ar frio e difusor na caixa, sem extras que não vais usar."],
     ["Para que serve o botão de ar frio?", "Para acabar o penteado: um jato de ar frio no fim ajuda a fixar a forma que deste ao cabelo com o calor."],
     ["Como se limpa o filtro do secador?", "Com o secador desligado e frio, tira a grelha de trás (nos modelos em que sai) e limpa o pó e os cabelos. Um filtro sujo faz o secador aquecer mais e secar pior."]
   ]

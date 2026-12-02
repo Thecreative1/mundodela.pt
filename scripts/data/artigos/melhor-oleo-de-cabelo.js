@@ -123,7 +123,7 @@ module.exports = {
 <ul class="m-list-no">
 <li><strong>Colar pontas espigadas.</strong> Uma ponta aberta não volta a fechar: o óleo disfarça, mas só o corte resolve.</li>
 <li><strong>Fazer crescer o cabelo.</strong> Nenhum dos óleos desta lista o promete (ver mais abaixo, sobre o alecrim).</li>
-<li><strong>Substituir um protetor térmico</strong>, a não ser que a marca diga que protege do calor, como a Kérastase no Elixir Ultime.</li>
+<li><strong>Substituir um protetor térmico</strong>, a não ser que a marca diga que protege do calor, como a Kérastase no [[kerastase-elixir-ultime-huile-originale|Elixir Ultime]].</li>
 </ul>`,
       // Frase do próprio texto, repetida em grande (02/12).
       destaque: "Uma ponta aberta não volta a fechar: o óleo disfarça, mas só o corte resolve."
@@ -183,7 +183,7 @@ module.exports = {
       id: "oleo-ou-serum",
       titulo: "Óleo ou sérum?",
       html: `
-<p>Os nomes misturam-se (o Elvive chama-se "óleo" mas a L'Oréal descreve-o como sérum). Em geral, os <strong>óleos</strong> são mais nutritivos e pensados para brilho e pontas secas; os <strong>séruns</strong> são mais leves e focados no frizz e no acabamento. Para escolher, olha para o tipo de cabelo indicado pela marca, não para o nome.</p>`
+<p>Os nomes misturam-se (o [[loreal-elvive-oleo-extraordinario|Elvive]] chama-se "óleo" mas a L'Oréal descreve-o como sérum). Em geral, os <strong>óleos</strong> são mais nutritivos e pensados para brilho e pontas secas; os <strong>séruns</strong> são mais leves e focados no frizz e no acabamento. Para escolher, olha para o tipo de cabelo indicado pela marca, não para o nome.</p>`
     }
   ],
   faq: [
@@ -192,7 +192,7 @@ module.exports = {
     ["O óleo põe-se no cabelo molhado ou seco?", "Nos dois. No húmido ajuda a desembaraçar e a controlar o frizz antes de secar; no seco dá brilho no fim. Confirma no rótulo do teu."],
     ["O óleo deixa o cabelo oleoso?", "Em excesso, sim. Usa pouco, só nas pontas, e escolhe um óleo leve se tens cabelo fino ou oleoso."],
     ["O óleo de alecrim faz crescer o cabelo?", "Não temos forma de o confirmar e nenhum óleo desta lista o promete. Se te preocupa a queda de cabelo, fala com um dermatologista."],
-    ["Para que serve o Olaplex Nº 7?", "A Olaplex apresenta-o como óleo reparador de ligações, para cabelo danificado, pintado ou descolorado. A página da Amazon.es tem pouca informação: confirma no rótulo como usar."],
-    ["Qual é o óleo de cabelo mais vendido?", "Nas pesquisas de óleos de cabelo da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o L'Oréal Elvive Óleo Extraordinário, com mais de 6 mil compras, seguido do Olaplex Nº 7."]
+    ["Para que serve o Olaplex Nº 7?", "A Olaplex apresenta-o como óleo reparador de ligações, para cabelo danificado, pintado ou descolorado. Confirma no rótulo como usar."],
+    ["Qual é o óleo de cabelo mais vendido?", "Nas pesquisas de óleos de cabelo da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o [[loreal-elvive-oleo-extraordinario|L'Oréal Elvive Óleo Extraordinário]], com mais de 6 mil compras, seguido do [[olaplex-n7-bonding-oil|Olaplex Nº 7]]."]
   ]
 };

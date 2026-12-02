@@ -70,10 +70,10 @@ module.exports = {
       html: `
 <p>Os aparelhos são as prendas que mais se usam, desde que sirvam o cabelo dela:</p>
 <ul>
-<li><strong>Seca liso com escova redonda</strong>: o ghd Helios, um secador de marca profissional pensado para acabamento liso. Vê os outros no <a href="../melhor-secador-de-cabelo/">guia dos secadores</a>.</li>
-<li><strong>Fala do Dyson Airwrap</strong>: o Shark FlexStyle seca e modela num só aparelho. As outras opções estão nas <a href="../alternativas-dyson-airwrap/">alternativas ao Airwrap</a>.</li>
-<li><strong>Alisa com prancha</strong>: a ghd Gold trabalha a uma temperatura fixa, sem botões para acertar. Mais escolhas no <a href="../melhor-prancha-de-cabelo/">guia das pranchas</a>.</li>
-<li><strong>Quer caracóis e nunca se entendeu com o modelador</strong>: o BaByliss Curl Secret Lite enrola a madeixa sozinho. Vê os outros tipos no <a href="../melhor-modelador-de-cabelo/">guia dos modeladores</a>.</li>
+<li><strong>Seca liso com escova redonda</strong>: o [[ghd-helios|ghd Helios]], um secador de marca profissional pensado para acabamento liso. Vê os outros no <a href="../melhor-secador-de-cabelo/">guia dos secadores</a>.</li>
+<li><strong>Fala do Dyson Airwrap</strong>: o [[shark-flexstyle|Shark FlexStyle]] seca e modela num só aparelho. As outras opções estão nas <a href="../alternativas-dyson-airwrap/">alternativas ao Airwrap</a>.</li>
+<li><strong>Alisa com prancha</strong>: a [[ghd-gold|ghd Gold]] trabalha a uma temperatura fixa, sem botões para acertar. Mais escolhas no <a href="../melhor-prancha-de-cabelo/">guia das pranchas</a>.</li>
+<li><strong>Quer caracóis e nunca se entendeu com o modelador</strong>: o [[babyliss-curl-secret-lite|BaByliss Curl Secret Lite]] enrola a madeixa sozinho. Vê os outros tipos no <a href="../melhor-modelador-de-cabelo/">guia dos modeladores</a>.</li>
 </ul>
 <p>Se ela usa calor quase todos os dias, junta um protetor térmico: é o passo que falta a muita gente (vê o <a href="../melhor-protetor-termico/">guia do protetor térmico</a>).</p>`
     },
@@ -83,9 +83,9 @@ module.exports = {
       html: `
 <p>Para quem já tem os aparelhos, ou para uma prenda mais pequena com ar de luxo:</p>
 <ul>
-<li><strong>Kérastase Elixir Ultime</strong>: óleo de gama alta, que se usa antes do secador e no fim, para brilho.</li>
-<li><strong>Moroccanoil Treatment Light</strong>: a versão leve do óleo da Moroccanoil, para cabelo fino ou claro. Vê os outros no <a href="../melhor-oleo-de-cabelo/">guia dos óleos de cabelo</a>.</li>
-<li><strong>OPI Infinite Shine</strong>: base e top coat de uma marca de salão, para quem pinta as unhas em casa e quer que a cor dure mais. Junta uma cor de que tenhas a certeza que ela gosta, ou deixa a cor para ela escolher. Mais no <a href="../verniz-gel-em-casa/">guia do verniz gel em casa</a>.</li>
+<li><strong>[[kerastase-elixir-ultime-huile-originale|Kérastase Elixir Ultime]]</strong>: óleo de gama alta, que se usa antes do secador e no fim, para brilho.</li>
+<li><strong>[[moroccanoil-treatment-light|Moroccanoil Treatment Light]]</strong>: a versão leve do óleo da Moroccanoil, para cabelo fino ou claro. Vê os outros no <a href="../melhor-oleo-de-cabelo/">guia dos óleos de cabelo</a>.</li>
+<li><strong>[[opi-infinite-shine-base-top-coat|OPI Infinite Shine]]</strong>: base e top coat de uma marca de salão, para quem pinta as unhas em casa e quer que a cor dure mais. Junta uma cor de que tenhas a certeza que ela gosta, ou deixa a cor para ela escolher. Mais no <a href="../verniz-gel-em-casa/">guia do verniz gel em casa</a>.</li>
 </ul>`
     },
     {
@@ -94,7 +94,7 @@ module.exports = {
       html: `
 <p>As escovas e os vernizes são as prendas mais em conta desta lista. Confirma o preço do momento na Amazon.es, sobretudo se o amigo secreto tem um valor combinado.</p>
 <ul>
-<li><strong>Tangle Teezer Ultimate Detangler</strong>: a escova desembaraçadora que serve com o cabelo seco ou molhado.</li>
+<li><strong>[[tangle-teezer-ultimate-detangler|Tangle Teezer Ultimate Detangler]]</strong>: a escova desembaraçadora que serve com o cabelo seco ou molhado.</li>
 <li><strong><a href="../melhor-escova-de-cabelo/#olivia-garden-fingerbrush-care-iconic">Olivia Garden Fingerbrush</a></strong>: javali e nylon, para dar brilho ao cabelo liso. Vê todas no <a href="../melhor-escova-de-cabelo/">guia das escovas</a>.</li>
 <li><strong><a href="../verniz-gel-em-casa/#essie-gel-couture-top-coat">Essie Gel Couture top coat</a></strong>: efeito gel sem lâmpada, em dois passos.</li>
 <li><strong><a href="../melhor-oleo-de-cabelo/#loreal-elvive-oleo-extraordinario">Óleo Extraordinário da Elvive</a></strong>: o óleo de cabelo mais comprado nas pesquisas da Amazon.es a 30 de novembro, para todos os dias.</li>
@@ -104,7 +104,7 @@ module.exports = {
       id: "mae-namorada",
       titulo: "Para a mãe, para a namorada",
       html: `
-<p>Não há uma prenda de mãe e outra de namorada: há a rotina de cada uma. Para a <strong>mãe</strong>, muitas vezes acerta o que torna o dia a dia mais fácil, como uma escova secadora leve (a <a href="../alternativas-dyson-airwrap/#babyliss-smooth-finish-1200">BaByliss Smooth Finish</a> seca e dá forma num só passo) ou um secador mais leve do que o que tem. Para a <strong>namorada</strong>, vale mais o que já a viste usar ou desejar do que uma surpresa às cegas: se fala do Airwrap, o Shark FlexStyle; se alisa todos os dias, a ghd Gold; se não sabes, um mimo como o Elixir Ultime.</p>`
+<p>Não há uma prenda de mãe e outra de namorada: há a rotina de cada uma. Para a <strong>mãe</strong>, muitas vezes acerta o que torna o dia a dia mais fácil, como uma escova secadora leve (a <a href="../alternativas-dyson-airwrap/#babyliss-smooth-finish-1200">BaByliss Smooth Finish</a> seca e dá forma num só passo) ou um secador mais leve do que o que tem. Para a <strong>namorada</strong>, vale mais o que já a viste usar ou desejar do que uma surpresa às cegas: se fala do Airwrap, o [[shark-flexstyle|Shark FlexStyle]]; se alisa todos os dias, a [[ghd-gold|ghd Gold]]; se não sabes, um mimo como o [[kerastase-elixir-ultime-huile-originale|Elixir Ultime]].</p>`
     },
     {
       id: "a-tempo",
@@ -119,10 +119,10 @@ module.exports = {
   ],
   faq: [
     ["Qual é uma boa prenda de Natal para mulher?", "Uma que entre na rotina dela: um aparelho de cabelo melhor do que o que já usa (secador, prancha, escova secadora) ou um mimo que não compra para si, como um óleo de gama alta. Olha primeiro para o cabelo dela: liso, ondulado ou com caracóis."],
-    ["Que prendas de Natal para mulher são mais baratas?", "Nesta lista, as escovas (Tangle Teezer, Olivia Garden) e os vernizes efeito gel são as opções mais em conta. Confirma o preço do momento na Amazon.es."],
+    ["Que prendas de Natal para mulher são mais baratas?", "Nesta lista, as escovas ([[tangle-teezer-ultimate-detangler|Tangle Teezer]], [[olivia-garden-fingerbrush-care-iconic|Olivia Garden]]) e os vernizes efeito gel são as opções mais em conta. Confirma o preço do momento na Amazon.es."],
     ["Que prenda dar a uma mulher de 40 anos?", "A idade diz pouco sobre o que ela usa. Repara na rotina: se seca o cabelo todos os dias, um bom secador; se alisa, uma prancha; se gosta de mimos, um óleo ou um verniz de salão."],
     ["Que prenda de Natal dar à mãe?", "Algo que torne o dia a dia mais fácil e que ela use de facto: uma escova secadora leve, um secador mais leve do que o que tem ou um óleo de cabelo de gama alta."],
-    ["E à namorada?", "O que já a viste usar ou desejar: se fala do Dyson Airwrap, o Shark FlexStyle; se alisa o cabelo, a ghd Gold; se não tens a certeza, um mimo como o Kérastase Elixir Ultime."],
+    ["E à namorada?", "O que já a viste usar ou desejar: se fala do Dyson Airwrap, o [[shark-flexstyle|Shark FlexStyle]]; se alisa o cabelo, a [[ghd-gold|ghd Gold]]; se não tens a certeza, um mimo como o [[kerastase-elixir-ultime-huile-originale|Kérastase Elixir Ultime]]."],
     ["É boa ideia oferecer beleza se não sei o que ela usa?", "Sim, se escolheres coisas que servem a quase toda a gente, como uma escova desembaraçadora ou um óleo leve. Evita cores de verniz e perfumes, que são muito pessoais."],
     ["A prenda chega antes do Natal?", "Depende do produto e do dia em que encomendas: vê a data de entrega na página da Amazon.es no momento da compra. Todas as escolhas deste guia são vendidas e enviadas pela própria Amazon."]
   ]

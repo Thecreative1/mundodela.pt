@@ -80,12 +80,12 @@ module.exports = {
       titulo: "Qual escolher para o teu tipo de pele",
       html: `
 <ul>
-<li><strong>Seca ou normal</strong>: um protetor que hidrate (Neutrogena Hydro Boost, CeraVe).</li>
-<li><strong>Mista ou oleosa</strong>: textura fluida e acabamento mate (ISDIN Fusion Water MAGIC).</li>
-<li><strong>Oleosa com borbulhas</strong>: um protetor feito para pele acneica, não comedogénico (Eucerin Oil Control).</li>
+<li><strong>Seca ou normal</strong>: um protetor que hidrate ([[neutrogena-hydro-boost-fluido-spf50|Neutrogena Hydro Boost]], [[cerave-locao-hidratante-rosto-spf50|CeraVe]]).</li>
+<li><strong>Mista ou oleosa</strong>: textura fluida e acabamento mate ([[isdin-fusion-water-magic-spf50|ISDIN Fusion Water MAGIC]]).</li>
+<li><strong>Oleosa com borbulhas</strong>: um protetor feito para pele acneica, não comedogénico ([[eucerin-oil-control-dry-touch-fps50|Eucerin Oil Control]]).</li>
 <li><strong>Sensível</strong>: prefere os sem perfume e experimenta primeiro numa zona pequena.</li>
-<li><strong>Praia, piscina, neve ou desporto</strong>: um resistente à água e ao suor (La Roche-Posay Anthelios UVMune 400).</li>
-<li><strong>Com cor</strong>: dá para trocar a base nos dias mais simples (ISDIN MAGIC Color).</li>
+<li><strong>Praia, piscina, neve ou desporto</strong>: um resistente à água e ao suor ([[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay Anthelios UVMune 400]]).</li>
+<li><strong>Com cor</strong>: dá para trocar a base nos dias mais simples ([[isdin-fusion-water-magic-color-spf50|ISDIN MAGIC Color]]).</li>
 </ul>`
     },
     {
@@ -108,13 +108,13 @@ module.exports = {
     }
   ],
   faq: [
-    ["Qual é o melhor protetor solar de rosto?", "O melhor é o que usas todos os dias. Para todos os dias e hidratar, o Neutrogena Hydro Boost; para pele oleosa, o ISDIN Fusion Water MAGIC ou o Eucerin Oil Control; para a praia, o La Roche-Posay Anthelios UVMune 400."],
+    ["Qual é o melhor protetor solar de rosto?", "O melhor é o que usas todos os dias. Para todos os dias e hidratar, o [[neutrogena-hydro-boost-fluido-spf50|Neutrogena Hydro Boost]]; para pele oleosa, o [[isdin-fusion-water-magic-spf50|ISDIN Fusion Water MAGIC]] ou o [[eucerin-oil-control-dry-touch-fps50|Eucerin Oil Control]]; para a praia, o [[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay Anthelios UVMune 400]]."],
     ["Preciso de protetor solar no inverno?", "Sim, no rosto. A radiação UVA chega com o céu nublado e através dos vidros, por isso aconselha-se protetor todas as manhãs, durante o ano inteiro."],
     ["É melhor SPF 30 ou SPF 50?", "Ambos protegem muito quando bem aplicados. O SPF 50 dá mais margem, sobretudo para quem fica muito tempo ao sol, tem pele clara ou usa retinol ou ácidos."],
-    ["Qual é o melhor protetor solar para pele oleosa?", "Um de textura fluida e acabamento mate, como o ISDIN Fusion Water MAGIC, ou, se tens borbulhas, um feito para pele acneica, como o Eucerin Oil Control Dry Touch."],
-    ["O protetor solar com cor protege?", "Sim, se tiver SPF e proteção UVA no rótulo, como o ISDIN Fusion Water MAGIC Color, que é SPF 50. A cor é um extra: a proteção vem dos filtros."],
+    ["Qual é o melhor protetor solar para pele oleosa?", "Um de textura fluida e acabamento mate, como o [[isdin-fusion-water-magic-spf50|ISDIN Fusion Water MAGIC]], ou, se tens borbulhas, um feito para pele acneica, como o [[eucerin-oil-control-dry-touch-fps50|Eucerin Oil Control Dry Touch]]."],
+    ["O protetor solar com cor protege?", "Sim, se tiver SPF e proteção UVA no rótulo, como o [[isdin-fusion-water-magic-color-spf50|ISDIN Fusion Water MAGIC Color]], que é SPF 50. A cor é um extra: a proteção vem dos filtros."],
     ["O protetor solar vai antes ou depois do creme hidratante?", "Depois. É o último passo da rotina de pele, antes da maquilhagem."],
     ["De quanto em quanto tempo devo reaplicar?", "Se estiveres ao sol, mais ou menos de duas em duas horas, e sempre depois de nadar, suar ou te secares com a toalha."],
-    ["Qual é o protetor solar de rosto mais vendido?", "Nas pesquisas de protetor solar facial da Amazon.es, a 1 de dezembro de 2026, o mais comprado era um protetor coreano vendido pela loja da marca. Entre os vendidos pela própria Amazon, o mais comprado era o Neutrogena Hydro Boost Fluido SPF 50."]
+    ["Qual é o protetor solar de rosto mais vendido?", "Nas pesquisas de protetor solar facial da Amazon.es, a 1 de dezembro de 2026, o mais comprado era um protetor coreano vendido pela loja da marca. Entre os vendidos pela própria Amazon, o mais comprado era o [[neutrogena-hydro-boost-fluido-spf50|Neutrogena Hydro Boost Fluido SPF 50]]."]
   ]
 };

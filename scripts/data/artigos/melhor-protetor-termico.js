@@ -61,13 +61,13 @@ module.exports = {
       titulo: "Para cada tipo de cabelo",
       html: `
 <h3>Cabelo fino</h3>
-<p>Procura sprays leves e usa pouco. Os que também são condicionadores podem deixar o cabelo fino sem volume. Nesta lista, o ghd Bodyguard é o que a marca descreve como leve.</p>
+<p>Procura sprays leves e usa pouco. Os que também são condicionadores podem deixar o cabelo fino sem volume. Nesta lista, o [[ghd-bodyguard|ghd Bodyguard]] é o que a marca descreve como leve.</p>
 <h3>Cabelo oleoso</h3>
 <p>Aplica só nas pontas e nos comprimentos, longe da raiz, e em pouca quantidade.</p>
 <h3>Cabelo com frizz, seco ou encaracolado</h3>
-<p>Aqui faz sentido um protetor que também condicione e discipline, como o Redken One United.</p>
+<p>Aqui faz sentido um protetor que também condicione e discipline, como o [[redken-one-united|Redken One United]].</p>
 <h3>Cabelo pintado ou loiro</h3>
-<p>Algumas marcas dizem que o produto também protege a cor, como a Revlon no UniqOne. Para cuidados de cor mais específicos, pergunta ao teu cabeleireiro.</p>`
+<p>Algumas marcas dizem que o produto também protege a cor, como a Revlon no [[revlon-uniqone-all-in-one|UniqOne]]. Para cuidados de cor mais específicos, pergunta ao teu cabeleireiro.</p>`
     },
     {
       id: "formatos",
@@ -80,8 +80,8 @@ module.exports = {
     ["Para que serve o protetor térmico?", "Deixa uma camada no cabelo antes do calor do secador, da prancha ou do modelador. As marcas dizem que reduz os danos do calor; muitos também ajudam a desembaraçar e a controlar o frizz."],
     ["O protetor térmico aplica-se no cabelo molhado ou seco?", "Depende do produto: uns são para cabelo húmido, antes do secador, outros também para cabelo seco, antes da prancha. Lê o rótulo do teu."],
     ["O protetor térmico é mesmo preciso?", "Se usas calor com frequência, é um passo simples que ajuda. Não torna o calor inofensivo: continua a usar temperaturas médias e a não insistir no mesmo sítio."],
-    ["Qual é o melhor protetor térmico para cabelo fino?", "Um spray leve, usado em pouca quantidade. Nesta lista, o ghd Bodyguard é o que a marca descreve como leve e invisível."],
+    ["Qual é o melhor protetor térmico para cabelo fino?", "Um spray leve, usado em pouca quantidade. Nesta lista, o [[ghd-bodyguard|ghd Bodyguard]] é o que a marca descreve como leve e invisível."],
     ["Posso usar protetor térmico no cabelo oleoso?", "Sim, mas só nos comprimentos e nas pontas, longe da raiz, e em pouca quantidade."],
-    ["Qual é o protetor térmico mais vendido?", "Nas pesquisas de protetores térmicos da Amazon.es, o mais comprado no último mês era, a 29 de novembro de 2026, o Revlon Professional UniqOne, com mais de 7 mil compras."]
+    ["Qual é o protetor térmico mais vendido?", "Nas pesquisas de protetores térmicos da Amazon.es, o mais comprado no último mês era, a 29 de novembro de 2026, o [[revlon-uniqone-all-in-one|Revlon Professional UniqOne]], com mais de 7 mil compras."]
   ]
 };

@@ -128,6 +128,8 @@ function write(rel, content) {
   const file = path.join(SITE, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const old = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null;
+  const solta = /\[\[[a-z0-9-]+\|[^\]]*\]\]/.exec(content);
+  if (solta) throw new Error(`${rel}: menção a produto por ligar (${solta[0]}): falta passar o texto por ligarProdutos`);
   escritos.push(rel);
   if (old === content) return console.log("igual   " + rel);
   fs.writeFileSync(file, content);
@@ -141,6 +143,25 @@ const linkGuiaProduto = (p, root) => {
   const g = guiaDaCategoria(p.categoria);
   return g ? `<a class="m-shop-guide" href="${root}revista/${g.slug}/#${p.slug}">Guia: ${esc(CATEGORIAS[p.categoria].titulo.toLowerCase())} →</a>` : "";
 };
+// Menções a outros produtos (02/12, pedido do utilizador: "quando falamos de outros produtos temos que linkar
+// para esse produto"). Nos dados escreve-se [[slug|texto]] (fichas do catálogo, secções, perguntas e teste dos
+// guias) e o build liga ao cartão do produto: na mesma página (#slug) se o cartão lá estiver, senão no guia do
+// produto. Liga-se a 1.ª menção de cada produto em cada bloco; marcas sozinhas ("segundo a Remington") não.
+// ctx: { naPagina: slugs com cartão nesta página, root: caminho até à raiz do site }.
+const MENCAO = /\[\[([a-z0-9-]+)\|([^\]|]+)\]\]/g;
+function ligarProdutos(html, ctx) {
+  return html.replace(MENCAO, (_, slug, txt) => {
+    const p = PRODUTOS.find((x) => x.slug === slug);
+    if (!p) throw new Error(`Menção a um produto que não existe: [[${slug}|${txt}]]`);
+    if ((ctx.naPagina || []).includes(slug)) return `<a href="#${slug}">${txt}</a>`;
+    const g = guiaDaCategoria(p.categoria);
+    if (!g || !g.escolhas.includes(slug)) throw new Error(`Menção a "${slug}": o produto não está no guia da categoria dele`);
+    return `<a href="${ctx.root}revista/${g.slug}/#${slug}">${txt}</a>`;
+  });
+}
+const textoLigado = (s, ctx) => ligarProdutos(esc(s), ctx);
+const semMencoes = (s) => String(s).replace(MENCAO, "$2");
+
 // Botão de compra (cartões, teste e comparação): o mesmo texto em todo o lado, a seta é só decoração.
 const botaoAmazon = (p, cls = "") => `<a class="btn btn-primary m-buy${cls ? " " + cls : ""}" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es <span class="m-buy-arrow" aria-hidden="true">↗</span></a>`;
 // opts.guiaRoot: na loja, junta "Guia: … →" no fim do cartão (nos guias não, o cartão já está no guia).
@@ -148,20 +169,22 @@ const botaoAmazon = (p, cls = "") => `<a class="btn btn-primary m-buy${cls ? " "
 // 02/12 (template editorial): o "porquê" e o "Compra/Evita" à vista, o botão logo a seguir e a ficha técnica
 // dobrada (no telemóvel o cartão ficava com ~930 px); a ficha continua no HTML, só fechada.
 // A foto do produto (Creators API) fica ao lado do nome e do "porquê"; sem foto, o cartão fica como era.
+// opts.ctx: para ligar as menções a outros produtos (ver ligarProdutos).
 function cartaoEscolha(p, nivelTitulo, opts = {}) {
   const h = nivelTitulo || "h3";
-  const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  const t = (s) => textoLigado(s, opts.ctx);
+  const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${t(v)}</dd></div>`).join("");
   const num = opts.numero ? String(opts.numero).padStart(2, "0") : "";
   return `<article class="m-pick" id="${p.slug}">
   <header class="m-pick-head">${num ? `<span class="m-pick-num" aria-hidden="true">${num}</span>` : ""}<span class="m-pick-role">${esc(p.papel)}</span></header>
   <div class="m-pick-intro">
     <${h} class="m-pick-name">${esc(p.nome)}</${h}>
-    <p class="m-pick-why">${esc(p.porque)}</p>
+    <p class="m-pick-why">${t(p.porque)}</p>
     ${marcaFoto(p.asin, "escolha")}
   </div>
   <div class="m-decide">
-    <p class="m-yes"><strong>Compra este se</strong> ${esc(p.compraSe)}</p>
-    <p class="m-no"><strong>Evita este se</strong> ${esc(p.evitaSe)}</p>
+    <p class="m-yes"><strong>Compra este se</strong> ${t(p.compraSe)}</p>
+    <p class="m-no"><strong>Evita este se</strong> ${t(p.evitaSe)}</p>
   </div>
   ${botaoAmazon(p)}
   <details class="m-spec">
@@ -203,7 +226,7 @@ function testeHtml(a) {
     return `        <div class="m-quiz-result" data-r="${i}" data-produto="${p.slug}" hidden>
           <p class="m-quiz-result-kicker">${esc(q.resultado)} <span aria-hidden="true">· n.º ${n} do guia</span></p>
           <h3>${esc(p.nome)}</h3>
-          <p class="m-quiz-result-why">${esc(r.porque)}</p>
+          <p class="m-quiz-result-why">${textoLigado(r.porque, { naPagina: a.escolhas, root: "../../" })}</p>
           ${marcaFoto(p.asin, "teste")}
           <div class="m-quiz-actions">${botaoAmazon(p)}<a class="m-quiz-more" href="#${p.slug}">Ler a ficha completa <span aria-hidden="true">↓</span></a></div>
         </div>`;
@@ -243,7 +266,7 @@ function ladoALadoHtml(a, escolhas) {
     const v = vol(p);
     const volume = c.volume ? (v
       ? `<td class="m-compare-vol" data-label="Volume"><span>${esc(v)}</span><span class="m-vol-bar" style="--v:${(ml(v) / maxMl).toFixed(2)}" aria-hidden="true"></span></td>`
-      : `<td class="m-compare-vol is-none" data-label="Volume"><span>não indicado</span></td>`) : "";
+      : `<td class="m-compare-vol is-none" data-label="Volume"><span aria-hidden="true">—</span></td>`) : "";
     return `        <tr>
           <th scope="row"><a href="#${p.slug}"><span class="m-compare-num" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>${esc(p.nome)}</a></th>${celulas}${volume}
           <td class="m-compare-buy"><a class="m-compare-link" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço <span aria-hidden="true">↗</span></a></td>
@@ -277,8 +300,8 @@ const fotoSeccao = (f) => {
       <figcaption>${esc(f.credito)}</figcaption>
     </figure>`;
 };
-const seccaoHtml = (s) => `  <section id="${s.id}" class="m-section m-section--n${s.estilo ? " m-section--" + s.estilo : ""}">
-    <h2>${esc(s.titulo)}</h2>${s.foto ? fotoSeccao(s.foto) : ""}${s.html}
+const seccaoHtml = (s, ctx) => `  <section id="${s.id}" class="m-section m-section--n${s.estilo ? " m-section--" + s.estilo : ""}">
+    <h2>${esc(s.titulo)}</h2>${s.foto ? fotoSeccao(s.foto) : ""}${ligarProdutos(s.html, ctx)}
   </section>${s.destaque ? `
   <aside class="m-pull" aria-hidden="true"><p>${esc(s.destaque)}</p></aside>` : ""}`;
 
@@ -318,6 +341,7 @@ function renderArtigo(a) {
   // Sem capa (ainda sem foto aprovada): sem figura nem imagem no schema; o og:image fica o logótipo.
   const imgAbs = a.capa ? CONFIG.SITE_URL + a.capa.src : null;
   const escolhas = a.escolhas.map(produto);
+  const ctxGuia = { naPagina: a.escolhas, root: "../../" };
   if (!CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
   const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
 
@@ -350,16 +374,16 @@ ${testeHtml(a)}
   <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
     <p>Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}). Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
-    <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1 })).join("\n")}</div>
+    <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1, ctx: ctxGuia })).join("\n")}</div>
   </section>
 
 ${ladoALadoHtml(a, escolhas)}
 
-${a.seccoes.map(seccaoHtml).join("\n\n")}
+${a.seccoes.map((s) => seccaoHtml(s, ctxGuia)).join("\n\n")}
 
   <section id="perguntas" class="m-section m-section--n m-faq">
     <h2>Perguntas frequentes</h2>
-${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join("\n")}
+${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLigado(r, ctxGuia)}</p></details>`).join("\n")}
   </section>
 
   <section id="como-escolhemos" class="m-section m-method">
@@ -408,7 +432,7 @@ ${relacionadosHtml(a)}
       },
       {
         "@context": "https://schema.org", "@type": "FAQPage",
-        mainEntity: a.faq.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: r } }))
+        mainEntity: a.faq.map(([q, r]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: semMencoes(r) } }))
       }
     ]
   });
@@ -482,7 +506,7 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
   })}
 <div class="container m-hub">
   <p class="m-disclosure">${AVISO_AFILIADO} Nenhuma marca paga para aparecer aqui.</p>
-  <div class="m-picks m-picks--grid">${itens.map((p) => cartaoEscolha(p, "h2", { guiaRoot: "../../" })).join("\n")}</div>
+  <div class="m-picks m-picks--grid">${itens.map((p) => cartaoEscolha(p, "h2", { guiaRoot: "../../", ctx: { naPagina: itens.map((x) => x.slug), root: "../../" } })).join("\n")}</div>
 ${maisNaLoja(cat, info)}
 </div>`
   }));
@@ -502,7 +526,7 @@ const cartaoLoja = (p, h) => `<article class="m-shop-card">
       ${marcaFoto(p.asin, "loja")}
       <span class="m-pick-role">${esc(p.papel)}</span>
       <${h} class="m-shop-name">${esc(p.nome)}</${h}>
-      <p class="m-shop-why">${esc(p.porque)}</p>
+      <p class="m-shop-why">${textoLigado(p.porque, { root: "../" })}</p>
       <a class="btn btn-primary m-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es ↗</a>
       ${linkGuiaProduto(p, "../")}
     </article>`;

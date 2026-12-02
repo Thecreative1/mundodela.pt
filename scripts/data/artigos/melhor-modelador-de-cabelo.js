@@ -53,10 +53,10 @@ module.exports = {
       html: `
 <p>BaByliss é uma marca, mas em Portugal o nome ficou para qualquer modelador de caracóis. Nesta lista há modeladores da BaByliss e de outras marcas. O que interessa é o tipo:</p>
 <ul>
-<li><strong>De pinça</strong>: um cilindro com uma mola que prende a ponta da madeixa. É o mais fácil para começar (Cecotec CurlClip, BaByliss C332E, Rowenta CF2133).</li>
-<li><strong>Cónico</strong>: mais fino na ponta e largo na base; dá caracóis com ar mais natural, mas pede mais jeito (Remington Pearl).</li>
-<li><strong>Automático</strong>: puxa a madeixa para dentro e enrola-a sozinho (BaByliss Curl Secret Lite).</li>
-<li><strong>Ondulador</strong>: dois ou três cilindros que se fecham sobre o cabelo e fazem ondas em vez de caracóis (Cecotec RitualCare Summer Waves).</li>
+<li><strong>De pinça</strong>: um cilindro com uma mola que prende a ponta da madeixa. É o mais fácil para começar ([[cecotec-surfcare-curlclip-25|Cecotec CurlClip]], [[babyliss-c332e-32|BaByliss C332E]], [[rowenta-cf2133-16|Rowenta CF2133]]).</li>
+<li><strong>Cónico</strong>: mais fino na ponta e largo na base; dá caracóis com ar mais natural, mas pede mais jeito ([[remington-pearl-conico-13-25|Remington Pearl]]).</li>
+<li><strong>Automático</strong>: puxa a madeixa para dentro e enrola-a sozinho ([[babyliss-curl-secret-lite|BaByliss Curl Secret Lite]]).</li>
+<li><strong>Ondulador</strong>: dois ou três cilindros que se fecham sobre o cabelo e fazem ondas em vez de caracóis ([[cecotec-ritualcare-2000-summer-waves|Cecotec RitualCare Summer Waves]]).</li>
 </ul>
 <p>Se o que queres é secar e modelar com ar, sem placas quentes, vê as <a href="../alternativas-dyson-airwrap/">alternativas ao Dyson Airwrap</a>.</p>`
     },
@@ -99,12 +99,12 @@ module.exports = {
     }
   ],
   faq: [
-    ["Qual é o melhor «babyliss» para começar?", "Um modelador de pinça de 25 mm, como o Cecotec SurfCare CurlClip, que é também o mais comprado nas pesquisas da Amazon.es. Se não te entendes com a pinça, um automático como o BaByliss Curl Secret Lite."],
-    ["Qual é o melhor modelador para cabelo curto?", "Um de cilindro fino, entre 16 e 25 mm. Nesta lista, o Rowenta CF2133 de 16 mm."],
-    ["Qual é o melhor modelador para cabelo comprido?", "Para caracóis largos e ondas soltas, um de 32 mm como o BaByliss C332E; para ondas rápidas, um ondulador como o Cecotec RitualCare Summer Waves."],
+    ["Qual é o melhor «babyliss» para começar?", "Um modelador de pinça de 25 mm, como o [[cecotec-surfcare-curlclip-25|Cecotec SurfCare CurlClip]], que é também o mais comprado nas pesquisas da Amazon.es. Se não te entendes com a pinça, um automático como o [[babyliss-curl-secret-lite|BaByliss Curl Secret Lite]]."],
+    ["Qual é o melhor modelador para cabelo curto?", "Um de cilindro fino, entre 16 e 25 mm. Nesta lista, o [[rowenta-cf2133-16|Rowenta CF2133]] de 16 mm."],
+    ["Qual é o melhor modelador para cabelo comprido?", "Para caracóis largos e ondas soltas, um de 32 mm como o [[babyliss-c332e-32|BaByliss C332E]]; para ondas rápidas, um ondulador como o [[cecotec-ritualcare-2000-summer-waves|Cecotec RitualCare Summer Waves]]."],
     ["Qual é a diferença entre modelador de pinça e cónico?", "O de pinça prende a ponta da madeixa e é mais fácil de usar. O cónico é mais fino na ponta e largo na base: dá caracóis mais naturais, mas pede mais jeito."],
     ["Que temperatura devo usar no modelador?", "Mais baixa em cabelo fino, pintado ou descolorado, e mais alta em cabelo grosso. Começa baixo e sobe só se o caracol não pegar."],
     ["Como faço os caracóis durar mais?", "Cabelo bem seco, madeixas pequenas e deixa cada caracol arrefecer sem mexer. Um pouco de laca no fim ajuda."],
-    ["Qual é o modelador de cabelo mais vendido?", "Nas pesquisas de modeladores da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o Cecotec SurfCare CurlClip de 25 mm, com mais de mil compras."]
+    ["Qual é o modelador de cabelo mais vendido?", "Nas pesquisas de modeladores da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o [[cecotec-surfcare-curlclip-25|Cecotec SurfCare CurlClip]] de 25 mm, com mais de mil compras."]
   ]
 };

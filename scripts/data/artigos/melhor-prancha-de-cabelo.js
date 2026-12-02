@@ -45,13 +45,13 @@ module.exports = {
       titulo: "Como escolher uma prancha",
       html: `
 <h3>Temperatura: escolhe tu</h3>
-<p>Quanto mais fino ou frágil o cabelo, menos calor precisa. Regra geral, cabelo fino ou pintado alisa a temperaturas mais baixas e cabelo grosso ou com muito frizz precisa das mais altas. Por isso conta ter vários níveis e um ecrã que mostre a temperatura. A exceção desta lista é a ghd Gold, que trabalha a uma temperatura fixa (185 °C, segundo a ficha).</p>
+<p>Quanto mais fino ou frágil o cabelo, menos calor precisa. Regra geral, cabelo fino ou pintado alisa a temperaturas mais baixas e cabelo grosso ou com muito frizz precisa das mais altas. Por isso conta ter vários níveis e um ecrã que mostre a temperatura. A exceção desta lista é a [[ghd-gold|ghd Gold]], que trabalha a uma temperatura fixa (185 °C, segundo a ficha).</p>
 <h3>Placas: cerâmica, turmalina, titânio</h3>
 <p>Todas as pranchas desta lista têm placas de cerâmica, umas com turmalina, titânio ou outros revestimentos. As marcas dizem que estes revestimentos espalham melhor o calor e deixam a placa deslizar. Na prática, pesa mais a temperatura que usas e o número de passagens do que o nome do revestimento.</p>
 <h3>Largura das placas</h3>
 <ul>
-<li><strong>Estreitas</strong> (como na Remington S8593 e na Ceramic Slim): mais versáteis, chegam perto da raiz e dão para fazer ondas.</li>
-<li><strong>Largas</strong> (como na Shine Therapy): apanham mais cabelo de cada vez e poupam tempo em cabelo comprido.</li>
+<li><strong>Estreitas</strong> (como na [[remington-s8593-ecra-digital|Remington S8593]] e na [[remington-ceramic-slim|Ceramic Slim]]): mais versáteis, chegam perto da raiz e dão para fazer ondas.</li>
+<li><strong>Largas</strong> (como na [[remington-shine-therapy-s8550|Shine Therapy]]): apanham mais cabelo de cada vez e poupam tempo em cabelo comprido.</li>
 </ul>
 <h3>Segurança e viagem</h3>
 <p>Procura <strong>desligar automático</strong> (todas as desta lista que o indicam desligam entre 30 e 60 minutos sem uso), <strong>cabo giratório</strong> e, se viajas para fora da Europa, <strong>tensão universal</strong>.</p>`
@@ -68,7 +68,7 @@ module.exports = {
 <li>faz madeixas finas e <strong>uma passagem</strong> lenta em vez de várias rápidas;</li>
 <li>dá uns dias de folga ao cabelo sempre que puderes.</li>
 </ul>
-<p>Os sensores de temperatura (como na Remington S8593 e na ghd Gold) servem, segundo as marcas, para evitar picos de calor. Ajudam, mas não substituem estes cuidados. Se o cabelo começar a partir, fala com o teu cabeleireiro.</p>`
+<p>Os sensores de temperatura (como na [[remington-s8593-ecra-digital|Remington S8593]] e na [[ghd-gold|ghd Gold]]) servem, segundo as marcas, para evitar picos de calor. Ajudam, mas não substituem estes cuidados. Se o cabelo começar a partir, fala com o teu cabeleireiro.</p>`
     },
     {
       id: "vapor",
@@ -90,6 +90,6 @@ module.exports = {
     ["Prancha de cerâmica ou de titânio?", "As marcas dizem que ambos os revestimentos espalham bem o calor. Pesa mais a temperatura que usas e o número de passagens do que o nome do revestimento."],
     ["Posso usar a prancha no cabelo molhado?", "Não, a não ser que o manual da tua prancha diga o contrário: as pranchas comuns são para cabelo bem seco."],
     ["Placas largas ou estreitas?", "Estreitas para cabelo curto a médio e para fazer ondas; largas para cabelo comprido, porque apanham mais cabelo de cada vez."],
-    ["Qual é a prancha de cabelo mais vendida?", "Nas pesquisas de pranchas da Amazon.es, as duas com mais compras no último mês eram, a 29 de novembro de 2026, a Remington com ecrã digital (S8593) e a ghd Gold, ambas com mais de 3 mil compras."]
+    ["Qual é a prancha de cabelo mais vendida?", "Nas pesquisas de pranchas da Amazon.es, as duas com mais compras no último mês eram, a 29 de novembro de 2026, a [[remington-s8593-ecra-digital|Remington com ecrã digital (S8593)]] e a [[ghd-gold|ghd Gold]], ambas com mais de 3 mil compras."]
   ]
 };

@@ -29,7 +29,7 @@ module.exports = [
       ["Filtro", "grelha de trás amovível, para limpar"]
     ],
     compraSe: "queres um secador para o dia a dia que seque depressa e te deixe usar o difusor nos dias de caracóis ou ondas.",
-    evitaSe: "precisas de afinar muito o fluxo de ar: só tem duas velocidades. A Cecotec também não indica o peso na página.",
+    evitaSe: "precisas de afinar muito o fluxo de ar: só tem duas velocidades.",
     fonte: { data: "2026-11-27", vendedor: "Amazon" }
   },
   {
@@ -95,7 +95,7 @@ module.exports = [
     nome: "Remington Ionic Dry 2200 (D3198)",
     categoria: "secadores",
     papel: "O mais simples e leve, entre os mais comprados",
-    porque: "Com o IoniCare 5200, é o secador com mais compras nas pesquisas de secadores da Amazon.es. Faz o essencial sem extras: 2200 W, iões, ar frio, concentrador e difusor, num corpo de 580 g.",
+    porque: "Com o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]], é o secador com mais compras nas pesquisas de secadores da Amazon.es. Faz o essencial sem extras: 2200 W, iões, ar frio, concentrador e difusor, num corpo de 580 g.",
     factos: [
       ["Potência", "2200 W"],
       ["Ajustes", "3 temperaturas e 2 velocidades, com jato de ar frio"],
@@ -106,7 +106,7 @@ module.exports = [
       ["Filtro", "grelha de trás amovível, para limpar"]
     ],
     compraSe: "queres um secador leve e sem complicações para o dia a dia, com difusor para os dias de ondas ou caracóis.",
-    evitaSe: "tens muito cabelo, comprido e grosso, e secas todos os dias: o PROluxe tem mais potência e um cabo mais comprido. A Remington não indica o tipo de motor.",
+    evitaSe: "tens muito cabelo, comprido e grosso, e secas todos os dias: o [[remington-proluxe|PROluxe]] tem mais potência e um cabo mais comprido.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -126,7 +126,7 @@ module.exports = [
       ["Extras", "cabo giratório 360°, argola para pendurar e bolsa para guardar"]
     ],
     compraSe: "tens caracóis ou ondas, usas difusor quase sempre e queres afinar o calor e a velocidade em vez de secar no máximo.",
-    evitaSe: "queres um secador leve: a ficha técnica indica 930 g, bem mais do que os 580 g do Ionic Dry 2200. Se só secas e pronto, os acessórios a mais ficam na gaveta.",
+    evitaSe: "queres um secador leve: a ficha técnica indica 930 g, bem mais do que os 580 g do [[remington-ionic-dry-2200|Ionic Dry 2200]]. Se só secas e pronto, os acessórios a mais ficam na gaveta.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -145,7 +145,7 @@ module.exports = [
       ["Cabo", "3 m"]
     ],
     compraSe: "secas o cabelo liso com escova redonda quase todos os dias e queres um secador de marca profissional, preciso e mais silencioso.",
-    evitaSe: "tens caracóis e usas difusor: a página da Amazon.es não indica difusor na caixa. É um secador de gama alta: se só precisas do essencial, o IoniCare 5200 ou o Ionic Dry 2200 fazem-no.",
+    evitaSe: "tens caracóis e secas com difusor: não é indicado para isso. É um secador de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -162,7 +162,7 @@ module.exports = [
       ["O que a marca diz", "junta 10 benefícios, entre eles proteção do calor, controlo do frizz e proteção da cor"]
     ],
     compraSe: "queres um só produto para desembaraçar e proteger antes do secador, sem uma rotina de cinco frascos.",
-    evitaSe: "tens cabelo muito fino ou oleoso e ficas com ele pesado com facilidade: por ser também condicionador, usa pouco e só nas pontas, ou escolhe um spray mais leve como o ghd Bodyguard.",
+    evitaSe: "tens cabelo muito fino ou oleoso e ficas com ele pesado com facilidade: por ser também condicionador, usa pouco e só nas pontas, ou escolhe um spray mais leve como o [[ghd-bodyguard|ghd Bodyguard]].",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -196,7 +196,7 @@ module.exports = [
       ["Para", "todos os tipos de cabelo, segundo a ghd"]
     ],
     compraSe: "tens cabelo fino ou que pesa com facilidade e usas prancha ou secador quase todos os dias.",
-    evitaSe: "queres um produto que também trate o frizz ou desembarace bem: este foca-se na proteção. A página não indica o volume do frasco.",
+    evitaSe: "queres um produto que também trate o frizz ou desembarace bem: este foca-se na proteção.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -215,7 +215,7 @@ module.exports = [
       ["Extras", "cabo giratório e estojo resistente ao calor"]
     ],
     compraSe: "queres uma prancha para o dia a dia em que escolhes a temperatura certa no ecrã, e as placas estreitas também te deixam fazer ondas.",
-    evitaSe: "tens cabelo muito comprido e grosso: as placas estreitas apanham menos cabelo de cada vez do que as largas da Shine Therapy.",
+    evitaSe: "tens cabelo muito comprido e grosso: as placas estreitas apanham menos cabelo de cada vez do que as largas da [[remington-shine-therapy-s8550|Shine Therapy]].",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -270,7 +270,7 @@ module.exports = [
       ["Extras", "tapete resistente ao calor"]
     ],
     compraSe: "tens cabelo grosso, ondulado ou com muito frizz e precisas de temperaturas altas para o alisar.",
-    evitaSe: "tens cabelo fino ou pintado: vais usar só as temperaturas mais baixas. A página não indica o peso nem o tempo de aquecimento.",
+    evitaSe: "tens cabelo fino ou pintado: vais usar só as temperaturas mais baixas.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -398,7 +398,7 @@ module.exports = [
       ["Como se usa", "de meios a pontas, em cabelo húmido ou seco: depois de lavar, antes de pentear ou no fim"]
     ],
     compraSe: "queres um óleo simples e fácil de encontrar para dar brilho e disciplinar o frizz no dia a dia.",
-    evitaSe: "o teu cabelo é muito fino e fica pesado com facilidade: usa uma gota, ou escolhe o Moroccanoil Light.",
+    evitaSe: "o teu cabelo é muito fino e fica pesado com facilidade: usa uma gota, ou escolhe o [[moroccanoil-treatment-light|Moroccanoil Light]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -414,7 +414,7 @@ module.exports = [
       ["Com", "aloé, segundo o título da página"]
     ],
     compraSe: "já usas a rotina Olaplex ou tens cabelo pintado, descolorado ou com madeixas e queres acabar com um óleo da mesma marca.",
-    evitaSe: "queres saber ao pormenor o que estás a comprar pela página: a da Amazon.es tem pouca informação. O frasco é pequeno (30 ml).",
+    evitaSe: "não pintas nem descoloras o cabelo: a Olaplex pensa-o para cabelo danificado, pintado ou descolorado. O frasco é pequeno (30 ml).",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -431,7 +431,7 @@ module.exports = [
       ["Para", "todos os tipos de cabelo, sobretudo baço ou danificado, segundo a marca"]
     ],
     compraSe: "queres um óleo de gama alta que sirva para antes do secador e para o brilho no fim.",
-    evitaSe: "o orçamento conta: para brilho e frizz no dia a dia, o Elvive faz o essencial.",
+    evitaSe: "o orçamento conta: para brilho e frizz no dia a dia, o [[loreal-elvive-oleo-extraordinario|Elvive]] faz o essencial.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -481,7 +481,7 @@ module.exports = [
       ["O que a marca diz", "tem um purificador de metais que protege o cabelo"]
     ],
     compraSe: "o que mais te importa é o brilho e queres um óleo de marca de cabeleireiro.",
-    evitaSe: "procuras sobretudo nutrição para cabelo muito seco: o OGX ou o Elvive são mais pensados para isso. A página não indica o volume do frasco.",
+    evitaSe: "procuras sobretudo nutrição para cabelo muito seco: o [[ogx-argan-oil-of-morocco|OGX]] ou o [[loreal-elvive-oleo-extraordinario|Elvive]] são mais pensados para isso.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -498,7 +498,7 @@ module.exports = [
       ["Como se usa", "no cabelo molhado, de meios a pontas, 2 a 5 minutos, e enxaguar"]
     ],
     compraSe: "pintas o cabelo ou fazes madeixas e queres uma máscara de marca de cabeleireiro para usar em casa.",
-    evitaSe: "o teu cabelo é natural e só está um pouco seco: uma máscara de supermercado, como a Pantene, faz o essencial.",
+    evitaSe: "o teu cabelo é natural e só está um pouco seco: uma máscara de supermercado, como a [[pantene-repara-protege-mascara|Pantene]], faz o essencial.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -515,7 +515,7 @@ module.exports = [
       ["Como se usa", "no cabelo molhado, massajar, deixar uns minutos e enxaguar"]
     ],
     compraSe: "queres uma máscara simples para usar uma ou duas vezes por semana, sem ir para as marcas de cabeleireiro.",
-    evitaSe: "tens cabelo muito danificado por descolorações: aí faz mais sentido uma máscara pensada para cabelo pintado. A página não indica o volume.",
+    evitaSe: "tens cabelo muito danificado por descolorações: aí faz mais sentido uma máscara pensada para cabelo pintado.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -548,7 +548,7 @@ module.exports = [
       ["Também", "ajuda a desembaraçar"]
     ],
     compraSe: "o teu cabelo parte com facilidade quando o escovas ou penteias e queres uma máscara de marca profissional.",
-    evitaSe: "o teu problema é só falta de brilho: a Ziaja ou a Pantene chegam. A página não indica o volume.",
+    evitaSe: "o teu problema é só falta de brilho: a [[ziaja-mascara-cabelo-proteinas-leite|Ziaja]] ou a [[pantene-repara-protege-mascara|Pantene]] chegam.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -565,7 +565,7 @@ module.exports = [
       ["Como se usa", "depois do champô e da toalha, nos comprimentos e pontas, 3 a 5 minutos, e enxaguar"]
     ],
     compraSe: "tens cabelo muito seco, fino a médio, e queres uma máscara de gama alta que não pese.",
-    evitaSe: "tens cabelo grosso: a Kérastase indica esta para cabelo fino a médio. Se o orçamento conta, a Pantene ou a Ziaja fazem o básico.",
+    evitaSe: "tens cabelo grosso: a Kérastase indica esta para cabelo fino a médio. Se o orçamento conta, a [[pantene-repara-protege-mascara|Pantene]] ou a [[ziaja-mascara-cabelo-proteinas-leite|Ziaja]] fazem o básico.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -583,7 +583,7 @@ module.exports = [
       ["Peso", "340 g, segundo a ficha técnica"]
     ],
     compraSe: "queres o teu primeiro \"babyliss\": um modelador de pinça simples, para caracóis médios, com luva para não te queimares.",
-    evitaSe: "queres caracóis muito largos e soltos em cabelo comprido: o de 32 mm da BaByliss é mais indicado.",
+    evitaSe: "queres caracóis muito largos e soltos em cabelo comprido: o [[babyliss-c332e-32|de 32 mm da BaByliss]] é mais indicado.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -601,7 +601,7 @@ module.exports = [
       ["Peso", "303 g, segundo a ficha técnica"]
     ],
     compraSe: "tens cabelo médio a comprido e queres caracóis largos ou ondas soltas, com controlo fino da temperatura.",
-    evitaSe: "tens cabelo curto: um barril de 32 mm faz pouco em cabelo curto. Para caracóis pequenos, o Rowenta de 16 mm.",
+    evitaSe: "tens cabelo curto: um barril de 32 mm faz pouco em cabelo curto. Para caracóis pequenos, o [[rowenta-cf2133-16|Rowenta de 16 mm]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -620,7 +620,7 @@ module.exports = [
       ["Peso", "395 g, segundo a ficha técnica"]
     ],
     compraSe: "queres ondas e caracóis com aspeto mais natural (o modelo diz servir para caracóis em espiral e ondas de praia) e já tens alguma prática.",
-    evitaSe: "é o teu primeiro modelador e queres facilidade: os modeladores cónicos pedem mais jeito do que os de pinça. Aí, o CurlClip ou o automático da BaByliss.",
+    evitaSe: "é o teu primeiro modelador e queres facilidade: os modeladores cónicos pedem mais jeito do que os de pinça. Aí, o [[cecotec-surfcare-curlclip-25|CurlClip]] ou o [[babyliss-curl-secret-lite|automático da BaByliss]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -728,7 +728,7 @@ module.exports = [
       ["Duração", "a OPI diz que dura até 11 dias"]
     ],
     compraSe: "gostas de cores de marca de salão e não te importas de dar mais um passo para uma manicure mais cuidada.",
-    evitaSe: "queres rapidez: os sistemas de dois passos (Essie, Sally Hansen, Rimmel) são mais rápidos.",
+    evitaSe: "queres rapidez: os sistemas de dois passos ([[essie-gel-couture-top-coat|Essie]], [[sally-hansen-miracle-gel-top-coat|Sally Hansen]], [[rimmel-super-gel-top-coat|Rimmel]]) são mais rápidos.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -762,7 +762,7 @@ module.exports = [
       ["Com", "óleo de amêndoa, óleo de jojoba e manteiga de karité, segundo a Revlon"]
     ],
     compraSe: "queres um top coat de efeito gel para a cor Gel Envy, com brilho e uma aplicação generosa.",
-    evitaSe: "procuras o sistema mais vendido ou mais fácil de encontrar em loja: aí, Essie ou Rimmel.",
+    evitaSe: "procuras o sistema mais vendido ou mais fácil de encontrar em loja: aí, [[essie-gel-couture-top-coat|Essie]] ou [[rimmel-super-gel-top-coat|Rimmel]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -781,7 +781,7 @@ module.exports = [
       ["Evitar", "o contorno dos olhos"]
     ],
     compraSe: "nunca usaste retinol e queres um sérum de concentração baixa, com instruções claras para a pele se habituar.",
-    evitaSe: "já usas retinol há muito tempo e a tua pele tolera concentrações mais altas: aí faz mais sentido o The Ordinary 1%.",
+    evitaSe: "já usas retinol há muito tempo e a tua pele tolera concentrações mais altas: aí faz mais sentido o [[the-ordinary-retinol-1-esqualano|The Ordinary 1%]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -808,7 +808,7 @@ module.exports = [
     nome: "Olay Retinol 24 (creme de noite)",
     categoria: "retinol",
     papel: "Em creme, retinol e hidratante num só",
-    porque: "Em vez de sérum, um creme de noite que junta o retinoide e o hidratante: um passo a menos. A Olay não indica a concentração na página.",
+    porque: "Em vez de sérum, um creme de noite que junta o retinoide e o hidratante: um passo a menos.",
     factos: [
       ["Formato", "creme de noite, 50 ml"],
       ["Com", "complexo retinoide e vitamina E, segundo a Olay"],
@@ -980,7 +980,7 @@ module.exports = [
       ["Volume", "50 ml"]
     ],
     compraSe: "tens pele mista ou oleosa, não suportas o brilho de alguns protetores e queres uma textura que desapareça logo.",
-    evitaSe: "tens pele muito seca: o acabamento mate pode saber a pouco, e um protetor mais hidratante (CeraVe, Neutrogena) faz mais sentido.",
+    evitaSe: "tens pele muito seca: o acabamento mate pode saber a pouco, e um protetor mais hidratante ([[cerave-locao-hidratante-rosto-spf50|CeraVe]], [[neutrogena-hydro-boost-fluido-spf50|Neutrogena]]) faz mais sentido.",
     fonte: { data: "2026-12-01", vendedor: "Amazon" }
   },
   {
@@ -1024,7 +1024,7 @@ module.exports = [
     nome: "ISDIN Fusion Water MAGIC Color SPF 50",
     categoria: "protetores-solares",
     papel: "Com cor, em vez da base",
-    porque: "A versão com cor do Fusion Water: a mesma proteção e textura leve, com uma cobertura natural que uniformiza o tom. É o que muita gente procura quando escreve \"protetor solar com cor\".",
+    porque: "A versão com cor do [[isdin-fusion-water-magic-spf50|Fusion Water]]: a mesma proteção e textura leve, com uma cobertura natural que uniformiza o tom. É o que muita gente procura quando escreve \"protetor solar com cor\".",
     factos: [
       ["Proteção", "SPF 50, UVA, UVB, luz azul e IR-A, segundo a marca"],
       ["Cor", "3 tons, cobertura natural"],

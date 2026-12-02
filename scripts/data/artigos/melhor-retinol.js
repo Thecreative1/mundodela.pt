@@ -55,7 +55,7 @@ module.exports = {
       html: `
 <ol>
 <li><strong>Começa com concentração baixa</strong> (por exemplo 0,2%) e só sobe quando a pele já tolera.</li>
-<li><strong>Vai devagar</strong>: duas noites na primeira semana, depois noite sim, noite não, e só depois todas as noites, se a pele aguentar (é o que indica a L'Oréal no Revitalift).</li>
+<li><strong>Vai devagar</strong>: duas noites na primeira semana, depois noite sim, noite não, e só depois todas as noites, se a pele aguentar (é o que indica a L'Oréal no [[loreal-revitalift-laser-retinol-puro|Revitalift]]).</li>
 <li>Aplica <strong>à noite</strong>, no rosto limpo e seco, em pouca quantidade, longe do contorno dos olhos e dos cantos do nariz e da boca.</li>
 <li>Por cima, um <strong>creme hidratante</strong> simples.</li>
 <li><strong>De manhã, protetor solar</strong>, todos os dias, mesmo no inverno. Todas as marcas desta lista o pedem (vê <a href="../melhor-protetor-solar-rosto/">que protetor solar de rosto escolher</a>).</li>
@@ -91,10 +91,10 @@ module.exports = {
     ["Para que serve o retinol?", "É uma forma de vitamina A usada em cosmética para suavizar linhas finas e melhorar a textura e o tom da pele. Os resultados, segundo as marcas, aparecem ao fim de semanas a meses de uso regular."],
     ["Como se usa o retinol?", "À noite, em pouca quantidade, no rosto limpo e seco, começando com poucas noites por semana e concentração baixa. De manhã, protetor solar sempre."],
     ["Posso usar retinol na gravidez?", "Se estás grávida, a tentar engravidar ou a amamentar, fala com o teu médico antes de usar qualquer produto com retinol."],
-    ["Qual é o melhor retinol para iniciantes?", "Um de concentração baixa e com instruções claras para começar devagar, como o L'Oréal Revitalift Laser com 0,2% de retinol puro."],
+    ["Qual é o melhor retinol para iniciantes?", "Um de concentração baixa e com instruções claras para começar devagar, como o [[loreal-revitalift-laser-retinol-puro|L'Oréal Revitalift Laser]] com 0,2% de retinol puro."],
     ["Qual é a diferença entre retinol e retinal?", "São duas formas de vitamina A usadas em cosmética. O retinal é usado por algumas marcas, sobretudo coreanas. A tretinoína (ácido retinoico) é diferente: é um medicamento e só se usa com receita médica."],
     ["Posso usar retinol e vitamina C juntos?", "Uma forma simples é vitamina C de manhã, com protetor solar, e retinol à noite. Se a pele reagir, usa um de cada vez."],
     ["É normal a pele ficar vermelha ou a descamar?", "No início é comum alguma secura ou descamação. Se a irritação for forte, não passar em poucos dias ou a pele arder, para e fala com um dermatologista."],
-    ["Qual é o retinol mais vendido?", "Nas pesquisas de retinol da Amazon.es, a 30 de novembro de 2026, o mais comprado era um sérum coreano vendido pela loja da marca. Entre os vendidos pela própria Amazon, o mais comprado era o L'Oréal Revitalift Laser Retinol Puro."]
+    ["Qual é o retinol mais vendido?", "Nas pesquisas de retinol da Amazon.es, a 30 de novembro de 2026, o mais comprado era um sérum coreano vendido pela loja da marca. Entre os vendidos pela própria Amazon, o mais comprado era o [[loreal-revitalift-laser-retinol-puro|L'Oréal Revitalift Laser Retinol Puro]]."]
   ]
 };

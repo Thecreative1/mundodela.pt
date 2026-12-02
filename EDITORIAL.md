@@ -222,7 +222,7 @@ Estas instruções são permanentes e obrigatórias em todas as tarefas relacion
 
 ## 13. A redação: três pseudónimos editoriais (02/12, pedido do utilizador)
 
-Cada guia é assinado por um de três **pseudónimos editoriais permanentes**. São nomes de assinatura do Mundo Dela, um por área, não pessoas: **nunca** lhes inventar cursos, carreiras, experiências pessoais, testes de produtos nem frases na primeira pessoa sobre o que "experimentaram". A página Sobre (`#pseudonimos`) e cada página de autora dizem-no às claras.
+Cada guia é assinado por uma de três **assinaturas permanentes** da redação, uma por área. O site não as apresenta como pseudónimos (decisão do utilizador, 02/12), mas **nunca** se lhes inventam cursos, carreiras, experiências pessoais, testes de produtos nem frases na primeira pessoa sobre o que "experimentaram": as apresentações falam só da área e da forma de escrever.
 
 | Autora | Áreas (temas) | Voz |
 |---|---|---|

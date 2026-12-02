@@ -891,7 +891,7 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
 .m-buy { min-height: 48px; padding: 0 24px; font-size: 0.98rem; box-shadow: 0 8px 18px rgba(142, 63, 67, 0.2); }
 .m-buy:hover { box-shadow: 0 12px 24px rgba(142, 63, 67, 0.26); }
 
-/* ── Redação (02/12): pseudónimos editoriais. Monograma em vez de retrato (nada de fotos de pessoas geradas). ── */
+/* ── Redação (02/12): as assinaturas da revista. Monograma em vez de retrato (nada de fotos de pessoas geradas). ── */
 .m-mono { display: inline-grid; place-items: center; flex: none; border-radius: 50%; background: var(--mono, var(--plum)); color: var(--on-plum); font-family: "Playfair Display", Georgia, serif; font-style: italic; font-weight: 500; letter-spacing: 0.02em; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08), 0 0 0 3px var(--paper), 0 0 0 4px var(--gold-border); }
 .m-mono--m { width: 56px; height: 56px; font-size: 1.15rem; }
 .m-mono--l { width: 72px; height: 72px; font-size: 1.45rem; }
@@ -911,9 +911,9 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
 .m-author-role { color: var(--green-primary) !important; font-weight: 600; }
 .m-author-bio { max-width: 68ch; margin: 8px 0 40px; }
 .m-author-bio > p:first-child { font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.15rem, 2.2vw, 1.3rem); line-height: 1.55; color: var(--ink-strong); }
-.m-author-topics { padding-top: 14px; border-top: 1px solid var(--border-soft); }
-.m-author-note { font-size: 0.9rem; color: var(--muted-soft); }
-.m-author-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.m-author-note--hub { margin-top: 28px; }
+.m-author-topics { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border-soft); }
+.m-author-topics > p { margin: 0 0 10px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-main); }
+.m-author-topics ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.m-author-topics li { margin: 0; padding: 6px 14px; border: 1px solid var(--gold-border); border-radius: 999px; background: var(--paper); font-size: 0.92rem; color: var(--ink-strong); }
 .m-author-h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; font-size: clamp(1.4rem, 3vw, 1.8rem); margin: 0 0 18px; }
 .m-author-empty { color: var(--text-secondary); }

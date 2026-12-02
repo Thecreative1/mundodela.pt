@@ -121,7 +121,7 @@ const dataPt = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `
 const listaPt = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0] || "");
 // Links Amazon e lugar das fotos dos produtos (as fotos só entram na publicação: scripts/fotos-amazon.js).
 const { amazonUrl, AMAZON_REL, marcaFoto } = require("./lib/amazon.js");
-// Redação (02/12): pseudónimos editoriais, ver data/autoras.js. Cada guia é assinado pela autora do seu tema
+// Redação (02/12): as três assinaturas da revista, ver data/autoras.js. Cada guia é assinado pela autora do seu tema
 // (ou pela de `autora` no artigo). O build falha com uma autora que não existe ou um tema sem autora.
 const AUTORAS = require("./data/autoras.js");
 const autoraDe = (a) => {
@@ -405,7 +405,7 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLiga
     ${monograma(autora, "m")}
     <div>
       <p class="m-signature-name">Texto de <a href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a></p>
-      <p class="m-signature-role">${esc(autora.papel)} · <a href="../../sobre/#pseudonimos">Pseudónimo editorial do ${esc(CONFIG.SITE_NAME)}</a></p>
+      <p class="m-signature-role">${esc(autora.papel)} · <a href="../../autoras/">Redação ${esc(CONFIG.SITE_NAME)}</a></p>
     </div>
   </aside>
 
@@ -975,7 +975,6 @@ const cartaoAutora = (u, root) => `    <article class="m-card m-author-card">
       <p class="m-author-role">${esc(u.papel)}</p>
       <p>${guiasDe(u).length} ${guiasDe(u).length === 1 ? "guia" : "guias"} na revista</p>
     </article>`;
-const NOTA_PSEUDONIMO = (nome) => `<p class="m-author-note">${esc(nome)} é um pseudónimo editorial: um nome de assinatura do ${esc(CONFIG.SITE_NAME)} para uma área da revista, não uma pessoa. <a href="../../sobre/#pseudonimos">Porque usamos pseudónimos</a>.</p>`;
 write("autoras/index.html", page({
   path: "autoras/",
   page: "hub",
@@ -985,13 +984,12 @@ write("autoras/index.html", page({
     crumbs: [["Início", "../"], ["A redação"]],
     eyebrow: "Revista",
     h1: "A redação",
-    lead: esc("Cada área da revista tem a sua assinatura, com uma voz própria. São pseudónimos editoriais do Mundo Dela, e explicamos porquê na página Sobre.")
+    lead: esc("Cada área da revista tem a sua assinatura, com uma voz própria. De um guia para o outro, sabes quem te está a falar.")
   })}
 <div class="container m-hub">
   <div class="m-cards m-author-cards">
 ${AUTORAS.map((u) => cartaoAutora(u, "../")).join("\n")}
   </div>
-  <p class="m-author-note m-author-note--hub"><a href="../sobre/#pseudonimos">Porque usamos pseudónimos</a></p>
 </div>`
 }));
 for (const u of AUTORAS) {
@@ -1013,13 +1011,12 @@ for (const u of AUTORAS) {
 <div class="container m-hub">
   <div class="m-author-bio m-prose">
 ${u.apresentacao}
-    <p class="m-author-topics"><strong>Escreve sobre</strong> ${esc(listaPt(u.especialidades.map((e, i) => i ? e.toLowerCase() : e)))}.</p>
-    ${NOTA_PSEUDONIMO(u.nome)}
+    <div class="m-author-topics"><p>Escreve sobre</p><ul>${u.especialidades.map((e) => `<li>${esc(e)}</li>`).join("")}</ul></div>
   </div>
 ${gs.length ? `  <h2 class="m-author-h2">Guias de ${esc(u.nome.split(" ")[0])}</h2>
   <div class="m-cards">\n${gs.map((a) => cartaoArtigo(a, "h3").replace(/(src|srcset)="\.\.\//g, '$1="../../').replace(/, \.\.\/imagens/g, ", ../../imagens").replace(/href="([a-z0-9-]+\/)"/, 'href="../../revista/$1"')).join("\n")}\n  </div>` : `  <p class="m-author-empty">Os primeiros textos de ${esc(u.nome.split(" ")[0])} chegam em breve.</p>`}
 </div>`,
-    jsonLd: [{ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: { "@type": "Person", name: u.nome, description: u.papel + ". Pseudónimo editorial do " + CONFIG.SITE_NAME + ".", url: CONFIG.SITE_URL + "autoras/" + u.slug + "/", worksFor: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL } } }]
+    jsonLd: [{ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: { "@type": "Person", name: u.nome, description: u.papel + " no " + CONFIG.SITE_NAME + ".", url: CONFIG.SITE_URL + "autoras/" + u.slug + "/", worksFor: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL } } }]
   }));
 }
 
@@ -1046,7 +1043,7 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 
 ## Sobre o site
 - [Sobre](${CONFIG.SITE_URL}sobre/): quem faz o site e como escolhe os temas e os produtos
-- [A redação](${CONFIG.SITE_URL}autoras/): ${listaPt(AUTORAS.map((u) => u.nome + ", " + u.papel.toLowerCase()))} (pseudónimos editoriais)
+- [A redação](${CONFIG.SITE_URL}autoras/): ${listaPt(AUTORAS.map((u) => u.nome + ", " + u.papel.toLowerCase()))}
 - [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
 - [Privacidade](${CONFIG.SITE_URL}privacidade/)
 ${CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);

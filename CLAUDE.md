@@ -6,6 +6,23 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 
 Tudo o que se escreve para a revista, a loja e os cartões de produto segue **`EDITORIAL.md`** (personalidade de editora sénior, tom, profundidade, rigor, afiliação sem pressão, expressões proibidas e o controlo de qualidade de 10 perguntas antes de publicar). Ler antes de escrever ou rever qualquer texto. Junta-se às regras deste ficheiro; não as substitui.
 
+## ✍️ A redação: três pseudónimos editoriais (02/12)
+
+- Pedido do utilizador (02/12): três assinaturas permanentes, **Helena Valmont** (pele, cosmética; unhas), **Sofia Almeida** (cabelo, maquilhagem, tendências) e **Inês Laurent** (moda, lifestyle, bem-estar; prendas). Vozes e regras na secção 13 do `EDITORIAL.md`; dados em `scripts/data/autoras.js`.
+- **Nova escritora só com pedido do utilizador** ("sempre que necessário criar uma nova escritora pede-me"): perguntar antes, nunca criar por conta própria.
+- São pseudónimos, não pessoas: nada de cursos, carreiras, experiências nem testes inventados; **monograma** (HV, SA, IL) em vez de retrato (nada de fotos de pessoas geradas por IA). Explicado na Sobre (`sobre/#pseudonimos`, secção "05 · Quem assina os guias") e em cada página de autora.
+- Build: `autoraDe(a)` = `a.autora` ou a autora do `tema` (falha se nenhuma serve). Cada guia tem "Por <autora>" na faixa de topo, assinatura no fim (monograma, nome, papel, link para a Sobre) e no BlogPosting `author` = `Person` com `url` da página dela (era `Organization` "Equipa Mundo Dela"; URLs, títulos e canonical iguais). Páginas novas: `autoras/` ("A redação", no rodapé e no `llms.txt`) e `autoras/{slug}/` (ProfilePage; noindex com menos de 3 guias, como os índices: a Inês, com 1, está noindex).
+- Assinaturas a 02/12: Sofia 8 guias (cabelo), Helena 3 (retinol, protetor solar de rosto, verniz gel), Inês 1 (prendas de Natal).
+
+## 🛠️ Notas de trabalho (aprendidas a 02/12)
+
+- **Fins de linha:** os ficheiros misturam CRLF e LF (`build.js` ficou LF depois de um `sed -i`). Scripts de substituição: ver o fim de linha do ficheiro e usar âncoras exatas que falham se não forem únicas (ex.: "Links de afiliado" existe na Sobre e na Privacidade).
+- **Build às vezes falha** com "UNKNOWN: unknown error, open lastmod.json" (ficheiro preso por outro processo): repetir (`for i in 1 2 3; do node scripts/build.js && break; sleep 2; done`).
+- **`MANTER_DATAS=1`** para mudanças só de apresentação (byline, CSS, marcação); se uma página mudou mesmo de conteúdo na mesma ronda (ex.: a Sobre com a secção nova), pôr a data dela à mão em `lastmod.json` e voltar a fazer o build. Nunca fazer um build normal por engano: recupera-se com `git checkout -- scripts/data/lastmod.json site/`.
+- **Ver no browser do Claude:** o servidor (`.claude/launch.json`, "mundodela", porta 8130) guarda HTML em cache: navegar com `?r=N` e fazer `location.reload()`. Para descer a um elemento no telemóvel, usar `find` + `scroll_to` (o `scrollTo` por JS nem sempre mexe).
+- **Publicar:** esperar pelo workflow em segundo plano com `gh run list` filtrado pelo `headSha` (nome "Publicar no GitHub Pages").
+- **Já decidido nesta ronda (não voltar atrás):** aviso de afiliado discreto e no fim da loja (a frase obrigatória continua nas páginas com links `amazon.es/dp`); pesquisa da homepage com sugestões próprias em vez do `datalist`; fotos de produto maiores e botão "Ver preço na Amazon.es" contido; textos dos cartões para a leitora (ver "Regras herdadas").
+
 ## 📁 Projeto próprio desde 2026-11-29
 
 - O utilizador (29/11): o trabalho do lado feminino **é um projeto novo**, nesta pasta (`E:\Git Projects\GIT_HUB\mundodela.pt`). O OndeCortar dos homens **continua na pasta dele e não se toca** daqui.

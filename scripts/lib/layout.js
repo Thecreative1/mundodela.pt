@@ -27,6 +27,7 @@ const FOOTER_LINKS = [
   { label: "Cabeleireiros", path: "cabeleireiros/" },
   { label: "Revista", path: "revista/" },
   { label: "Loja", path: "loja/" },
+  { label: "A redação", path: "autoras/" },
   { label: "Sobre", path: "sobre/" },
   { label: "Perguntas frequentes", path: "perguntas-frequentes/" },
   { label: "Privacidade", path: "privacidade/" }

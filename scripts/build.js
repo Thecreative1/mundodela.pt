@@ -121,6 +121,15 @@ const dataPt = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `
 const listaPt = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(", ") + " e " + xs[xs.length - 1] : xs[0] || "");
 // Links Amazon e lugar das fotos dos produtos (as fotos só entram na publicação: scripts/fotos-amazon.js).
 const { amazonUrl, AMAZON_REL, marcaFoto } = require("./lib/amazon.js");
+// Redação (02/12): pseudónimos editoriais, ver data/autoras.js. Cada guia é assinado pela autora do seu tema
+// (ou pela de `autora` no artigo). O build falha com uma autora que não existe ou um tema sem autora.
+const AUTORAS = require("./data/autoras.js");
+const autoraDe = (a) => {
+  const x = a.autora ? AUTORAS.find((u) => u.slug === a.autora) : AUTORAS.find((u) => u.temas.includes(a.tema || "cabelo"));
+  if (!x) throw new Error(`${a.slug}: sem autora (autora "${a.autora || ""}", tema "${a.tema || "cabelo"}") — ver data/autoras.js`);
+  return x;
+};
+const monograma = (u, tam) => `<span class="m-mono m-mono--${tam}" style="--mono:${u.cor}" aria-hidden="true">${esc(u.iniciais)}</span>`;
 const AVISO_AFILIADO = "Como Afiliado da Amazon, recebemos por compras qualificadas, sem custo extra para ti.";
 
 const escritos = [];
@@ -342,6 +351,7 @@ function renderArtigo(a) {
   const imgAbs = a.capa ? CONFIG.SITE_URL + a.capa.src : null;
   const escolhas = a.escolhas.map(produto);
   const ctxGuia = { naPagina: a.escolhas, root: "../../" };
+  const autora = autoraDe(a);
   if (!CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
   const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
 
@@ -352,7 +362,7 @@ function renderArtigo(a) {
     eyebrow: a.eyebrow,
     h1: a.h1,
     lead: esc(a.lead),
-    meta: `Equipa ${esc(CONFIG.SITE_NAME)} · <time datetime="${a.publicado}">${dataPt(a.publicado)}</time> · ${esc(a.leitura)} de leitura`
+    meta: `Por <a class="m-byline" href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a> · <time datetime="${a.publicado}">${dataPt(a.publicado)}</time> · ${esc(a.leitura)} de leitura`
   })}
 <div class="container m-article-wrap">
 <article class="m-article">
@@ -391,6 +401,14 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLiga
     <p>Começamos pelo que as pessoas procuram em Portugal (sugestões do Google e Google Trends) e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica sobre os seus modelos, confirmamos que estão à venda e são enviados pela própria Amazon, e dizemos-te para quem serve cada um e onde fica aquém. Nenhuma marca paga para aparecer aqui. ${AVISO_AFILIADO}</p>
   </section>
 
+  <aside class="m-signature" aria-label="Sobre a autora">
+    ${monograma(autora, "m")}
+    <div>
+      <p class="m-signature-name">Texto de <a href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a></p>
+      <p class="m-signature-role">${esc(autora.papel)} · <a href="../../sobre/#pseudonimos">Pseudónimo editorial do ${esc(CONFIG.SITE_NAME)}</a></p>
+    </div>
+  </aside>
+
   <aside class="m-next">
 ${a.fimLoja
     ? `    <p>${esc(a.fimLoja.texto)}</p>
@@ -419,7 +437,7 @@ ${relacionadosHtml(a)}
         "@context": "https://schema.org", "@type": "BlogPosting",
         headline: a.h1, description: a.description, ...(imgAbs ? { image: imgAbs } : {}), mainEntityOfPage: url,
         datePublished: a.publicado, dateModified: a.modificado, inLanguage: "pt-PT",
-        author: { "@type": "Organization", name: "Equipa " + CONFIG.SITE_NAME, url: CONFIG.SITE_URL },
+        author: { "@type": "Person", name: autora.nome, url: CONFIG.SITE_URL + "autoras/" + autora.slug + "/" },
         publisher: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL, logo: { "@type": "ImageObject", url: CONFIG.SITE_URL + "imagens/logo-mundodela-512.png" } }
       },
       {
@@ -883,7 +901,7 @@ for (const p of require("./data/paginas.js")) {
   })}
 <div class="container m-article-wrap">
 <article class="m-article m-prose">
-${p.seccoes.map(([t, html]) => `  <section class="m-section">
+${p.seccoes.map(([t, html, id]) => `  <section class="m-section"${id ? ` id="${id}"` : ""}>
     <h2>${esc(t)}</h2>
     ${html}
   </section>`).join("\n")}
@@ -948,6 +966,63 @@ for (const f of walk(SITE).filter((f) => f.endsWith("index.html") || f.endsWith(
   if (!geradas.has(rel)) console.log("ÓRFÃ   " + rel + " (não vem dos dados — apagar à mão se for para sair)");
 }
 
+// ── Redação: índice e uma página por autora (02/12) ─────────
+// Página de autora com menos de MIN_ITENS_INDEX guias fica noindex,follow (como os índices da revista e da loja).
+const guiasDe = (u) => ARTIGOS.filter((a) => autoraDe(a) === u);
+const cartaoAutora = (u, root) => `    <article class="m-card m-author-card">
+      ${monograma(u, "l")}
+      <h2><a href="${root}autoras/${u.slug}/">${esc(u.nome)}</a></h2>
+      <p class="m-author-role">${esc(u.papel)}</p>
+      <p>${guiasDe(u).length} ${guiasDe(u).length === 1 ? "guia" : "guias"} na revista</p>
+    </article>`;
+const NOTA_PSEUDONIMO = (nome) => `<p class="m-author-note">${esc(nome)} é um pseudónimo editorial: um nome de assinatura do ${esc(CONFIG.SITE_NAME)} para uma área da revista, não uma pessoa. <a href="../../sobre/#pseudonimos">Porque usamos pseudónimos</a>.</p>`;
+write("autoras/index.html", page({
+  path: "autoras/",
+  page: "hub",
+  title: "A redação do " + CONFIG.SITE_NAME + ": quem assina a revista",
+  description: `Quem assina os guias do ${CONFIG.SITE_NAME}: ${listaPt(AUTORAS.map((u) => u.nome + " (" + u.papel.toLowerCase() + ")"))}.`,
+  main: `${cabeca({
+    crumbs: [["Início", "../"], ["A redação"]],
+    eyebrow: "Revista",
+    h1: "A redação",
+    lead: esc("Cada área da revista tem a sua assinatura, com uma voz própria. São pseudónimos editoriais do Mundo Dela, e explicamos porquê na página Sobre.")
+  })}
+<div class="container m-hub">
+  <div class="m-cards m-author-cards">
+${AUTORAS.map((u) => cartaoAutora(u, "../")).join("\n")}
+  </div>
+  <p class="m-author-note m-author-note--hub"><a href="../sobre/#pseudonimos">Porque usamos pseudónimos</a></p>
+</div>`
+}));
+for (const u of AUTORAS) {
+  const gs = guiasDe(u);
+  write(`autoras/${u.slug}/index.html`, page({
+    path: `autoras/${u.slug}/`,
+    page: "author",
+    noindex: gs.length < MIN_ITENS_INDEX,
+    title: `${u.nome}: ${u.papel.toLowerCase()} | ${CONFIG.SITE_NAME}`,
+    description: `Os guias de ${u.papel.toLowerCase()} assinados por ${u.nome} no ${CONFIG.SITE_NAME}.`,
+    navCurrent: "revista/",
+    main: `${cabeca({
+    crumbs: [["Início", "../../"], ["A redação", "../"], [u.nome]],
+    eyebrow: "A redação",
+    h1: u.nome,
+    lead: esc(u.papel),
+    extra: monograma(u, "xl")
+  })}
+<div class="container m-hub">
+  <div class="m-author-bio m-prose">
+${u.apresentacao}
+    <p class="m-author-topics"><strong>Escreve sobre</strong> ${esc(listaPt(u.especialidades.map((e, i) => i ? e.toLowerCase() : e)))}.</p>
+    ${NOTA_PSEUDONIMO(u.nome)}
+  </div>
+${gs.length ? `  <h2 class="m-author-h2">Guias de ${esc(u.nome.split(" ")[0])}</h2>
+  <div class="m-cards">\n${gs.map((a) => cartaoArtigo(a, "h3").replace(/(src|srcset)="\.\.\//g, '$1="../../').replace(/, \.\.\/imagens/g, ", ../../imagens").replace(/href="([a-z0-9-]+\/)"/, 'href="../../revista/$1"')).join("\n")}\n  </div>` : `  <p class="m-author-empty">Os primeiros textos de ${esc(u.nome.split(" ")[0])} chegam em breve.</p>`}
+</div>`,
+    jsonLd: [{ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: { "@type": "Person", name: u.nome, description: u.papel + ". Pseudónimo editorial do " + CONFIG.SITE_NAME + ".", url: CONFIG.SITE_URL + "autoras/" + u.slug + "/", worksFor: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL } } }]
+  }));
+}
+
 // ── robots.txt e sitemaps (só páginas indexáveis; lastmod muda só com o conteúdo) ──
 write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.SITE_URL}sitemap.xml\n`);
 // llms.txt (llmstxt.org): resumo do site para assistentes de IA, gerado dos mesmos dados das páginas.
@@ -971,6 +1046,7 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 
 ## Sobre o site
 - [Sobre](${CONFIG.SITE_URL}sobre/): quem faz o site e como escolhe os temas e os produtos
+- [A redação](${CONFIG.SITE_URL}autoras/): ${listaPt(AUTORAS.map((u) => u.nome + ", " + u.papel.toLowerCase()))} (pseudónimos editoriais)
 - [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
 - [Privacidade](${CONFIG.SITE_URL}privacidade/)
 ${CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);

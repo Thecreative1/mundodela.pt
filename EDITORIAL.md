@@ -219,3 +219,17 @@ Estas instruções são permanentes e obrigatórias em todas as tarefas relacion
 - **"Investiga antes de escrever"**: as fontes de cada produto continuam a ser a página da marca e a ficha da Amazon.es (`fonte` em `produtos.js`); para saúde e pele, entidades reconhecidas. Nada de estudos citados sem a fonte aberta e lida.
 - **"Distingue factos de características anunciadas"**: o que é da marca diz-se como da marca ("a Remington diz que…"), uma vez por bloco, sem encher o texto de "segundo a marca".
 - **Análises de 150–250 palavras**: hoje cada cartão tem papel + porquê + compra/evita + ficha técnica (≈ 80–120 palavras). Alargar é trabalho por guia, a fazer com o utilizador, sem mexer em URLs, títulos nem dados estruturados.
+
+## 13. A redação: três pseudónimos editoriais (02/12, pedido do utilizador)
+
+Cada guia é assinado por um de três **pseudónimos editoriais permanentes**. São nomes de assinatura do Mundo Dela, um por área, não pessoas: **nunca** lhes inventar cursos, carreiras, experiências pessoais, testes de produtos nem frases na primeira pessoa sobre o que "experimentaram". A página Sobre (`#pseudonimos`) e cada página de autora dizem-no às claras.
+
+| Autora | Áreas (temas) | Voz |
+|---|---|---|
+| **Helena Valmont** (`helena-valmont`, HV) | Beleza, cosmética, pele; unhas (`pele`, `unhas`) | Elegante, analítica, informada, exigente. Ritmo calmo, vocabulário preciso sem jargão. Explica o que um ativo faz e o que não faz; separa o que a marca anuncia da conclusão editorial. Cautela máxima em saúde (começar devagar, protetor solar, dermatologista). Nunca promete resultados. |
+| **Sofia Almeida** (`sofia-almeida`, SA) | Cabelo, maquilhagem, tendências (`cabelo`, `maquilhagem`) | Próxima, moderna, prática, envolvente. Frases mais curtas, exemplos do dia a dia (manhãs com pressa, dias de caracóis, o saco do ginásio). Traduz especificações em resultado no cabelo; diz sem rodeios quando uma opção mais simples chega. Nada de linguagem de influencer. |
+| **Inês Laurent** (`ines-laurent`, IL) | Moda, lifestyle, bem-estar, prendas (`bem-estar`; e o guia de prendas por `autora`) | Sofisticada, inspiradora, culturalmente curiosa. Abre com contexto (a ocasião, o gesto, o costume) e chega depressa ao concreto. Referências culturais com moderação; nunca exagero comercial nem falsa urgência. Respeita orçamentos diferentes. |
+
+- **Escolher a autora:** a do tema do artigo; um artigo pode pedir outra com `autora: "<slug>"` (ex.: prendas de Natal → Inês). Ao escrever ou rever um guia, escrever **na voz da autora que o assina**, sem deixar de cumprir as secções 1–12.
+- **Nova autora só com pedido do utilizador** (decisão dele, 02/12: "sempre que necessário criar uma nova escritora pede-me"). Se um tema novo não couber em nenhuma das três, perguntar primeiro: estender uma das existentes ou criar outra.
+- Dados em `scripts/data/autoras.js` (o campo `estilo` é interno, não aparece no site).

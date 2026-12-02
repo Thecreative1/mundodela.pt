@@ -11,6 +11,7 @@ module.exports = {
   slug: "prendas-de-natal-para-mulher",
   relacionados: ["melhor-secador-de-cabelo", "alternativas-dyson-airwrap", "melhor-oleo-de-cabelo"],
   tema: "cabelo",
+  autora: "ines-laurent", // prendas = lifestyle (02/12)
   titulo: "Prendas de Natal para mulher: 8 ideias de beleza para acertar",
   description: "8 prendas de Natal para mulher, de aparelhos de cabelo ghd e Shark a óleos, escovas e vernizes: para quem é cada uma, ideias para a mãe, a namorada e o amigo secreto.",
   h1: "Prendas de Natal para mulher: 8 ideias de beleza para acertar",

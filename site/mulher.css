@@ -890,3 +890,30 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
 /* Nos guias o botão continua a ser a ação principal do cartão, mas mais contido. */
 .m-buy { min-height: 48px; padding: 0 24px; font-size: 0.98rem; box-shadow: 0 8px 18px rgba(142, 63, 67, 0.2); }
 .m-buy:hover { box-shadow: 0 12px 24px rgba(142, 63, 67, 0.26); }
+
+/* ── Redação (02/12): pseudónimos editoriais. Monograma em vez de retrato (nada de fotos de pessoas geradas). ── */
+.m-mono { display: inline-grid; place-items: center; flex: none; border-radius: 50%; background: var(--mono, var(--plum)); color: var(--on-plum); font-family: "Playfair Display", Georgia, serif; font-style: italic; font-weight: 500; letter-spacing: 0.02em; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08), 0 0 0 3px var(--paper), 0 0 0 4px var(--gold-border); }
+.m-mono--m { width: 56px; height: 56px; font-size: 1.15rem; }
+.m-mono--l { width: 72px; height: 72px; font-size: 1.45rem; }
+.m-mono--xl { width: 88px; height: 88px; font-size: 1.8rem; margin-top: 18px; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12), 0 0 0 3px var(--plum), 0 0 0 4px var(--gold-soft); }
+.m-pagehead-meta a.m-byline { color: inherit; text-decoration: underline; text-decoration-color: var(--gold-soft); text-underline-offset: 3px; }
+.m-pagehead-meta a.m-byline:hover { text-decoration-color: currentColor; }
+.m-signature { display: flex; align-items: center; gap: 18px; margin: 48px 0 32px; padding: 22px 0; border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); }
+.m-signature p { margin: 0; }
+.m-signature-name { font-family: "Playfair Display", Georgia, serif; font-size: 1.15rem; color: var(--ink-strong); }
+.m-signature-name a { color: inherit; }
+.m-signature-role { margin-top: 4px !important; font-size: 0.9rem; color: var(--text-secondary); }
+.m-signature-role a { color: inherit; text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 3px; }
+.m-author-cards .m-author-card { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 26px; }
+.m-author-card h2 { margin: 12px 0 0; font-family: "Playfair Display", Georgia, serif; font-size: 1.35rem; }
+.m-author-card h2 a { color: var(--ink-strong); }
+.m-author-card p { margin: 0; color: var(--text-secondary); }
+.m-author-role { color: var(--green-primary) !important; font-weight: 600; }
+.m-author-bio { max-width: 68ch; margin: 8px 0 40px; }
+.m-author-bio > p:first-child { font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.15rem, 2.2vw, 1.3rem); line-height: 1.55; color: var(--ink-strong); }
+.m-author-topics { padding-top: 14px; border-top: 1px solid var(--border-soft); }
+.m-author-note { font-size: 0.9rem; color: var(--muted-soft); }
+.m-author-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.m-author-note--hub { margin-top: 28px; }
+.m-author-h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; font-size: clamp(1.4rem, 3vw, 1.8rem); margin: 0 0 18px; }
+.m-author-empty { color: var(--text-secondary); }

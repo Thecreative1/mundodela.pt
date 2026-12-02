@@ -505,9 +505,9 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
     meta: guia ? `<a href="../../revista/${guia.slug}/">Não sabes qual escolher? Lê o guia →</a>` : ""
   })}
 <div class="container m-hub">
-  <p class="m-disclosure">${AVISO_AFILIADO} Nenhuma marca paga para aparecer aqui.</p>
   <div class="m-picks m-picks--grid">${itens.map((p) => cartaoEscolha(p, "h2", { guiaRoot: "../../", ctx: { naPagina: itens.map((x) => x.slug), root: "../../" } })).join("\n")}</div>
 ${maisNaLoja(cat, info)}
+  <p class="m-disclosure m-disclosure--fim">${AVISO_AFILIADO} Nenhuma marca paga para aparecer aqui.</p>
 </div>`
   }));
 }
@@ -594,7 +594,6 @@ write("loja/index.html", page({
   </div>
 </header>
 <div class="container m-shop">
-  <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. Nenhuma marca paga para aparecer aqui.</p>
 ${prendasAtivas ? secaoLoja("prendas", "Natal", LOJA.prendas.titulo, esc(LOJA.prendas.texto), filaProdutos(produtosDe(LOJA.prendas.produtos)),
     LOJA.prendas.guia && ARTIGOS.some((a) => a.slug === LOJA.prendas.guia) ? `    <p class="m-shop-more"><a class="m-card-link" href="../revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal →</a></p>` : "") : ""}
 ${secaoLoja("mais-comprados", `Pesquisas da Amazon.es, ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Os mais comprados de cada categoria",
@@ -612,6 +611,7 @@ ${guiasLoja.map((a) => `      <article class="m-card m-card--article">
         <h3><a href="../revista/${a.slug}/">${esc(a.h1)}</a></h3>
       </article>`).join("\n")}
     </div>`, `    <p class="m-shop-more"><a class="m-card-link" href="../revista/">Ver todos os guias →</a></p>`)}
+  <p class="m-disclosure m-disclosure--fim">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. Nenhuma marca paga para aparecer aqui.</p>
 </div>`
 }));
 

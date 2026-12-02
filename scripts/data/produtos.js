@@ -1035,5 +1035,134 @@ module.exports = [
     compraSe: "queres proteção e um pouco de cor num só passo, nos dias em que não te apetece base.",
     evitaSe: "precisas de cobertura de base a sério ou tens pele muito clara ou muito escura: só há 3 tons, por isso confirma o tom antes de comprar.",
     fonte: { data: "2026-12-01", vendedor: "Amazon" }
+  },
+  // 2026-12-02: cosmética coreana (guia "cosmetica-coreana"). Decisão do utilizador (02/12): nesta categoria entram
+  // produtos vendidos pela LOJA OFICIAL da marca e enviados pela Amazon (a Amazon quase não vende cosmética coreana);
+  // nunca revendedores (risco de contrafação e stock antigo). Fora por só haver revendedores a 02/12: Beauty of Joseon,
+  // Dr. Althea 345 (creme), medicube, BIODANCE (máscara), Round Lab (protetor). Ver radar/2026-12-02-cosmetica-coreana.md.
+  {
+    slug: "anua-heartleaf-oleo-limpeza",
+    asin: "B0DL8Y8N4G",
+    nome: "Anua Heartleaf óleo de limpeza",
+    categoria: "cosmetica-coreana",
+    papel: "O primeiro passo da limpeza dupla",
+    porque: "Ao fim do dia, desfaz a maquilhagem e o protetor solar; com um pouco de água fica leitoso e sai sem deixar a pele oleosa. Depois, só precisas do teu gel de limpeza habitual.",
+    factos: [
+      ["Remove", "maquilhagem, protetor solar, sebo e impurezas, segundo a Anua"],
+      ["Ingredientes", "extrato de heartleaf (Houttuynia cordata); óleos de jojoba, girassol e grainha de uva; vitamina E"],
+      ["Olhos", "pode usar-se à volta dos olhos, segundo testes de irritação ocular da marca"],
+      ["Pele", "todos os tipos; testado como hipoalergénico e não comedogénico, segundo a marca"],
+      ["Volume", "200 ml"]
+    ],
+    compraSe: "usas maquilhagem ou protetor solar todos os dias e queres tirá-los por completo antes de lavar o rosto.",
+    evitaSe: "não usas maquilhagem nem protetor solar resistente à água: um gel de limpeza suave chega.",
+    fonte: { data: "2026-12-02", vendedor: "Anua (loja oficial), enviado pela Amazon" }
+  },
+  {
+    slug: "cosrx-snail-96-essence",
+    asin: "B00PBX3L7K",
+    nome: "COSRX Advanced Snail 96 Mucin Power Essence",
+    categoria: "cosmetica-coreana",
+    papel: "A hidratação leve, por baixo de tudo",
+    porque: "Uma essência fluida de mucina de caracol que absorve depressa e deixa a pele hidratada sem peso. Entra depois da limpeza e antes do creme, de manhã ou à noite.",
+    factos: [
+      ["Ingredientes", "96,3% de secreção de caracol filtrada e hialuronato de sódio (1000 ppm), segundo a COSRX"],
+      ["Para", "pele desidratada, segundo a marca"],
+      ["Como", "depois de limpar e tonificar, em todo o rosto, com uma massagem leve"],
+      ["Textura", "essência leve, de absorção rápida"],
+      ["Volume", "100 ml"]
+    ],
+    compraSe: "a tua pele anda desidratada e queres um passo leve de hidratação que funcione por baixo de qualquer creme.",
+    evitaSe: "preferes não usar ingredientes de origem animal: a base é secreção de caracol.",
+    fonte: { data: "2026-12-02", vendedor: "COSRX Official, enviado pela Amazon" }
+  },
+  {
+    slug: "anua-niacinamida-10-txa-4",
+    asin: "B0DL92QM79",
+    nome: "Anua Niacinamide 10 + TXA 4 sérum",
+    categoria: "cosmetica-coreana",
+    papel: "Para a pele baça e os poros",
+    porque: "Um sérum leve com niacinamida, ácido tranexâmico e arbutina, que a Anua apresenta para a pele baça e os poros dilatados. Usa-se de manhã e à noite, antes do creme.",
+    factos: [
+      ["Ativos", "niacinamida 10%, ácido tranexâmico 4% e arbutina 2%, segundo a Anua"],
+      ["Também", "ceramidas e ácido hialurónico"],
+      ["Como", "umas gotas nas zonas a tratar, alargando aos poucos; de manhã e à noite, antes dos óleos e cremes"],
+      ["Fórmula", "sem fragrância, textura aquosa"],
+      ["Volume", "30 ml"]
+    ],
+    compraSe: "queres um sérum para a pele baça e os poros, para usar de manhã e à noite.",
+    evitaSe: "tens a pele muito sensível e nunca usaste ativos: são três juntos, por isso começa por uma zona pequena, como a marca indica.",
+    fonte: { data: "2026-12-02", vendedor: "Anua (loja oficial), enviado pela Amazon" }
+  },
+  {
+    slug: "anua-acido-azelaico-10",
+    asin: "B0DX122DHW",
+    nome: "Anua Azelaic Acid 10 + Hyaluron sérum",
+    categoria: "cosmetica-coreana",
+    papel: "Para acalmar a vermelhidão",
+    porque: "Ácido azelaico a 10% com três tipos de ácido hialurónico, que a Anua apresenta para acalmar a vermelhidão. Começa com uma ou duas gotas e vai subindo devagar.",
+    factos: [
+      ["Ativo", "ácido azelaico 10%, segundo a Anua"],
+      ["Também", "três tipos de ácido hialurónico e extratos de trigo e cevada"],
+      ["Como", "começar com 1 a 2 gotas e subir aos poucos até 5 (indicação da marca)"],
+      ["Testes", "não comedogénico, segundo testes da marca"],
+      ["Peso", "30 g"]
+    ],
+    compraSe: "a tua pele fica vermelha com facilidade e queres um sérum calmante para o dia a dia.",
+    evitaSe: "a vermelhidão não passa, arde ou vem com borbulhas: pode ser rosácea, e aí quem decide o tratamento é o dermatologista.",
+    fonte: { data: "2026-12-02", vendedor: "Anua (loja oficial), enviado pela Amazon" }
+  },
+  {
+    slug: "cosrx-snail-92-creme",
+    asin: "B01LEJ5MSK",
+    nome: "COSRX Advanced Snail 92 All in One Cream",
+    categoria: "cosmetica-coreana",
+    papel: "O creme leve, de dia e de noite",
+    porque: "Um creme em gel, leve, com mucina de caracol, ácido hialurónico e betaína: hidrata sem pesar e serve de manhã, por baixo do protetor, e à noite.",
+    factos: [
+      ["Ingredientes", "92% de mucina de caracol, ácido hialurónico e betaína, segundo a COSRX"],
+      ["Textura", "creme leve, tipo gel"],
+      ["Quando", "de dia e de noite"],
+      ["Pele", "hipoalergénico e testado dermatologicamente, segundo a marca"],
+      ["Peso", "100 g"]
+    ],
+    compraSe: "queres um creme hidratante leve, que sirva de manhã e à noite e não pese na pele.",
+    evitaSe: "tens a pele muito seca e gostas de cremes ricos: este é leve, tipo gel.",
+    fonte: { data: "2026-12-02", vendedor: "COSRX Official, enviado pela Amazon" }
+  },
+  {
+    slug: "cosrx-protetor-solar-ultraleve-spf50",
+    asin: "B0CYS776TR",
+    nome: "COSRX Ultra-Light Invisible Sunscreen SPF 50",
+    categoria: "cosmetica-coreana",
+    papel: "O protetor que não deixa branco",
+    porque: "Um protetor solar leve, que a COSRX garante não deixar a pele esbranquiçada, com aloé e hamamélis. Fecha a rotina da manhã, por cima do creme.",
+    factos: [
+      ["Proteção", "SPF 50, PA++++"],
+      ["Acabamento", "sem efeito branco, segundo a marca"],
+      ["Ingredientes", "água de hamamélis e de folha de aloé"],
+      ["Pele", "todos os tipos, segundo a marca"],
+      ["Reaplicar", "com frequência, sobretudo depois de suar, nadar ou secar com a toalha (indicação da marca)"]
+    ],
+    compraSe: "queres um protetor de rosto leve para todos os dias, que não deixe a pele esbranquiçada.",
+    evitaSe: "vais para a praia ou fazer desporto: aí, um protetor resistente à água e ao suor, como o [[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay UVMune 400]].",
+    fonte: { data: "2026-12-02", vendedor: "COSRX Official, enviado pela Amazon" }
+  },
+  {
+    slug: "dalba-waterfull-tone-up-spf50",
+    asin: "B09D7QJP1M",
+    nome: "d'Alba Waterfull Tone-up Sun Cream SPF50+",
+    categoria: "cosmetica-coreana",
+    papel: "Protetor que ilumina o tom",
+    porque: "Um protetor solar com um tom rosado que dá luz à pele, com extrato de trufa branca. Para as manhãs em que queres proteção e bom ar num só passo.",
+    factos: [
+      ["Proteção", "SPF50+, PA++++"],
+      ["Tom", "rosado, para iluminar (tone-up)"],
+      ["Fórmula", "híbrida, com filtros físicos e químicos, segundo a d'Alba"],
+      ["Também", "resistente ao suor, segundo a marca; vegano (certificação V-Label)"]
+    ],
+    compraSe: "queres que o protetor da manhã também dê luz ao tom, sem base.",
+    evitaSe: "procuras cobertura ou um tom igual ao da tua pele: o tom rosado ilumina, não cobre; aí, o [[isdin-fusion-water-magic-color-spf50|ISDIN MAGIC Color]].",
+    fonte: { data: "2026-12-02", vendedor: "d'Alba (loja oficial), enviado pela Amazon" }
   }
 ];

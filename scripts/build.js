@@ -108,6 +108,13 @@ const CATEGORIAS = {
     plural: "os sérums e cremes de retinol",
     lead: "Quatro sérums e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).",
     guia: "melhor-retinol"
+  },
+  "cosmetica-coreana": {
+    tema: "pele",
+    titulo: "Cosmética coreana",
+    plural: "os produtos de cosmética coreana",
+    lead: "Sete produtos coreanos das lojas oficiais das marcas, para uma rotina simples: limpeza, hidratação, sérums e protetor solar.",
+    guia: "cosmetica-coreana"
   }
 };
 const produto = (slug) => {
@@ -383,7 +390,7 @@ ${testeHtml(a)}
 
   <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
-    <p>Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}). Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
+    <p>${a.lojasOficiais ? `Todos estão à venda na Amazon.es, vendidos pela loja oficial de cada marca e enviados pela Amazon (confirmado a ${dataPt(a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
     <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1, ctx: ctxGuia })).join("\n")}</div>
   </section>
 
@@ -573,7 +580,7 @@ const filaProdutos = (ps) => `    <div class="m-shop-row">
     </div>`;
 const capaHero = ["secadores", "vernizes", "retinol"].map(fotoCategoria).filter(Boolean);
 const guiasLoja = ARTIGOS.slice(0, 4);
-const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, retinol e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
+const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, retinol, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
 write("loja/index.html", page({
   path: "loja/",
   page: "store",

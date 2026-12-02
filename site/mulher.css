@@ -332,7 +332,6 @@ a.m-quiz-more:hover { text-decoration: underline; text-underline-offset: 3px; }
   .m-quiz-result:has(.m-foto) h3 { align-self: center; }
   .m-quiz-result .m-foto { margin: 6px 0 10px; padding: 6px; border-radius: 14px; }
 }
-.m-shop-card .m-foto { aspect-ratio: auto; height: clamp(132px, 40vw, 168px); margin: 0 0 12px; padding: 12px; border-radius: 14px; }
 
 /* Lado a lado: tabela no computador, um bloco por produto no telemóvel. */
 .m-compare-wrap { margin: 18px 0 12px; overflow-x: auto; border-top: 1px solid var(--rule); }
@@ -751,11 +750,6 @@ body[data-page="store"] main { padding: 0 0 8px; }
 
 /* Filas de produtos: deslizam para o lado (no telemóvel vê-se a ponta do cartão seguinte). */
 .m-shop-row { display: grid; grid-auto-flow: column; grid-auto-columns: min(82%, 300px); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 16px; overscroll-behavior-x: contain; }
-.m-shop-card { display: flex; flex-direction: column; min-width: 0; scroll-snap-align: start; background: var(--bg-surface); border: 1px solid var(--border-soft); border-radius: var(--radius-lg); padding: 18px 18px 12px; box-shadow: var(--shadow-soft); }
-.m-shop-name { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.15rem; line-height: 1.25; color: var(--ink-strong); margin: 10px 0 6px; }
-.m-shop-why { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.55; margin: 0 0 14px; }
-.m-shop-card .m-buy { align-self: stretch; text-align: center; margin: auto 0 8px; }
-.m-shop-card a.btn-primary { color: #fff; font-weight: 700; text-decoration: none; }
 .m-shop-guide { display: inline-block; padding: 4px 0; color: var(--green-primary); font-weight: 700; font-size: 0.9rem; text-decoration: none; }
 .m-shop-guide:hover { text-decoration: underline; }
 .m-pick .m-shop-guide { align-self: flex-start; margin-top: 6px; }
@@ -871,22 +865,6 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
   border-top: 1px solid var(--border-soft); text-align: center; font-size: 0.8rem; line-height: 1.6; color: var(--muted-soft);
 }
 
-/* Cartões da loja e botão da Amazon (02/12, pedido do utilizador: "a foto do produto é pequena e o botão de
-   ver na Amazon é enorme"). A foto deixa de ser uma caixa dentro do cartão: ocupa o topo, maior; o botão fica
-   numa linha, mais baixo e sem a sombra pesada. */
-.m-shop-card { padding: 0 18px 14px; overflow: hidden; }
-.m-shop-card .m-foto {
-  height: clamp(190px, 52vw, 230px); margin: 0 -18px 14px; padding: 18px 22px;
-  border: 0; border-bottom: 1px solid var(--border-soft); border-radius: 0; background: #fff;
-}
-.m-shop-card .m-foto img { transition: transform 0.4s var(--ease-out); }
-.m-shop-card:hover .m-foto img { transform: scale(1.04); }
-.m-shop-card:not(:has(.m-foto)) { padding-top: 18px; }
-.m-shop-card .m-buy {
-  min-height: 44px; padding: 0 16px; font-size: 0.92rem; white-space: nowrap; gap: 6px;
-  box-shadow: none; margin: auto 0 6px;
-}
-.m-shop-card .m-buy:hover { box-shadow: 0 8px 18px rgba(142, 63, 67, 0.22); }
 /* Nos guias o botão continua a ser a ação principal do cartão, mas mais contido. */
 .m-buy { min-height: 48px; padding: 0 24px; font-size: 0.98rem; box-shadow: 0 8px 18px rgba(142, 63, 67, 0.2); }
 .m-buy:hover { box-shadow: 0 12px 24px rgba(142, 63, 67, 0.26); }
@@ -917,3 +895,76 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
 .m-author-topics li { margin: 0; padding: 6px 14px; border: 1px solid var(--gold-border); border-radius: 999px; background: var(--paper); font-size: 0.92rem; color: var(--ink-strong); }
 .m-author-h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; font-size: clamp(1.4rem, 3vw, 1.8rem); margin: 0 0 18px; }
 .m-author-empty { color: var(--text-secondary); }
+
+/* ── Boutique (02/12, pedido do utilizador: "Luxury Editorial Beauty Boutique") ─────────────────────────
+ * Um só cartão (.m-bq, cartaoBoutique no build) na montra loja/ e em todas as categorias loja/{cat}/; a revista
+ * continua com o cartão do guia (.m-pick). A revista dá autoridade, a boutique desperta desejo, no mesmo universo:
+ * as mesmas letras (Playfair nos nomes, itálico nos papéis), o pau-rosa e o dourado, sem caixas, sombras nem
+ * blocos verdes e vermelhos. A foto (Creators API, só na publicação) é o elemento principal, num prato branco
+ * porque as fotos da Amazon têm fundo branco; sem foto, o prato mostra a marca. */
+.m-bq { display: flex; flex-direction: column; min-width: 0; }
+.m-bq-media {
+  position: relative; display: grid; place-items: center; aspect-ratio: 1; overflow: hidden;
+  border-radius: 14px; background: var(--blush-tint);
+}
+.m-bq-ph { padding: 0 16px; font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 1.5rem; color: var(--border-strong); text-align: center; }
+.m-bq .m-foto {
+  position: absolute; inset: 0; aspect-ratio: auto; width: auto; height: auto; max-width: none; margin: 0;
+  padding: 11%; border: 0; border-radius: 0; background: #fff;
+}
+.m-bq .m-foto img { transition: transform 0.6s var(--ease-out); }
+.m-bq:hover .m-foto img { transform: scale(1.04); }
+.m-bq-body { display: flex; flex-direction: column; flex: 1; padding: 20px 2px 0; }
+.m-bq-title { margin: 0; font: inherit; }
+.m-bq-brand { display: block; margin: 0 0 8px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-main); }
+.m-bq-name { display: block; font-family: "Playfair Display", Georgia, serif; font-weight: 500; font-size: 1.24rem; line-height: 1.25; color: var(--ink-strong); text-wrap: balance; }
+.m-bq-role { margin: 8px 0 0; font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 0.98rem; line-height: 1.4; color: var(--green-primary); }
+.m-bq-why { margin: 12px 0 0; font-size: 0.93rem; line-height: 1.62; color: var(--text-secondary); }
+.m-bq-foot { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: auto; padding-top: 20px; }
+.m-bq-sign { display: inline-flex; align-items: center; gap: 10px; min-height: 32px; font-size: 0.84rem; color: var(--text-secondary); text-decoration: none; }
+.m-bq-sign em { font-style: italic; text-decoration: underline; text-decoration-color: var(--gold-border); text-underline-offset: 3px; }
+.m-bq-sign:hover em { color: var(--green-primary); text-decoration-color: currentColor; }
+.m-bq-buy {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px;
+  border: 1px solid var(--ink-strong); border-radius: 999px; background: transparent; color: var(--ink-strong);
+  font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
+  transition: background 0.25s var(--ease-out), border-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+.m-bq-buy:hover { background: var(--plum); border-color: var(--plum); color: var(--on-plum); }
+.m-bq-arrow { display: inline-block; transition: transform 0.25s var(--ease-out); }
+.m-bq-buy:hover .m-bq-arrow { transform: translate(2px, -2px); }
+.m-bq-more { align-self: stretch; border-top: 1px solid var(--border-soft); }
+.m-bq-sum {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; cursor: pointer; list-style: none;
+  font-size: 0.84rem; font-weight: 600; color: var(--text-secondary);
+}
+.m-bq-sum::-webkit-details-marker { display: none; }
+.m-bq-sum::after { content: "+"; font-size: 1.25rem; font-weight: 400; line-height: 1; color: var(--green-primary); }
+.m-bq-more[open] > .m-bq-sum::after { content: "\2212"; }
+.m-bq-sum:hover { color: var(--ink-strong); }
+.m-bq-verdict { display: grid; gap: 14px; margin: 4px 0 12px; }
+.m-bq-verdict dt { margin: 0 0 3px; font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 0.98rem; color: var(--ink-strong); }
+.m-bq-verdict dd { margin: 0; font-size: 0.9rem; line-height: 1.6; color: var(--text-main); }
+.m-bq .m-facts { grid-template-columns: minmax(0, 1fr); }
+.m-bq .m-facts dd { font-size: 0.88rem; }
+.m-bq .m-checked { margin: 10px 0 6px; font-size: 0.78rem; line-height: 1.5; color: var(--muted-soft); }
+.m-mono--xs { width: 28px; height: 28px; font-size: 0.64rem; box-shadow: 0 0 0 2px var(--bg-main), 0 0 0 3px var(--gold-border); }
+.m-mono--s { width: 40px; height: 40px; font-size: 0.86rem; box-shadow: 0 0 0 2px var(--bg-main), 0 0 0 3px var(--gold-border); }
+
+/* Categorias: "Escolhas da Redação" com quem as escolheu, e a grelha (4 por linha no computador, 3, 2, 1). */
+.m-bq-section { scroll-margin-top: 90px; }
+.m-bq-intro { max-width: 720px; margin: 0 0 clamp(28px, 4vw, 44px); }
+.m-bq-intro h2 { margin: 0 0 14px; font-family: "Playfair Display", Georgia, serif; font-weight: 500; font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.15; color: var(--ink-strong); }
+.m-bq-by { display: flex; align-items: center; gap: 14px; margin: 0; padding-top: 14px; border-top: 1px solid var(--gold-border); color: var(--text-secondary); line-height: 1.5; }
+.m-bq-by a { color: var(--ink-strong); text-decoration-color: var(--gold-border); text-underline-offset: 3px; }
+.m-bq-by a:hover { color: var(--green-primary); }
+.m-bq-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: clamp(44px, 5vw, 64px) clamp(20px, 2.4vw, 32px); }
+@media (min-width: 700px) { .m-bq-grid .m-bq-media { aspect-ratio: 4 / 5; } }
+@media (max-width: 559px) { .m-bq-grid .m-bq-media { aspect-ratio: 5 / 4; } }
+
+/* Montra: as filas deslizam no telemóvel (vê-se a ponta do cartão seguinte); no computador, grelha de 4. */
+.m-shop-row.m-bq-row { grid-auto-columns: min(78%, 290px); gap: 22px; padding-bottom: 18px; }
+@media (min-width: 900px) {
+  .m-shop-row.m-bq-row { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 52px 28px; overflow: visible; scroll-snap-type: none; }
+}
+@media (prefers-reduced-motion: reduce) { .m-bq:hover .m-foto img, .m-bq-buy:hover .m-bq-arrow { transform: none; } }

@@ -49,7 +49,7 @@ const DELAY_MS = 1200;
 const URL_FOTO = /^https:\/\/m\.media-amazon\.com\/images\/I\/[A-Za-z0-9._%+,-]+\.(?:jpg|jpeg|png|webp)$/i;
 const URL_TESTE = /^\/[A-Za-z0-9._\/-]+$/;
 // Largura da foto no ecrã, por tipo de cartão (o CSS está em mulher.css, "Fotos dos produtos").
-const TAMANHOS = { escolha: "(max-width: 560px) 96px, 172px", teste: "(max-width: 560px) 88px, 160px", loja: "(max-width: 560px) 70vw, 300px" };
+const TAMANHOS = { escolha: "(max-width: 560px) 96px, 172px", teste: "(max-width: 560px) 88px, 160px", loja: "(max-width: 560px) 80vw, (max-width: 900px) 45vw, 300px" };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const resumo = [];

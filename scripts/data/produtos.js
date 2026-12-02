@@ -1164,5 +1164,98 @@ module.exports = [
     compraSe: "queres que o protetor da manhã também dê luz ao tom, sem base.",
     evitaSe: "procuras cobertura ou um tom igual ao da tua pele: o tom rosado ilumina, não cobre; aí, o [[isdin-fusion-water-magic-color-spf50|ISDIN MAGIC Color]].",
     fonte: { data: "2026-12-02", vendedor: "d'Alba (loja oficial), enviado pela Amazon" }
+  },
+  // 2026-12-02: 5 cremes hidratantes de rosto (guia "melhor-creme-hidratante-rosto"), vendidos e enviados pela Amazon,
+  // em stock a 02/12. Nutritic: factos do site da La Roche-Posay (laroche-posay.pt), a ficha da Amazon.es é curta.
+  // Fora: Dr. Althea 345, medicube Jelly Cream e Neutrogena Retinol Boost (revendedores); Effaclar H (tratamento da acne).
+  {
+    slug: "neutrogena-hydro-boost-gel-agua",
+    asin: "B01MF9YDQN",
+    nome: "Neutrogena Hydro Boost Gel de Água",
+    categoria: "cremes-hidratantes",
+    papel: "Leve e fresco, para todos os dias",
+    porque: "Um gel que hidrata sem deixar a pele oleosa: absorve depressa e deixa uma sensação fresca. É das escolhas mais simples para a pele normal a mista.",
+    factos: [
+      ["Ingredientes", "ácido hialurónico e trealose, segundo a Neutrogena"],
+      ["Textura", "gel de água, leve e não oleoso"],
+      ["Pele", "normal e mista, segundo a marca"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "a tua pele é normal ou mista e queres um hidratante leve que se sinta fresco na pele.",
+    evitaSe: "tens a pele seca que repuxa: um gel leve pode saber a pouco; aí, o [[la-roche-posay-nutritic-intense-rico|Nutritic Intense Rico]].",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "cerave-oil-control-gel",
+    asin: "B0D3F5JXGR",
+    nome: "CeraVe Oil Control Gel",
+    categoria: "cremes-hidratantes",
+    papel: "Para a pele que brilha",
+    porque: "Um gel-creme para a pele mista a oleosa, que hidrata e, segundo a CeraVe, controla o brilho. A pele oleosa também precisa de hidratação, e este não a deixa pesada.",
+    factos: [
+      ["Ingredientes", "ceramidas essenciais e ácido hialurónico, com a tecnologia MVE da marca"],
+      ["Pele", "mista a oleosa; adequado a pele sensível, segundo a CeraVe"],
+      ["Promete", "controlar o brilho e reduzir o aspeto dos poros, segundo a marca"],
+      ["Textura", "gel-creme"],
+      ["Volume", "52 ml"]
+    ],
+    compraSe: "tens pele mista ou oleosa e o brilho a meio do dia incomoda-te.",
+    evitaSe: "tens borbulhas que não passam ou estás a fazer tratamento para a acne: pergunta primeiro ao dermatologista que hidratante usar.",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "cerave-locao-hidratante-pm",
+    asin: "B07C5XYT19",
+    nome: "CeraVe Loção Hidratante de Rosto PM",
+    categoria: "cremes-hidratantes",
+    papel: "O creme de noite",
+    porque: "Uma loção leve para a noite, com ceramidas, niacinamida e ácido hialurónico, que a CeraVe apresenta para restaurar a barreira da pele. Rosto e pescoço limpos, antes de dormir.",
+    factos: [
+      ["Ingredientes", "ceramidas essenciais, niacinamida e ácido hialurónico, com a tecnologia MVE"],
+      ["Quando", "à noite"],
+      ["Pele", "normal a seca, segundo a CeraVe"],
+      ["Como", "no rosto e no pescoço limpos e secos, até absorver"],
+      ["Volume", "52 ml"]
+    ],
+    compraSe: "queres um hidratante simples para a noite, para pele normal a seca.",
+    evitaSe: "procuras um creme para a manhã: não tem proteção solar; de dia, o [[cerave-locao-hidratante-rosto-spf50|CeraVe SPF 50]].",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "la-roche-posay-nutritic-intense-rico",
+    asin: "B00B5AN3M6",
+    nome: "La Roche-Posay Nutritic Intense Rico",
+    categoria: "cremes-hidratantes",
+    papel: "Para a pele que repuxa",
+    porque: "Um creme rico para a pele seca a muito seca, a que repuxa depois de lavar. Basta uma pequena avelã de manhã e à noite, no rosto, no pescoço e no decote.",
+    factos: [
+      ["Para", "pele seca a muito seca, que repuxa ou formigueja, segundo a La Roche-Posay"],
+      ["Textura", "rica, suave e envolvente"],
+      ["Quando", "de manhã e à noite, no rosto, pescoço e decote"],
+      ["Quantidade", "uma pequena avelã de creme (indicação da marca)"],
+      ["Pele", "dermatologicamente testado, fragrância hipoalergénica"],
+      ["Volume", "50 ml"]
+    ],
+    compraSe: "a tua pele é seca a muito seca e os cremes leves não chegam.",
+    evitaSe: "tens pele mista ou oleosa: é rico de mais para ti; aí, o [[cerave-oil-control-gel|CeraVe Oil Control]].",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  {
+    slug: "loreal-revitalift-filler-dia-spf50",
+    asin: "B094TYNC9T",
+    nome: "L'Oréal Paris Revitalift Filler creme de dia SPF 50",
+    categoria: "cremes-hidratantes",
+    papel: "Para depois dos 50, de manhã",
+    porque: "Um creme de dia antirrugas com três tipos de ácido hialurónico e SPF 50: hidrata e protege do sol num só gesto, para quem quer simplificar a manhã.",
+    factos: [
+      ["Ingredientes", "três tipos de ácido hialurónico, segundo a L'Oréal"],
+      ["Proteção", "SPF 50"],
+      ["Para", "rugas e perda de volume, segundo a marca"],
+      ["Quando", "de manhã"],
+      ["Pele", "normal"]
+    ],
+    compraSe: "queres um creme de dia antirrugas que também proteja do sol, para simplificar a rotina da manhã.",
+    evitaSe: "vais passar o dia ao sol, na praia ou a fazer desporto: aí, um protetor próprio e resistente à água, como o [[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay UVMune 400]].",
+    fonte: { data: "2026-12-02", vendedor: "Amazon" }
   }
 ];

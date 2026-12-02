@@ -14,7 +14,7 @@ module.exports = {
   // (ex.: o Natal acaba a 6/1, mas o hero só muda no primeiro build depois disso).
   hero: {
     padrao: {
-      eyebrow: "Loja Mundo Dela",
+      eyebrow: "A Boutique Mundo Dela",
       titulo: "A beleza começa contigo.",
       texto: "Descobre produtos que merecem um lugar na tua rotina: escolhidos a dedo, cada um com o que faz bem e onde fica aquém.",
       botao: ["Explorar a seleção", "#categorias"]
@@ -22,7 +22,7 @@ module.exports = {
     campanhas: [
       {
         de: "2026-12-01", ate: "2026-12-24",
-        eyebrow: "Loja Mundo Dela · Natal",
+        eyebrow: "A Boutique Mundo Dela · Natal",
         titulo: "A beleza começa contigo.",
         texto: "Descobre produtos que merecem um lugar na tua rotina, e prendas de beleza para quem gosta de cuidar de si. Escolhidos a dedo, sem conversa de catálogo.",
         botao: ["Ver as prendas", "#prendas"],

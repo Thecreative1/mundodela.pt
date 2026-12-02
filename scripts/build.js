@@ -112,9 +112,17 @@ const CATEGORIAS = {
   "cosmetica-coreana": {
     tema: "pele",
     titulo: "Cosmética coreana",
+    vitrine: "O Ritual de Beleza Coreano", // nome editorial na boutique (h1, mosaico, "Mais na boutique"); o <title> fica com o título
     plural: "os produtos de cosmética coreana",
     lead: "Sete produtos coreanos das lojas oficiais das marcas, para uma rotina simples: limpeza, hidratação, sérums e protetor solar.",
     guia: "cosmetica-coreana"
+  },
+  "cremes-hidratantes": {
+    tema: "pele",
+    titulo: "Cremes hidratantes de rosto",
+    plural: "os cremes hidratantes de rosto",
+    lead: "Cinco cremes hidratantes de rosto vendidos pela Amazon.es, um para cada pele: normal, mista, oleosa, seca e a partir dos 50.",
+    guia: "melhor-creme-hidratante-rosto"
   }
 };
 const produto = (slug) => {
@@ -210,6 +218,57 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
   </details>${opts.guiaRoot ? `
   ${linkGuiaProduto(p, opts.guiaRoot)}` : ""}
 </article>`;
+}
+
+// ── Boutique (02/12, pedido do utilizador: "Luxury Editorial Beauty Boutique") ──
+// Um só cartão para toda a loja (montra loja/ e as categorias loja/{cat}/); a revista continua com cartaoEscolha.
+// A foto manda; depois a marca em pequeno, o nome, para quem é e porquê, a assinatura (de quem o escolheu, no guia),
+// o botão da Amazon, discreto, e a análise (Ideal para ti se… / O que deves considerar) com a ficha técnica dobrada.
+// A marca sai do início do nome (MARCAS: as compostas primeiro); um produto de uma marca nova faz falhar o build.
+const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
+  "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "ghd", "Redken", "BaByliss", "Shark",
+  "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
+  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX"].sort((a, b) => b.length - a.length);
+function marcaDe(p) {
+  const m = MARCAS.find((x) => p.nome.startsWith(x + " "));
+  if (!m) throw new Error(`${p.slug}: marca desconhecida em "${p.nome}" (juntar a MARCAS no build)`);
+  const resto = p.nome.slice(m.length + 1);
+  return [m, resto.charAt(0).toUpperCase() + resto.slice(1)];
+}
+// O "Evita este se" dos dados é uma condição ("tens caracóis…"): na boutique lê-se "Se tens caracóis…".
+const comSe = (s) => "Se " + s.charAt(0).toLowerCase() + s.slice(1);
+// opts: root (caminho até à raiz), id (âncora: só nas categorias, na montra o mesmo produto pode repetir-se),
+// assinatura (monograma e nome de quem o escolheu: na montra, onde as autoras se misturam), ctx (ligarProdutos).
+function cartaoBoutique(p, h, opts = {}) {
+  const root = opts.root;
+  const ctx = opts.ctx || { root };
+  const t = (s) => textoLigado(s, ctx);
+  const [marca, nome] = marcaDe(p);
+  const g = guiaDaCategoria(p.categoria);
+  const u = g ? autoraDe(g) : null;
+  const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${t(v)}</dd></div>`).join("");
+  const assinatura = g ? `<a class="m-bq-sign" href="${root}revista/${g.slug}/#${p.slug}">${opts.assinatura && u ? `${monograma(u, "xs")}<span>Escolha da ${esc(u.nome.split(" ")[0])}<span class="m-bq-sign-sep" aria-hidden="true"> · </span><em>ler no guia</em></span>` : `<span><em>Ler a análise no guia</em></span>`}</a>` : "";
+  return `<article class="m-bq"${opts.id ? ` id="${p.slug}"` : ""}>
+      <div class="m-bq-media">${marcaFoto(p.asin, "loja")}<span class="m-bq-ph" aria-hidden="true">${esc(marca)}</span></div>
+      <div class="m-bq-body">
+        <${h} class="m-bq-title"><span class="m-bq-brand">${esc(marca)}</span> <span class="m-bq-name">${esc(nome)}</span></${h}>
+        <p class="m-bq-role">${esc(p.papel)}</p>
+        <p class="m-bq-why">${t(p.porque)}</p>
+        <div class="m-bq-foot">
+          ${assinatura}
+          <a class="m-bq-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Descobrir na Amazon.es <span class="m-bq-arrow" aria-hidden="true">↗</span></a>
+          <details class="m-bq-more">
+            <summary class="m-bq-sum">Análise e ficha técnica</summary>
+            <dl class="m-bq-verdict">
+              <div><dt>Ideal para ti se…</dt><dd>${t(p.compraSe)}</dd></div>
+              <div><dt>O que deves considerar</dt><dd>${t(comSe(p.evitaSe))}</dd></div>
+            </dl>
+            <dl class="m-facts">${factos}</dl>
+            <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>
+          </details>
+        </div>
+      </div>
+    </article>`;
 }
 
 // ── Peças editoriais dos guias (02/12), todas opcionais e ligadas pelos dados do artigo ──
@@ -506,8 +565,8 @@ function maisNaLoja(cat, info) {
   const ordem = [...outras.filter(([, i]) => temaDe(i) === temaDe(info)), ...outras.filter(([, i]) => temaDe(i) !== temaDe(info))];
   if (!ordem.length) return "";
   return `  <section class="m-section m-rel" aria-labelledby="mais-loja">
-    <h2 id="mais-loja">Mais na loja</h2>
-    <ul class="m-rel-cats">${ordem.map(([c, i]) => `<li><a href="../${c}/">${esc(i.titulo)}</a></li>`).join("")}</ul>
+    <h2 id="mais-loja">Mais na boutique</h2>
+    <ul class="m-rel-cats">${ordem.map(([c, i]) => `<li><a href="../${c}/">${esc(i.vitrine || i.titulo)}</a></li>`).join("")}</ul>
   </section>`;
 }
 for (const [cat, info] of Object.entries(CATEGORIAS)) {
@@ -523,14 +582,23 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
     description: info.lead,
     navCurrent: "loja/",
     main: `${cabeca({
-    crumbs: [["Início", "../../"], ["Loja", "../"], [info.titulo]],
+    crumbs: [["Início", "../../"], ["Loja", "../"], [info.vitrine || info.titulo]],
     eyebrow: "Loja",
-    h1: info.titulo,
+    h1: info.vitrine || info.titulo,
     lead: esc(info.lead),
     meta: guia ? `<a href="../../revista/${guia.slug}/">Não sabes qual escolher? Lê o guia →</a>` : ""
   })}
 <div class="container m-hub">
-  <div class="m-picks m-picks--grid">${itens.map((p) => cartaoEscolha(p, "h2", { guiaRoot: "../../", ctx: { naPagina: itens.map((x) => x.slug), root: "../../" } })).join("\n")}</div>
+  <section class="m-bq-section" aria-labelledby="escolhas-titulo">
+    <div class="m-bq-intro">
+      <p class="m-shop-eyebrow">${itens.length} produtos</p>
+      <h2 id="escolhas-titulo">Escolhas da Redação</h2>
+      ${guia ? `<p class="m-bq-by">${monograma(autoraDe(guia), "s")}<span>Selecionados por <a href="../../autoras/${autoraDe(guia).slug}/">${esc(autoraDe(guia).nome)}</a> para o <a href="../../revista/${guia.slug}/">guia ${esc(info.plural.replace(/^(os|as) /, "d$1 "))}</a>.</span></p>` : ""}
+    </div>
+    <div class="m-bq-grid">
+    ${itens.map((p) => cartaoBoutique(p, "h3", { root: "../../", id: true, ctx: { naPagina: itens.map((x) => x.slug), root: "../../" } })).join("\n    ")}
+    </div>
+  </section>
 ${maisNaLoja(cat, info)}
   <p class="m-disclosure m-disclosure--fim">${AVISO_AFILIADO} Nenhuma marca paga para aparecer aqui.</p>
 </div>`
@@ -546,20 +614,11 @@ const heroLoja = LOJA.hero.campanhas.find(naJanela) || LOJA.hero.padrao;
 const prendasAtivas = naJanela(LOJA.prendas);
 const miniatura = (src) => src.replace(/\.jpg$/, "-480.jpg");
 const produtosDe = (slugs) => slugs.map(produto);
-// Cartão curto da montra: para quem serve, porque o escolhemos, Amazon e o guia (onde está o resto).
-const cartaoLoja = (p, h) => `<article class="m-shop-card">
-      ${marcaFoto(p.asin, "loja")}
-      <span class="m-pick-role">${esc(p.papel)}</span>
-      <${h} class="m-shop-name">${esc(p.nome)}</${h}>
-      <p class="m-shop-why">${textoLigado(p.porque, { root: "../" })}</p>
-      <a class="btn btn-primary m-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço na Amazon.es ↗</a>
-      ${linkGuiaProduto(p, "../")}
-    </article>`;
 const fotoCategoria = (cat) => { const g = guiaDaCategoria(cat); return g && g.capa ? g.capa : null; };
 const tileCategoria = (cat, info) => {
   const capa = fotoCategoria(cat);
   const n = PRODUTOS.filter((p) => p.categoria === cat).length;
-  return `<a class="m-tile" href="${cat}/">${capa ? `<img src="../${miniatura(capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async" />` : ""}<span class="m-tile-name">${esc(info.titulo)}</span><span class="m-tile-n">${n} produtos</span></a>`;
+  return `<a class="m-tile" href="${cat}/">${capa ? `<img src="../${miniatura(capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async" />` : ""}<span class="m-tile-name">${esc(info.vitrine || info.titulo)}</span><span class="m-tile-n">${n} produtos</span></a>`;
 };
 const datasMaisComprados = produtosDe(LOJA.maisComprados).map((p) => p.fonte.data).sort();
 const periodoPt = (a, b) => {
@@ -575,12 +634,12 @@ const secaoLoja = (id, eyebrow, titulo, texto, corpo, extra) => `  <section clas
 ${corpo}
 ${extra || ""}
   </section>`;
-const filaProdutos = (ps) => `    <div class="m-shop-row">
-    ${ps.map((p) => cartaoLoja(p, "h3")).join("\n    ")}
+const filaProdutos = (ps) => `    <div class="m-shop-row m-bq-row">
+    ${ps.map((p) => cartaoBoutique(p, "h3", { root: "../", assinatura: true })).join("\n    ")}
     </div>`;
 const capaHero = ["secadores", "vernizes", "retinol"].map(fotoCategoria).filter(Boolean);
 const guiasLoja = ARTIGOS.slice(0, 4);
-const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, retinol, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
+const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, cremes hidratantes, retinol, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
 write("loja/index.html", page({
   path: "loja/",
   page: "store",
@@ -623,7 +682,7 @@ ${prendasAtivas ? secaoLoja("prendas", "Natal", LOJA.prendas.titulo, esc(LOJA.pr
     LOJA.prendas.guia && ARTIGOS.some((a) => a.slug === LOJA.prendas.guia) ? `    <p class="m-shop-more"><a class="m-card-link" href="../revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal →</a></p>` : "") : ""}
 ${secaoLoja("mais-comprados", `Pesquisas da Amazon.es, ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Os mais comprados de cada categoria",
     "O produto com mais compras nas pesquisas de cada categoria, entre os vendidos e enviados pela própria Amazon.", filaProdutos(produtosDe(LOJA.maisComprados)))}
-${secaoLoja("categorias", "", "Explora por categoria", "", temasLoja.map(([t, xs]) => `    <div class="m-tiles-group" id="tema-${t}">
+${secaoLoja("categorias", "Por categoria", "A Nossa Seleção", "Cada categoria reúne as escolhas de um guia da revista.", temasLoja.map(([t, xs]) => `    <div class="m-tiles-group" id="tema-${t}">
       <h3>${esc(TEMAS[t].nome)}</h3>
       <div class="m-tiles">${xs.map((i) => tileCategoria(i.cat, i)).join("")}</div>
     </div>`).join("\n"))}

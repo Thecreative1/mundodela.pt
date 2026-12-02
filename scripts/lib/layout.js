@@ -1,6 +1,18 @@
 // Moldura comum a todas as páginas (head, cabeçalho, rodapé, menu mobile).
 // Uma só fonte para o cabeçalho e o rodapé: mudar aqui e correr os builds.
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
 const CONFIG = require("../../site.config.js");
+
+// Versão de um ficheiro do site (CSS, JS) pelo conteúdo: `mulher.css?v=1a2b3c4d`. O GitHub Pages deixa o browser
+// guardar cada ficheiro 10 minutos; sem versão, quem já tinha o site aberto via o HTML novo com o CSS antigo
+// (02/12: a foto do resultado do teste aparecia enorme). O build tira o ?v= antes de calcular o lastmod.
+const versoes = {};
+const versao = (file) => {
+  if (!versoes[file]) versoes[file] = crypto.createHash("sha1").update(fs.readFileSync(path.join(__dirname, "..", "..", "site", file))).digest("hex").slice(0, 8);
+  return `${file}?v=${versoes[file]}`;
+};
 
 const esc = (s) => String(s == null ? "" : s)
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -114,9 +126,9 @@ ${opts.noindex ? '  <meta name="robots" content="noindex" />\n' : ""}  <link rel
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="${root}fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="${root}fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="${root}commerce.css" />
-  <link rel="stylesheet" href="${root}mulher.css" />
-${opts.extraHead || ""}${ld}  <script defer src="${root}oc-analytics.js"></script>
+  <link rel="stylesheet" href="${root}${versao("commerce.css")}" />
+  <link rel="stylesheet" href="${root}${versao("mulher.css")}" />
+${opts.extraHead || ""}${ld}  <script defer src="${root}${versao("oc-analytics.js")}"></script>
 </head>
 <body data-page="${esc(opts.page || "page")}"${opts.slug ? ` data-slug="${esc(opts.slug)}"` : ""} data-root="${root}">
   <div id="app" class="page-shell">${header(root, opts.navCurrent || opts.path)}
@@ -129,4 +141,4 @@ ${NAV_SCRIPT}
 `;
 }
 
-module.exports = { page, esc, cabeca, CONFIG };
+module.exports = { page, esc, cabeca, versao, CONFIG };

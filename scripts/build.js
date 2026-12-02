@@ -4,7 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
-const { page, esc, cabeca, CONFIG } = require("./lib/layout.js");
+const { page, esc, cabeca, versao, CONFIG } = require("./lib/layout.js");
 const PRODUTOS = require("./data/produtos.js");
 const LOJA = require("./data/loja.js"); // página principal da loja: hero, mais comprados, prendas, coleções
 const DIR = require("./lib/diretorio.js");
@@ -388,7 +388,7 @@ ${relacionadosHtml(a)}
     ogImage: imgAbs || undefined,
     navCurrent: "revista/",
     // guia.js só nos guias com teste.
-    extraHead: a.quiz ? '  <script defer src="../../guia.js"></script>\n' : "",
+    extraHead: a.quiz ? `  <script defer src="../../${versao("guia.js")}"></script>\n` : "",
     main,
     jsonLd: [
       {
@@ -909,7 +909,9 @@ const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMO
 const MANTER_DATAS = process.env.MANTER_DATAS === "1";
 if (MANTER_DATAS) console.log("MANTER_DATAS=1: hashes atualizados, lastmod das páginas existentes sem mudar");
 const lastmodOf = (file) => {
-  const hash = crypto.createHash("sha1").update(fs.readFileSync(path.join(SITE, file))).digest("hex");
+  // Sem as versões dos CSS/JS (`?v=…`, layout.js): mudar o CSS não é mudar o conteúdo da página.
+  const html = fs.readFileSync(path.join(SITE, file), "utf8").replace(/\?v=[0-9a-f]{8}"/g, '"');
+  const hash = crypto.createHash("sha1").update(html).digest("hex");
   if (!lastmods[file]) lastmods[file] = { hash, date: TODAY };
   else if (lastmods[file].hash !== hash) lastmods[file] = { hash, date: MANTER_DATAS ? lastmods[file].date : TODAY };
   return lastmods[file].date;

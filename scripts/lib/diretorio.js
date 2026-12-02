@@ -357,4 +357,4 @@ ${nomes.map((nome) => `    <article class="m-card">
   };
 }
 
-module.exports = { CIDADES, MIN_FICHAS_CIDADE, DIRETORIO, categoriasDe, principal, urlPerfil, perfil, paginaCidade, hub };
+module.exports = { CIDADES, MIN_FICHAS_CIDADE, DIRETORIO, categoriasDe, principal, urlPerfil, perfil, paginaCidade, hub, abreSabadoTarde };

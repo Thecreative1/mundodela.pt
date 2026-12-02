@@ -666,9 +666,12 @@ const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c:
 // Decorativa (alt vazio): o texto do hero já diz tudo. A de 600 px é a mesma foto reduzida, para telemóveis.
 const HERO_FOTO = { src: "imagens/home/hero-perfil-caracois.jpg", src600: "imagens/home/hero-perfil-caracois-600.jpg", largura: 1000, altura: 1327, credito: "Foto: ALMA / Unsplash" };
 // Pilar "Revista": diz os temas que já têm guias (só cabelo → aparelhos; com unhas e pele, junta-os).
-const NOME_TEMA_PILAR = { unhas: "verniz para as unhas", pele: "cuidados de pele", maquilhagem: "maquilhagem", "bem-estar": "bem-estar" };
+// Textos dos três pilares (02/12, pedido do utilizador: "tornar estes textos mais ricos"): números reais, o que cada
+// secção dá a quem lê e, na loja, as prendas enquanto a campanha de Natal está na janela.
+const temasHome = porTema(ARTIGOS).map(([t]) => TEMAS[t].nome.toLowerCase());
+const sabTardeHome = noDiretorio.filter(DIR.abreSabadoTarde).length;
 const textoPilarRevista = porTema(ARTIGOS).length > 1
-  ? `Secadores, pranchas e tratamentos para o cabelo, ${listaPt(porTema(ARTIGOS).filter(([t]) => t !== "cabelo").map(([t]) => NOME_TEMA_PILAR[t] || TEMAS[t].nome.toLowerCase()))}: o que muda entre eles e qual serve para ti.`
+  ? `${ARTIGOS.length} guias de ${listaPt(temasHome)}, do secador ao protetor solar: o que muda entre os produtos, qual serve para ti e como tirar partido dele, com as dúvidas mais comuns respondidas.`
   : "Secadores, pranchas, escovas secadoras e tratamentos: o que muda entre eles e qual serve para o teu cabelo.";
 // "Últimos guias": 3, sem repetir o guia em destaque do hero. Primeiro o mais recente de cada tema (para se ver
 // que a revista não é só cabelo), depois os mais recentes que faltarem.
@@ -692,9 +695,10 @@ write("index.html", page({
       <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
         <label class="sr-only" for="m-q">Procura por cidade ou nome do salão</label>
         <span class="m-search-icon">${ICONE_PIN}</span>
-        <input id="m-q" name="q" type="search" list="m-q-lista" placeholder="Cidade ou salão" autocomplete="off" enterkeyhint="search" />
+        <input id="m-q" name="q" type="search" placeholder="Cidade ou salão" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="m-q-sug" />
         <button class="m-search-btn" type="submit">Procurar</button>
         <datalist id="m-q-lista">${opcoesPesquisa}</datalist>
+        <ul class="m-suggest" id="m-q-sug" role="listbox" aria-label="Sugestões" hidden></ul>
       </form>
       <p class="m-search-msg" role="status" aria-live="polite" data-m-search-msg></p>
       <div class="m-home-chips">
@@ -731,7 +735,7 @@ write("index.html", page({
     <article class="m-card">
       <span class="m-tag">Diretório</span>
       <h2>Cabeleireiros perto de ti</h2>
-      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um, com morada, telefone e horário.</p>
+      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um: morada, telefone e horário de cada um${sabTardeHome ? `, e ${sabTardeHome} abrem ao sábado à tarde` : ""}. Encontra o mais perto e liga para marcar.</p>
       <a class="btn btn-primary" href="${PASTA_CAB}/">Ver no mapa</a>
     </article>
     <article class="m-card">
@@ -743,8 +747,8 @@ write("index.html", page({
     <article class="m-card">
       <span class="m-tag">Loja</span>
       <h2>Escolhidos a dedo</h2>
-      <p>Cada produto com «compra este se» e «evita este se», para saberes logo se é para ti.</p>
-      <a class="btn btn-secondary" href="loja/">Ver a loja</a>
+      <p>${PRODUTOS.length} produtos de ${listaPt(temasHome)}, cada um com um papel claro: para quem é, quando o evitar e o guia que o explica.${prendasAtivas ? " E, até ao Natal, ideias de prendas para quem gosta de cuidar de si." : ""}</p>
+      <a class="btn btn-secondary" href="loja/">${prendasAtivas ? "Ver a loja e as prendas" : "Ver a loja"}</a>
     </article>
   </div>
 ${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-latest-title">
@@ -770,7 +774,51 @@ ${ultimosGuias.map((a) => `    <article class="m-card m-card--article">
   var input = form.querySelector("input");
   function norm(s) { return String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/\\s+/g, " ").trim(); }
   var opcoes = Array.prototype.map.call(form.querySelectorAll("datalist option"), function (o) {
-    return { v: norm(o.value), url: o.getAttribute("data-url") };
+    var partes = o.value.split(" \u00b7 ");
+    return { v: norm(o.value), n: norm(partes[0]), nome: partes[0], cidade: partes[1] || "", url: o.getAttribute("data-url") };
+  });
+  // Sugestões próprias (02/12): o <datalist> nativo abria com as 124 opções ao clicar em "Procurar" sem nada
+  // escrito. Agora só aparecem depois de escrever, no máximo 7: cidades, depois salões que começam pelo que se
+  // escreveu, depois os que o contêm (no nome ou na cidade).
+  var lista = document.getElementById("m-q-sug"), vistas = [], ativa = -1;
+  function sugestoes(q) {
+    if (!q) return [];
+    var a = [], b = [], c = [];
+    opcoes.forEach(function (o) {
+      if (o.n.indexOf(q) === 0) (o.cidade ? b : a).push(o);
+      else if (o.v.indexOf(q) !== -1) c.push(o);
+    });
+    return a.concat(b, c).slice(0, 7);
+  }
+  function fecha() { lista.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); ativa = -1; }
+  function marca(i) {
+    ativa = i;
+    Array.prototype.forEach.call(lista.children, function (li, j) { li.setAttribute("aria-selected", j === i ? "true" : "false"); });
+    if (i >= 0) input.setAttribute("aria-activedescendant", "m-sug-" + i); else input.removeAttribute("aria-activedescendant");
+  }
+  function mostra() {
+    vistas = sugestoes(norm(input.value));
+    lista.textContent = "";
+    if (!vistas.length) { fecha(); return; }
+    vistas.forEach(function (o, i) {
+      var li = document.createElement("li");
+      li.id = "m-sug-" + i; li.setAttribute("role", "option"); li.setAttribute("aria-selected", "false");
+      var nome = document.createElement("span"); nome.className = "m-suggest-nome"; nome.textContent = o.nome; li.appendChild(nome);
+      var tipo = document.createElement("span"); tipo.className = "m-suggest-tipo"; tipo.textContent = o.cidade ? "Salão \u00b7 " + o.cidade : "Cidade"; li.appendChild(tipo);
+      li.addEventListener("mousedown", function (e) { e.preventDefault(); location.href = o.url; });
+      lista.appendChild(li);
+    });
+    lista.hidden = false; input.setAttribute("aria-expanded", "true"); marca(-1);
+  }
+  input.addEventListener("input", function () { msg.textContent = ""; mostra(); });
+  input.addEventListener("focus", function () { if (input.value) mostra(); });
+  input.addEventListener("blur", function () { setTimeout(fecha, 150); });
+  input.addEventListener("keydown", function (e) {
+    if (lista.hidden) return;
+    if (e.key === "ArrowDown") { e.preventDefault(); marca(ativa < vistas.length - 1 ? ativa + 1 : 0); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); marca(ativa > 0 ? ativa - 1 : vistas.length - 1); }
+    else if (e.key === "Escape") { e.preventDefault(); fecha(); }
+    else if (e.key === "Enter" && ativa >= 0) { e.preventDefault(); location.href = vistas[ativa].url; }
   });
   function procura(q) {
     var testes = [
@@ -788,7 +836,7 @@ ${ultimosGuias.map((a) => `    <article class="m-card m-card--article">
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var q = norm(input.value);
-    if (!q) { input.focus(); return; }
+    if (!q) { msg.textContent = "Escreve o nome de uma cidade ou de um salão."; input.focus(); return; }
     var hit = procura(q);
     if (hit) { location.href = hit.url; return; }
     aviso("Ainda não temos \\u201c" + input.value.trim() + "\\u201d. Vê ", "todas as cidades onde já estamos", form.getAttribute("action"));

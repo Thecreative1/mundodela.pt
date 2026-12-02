@@ -29,6 +29,8 @@ Depois (decisão do utilizador, 29/11, já preparado no código): o diretório a
   - Títulos Playfair Display, corpo Plus Jakarta Sans (fontes locais).
 - Marca (29/11): **Mundo Dela**, marca própria, sem ligação visível ao OndeCortar. Texto: "Mundo Dela"; logótipo de texto "MundoDela.pt" com ".pt" em destaque; símbolo provisório "M" creme sobre pau-rosa.
 
+- Voz editorial completa (02/12): ver `EDITORIAL.md`, a constituição editorial da revista.
+
 ## Anti-references
 
 - Blog de beleza genérico com "top 10", badges de desconto e estrelas.

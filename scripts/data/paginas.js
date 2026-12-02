@@ -27,7 +27,8 @@ module.exports = [
 </ul>`],
       ["04 · Atualização", `<p>Cada guia mostra a data de publicação. Quando um produto deixa de estar à venda ou deixa de fazer sentido, é substituído ou retirado, e o guia é revisto.</p>`],
       ["05 · Quem assina os guias", `<p>Como numa revista, cada área do Mundo Dela tem a sua assinatura: <a href="../autoras/helena-valmont/">Helena Valmont</a> escreve sobre beleza, cosmética e pele, <a href="../autoras/sofia-almeida/">Sofia Almeida</a> sobre cabelo, maquilhagem e tendências, e <a href="../autoras/ines-laurent/">Inês Laurent</a> sobre moda, lifestyle e bem-estar. Cada uma tem a sua voz, reconhecível de um guia para o outro.</p>
-<p>Por trás de cada assinatura estão as mesmas regras, descritas acima: guias que partem do que as pessoas procuram, produtos escolhidos a dedo e só factos publicados pelas marcas.</p>`, "redacao"],
+<p>Por trás de cada assinatura estão as mesmas regras, descritas acima: guias que partem do que as pessoas procuram, produtos escolhidos a dedo e só factos publicados pelas marcas.</p>
+<p>As assinaturas da revista correspondem a pseudónimos editoriais do Mundo Dela. Todos os conteúdos são publicados sob a responsabilidade editorial da marca.</p>`, "redacao"],
       ["Links de afiliado", `<p>Os links para a Amazon.es são links de afiliado. Como Afiliado da Amazon, recebemos por compras qualificadas, sem custo extra para ti. É isto que financia o site. Os links abrem na Amazon.es, onde vês o preço e a disponibilidade do momento.</p>`],
       ...(EMAIL_ATIVO ? [["Contacto", `<p>Para correções, sugestões ou pedidos de remoção: <a href="mailto:${EMAIL}">${EMAIL}</a>. Mais detalhes na <a href="../privacidade/">política de privacidade</a>.</p>`]] : [])
     ]

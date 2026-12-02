@@ -1,7 +1,7 @@
 // Redação do Mundo Dela: pseudónimos editoriais (02/12, pedido do utilizador).
 // São nomes de assinatura da publicação, não pessoas: nada de cursos, carreiras, experiências pessoais nem
-// testes de produtos. O site não as apresenta como pseudónimos (decisão do utilizador, 02/12: "podemos manter os nomes
-// mas não dizer que são pseudónimos"); a Sobre fala delas na secção "#redacao".
+// testes de produtos. Só a Sobre ("#redacao") diz que são pseudónimos, numa frase no fim da secção (decisão do
+// utilizador, 02/12); as páginas das autoras e as assinaturas dos guias não repetem o aviso.
 // Nova autora só com pedido do utilizador (CLAUDE.md, "Redação").
 //
 // Campos: slug (URL autoras/{slug}/), nome, iniciais (monograma), papel (uma linha), temas (temas da revista que

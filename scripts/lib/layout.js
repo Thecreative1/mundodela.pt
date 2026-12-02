@@ -36,12 +36,12 @@ function header(root, current) {
   const links = NAV.map((item) => item.path
     ? `<a${item.path === current ? ' class="is-current" aria-current="page"' : ""} href="${root}${item.path}">${esc(item.label)}</a>`
     : `<span class="m-soon" aria-disabled="true">${esc(item.label)} · ${esc(item.soon)}</span>`).join("");
-  return `<header class="site-header"><div class="container"><nav class="nav" aria-label="Navegação principal"><div class="nav-main-row"><a class="brand" href="${root || "./"}"><img class="brand-logo" src="${root}imagens/logo-mundodela-round.png" alt="Logo Mundo Dela" width="44" height="44" /><span class="brand-text"><strong>MundoDela<sup>.pt</sup></strong><span>Beleza · cabeleireiros</span></span></a><div class="nav-mobile-actions"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNavLinks" data-nav-toggle><span class="nav-toggle-label">Menu</span><span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span></span></button></div></div><div class="nav-links" id="siteNavLinks">${links}</div></nav><button class="nav-backdrop" type="button" aria-label="Fechar menu" aria-hidden="true" data-nav-backdrop hidden></button></div></header>`;
+  return `<header class="site-header"><div class="container"><nav class="nav" aria-label="Navegação principal"><div class="nav-main-row"><a class="brand" href="${root || "./"}"><img class="brand-logo" src="${root}imagens/logo-mundodela-round.png" alt="" width="44" height="44" /><span class="brand-text"><strong>MundoDela<sup>.pt</sup></strong><span>Beleza · cabeleireiros</span></span></a><div class="nav-mobile-actions"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNavLinks" data-nav-toggle><span class="nav-toggle-label">Menu</span><span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span></span></button></div></div><div class="nav-links" id="siteNavLinks">${links}</div></nav><button class="nav-backdrop" type="button" aria-label="Fechar menu" aria-hidden="true" data-nav-backdrop hidden></button></div></header>`;
 }
 
 function footer(root) {
   const links = FOOTER_LINKS.map((l) => `<a href="${root}${l.path}">${esc(l.label)}</a>`).join("");
-  return `<footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="${root}imagens/logo-mundodela-round.png" alt="Logo Mundo Dela" width="36" height="36" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos para o teu cabelo, as tuas unhas e a tua pele, escolhidos a dedo.</p></div><div class="footer-links">${links}</div></div></footer>`;
+  return `<footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="${root}imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos para o teu cabelo, as tuas unhas e a tua pele, escolhidos a dedo.</p></div><div class="footer-links">${links}</div></div></footer>`;
 }
 
 /**
@@ -131,8 +131,9 @@ ${opts.noindex ? '  <meta name="robots" content="noindex" />\n' : ""}  <link rel
 ${opts.extraHead || ""}${ld}  <script defer src="${root}${versao("oc-analytics.js")}"></script>
 </head>
 <body data-page="${esc(opts.page || "page")}"${opts.slug ? ` data-slug="${esc(opts.slug)}"` : ""} data-root="${root}">
+  <a class="m-skip" href="#conteudo">Saltar para o conteúdo</a>
   <div id="app" class="page-shell">${header(root, opts.navCurrent || opts.path)}
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 ${opts.main}
 </main>${footer(root)}</div>
 ${NAV_SCRIPT}

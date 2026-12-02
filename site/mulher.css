@@ -784,3 +784,66 @@ body[data-page="store"] main { padding: 0 0 8px; }
   .m-shop-chips::-webkit-scrollbar { display: none; }
   .m-shop-chips .m-home-chip { flex: 0 0 auto; }
 }
+
+/* ── Acabamento (02/12): acessibilidade, ritmo do texto e cartões no telemóvel ───────────────────
+ * Foco: o commerce.css trazia um anel verde a 28% (tema dos homens), quase invisível sobre o ameixa.
+ * Agora: pau-rosa sólido nas superfícies claras, rosa-claro nas ameixa (cabeçalho, faixa, rodapé, teste). */
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--green-primary); outline-offset: 3px;
+}
+.site-header :focus-visible, footer :focus-visible, .m-pagehead :focus-visible, .m-home-hero :focus-visible,
+.m-shop-hero :focus-visible, .m-quiz :focus-visible { outline-color: var(--blush); }
+main:focus { outline: none; } /* destino do "Saltar para o conteúdo": não precisa de anel */
+
+.m-skip {
+  position: absolute; left: 12px; top: -60px; z-index: 1000; padding: 12px 18px; border-radius: 12px;
+  background: var(--on-plum); color: var(--plum); font-weight: 700; text-decoration: none;
+  box-shadow: 0 10px 30px rgba(42, 28, 24, 0.3); transition: top 0.2s var(--ease-out);
+}
+.m-skip:focus { top: 12px; outline: 3px solid var(--blush); outline-offset: 2px; }
+
+/* Títulos sem uma palavra sozinha na última linha; parágrafos sem órfãs. */
+h1, h2, h3, .m-quick-pick, .m-tile-name { text-wrap: balance; }
+p, li, dd, figcaption { text-wrap: pretty; }
+
+/* Toque: sem o atraso do duplo toque e sem o flash cinzento do Android. */
+a, button, summary, label, input, select { touch-action: manipulation; }
+html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
+
+/* Números alinhados em horários, contagens e tabelas. */
+.m-hours, .m-hours td, .m-compare td, .m-city-n, .m-home-cities a span { font-variant-numeric: tabular-nums; }
+
+/* Cartões de guia (revista, loja, homepage): o cartão inteiro leva ao guia (o link continua a ser o título). */
+.m-card--article { position: relative; transition: box-shadow 0.25s var(--ease-out), transform 0.25s var(--ease-out); }
+.m-card--article h2 a::after, .m-card--article h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.m-card--article:hover { box-shadow: 0 18px 40px var(--shadow-medium-color); transform: translateY(-2px); }
+.m-card--article:hover h2 a, .m-card--article:hover h3 a { color: var(--green-primary); }
+.m-card--article h2 a:focus-visible, .m-card--article h3 a:focus-visible { outline: none; }
+.m-card--article:has(a:focus-visible) { outline: 3px solid var(--green-primary); outline-offset: 3px; }
+
+/* No telemóvel, cada guia era um cartão do tamanho do ecrã (foto 16:9 + texto): cinco ecrãs de scroll na
+   homepage. Agora: miniatura à esquerda, texto à direita, descrição em 3 linhas. */
+@media (max-width: 640px) {
+  .m-card--article:has(> img) {
+    display: grid; grid-template-columns: 110px minmax(0, 1fr); grid-template-rows: auto auto 1fr;
+    column-gap: 14px; padding: 12px 14px 12px 12px; align-content: start;
+  }
+  .m-card--article:has(> img) > img {
+    grid-column: 1; grid-row: 1 / -1; width: 110px; height: 100%; min-height: 110px; max-height: 150px;
+    aspect-ratio: auto; margin: 0; border-radius: calc(var(--radius-lg) - 6px); align-self: start;
+  }
+  .m-card--article:has(> img) > :not(img) { grid-column: 2; }
+  .m-card--article .m-tag { font-size: 0.7rem; margin-top: 2px; }
+  main .m-cards > .m-card--article :is(h2, h3) { font-size: 1.06rem; line-height: 1.28; margin: 4px 0 6px; }
+  .m-card--article p {
+    font-size: 0.9rem; line-height: 1.5; margin: 0;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .m-cards { gap: 12px; }
+}
+
+/* Movimento reduzido: tudo o que mexe (setas, cartões, resultado do teste) fica parado. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .m-card--article:hover, .m-home-feature:hover, .m-buy:hover { transform: none; }
+}

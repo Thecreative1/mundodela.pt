@@ -445,7 +445,7 @@ const revistaIndexavel = ARTIGOS.length >= MIN_ITENS_INDEX;
 const temasRevista = porTema(ARTIGOS);
 const revistaSoCabelo = temasRevista.length <= 1;
 const cartaoArtigo = (a, h) => `    <article class="m-card m-card--article">
-      ${a.capa ? `<img src="../${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" />` : ""}
+      ${a.capa ? `<img src="../${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="../${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ../${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 110px, (max-width: 860px) 100vw, 380px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async" />` : ""}
       <span class="m-tag">${esc(a.eyebrow)}</span>
       <${h}><a href="${a.slug}/">${esc(a.h1)}</a></${h}>
       <p>${esc(a.description)}</p>
@@ -754,7 +754,7 @@ ${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-lat
     </div>
     <div class="m-cards">
 ${ultimosGuias.map((a) => `    <article class="m-card m-card--article">
-      ${a.capa ? `<img src="${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" />` : ""}
+      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 110px, (max-width: 860px) 100vw, 380px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async" />` : ""}
       <span class="m-tag">${esc(a.eyebrow)}</span>
       <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
       <p>${esc(a.description)}</p>

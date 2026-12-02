@@ -333,6 +333,7 @@ function hub(porCidade, todos, catKey, CONFIG) {
     lead: `${esc(maiuscula(cat.plural))} confirmados um a um, com morada, telefone e horário. ${nomes.length > 3 ? `Já estamos em ${nomes.length} cidades, com ${todos.length} ${esc(cat.curto)} até agora; vamos juntando mais.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
   })}
 <div class="container m-hub">
+  ${mapa(todos, root, cat.nome)}
   <div class="m-cards">
 ${nomes.map((nome) => `    <article class="m-card">
       <span class="m-tag">${porCidade[nome].length} ${esc(cat.curto)}</span>
@@ -340,7 +341,6 @@ ${nomes.map((nome) => `    <article class="m-card">
       <p>${esc(porCidade[nome].slice(0, 3).map((c) => c.nome).join(", "))} e mais.</p>
     </article>`).join("\n")}
   </div>
-  ${mapa(todos, root, cat.nome)}
   ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>A tua cidade ainda não está?</h2>
     <p>Vamos acrescentar cidades aos poucos, sempre com os ${esc(cat.curto)} confirmados. Diz-nos onde queres que comecemos: <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`${cat.nome} na minha cidade`)}">${CONFIG.EMAIL}</a>.</p>

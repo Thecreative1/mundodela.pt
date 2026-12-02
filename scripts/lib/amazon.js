@@ -6,7 +6,8 @@ const AMAZON_REL = 'rel="sponsored nofollow noopener noreferrer" target="_blank"
 
 // Lugar de uma foto de produto (02/12). O build deixa este comentário no HTML; scripts/fotos-amazon.js troca-o
 // pela foto da Creators API só na publicação, porque o endereço da foto só pode ser guardado até 24 horas.
-// `tipo` escolhe o tamanho da foto: "escolha" (cartão dos guias e das categorias) ou "loja" (montra da loja).
+// `tipo` escolhe o tamanho da foto: "escolha" (cartão dos guias e das categorias), "teste" (resultado do teste
+// de 2 perguntas de um guia) ou "loja" (montra da loja).
 const marcaFoto = (asin, tipo) => `<!--foto-amazon:${asin}:${tipo}-->`;
 const marcaFotoRe = () => /<!--foto-amazon:([A-Z0-9]{10}):([a-z]+)-->/g;
 

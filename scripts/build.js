@@ -203,7 +203,8 @@ function testeHtml(a) {
     return `        <div class="m-quiz-result" data-r="${i}" data-produto="${p.slug}" hidden>
           <p class="m-quiz-result-kicker">${esc(q.resultado)} <span aria-hidden="true">· n.º ${n} do guia</span></p>
           <h3>${esc(p.nome)}</h3>
-          <p>${esc(r.porque)}</p>
+          <p class="m-quiz-result-why">${esc(r.porque)}</p>
+          ${marcaFoto(p.asin, "teste")}
           <div class="m-quiz-actions">${botaoAmazon(p)}<a class="m-quiz-more" href="#${p.slug}">Ler a ficha completa <span aria-hidden="true">↓</span></a></div>
         </div>`;
   }).join("\n");

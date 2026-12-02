@@ -304,7 +304,7 @@ a.m-quiz-more:hover { text-decoration: underline; text-underline-offset: 3px; }
 .m-foto { display: block; aspect-ratio: 1; padding: 10px; background: #fff; border: 1px solid var(--border-soft); border-radius: 18px; }
 .m-foto img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .m-pick-intro:has(.m-foto) {
-  display: grid; grid-template-columns: minmax(0, 1fr) clamp(96px, 26%, 172px); grid-template-areas: "name foto" "why foto";
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(96px, 26%, 172px); grid-template-rows: auto 1fr; grid-template-areas: "name foto" "why foto";
   column-gap: clamp(16px, 3vw, 28px); align-items: start;
 }
 .m-pick-intro .m-pick-name { grid-area: name; }
@@ -315,6 +315,22 @@ a.m-quiz-more:hover { text-decoration: underline; text-underline-offset: 3px; }
   .m-pick-intro:has(.m-foto) { grid-template-columns: minmax(0, 1fr) 96px; grid-template-areas: "name foto" "why why"; }
   .m-pick-intro:has(.m-foto) .m-pick-name { align-self: center; }
   .m-pick-intro .m-foto { margin-bottom: 14px; padding: 6px; border-radius: 14px; }
+}
+/* Resultado do teste: a foto ao lado do kicker, do nome e do "porquê"; os botões a toda a largura por baixo.
+   :not([hidden]): o display: grid ganhava ao atributo hidden e mostrava todos os resultados ao mesmo tempo. */
+.m-quiz-result:not([hidden]):has(.m-foto) {
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(96px, 24%, 160px); grid-template-rows: auto auto 1fr auto;
+  grid-template-areas: "kicker foto" "name foto" "why foto" "actions actions"; column-gap: clamp(16px, 3vw, 28px); align-items: start;
+}
+.m-quiz-result .m-quiz-result-kicker { grid-area: kicker; }
+.m-quiz-result h3 { grid-area: name; }
+.m-quiz-result .m-quiz-result-why { grid-area: why; }
+.m-quiz-result .m-quiz-actions { grid-area: actions; }
+.m-quiz-result .m-foto { grid-area: foto; max-width: 160px; }
+@media (max-width: 560px) {
+  .m-quiz-result:not([hidden]):has(.m-foto) { grid-template-columns: minmax(0, 1fr) 88px; grid-template-rows: auto; grid-template-areas: "kicker kicker" "name foto" "why why" "actions actions"; }
+  .m-quiz-result:has(.m-foto) h3 { align-self: center; }
+  .m-quiz-result .m-foto { margin: 6px 0 10px; padding: 6px; border-radius: 14px; }
 }
 .m-shop-card .m-foto { aspect-ratio: auto; height: clamp(132px, 40vw, 168px); margin: 0 0 12px; padding: 12px; border-radius: 14px; }
 

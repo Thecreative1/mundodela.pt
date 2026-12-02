@@ -7,7 +7,6 @@
 // namorada (natal, original, ideias); prenda até 20 euros (amigo secreto); prenda até 50 euros.
 // Escolhas: só produtos do catálogo, vendidos e enviados pela Amazon e em stock a 02/12 (confirmado nas 8 páginas;
 // o Shark FlexStyle com "1 a 2 dias" de preparação). Sem preços: "mais em conta" é comparação entre os desta lista.
-// Sem foto aprovada ainda: `capa: null` (o build não mostra figura e o og:image fica o logótipo).
 module.exports = {
   slug: "prendas-de-natal-para-mulher",
   relacionados: ["melhor-secador-de-cabelo", "alternativas-dyson-airwrap", "melhor-oleo-de-cabelo"],
@@ -21,7 +20,13 @@ module.exports = {
   publicado: "2026-12-02",
   modificado: "2026-12-02",
   leitura: "6 min",
-  capa: null,
+  capa: {
+    src: "imagens/revista/prenda-embrulho-kraft.jpg",
+    largura: 1200,
+    altura: 675,
+    alt: "Duas prendas embrulhadas em papel kraft, atadas com fio vermelho e branco e um raminho de pinheiro",
+    credito: "Foto: Nathan Lemon / Unsplash" // https://unsplash.com/photos/W7nbakRx1Ks, escolhida pelo utilizador a 02/12 (opção B), licença confirmada a 02/12; cortada para 16:9
+  },
   fimLoja: {
     texto: "Queres ver mais ideias, com os mais comprados e as coleções?",
     href: "loja/#prendas",

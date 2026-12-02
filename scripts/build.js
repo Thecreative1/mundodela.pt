@@ -958,14 +958,6 @@ write("404.html", page({
   })
 }));
 
-// ── Páginas que o build já não gera: avisar (nunca apagar sozinho) ──
-const geradas = new Set(escritos);
-const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
-for (const f of walk(SITE).filter((f) => f.endsWith("index.html") || f.endsWith("404.html"))) {
-  const rel = path.relative(SITE, f).replace(/\\/g, "/");
-  if (!geradas.has(rel)) console.log("ÓRFÃ   " + rel + " (não vem dos dados — apagar à mão se for para sair)");
-}
-
 // ── Redação: índice e uma página por autora (02/12) ─────────
 // Página de autora com menos de MIN_ITENS_INDEX guias fica noindex,follow (como os índices da revista e da loja).
 const guiasDe = (u) => ARTIGOS.filter((a) => autoraDe(a) === u);
@@ -1013,11 +1005,19 @@ for (const u of AUTORAS) {
 ${u.apresentacao}
     <div class="m-author-topics"><p>Escreve sobre</p><ul>${u.especialidades.map((e) => `<li>${esc(e)}</li>`).join("")}</ul></div>
   </div>
-${gs.length ? `  <h2 class="m-author-h2">Guias de ${esc(u.nome.split(" ")[0])}</h2>
-  <div class="m-cards">\n${gs.map((a) => cartaoArtigo(a, "h3").replace(/(src|srcset)="\.\.\//g, '$1="../../').replace(/, \.\.\/imagens/g, ", ../../imagens").replace(/href="([a-z0-9-]+\/)"/, 'href="../../revista/$1"')).join("\n")}\n  </div>` : `  <p class="m-author-empty">Os primeiros textos de ${esc(u.nome.split(" ")[0])} chegam em breve.</p>`}
+${gs.length ? `  <h2 class="m-author-h2">Guias da ${esc(u.nome.split(" ")[0])}</h2>
+  <div class="m-cards">\n${gs.map((a) => cartaoArtigo(a, "h3").replace(/(src|srcset)="\.\.\//g, '$1="../../').replace(/, \.\.\/imagens/g, ", ../../imagens").replace(/href="([a-z0-9-]+\/)"/, 'href="../../revista/$1"')).join("\n")}\n  </div>` : `  <p class="m-author-empty">Os primeiros textos da ${esc(u.nome.split(" ")[0])} chegam em breve.</p>`}
 </div>`,
     jsonLd: [{ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: { "@type": "Person", name: u.nome, description: u.papel + " no " + CONFIG.SITE_NAME + ".", url: CONFIG.SITE_URL + "autoras/" + u.slug + "/", worksFor: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL } } }]
   }));
+}
+
+// ── Páginas que o build já não gera: avisar (nunca apagar sozinho) ──
+const geradas = new Set(escritos);
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+for (const f of walk(SITE).filter((f) => f.endsWith("index.html") || f.endsWith("404.html"))) {
+  const rel = path.relative(SITE, f).replace(/\\/g, "/");
+  if (!geradas.has(rel)) console.log("ÓRFÃ   " + rel + " (não vem dos dados — apagar à mão se for para sair)");
 }
 
 // ── robots.txt e sitemaps (só páginas indexáveis; lastmod muda só com o conteúdo) ──

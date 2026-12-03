@@ -336,7 +336,9 @@ ${resultados}
 
 // Comparação lado a lado (`comparar`): para que cabelo é cada escolha (só o que a marca indica ou o nosso
 // "Compra este se") e uma medida da ficha com barra: `volume: true` (ml, óleos) ou `medida: { chave, unidade,
-// fonte }` (ex.: a potência dos secadores, 03/12). No telemóvel, cada linha passa a um bloco.
+// fonte }` (ex.: a potência dos secadores, 03/12). Opcional na medida: `chaves` (outros nomes do facto, ex.:
+// "Peso e voltagem") e `curto: true` (mostra só o número e a unidade, "380 g", em vez da frase da ficha; sem
+// número, "—"). No telemóvel, cada linha passa a um bloco.
 function ladoALadoHtml(a, escolhas) {
   const c = a.comparar;
   if (!c) return "";
@@ -346,8 +348,15 @@ function ladoALadoHtml(a, escolhas) {
     for (const m of marcas) if (!colunas.includes(m)) throw new Error(`${a.slug}: comparar: coluna "${m}" não existe`);
   }
   const med = c.medida || (c.volume ? { chave: "Volume", unidade: "ml", fonte: "Volumes da página de cada produto na Amazon.es" } : null);
-  const vol = (p) => med ? (p.factos.find(([k]) => k === med.chave) || [])[1] || "" : "";
-  const ml = (s) => { const m = new RegExp(`([\\d.,]+)\\s*${med.unidade}\\b`, "i").exec(s); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
+  const numMed = (s) => new RegExp(`([\\d.,]+)\\s*${med.unidade}\\b`, "i").exec(s);
+  const vol = (p) => {
+    if (!med) return "";
+    const v = (p.factos.find(([k]) => (med.chaves || [med.chave]).includes(k)) || [])[1] || "";
+    if (!med.curto) return v;
+    const m = numMed(v);
+    return m ? `${m[1]} ${med.unidade}` : "";
+  };
+  const ml = (s) => { const m = numMed(s); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
   const maxMl = med ? Math.max(...escolhas.map((p) => ml(vol(p)))) : 0;
   const datas = escolhas.map((p) => p.fonte.data).sort();
   const linhas = escolhas.map((p, i) => {

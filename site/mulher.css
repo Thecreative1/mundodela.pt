@@ -409,7 +409,7 @@ a.m-quiz-more:hover { text-decoration: underline; text-underline-offset: 3px; }
   .m-compare td.is-yes::before { content: attr(data-label); }
   .m-compare td.is-yes .m-dot { display: none; }
   .m-compare-vol { display: inline-flex !important; align-items: center; gap: 6px; padding: 5px 0 !important; color: var(--text-secondary); }
-  .m-compare-vol::before { content: "Volume"; font-weight: 700; color: var(--ink-strong); }
+  .m-compare-vol::before { content: attr(data-label); font-weight: 700; color: var(--ink-strong); } /* 03/12: "Volume" nos óleos, "Potência" nos secadores */
   .m-compare-vol > span:first-child { display: inline; }
   .m-vol-bar { display: none; }
   .m-compare-buy { flex: 1 0 100%; margin-top: 4px; }

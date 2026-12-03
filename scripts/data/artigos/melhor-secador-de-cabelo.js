@@ -49,6 +49,79 @@ module.exports = {
     ["Queres leve e rápido, \"tipo Dyson\"", "cecotec-drynova-3in1"],
     ["Vais viajar ou levar para o ginásio", "remington-secador-viagem-d1500"]
   ],
+  // Teste de 2 perguntas (03/12, pedido do utilizador, como no guia do óleo). Cada resposta sai do que o guia já
+  // diz: "Compra este se" / "Evita este se", factos da ficha e as secções (difusor, watts, viagem). A primeira
+  // regra que bate ganha; o build confirma que as 20 combinações têm resposta.
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre o teu secador",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["curto", "Curto ou fino"],
+        ["comprido", "Comprido, grosso ou com muito volume"],
+        ["caracois", "Com caracóis ou ondas"],
+        ["normal", "Médio, sem nada de especial"]
+      ] },
+      { id: "quero", texto: "O que procuras num secador?", opcoes: [
+        ["rapido", "Secar depressa, sem complicar"],
+        ["difusor", "Usar difusor nos caracóis ou ondas"],
+        ["escova", "Um brushing liso, com escova redonda"],
+        ["leve", "Um secador leve e pequeno"],
+        ["viagem", "Um para a mala ou o ginásio"]
+      ] }
+    ],
+    regras: [
+      // Viagem: o D1500; com muito cabelo, o aviso do "Evita este se" dele.
+      { se: { quero: "viagem", cabelo: "comprido" }, produto: "remington-secador-viagem-d1500",
+        porque: "Para a mala e o ginásio é este: dobra-se, pesa 0,43 kg e tem dupla voltagem para usares fora da Europa. Como secador único para cabelo comprido e grosso fica curto; em casa, o [[remington-proluxe|PROluxe]] faz mais sentido." },
+      { se: { quero: "viagem" }, produto: "remington-secador-viagem-d1500",
+        porque: "Dobra-se, quase não pesa (0,43 kg) e tem dupla voltagem para usares fora da Europa. Mesmo pequeno, traz difusor e concentrador." },
+      // Brushing com escova redonda: o ghd Helios (o "Evita este se" dele é só para quem seca com difusor).
+      { se: { quero: "escova" }, produto: "ghd-helios",
+        porque: "Ar concentrado para trabalhar madeixa a madeixa com a escova redonda, num secador de marca profissional que a ghd diz ser mais silencioso. É de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no." },
+      // Difusor: caracóis → Professional ONE ("o que dá mais opções", secção do difusor); muito cabelo → PROluxe.
+      { se: { quero: "difusor", cabelo: "caracois" }, produto: "remington-professional-one",
+        porque: "Dois difusores, um para secar com suavidade e outro para definir, e 8 combinações de calor e velocidade para acertares no teu cabelo. Pesa 930 g: se preferes um mais leve, o [[remington-ionic-dry-2200|Ionic Dry 2200]] também traz difusor." },
+      { se: { quero: "difusor", cabelo: "comprido" }, produto: "remington-proluxe",
+        porque: "O mais potente dos sete (2400 W), com cabo de 3 m e difusor na caixa, além de dois concentradores. É um secador de tamanho de cabeleireiro: fica em casa, não vai na mala." },
+      { se: { quero: "difusor" }, produto: "cecotec-bamba-ionicare-5200-aura",
+        porque: "Seca depressa, tem ar frio para fixar e traz difusor na caixa: serve nos dias de liso e nos dias de caracóis. Só tem duas velocidades; se queres afinar muito o ar, o [[remington-professional-one|Professional ONE]] dá mais opções." },
+      // Leve: com muito cabelo ou caracóis, o Ionic Dry (580 g, com difusor); senão, o DryNova.
+      { se: { quero: "leve", cabelo: "comprido" }, produto: "remington-ionic-dry-2200",
+        porque: "Leve na mão (580 g, segundo a ficha), com 2200 W e difusor na caixa. Se tens muito cabelo e o secas todos os dias, o [[remington-proluxe|PROluxe]] tem mais potência e um cabo mais comprido, mas é bem maior." },
+      { se: { quero: "leve", cabelo: "caracois" }, produto: "remington-ionic-dry-2200",
+        porque: "Leve na mão (580 g, segundo a ficha) e sem botões a mais, com difusor na caixa para os dias de ondas ou caracóis." },
+      { se: { quero: "leve" }, produto: "cecotec-drynova-3in1",
+        porque: "Pequeno, leve e de alta velocidade: seca com mais ar e menos calor, a ideia dos secadores ao estilo Dyson. Traz uma escova para dar volume à raiz. A semelhança com um Dyson está na tecnologia, não no resultado." },
+      // Secar depressa: muito cabelo → PROluxe; curto ou fino → Ionic Dry (o PROluxe é "mais do que precisas").
+      { se: { cabelo: "comprido" }, produto: "remington-proluxe",
+        porque: "Se secar o cabelo te rouba demasiado tempo de manhã, é este: o mais potente dos sete (2400 W), com motor AC e um cabo de 3 m para te mexeres à vontade em frente ao espelho." },
+      { se: { cabelo: "curto" }, produto: "remington-ionic-dry-2200",
+        porque: "Leve e sem botões a mais, com ar frio, difusor e concentrador. Para cabelo curto ou fino não precisas de um secador maior nem mais potente." },
+      { se: {}, produto: "cecotec-bamba-ionicare-5200-aura",
+        porque: "Seca depressa, tem ar frio para fixar o penteado e traz difusor na caixa: serve nos dias de liso e nos dias de caracóis. O secador para quem quer um só, sem complicar." }
+    ]
+  },
+  // Lado a lado (03/12): "Difusor na caixa" sai dos acessórios da ficha; nas outras colunas, um ponto é o nosso
+  // "Compra este se" (leve: o Ionic Dry e o DryNova dizem-no; o D1500 pesa 0,43 kg). Potência da ficha.
+  comparar: {
+    titulo: "Os sete lado a lado",
+    intro: "O que vem na caixa e para que cabelo escolhemos cada secador. Toca no nome para ver a ficha.",
+    cabecalho: "Secador",
+    colunas: [["difusor", "Difusor na caixa"], ["caracois", "Caracóis e ondas"], ["muito", "Muito cabelo"], ["liso", "Liso com escova"], ["leve", "Leve"]],
+    marcas: {
+      "cecotec-bamba-ionicare-5200-aura": ["difusor", "caracois"],
+      "remington-ionic-dry-2200": ["difusor", "caracois", "leve"],
+      "remington-proluxe": ["difusor", "muito"],
+      "remington-professional-one": ["difusor", "caracois"],
+      "ghd-helios": ["liso"],
+      "cecotec-drynova-3in1": ["difusor", "leve"],
+      "remington-secador-viagem-d1500": ["difusor", "leve"]
+    },
+    medida: { chave: "Potência", unidade: "W", fonte: "Potência da página de cada secador na Amazon.es" },
+    nota: "O difusor é o que vem na caixa, segundo a marca; nas outras colunas, um ponto quer dizer que é para isso que o escolhemos. Mais watts não quer dizer secar melhor: o DryNova, de alta velocidade, aposta no ar e não no calor."
+  },
   // Secções depois das escolhas. HTML simples; o build acrescenta os ids e o índice.
   seccoes: [
     {

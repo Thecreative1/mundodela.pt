@@ -335,7 +335,8 @@ ${resultados}
 }
 
 // Comparação lado a lado (`comparar`): para que cabelo é cada escolha (só o que a marca indica ou o nosso
-// "Compra este se") e, com `volume: true`, o volume da ficha. No telemóvel, cada linha passa a um bloco.
+// "Compra este se") e uma medida da ficha com barra: `volume: true` (ml, óleos) ou `medida: { chave, unidade,
+// fonte }` (ex.: a potência dos secadores, 03/12). No telemóvel, cada linha passa a um bloco.
 function ladoALadoHtml(a, escolhas) {
   const c = a.comparar;
   if (!c) return "";
@@ -344,9 +345,10 @@ function ladoALadoHtml(a, escolhas) {
     if (!a.escolhas.includes(slug)) throw new Error(`${a.slug}: comparar: "${slug}" não está nas escolhas do guia`);
     for (const m of marcas) if (!colunas.includes(m)) throw new Error(`${a.slug}: comparar: coluna "${m}" não existe`);
   }
-  const vol = (p) => (p.factos.find(([k]) => k === "Volume") || [])[1] || "";
-  const ml = (s) => { const m = /([\d.,]+)\s*ml/i.exec(s); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
-  const maxMl = Math.max(...escolhas.map((p) => ml(vol(p))));
+  const med = c.medida || (c.volume ? { chave: "Volume", unidade: "ml", fonte: "Volumes da página de cada produto na Amazon.es" } : null);
+  const vol = (p) => med ? (p.factos.find(([k]) => k === med.chave) || [])[1] || "" : "";
+  const ml = (s) => { const m = new RegExp(`([\\d.,]+)\\s*${med.unidade}\\b`, "i").exec(s); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
+  const maxMl = med ? Math.max(...escolhas.map((p) => ml(vol(p)))) : 0;
   const datas = escolhas.map((p) => p.fonte.data).sort();
   const linhas = escolhas.map((p, i) => {
     const marcas = c.marcas[p.slug] || [];
@@ -354,9 +356,9 @@ function ladoALadoHtml(a, escolhas) {
       ? `<td class="is-yes" data-label="${esc(nome)}"><span class="m-dot" aria-hidden="true"></span><span class="sr-only">Sim</span></td>`
       : `<td class="is-no"><span aria-hidden="true">·</span><span class="sr-only">Não</span></td>`).join("");
     const v = vol(p);
-    const volume = c.volume ? (v
-      ? `<td class="m-compare-vol" data-label="Volume"><span>${esc(v)}</span><span class="m-vol-bar" style="--v:${(ml(v) / maxMl).toFixed(2)}" aria-hidden="true"></span></td>`
-      : `<td class="m-compare-vol is-none" data-label="Volume"><span aria-hidden="true">—</span></td>`) : "";
+    const volume = med ? (v
+      ? `<td class="m-compare-vol" data-label="${esc(med.chave)}"><span>${esc(v)}</span><span class="m-vol-bar" style="--v:${(ml(v) / maxMl).toFixed(2)}" aria-hidden="true"></span></td>`
+      : `<td class="m-compare-vol is-none" data-label="${esc(med.chave)}"><span aria-hidden="true">—</span></td>`) : "";
     return `        <tr>
           <th scope="row"><a href="#${p.slug}"><span class="m-compare-num" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>${esc(p.nome)}</a></th>${celulas}${volume}
           <td class="m-compare-buy"><a class="m-compare-link" href="${amazonUrl(p.asin)}" ${AMAZON_REL}>Ver preço <span aria-hidden="true">↗</span></a></td>
@@ -367,14 +369,14 @@ function ladoALadoHtml(a, escolhas) {
     <p>${esc(c.intro)}</p>
     <div class="m-compare-wrap">
       <table>
-        <caption class="sr-only">${esc(c.titulo)}: ${esc(c.colunas.map(([, n]) => n).join(", "))}${c.volume ? " e volume" : ""}</caption>
-        <thead><tr><th scope="col">${esc(c.cabecalho)}</th>${c.colunas.map(([, n]) => `<th scope="col">${esc(n)}</th>`).join("")}${c.volume ? '<th scope="col">Volume</th>' : ""}<th scope="col"><span class="sr-only">Amazon.es</span></th></tr></thead>
+        <caption class="sr-only">${esc(c.titulo)}: ${esc(c.colunas.map(([, n]) => n).join(", "))}${med ? ` e ${esc(med.chave.toLowerCase())}` : ""}</caption>
+        <thead><tr><th scope="col">${esc(c.cabecalho)}</th>${c.colunas.map(([, n]) => `<th scope="col">${esc(n)}</th>`).join("")}${med ? `<th scope="col">${esc(med.chave)}</th>` : ""}<th scope="col"><span class="sr-only">Amazon.es</span></th></tr></thead>
         <tbody>
 ${linhas}
         </tbody>
       </table>
     </div>
-    <p class="m-compare-note">${esc(c.nota)} ${c.volume ? `Volumes da página de cada produto na Amazon.es, consultada a ${dataPt(datas[datas.length - 1])}.` : ""}</p>
+    <p class="m-compare-note">${esc(c.nota)} ${med ? `${esc(med.fonte)}, consultada a ${dataPt(datas[datas.length - 1])}.` : ""}</p>
   </section>`;
 }
 

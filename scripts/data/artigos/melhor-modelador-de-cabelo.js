@@ -46,6 +46,82 @@ module.exports = {
     ["Queres ondas de praia, não caracóis", "cecotec-ritualcare-2000-summer-waves"],
     ["Tens cabelo curto ou queres caracóis pequenos", "rowenta-cf2133-16"]
   ],
+  // Teste de 2 perguntas (03/12, pedido do utilizador, como nos guias do óleo, do secador e das pranchas). Cada
+  // resposta sai do que o guia já diz: "Compra este se" / "Evita este se", factos da ficha e as secções ("Que
+  // diâmetro escolher": 16 a 25 mm em cabelo curto; "Fino": temperaturas baixas e madeixas pequenas). A primeira
+  // regra que bate ganha; o build confirma que as 15 combinações têm resposta.
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre o teu modelador",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["curto", "Curto"],
+        ["comprido", "Médio a comprido"],
+        ["fino", "Fino, pintado ou descolorado"]
+      ] },
+      { id: "quero", texto: "O que procuras num modelador?", opcoes: [
+        ["primeiro", "É o meu primeiro: quero simples"],
+        ["sozinho", "Que enrole sozinho: não tenho jeito"],
+        ["largos", "Caracóis largos ou ondas soltas"],
+        ["natural", "Caracóis com ar natural"],
+        ["praia", "Ondas de praia, depressa"]
+      ] }
+    ],
+    regras: [
+      // Primeiro modelador: de pinça ("o mais fácil para começar"); em cabelo curto, o de 16 mm.
+      { se: { quero: "primeiro", cabelo: "curto" }, produto: "rowenta-cf2133-16",
+        porque: "É de pinça, o tipo mais fácil para começar, e tem 16 mm, um diâmetro que pega bem em cabelo curto. Nem tens temperaturas para escolher: trabalha sempre a 180 °C, segundo a Rowenta." },
+      { se: { quero: "primeiro", cabelo: "comprido" }, produto: "cecotec-surfcare-curlclip-25",
+        porque: "O modelador de pinça clássico, o tipo mais fácil para começar, com luva para não te queimares. Os 25 mm dão caracóis médios, que duram mais em cabelo comprido. Se os queres largos e soltos, o [[babyliss-c332e-32|BaByliss de 32 mm]] é mais indicado." },
+      { se: { quero: "primeiro" }, produto: "cecotec-surfcare-curlclip-25",
+        porque: "Um modelador de pinça simples, o tipo mais fácil para começar, com luva para não te queimares. Tem 5 temperaturas, a partir de 120 °C: em cabelo fino ou pintado, começa pela mais baixa e trabalha com madeixas pequenas." },
+      // Enrolar sozinho: o automático (barril de 19 mm).
+      { se: { quero: "sozinho", cabelo: "comprido" }, produto: "babyliss-curl-secret-lite",
+        porque: "Pões a madeixa e ele enrola-a sozinho; escolhes o sentido e o tempo do caracol. O barril é de 19 mm: dá caracóis certinhos, não largos. Em cabelo comprido e pesado os caracóis abrem com as horas, e um cilindro mais fino ajuda-os a durar." },
+      { se: { quero: "sozinho", cabelo: "fino" }, produto: "babyliss-curl-secret-lite",
+        porque: "Pões a madeixa e ele enrola-a sozinho; escolhes o sentido e o tempo do caracol. Tem 5 temperaturas, de 150 a 210 °C: em cabelo fino ou pintado, fica-te pelas mais baixas. Segue o manual na quantidade de cabelo de cada madeixa." },
+      { se: { quero: "sozinho" }, produto: "babyliss-curl-secret-lite",
+        porque: "Pões a madeixa e ele enrola-a sozinho; escolhes o sentido e o tempo do caracol. O barril de 19 mm está entre os diâmetros que melhor funcionam em cabelo curto. Segue o manual na quantidade de cabelo de cada madeixa." },
+      // Caracóis largos: o de 32 mm, menos em cabelo curto ("com 32 mm, o cabelo curto mal dá uma volta").
+      { se: { quero: "largos", cabelo: "curto" }, produto: "cecotec-surfcare-curlclip-25",
+        porque: "Em cabelo curto, um modelador de 32 mm mal dá uma volta: fica-te entre os 16 e os 25 mm. Este tem 25 mm, o mais largo desse intervalo, e dá caracóis médios. É de pinça e traz luva para não te queimares." },
+      { se: { quero: "largos", cabelo: "fino" }, produto: "babyliss-c332e-32",
+        porque: "Barril de 32 mm para caracóis largos e ondas soltas, e 10 temperaturas, até 180 °C, para acertares no teu cabelo: em cabelo fino ou pintado, começa pelas mais baixas. Um pouco de laca no fim ajuda os caracóis a durar." },
+      { se: { quero: "largos" }, produto: "babyliss-c332e-32",
+        porque: "Barril de 32 mm, para caracóis largos e ondas soltas em cabelo médio a comprido, e 10 temperaturas para acertares no teu cabelo. Em cabelo comprido e pesado os caracóis abrem com as horas: se os queres a durar, o [[cecotec-surfcare-curlclip-25|CurlClip de 25 mm]] ajuda." },
+      // Ar natural: o cónico (pede mais jeito do que um de pinça).
+      { se: { quero: "natural", cabelo: "fino" }, produto: "remington-pearl-conico-13-25",
+        porque: "Mais fino na ponta e largo na base (13 a 25 mm): os caracóis ficam com um ar mais natural. Tem 9 temperaturas, a partir de 130 °C, com ecrã: em cabelo fino ou pintado, começa pelas mais baixas. Pede mais jeito do que um de pinça." },
+      { se: { quero: "natural" }, produto: "remington-pearl-conico-13-25",
+        porque: "Mais fino na ponta e largo na base (13 a 25 mm): os caracóis ficam mais apertados em baixo e soltos em cima, com um ar mais natural. A Remington diz que serve para caracóis em espiral e ondas de praia. Pede mais jeito do que um de pinça." },
+      // Ondas de praia: o ondulador (cabelo médio a comprido); em cabelo curto, o cónico.
+      { se: { quero: "praia", cabelo: "curto" }, produto: "remington-pearl-conico-13-25",
+        porque: "O ondulador desta lista é para cabelo médio a comprido. Em cabelo curto, este cónico de 13 a 25 mm faz ondas com ar natural: a Remington diz que serve para ondas de praia. Pede mais jeito do que um de pinça." },
+      { se: { quero: "praia", cabelo: "fino" }, produto: "cecotec-ritualcare-2000-summer-waves",
+        porque: "Não faz caracóis, faz ondas: fecha-se sobre a madeixa como uma prancha e deixa ondas largas e descontraídas, depressa e sem técnica. A temperatura é regulável: em cabelo fino ou pintado, começa baixo." },
+      { se: { quero: "praia" }, produto: "cecotec-ritualcare-2000-summer-waves",
+        porque: "Fecha-se sobre a madeixa como uma prancha e deixa ondas largas e descontraídas, sem técnica. Um ondulador é a forma mais rápida de tratar muito cabelo, e este desliga sozinho ao fim de 30 minutos." }
+    ]
+  },
+  // Lado a lado (03/12): "Escolhes a temperatura" sai da ficha; nas outras colunas, um ponto é o nosso "Compra este
+  // se". Medida: o diâmetro da ficha (no automático, o barril; no ondulador, cada um dos dois barris).
+  comparar: {
+    titulo: "Os seis lado a lado",
+    intro: "O que diz a ficha de cada modelador e para que cabelo escolhemos cada um. Toca no nome para ver a ficha.",
+    cabecalho: "Modelador",
+    colunas: [["temperatura", "Escolhes a temperatura"], ["comecar", "Fácil para começar"], ["ondas", "Ondas"], ["curto", "Cabelo curto"], ["comprido", "Cabelo comprido"]],
+    marcas: {
+      "cecotec-surfcare-curlclip-25": ["temperatura", "comecar"],
+      "babyliss-c332e-32": ["temperatura", "ondas", "comprido"],
+      "remington-pearl-conico-13-25": ["temperatura", "ondas"],
+      "babyliss-curl-secret-lite": ["temperatura", "comecar"],
+      "cecotec-ritualcare-2000-summer-waves": ["temperatura", "ondas", "comprido"],
+      "rowenta-cf2133-16": ["curto"]
+    },
+    medida: { chave: "Diâmetro", chaves: ["Diâmetro", "Barril", "Tipo"], unidade: "mm", curto: true, fonte: "Diâmetro da página de cada modelador na Amazon.es" },
+    nota: "Escolher a temperatura vem da ficha de cada modelador; nas outras colunas, um ponto quer dizer que é para isso que o escolhemos. O Rowenta trabalha sempre a 180 °C. Quanto mais fino o cilindro, mais pequeno o caracol; no ondulador, o diâmetro é o de cada um dos dois barris."
+  },
   seccoes: [
     {
       id: "tipos",

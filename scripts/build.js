@@ -337,8 +337,9 @@ ${resultados}
 // Comparação lado a lado (`comparar`): para que cabelo é cada escolha (só o que a marca indica ou o nosso
 // "Compra este se") e uma medida da ficha com barra: `volume: true` (ml, óleos) ou `medida: { chave, unidade,
 // fonte }` (ex.: a potência dos secadores, 03/12). Opcional na medida: `chaves` (outros nomes do facto, ex.:
-// "Peso e voltagem") e `curto: true` (mostra só o número e a unidade, "380 g", em vez da frase da ficha; sem
-// número, "—"). No telemóvel, cada linha passa a um bloco.
+// "Peso e voltagem") e `curto: true` (mostra só o número e a unidade, "380 g", em vez da frase da ficha; usa o
+// primeiro facto dessas chaves que tenha um número com a unidade; um intervalo "de 13 a 25 mm" fica "13–25 mm"
+// e a barra vai até ao maior; sem número, "—"). No telemóvel, cada linha passa a um bloco.
 function ladoALadoHtml(a, escolhas) {
   const c = a.comparar;
   if (!c) return "";
@@ -351,10 +352,14 @@ function ladoALadoHtml(a, escolhas) {
   const numMed = (s) => new RegExp(`([\\d.,]+)\\s*${med.unidade}\\b`, "i").exec(s);
   const vol = (p) => {
     if (!med) return "";
-    const v = (p.factos.find(([k]) => (med.chaves || [med.chave]).includes(k)) || [])[1] || "";
-    if (!med.curto) return v;
-    const m = numMed(v);
-    return m ? `${m[1]} ${med.unidade}` : "";
+    const valores = p.factos.filter(([k]) => (med.chaves || [med.chave]).includes(k)).map(([, v]) => v);
+    if (!med.curto) return valores[0] || "";
+    const intervalo = new RegExp(`(?:([\\d.,]+)(?:\\s+a\\s+|\\s*[–-]\\s*))?([\\d.,]+)\\s*${med.unidade}\\b`, "i");
+    for (const v of valores) {
+      const m = intervalo.exec(v);
+      if (m) return `${m[1] ? `${m[1]}–` : ""}${m[2]} ${med.unidade}`;
+    }
+    return "";
   };
   const ml = (s) => { const m = numMed(s); return m ? parseFloat(m[1].replace(",", ".")) : 0; };
   const maxMl = med ? Math.max(...escolhas.map((p) => ml(vol(p)))) : 0;

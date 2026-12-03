@@ -201,29 +201,37 @@ const botaoAmazon = (p, cls = "") => `<a class="btn btn-primary m-buy${cls ? " "
 // dobrada (no telemóvel o cartão ficava com ~930 px); a ficha continua no HTML, só fechada.
 // A foto do produto (Creators API) fica ao lado do nome e do "porquê"; sem foto, o cartão fica como era.
 // opts.ctx: para ligar as menções a outros produtos (ver ligarProdutos).
+// 03/12 (redesign da revista): o cartão passa a módulo editorial, sem caixa. À esquerda, a foto num prato branco
+// (sem foto, o prato mostra o número e a marca); à direita, número, papel, nome, porquê e o botão; por baixo,
+// "Compra / Evita" em duas colunas com régua e a ficha técnica dobrada. Os textos e os links são os mesmos.
+// Só os guias usam este cartão (a loja tem cartaoBoutique); o CSS está em site/revista.css.
 function cartaoEscolha(p, nivelTitulo, opts = {}) {
   const h = nivelTitulo || "h3";
   const t = (s) => textoLigado(s, opts.ctx);
   const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${t(v)}</dd></div>`).join("");
   const num = opts.numero ? String(opts.numero).padStart(2, "0") : "";
-  return `<article class="m-pick" id="${p.slug}">
-  <header class="m-pick-head">${num ? `<span class="m-pick-num" aria-hidden="true">${num}</span>` : ""}<span class="m-pick-role">${esc(p.papel)}</span></header>
-  <div class="m-pick-intro">
+  const [marca] = marcaDe(p);
+  return `<article class="m-pick rv-pick" id="${p.slug}">
+  <div class="rv-pick-media">
+    ${marcaFoto(p.asin, "escolha")}
+    <span class="rv-pick-plate" aria-hidden="true">${num ? `<span class="rv-pick-plate-n">${num}</span>` : ""}<span class="rv-pick-plate-brand">${esc(marca)}</span></span>
+  </div>
+  <div class="rv-pick-body">
+    <p class="rv-pick-kicker">${num ? `<span class="rv-pick-n" aria-hidden="true">${num}</span>` : ""}<span class="m-pick-role">${esc(p.papel)}</span></p>
     <${h} class="m-pick-name">${esc(p.nome)}</${h}>
     <p class="m-pick-why">${t(p.porque)}</p>
-    ${marcaFoto(p.asin, "escolha")}
+    ${botaoAmazon(p)}
+    <div class="m-decide">
+      <p class="m-yes"><strong>Compra este se</strong> ${t(p.compraSe)}</p>
+      <p class="m-no"><strong>Evita este se</strong> ${t(p.evitaSe)}</p>
+    </div>
+    <details class="m-spec">
+      <summary class="m-spec-sum">Ficha técnica <span>dados da marca</span></summary>
+      <dl class="m-facts">${factos}</dl>
+      <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>
+    </details>${opts.guiaRoot ? `
+    ${linkGuiaProduto(p, opts.guiaRoot)}` : ""}
   </div>
-  <div class="m-decide">
-    <p class="m-yes"><strong>Compra este se</strong> ${t(p.compraSe)}</p>
-    <p class="m-no"><strong>Evita este se</strong> ${t(p.evitaSe)}</p>
-  </div>
-  ${botaoAmazon(p)}
-  <details class="m-spec">
-    <summary class="m-spec-sum">Ficha técnica <span>dados da marca</span></summary>
-    <dl class="m-facts">${factos}</dl>
-    <p class="m-checked">Dados publicados pela marca na Amazon.es, consultados a ${dataPt(p.fonte.data)}.</p>
-  </details>${opts.guiaRoot ? `
-  ${linkGuiaProduto(p, opts.guiaRoot)}` : ""}
 </article>`;
 }
 
@@ -402,21 +410,55 @@ function relacionados(a) {
   const resto = outros.filter((x) => temaDe(x) !== temaDe(a));
   return [...new Set([...pedidos, ...mesmoTema, ...resto])].slice(0, RELACIONADOS_MAX);
 }
+// 03/12 (redesign): "Continua a ler" é o fecho do guia, numa faixa ameixa a toda a largura (editorial primeiro:
+// o fim do guia leva a outro guia). O título de cada guia é o link e cobre a fotografia (um só link por guia).
 function relacionadosHtml(a) {
   const rs = relacionados(a);
   if (!rs.length) return "";
-  return `  <section class="m-section m-rel" aria-labelledby="continua">
-    <h2 id="continua">Continua a ler</h2>
-    <div class="m-rel-list">
-${rs.map((r) => `      <a class="m-rel-item" href="../${r.slug}/">
-        ${r.capa ? `<img src="../../${r.capa.src}" width="${r.capa.largura}" height="${r.capa.altura}" alt="" loading="lazy" />` : ""}
-        <span class="m-tag">${esc(r.eyebrow)}</span>
-        <strong>${esc(r.h1)}</strong>
-      </a>`).join("\n")}
+  return `<section class="rv-more" aria-labelledby="continua">
+  <div class="container">
+    <div class="rv-more-head">
+      <h2 id="continua">Continua a ler</h2>
+      <a class="rv-more-all" href="../">Ver todos os guias da revista →</a>
     </div>
-    <p><a class="m-card-link" href="../">Ver todos os guias da revista →</a></p>
-  </section>`;
+    <div class="rv-more-list">
+${rs.map((r) => `      <article class="rv-story rv-story--more">
+        ${r.capa ? `<div class="rv-story-media">${fotoCapa(r, "../../", { sizes: "(max-width: 699px) 160px, (max-width: 1099px) 60vw, 560px" })}</div>` : ""}
+        <div class="rv-story-body">
+          <p class="rv-kicker">${esc(r.eyebrow)}</p>
+          <h3 class="rv-story-title"><a href="../${r.slug}/">${esc(r.h1)}</a></h3>
+          <p class="rv-by">Por ${esc(autoraDe(r).nome)}</p>
+        </div>
+      </article>`).join("\n")}
+    </div>
+  </div>
+</section>`;
 }
+
+// ── Revista: peças comuns ao índice e aos guias (redesign de 03/12) ──
+// Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
+// o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
+const FOCO_CAPA = {
+  "imagens/revista/mascara-tecido-rosto.jpg": "24% 50%",
+  "imagens/revista/creme-rosto-fundo-claro.jpg": "42% 40%",
+  "imagens/revista/olheira-luz-quente.jpg": "40% 50%",
+  "imagens/revista/tratamento-lavatorio-salao.jpg": "42% 50%",
+  "imagens/revista/secador-escova-redonda.jpg": "64% 50%",
+  "imagens/revista/cabelo-ondulado-praia.jpg": "34% 50%"
+};
+// Capa de um guia com a versão de 480 px (srcset). o: { sizes, alt (texto alternativo da capa), eager (acima da dobra) }.
+const fotoCapa = (a, root, o = {}) => {
+  const c = a.capa;
+  const c480 = c.src.replace(/\.jpg$/, "-480.jpg");
+  const srcset = fs.existsSync(path.join(SITE, c480)) ? ` srcset="${root}${c480} 480w, ${root}${c.src} ${c.largura}w" sizes="${o.sizes || "100vw"}"` : "";
+  const foco = FOCO_CAPA[c.src] ? ` style="object-position: ${FOCO_CAPA[c.src]}"` : "";
+  return `<img src="${root}${srcset ? c480 : c.src}"${srcset} width="${c.largura}" height="${c.altura}" alt="${o.alt ? esc(c.alt) : ""}"${o.eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"${foco} />`;
+};
+const migalhas = (crumbs) => `<nav class="m-crumbs" aria-label="Caminho">${crumbs.map(([l, h], i) => (i === crumbs.length - 1
+  ? `<span aria-current="page">${esc(l)}</span>`
+  : `<a href="${h}">${esc(l)}</a><span aria-hidden="true">›</span>`)).join("")}</nav>`;
+const SEP = '<span class="rv-sep" aria-hidden="true"> · </span>';
+const cssRevista = (root) => `  <link rel="stylesheet" href="${root}${versao("revista.css")}" />\n`;
 function renderArtigo(a) {
   const pathRel = `revista/${a.slug}/`;
   const url = CONFIG.SITE_URL + pathRel;
@@ -428,22 +470,37 @@ function renderArtigo(a) {
   if (!CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
   const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
 
-  const main = `${cabeca({
-    largura: "texto",
-    cover: !!a.capa,
-    crumbs: [["Início", "../../"], ["Revista", "../"], [a.migalha || a.h1]],
-    eyebrow: a.eyebrow,
-    h1: a.h1,
-    lead: esc(a.lead),
-    meta: `Por <a class="m-byline" href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a> · <time datetime="${a.publicado}">${dataPt(a.publicado)}</time> · ${esc(a.leitura)} de leitura`
-  })}
-<div class="container m-article-wrap">
-<article class="m-article">
-  ${a.capa ? `<figure class="m-cover m-cover--over">
-    <img src="../../${a.capa.src}" width="${a.capa.largura}" height="${a.capa.altura}" alt="${esc(a.capa.alt)}" fetchpriority="high" />
-    <figcaption>${esc(a.capa.credito)}</figcaption>
-  </figure>` : ""}
+  // 03/12 (redesign da revista): abertura de revista em papel (kicker, título grande, entrada em itálico, assinatura
+  // discreta) com a capa ao lado no computador; o corpo numa coluna de leitura com o índice fixo à esquerda
+  // (no telemóvel, dobrado) e os elementos largos (cartões, tabela, fotos, destaques) a sair da coluna para a direita.
+  // Texto, títulos, links e JSON-LD iguais aos de antes.
+  const main = `<article class="rv-art">
+<header class="rv-open${a.capa ? "" : " rv-open--text"}">
+  <div class="container rv-open-grid">
+    <div class="rv-open-text">
+      ${migalhas([["Início", "../../"], ["Revista", "../"], [a.migalha || a.h1]])}
+      <p class="rv-kicker">${esc(a.eyebrow)}</p>
+      <h1 class="rv-open-title">${esc(a.h1)}</h1>
+      <p class="rv-dek">${esc(a.lead)}</p>
+      <p class="rv-byline">${monograma(autora, "xs")}<span>Por <a class="m-byline" href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a></span>${SEP}<time datetime="${a.publicado}">${dataPt(a.publicado)}</time>${SEP}<span>${esc(a.leitura)} de leitura</span></p>
+    </div>
+    ${a.capa ? `<figure class="rv-open-media">
+      ${fotoCapa(a, "../../", { sizes: "(max-width: 1099px) 100vw, 720px", alt: true, eager: true })}
+      <figcaption>${esc(a.capa.credito)}</figcaption>
+    </figure>` : ""}
+  </div>
+</header>
+<div class="container">
+<div class="m-article rv-grid">
   <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
+
+  <nav class="rv-toc" aria-label="Neste guia">
+    <details class="rv-toc-box">
+      <summary class="rv-toc-sum">Neste guia <span class="rv-toc-n">${toc.length} secções</span></summary>
+      <ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol>
+    </details>
+  </nav>
+  <script>(function (d) { if (d && window.matchMedia && matchMedia("(min-width: 1100px)").matches) d.open = true; })(document.querySelector(".rv-toc-box"));</script>
 
   <section class="m-quick" aria-labelledby="resposta-rapida">
     <h2 id="resposta-rapida">Resposta rápida</h2>
@@ -451,8 +508,6 @@ function renderArtigo(a) {
   </section>
 
 ${testeHtml(a)}
-
-  <nav class="m-toc" aria-label="Neste guia"><strong>Neste guia</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol></nav>
 
   <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
@@ -489,9 +544,10 @@ ${a.fimLoja
     : `    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
     <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>`}
   </aside>
+</div>
+</div>
 ${relacionadosHtml(a)}
-</article>
-</div>`;
+</article>`;
 
   return page({
     path: pathRel,
@@ -502,8 +558,8 @@ ${relacionadosHtml(a)}
     ogType: "article",
     ogImage: imgAbs || undefined,
     navCurrent: "revista/",
-    // guia.js só nos guias com teste.
-    extraHead: a.quiz ? `  <script defer src="../../${versao("guia.js")}"></script>\n` : "",
+    // revista.css e revista.js só na revista (03/12); guia.js só nos guias com teste.
+    extraHead: cssRevista("../../") + `  <script defer src="../../${versao("revista.js")}"></script>\n` + (a.quiz ? `  <script defer src="../../${versao("guia.js")}"></script>\n` : ""),
     main,
     jsonLd: [
       {
@@ -541,6 +597,80 @@ const cartaoArtigo = (a, h) => `    <article class="m-card m-card--article">
       <${h}><a href="${a.slug}/">${esc(a.h1)}</a></${h}>
       <p>${esc(a.description)}</p>
     </article>`;
+// Índice da revista (redesign de 03/12): em vez de uma grelha de cartões iguais, uma página com ritmo de revista.
+// Cabeçalho em papel com os temas; a capa (fotografia grande) e os acabados de publicar; uma secção por tema, cada
+// uma com a sua composição (mosaico, faixa ameixa, postal), escolhida pelo número de guias; e a redação no fim.
+// Capa: o guia de prendas enquanto a loja está na janela das prendas (LOJA.prendas); fora dela, o mais recente.
+// Como na loja, o site é estático: a capa só muda num build depois da data.
+const naJanelaPrendas = !!LOJA.prendas && TODAY >= LOJA.prendas.de && TODAY <= LOJA.prendas.ate;
+const capaRevista = (naJanelaPrendas && ARTIGOS.find((a) => a.slug === LOJA.prendas.guia && a.capa)) || ARTIGOS.find((a) => a.capa) || ARTIGOS[0];
+const acabados = ARTIGOS.filter((a) => a !== capaRevista).slice(0, 4);
+const revistaAtualizada = ARTIGOS.map((a) => a.modificado || a.publicado).sort().pop();
+const pad2 = (n) => String(n).padStart(2, "0");
+const nGuias = (n) => `${n} ${n === 1 ? "guia" : "guias"}`;
+// "Guia de compra · Aparelhos" → "Aparelhos" (dentro de uma secção, o tema já está no título da secção).
+const subKicker = (a) => a.eyebrow.split(" · ").pop();
+// Uma história do índice. tipo: lead, feature, medium, compact, band, solo, row, latest.
+// o: { h (nível do título), sizes (com foto), eager, kicker (texto; false = sem), n (número), dek, leitura, meta (HTML) }.
+function historia(a, tipo, o = {}) {
+  const h = o.h || "h3";
+  const media = a.capa && o.sizes ? `\n    <div class="rv-story-media">${fotoCapa(a, "../", { sizes: o.sizes, eager: o.eager })}</div>` : "";
+  const kicker = o.kicker === false ? "" : `<p class="rv-kicker">${esc(o.kicker || a.eyebrow)}</p>`;
+  const meta = o.meta != null ? o.meta : `Por ${esc(autoraDe(a).nome)}${o.leitura ? SEP + esc(a.leitura) + " de leitura" : ""}`;
+  return `<article class="rv-story rv-story--${tipo}${a.capa && o.sizes ? "" : " rv-story--sem-foto"}">${media}
+    <div class="rv-story-body">
+      ${o.n ? `<span class="rv-story-n" aria-hidden="true">${o.n}</span>` : ""}${kicker}
+      <${h} class="rv-story-title"><a href="${a.slug}/">${esc(a.h1)}</a></${h}>${o.dek ? `
+      <p class="rv-story-dek">${esc(a.description)}</p>` : ""}${meta ? `
+      <p class="rv-by">${meta}</p>` : ""}
+    </div>
+  </article>`;
+}
+// Secções por tema. Composição pelo número de guias: 1 = postal (texto e foto lado a lado), 2–3 = linhas,
+// 4 ou mais = mosaico e faixa ameixa alternados, para a página não repetir a mesma peça.
+const temasGrandes = temasRevista.filter(([, xs]) => xs.length >= 4).map(([t]) => t);
+function seccaoTema([t, xs]) {
+  // A capa da revista já está no topo: dentro do tema vai para o fim (sem perder o lugar no índice do tema).
+  const itens = [...xs.filter((a) => a !== capaRevista), ...xs.filter((a) => a === capaRevista)];
+  const n = itens.length;
+  const variante = n === 1 ? "solo" : n <= 3 ? "duo" : (temasGrandes.indexOf(t) % 2 ? "band" : "mosaic");
+  const autoras = [...new Set(itens.map(autoraDe))];
+  let corpo;
+  if (variante === "mosaic") {
+    const [f, ...resto] = itens;
+    const medios = resto.slice(0, 2);
+    const compactos = resto.slice(2);
+    corpo = `<div class="rv-mosaic">
+  ${historia(f, "feature", { sizes: "(max-width: 899px) 100vw, 720px", kicker: subKicker(f), dek: true, leitura: true })}
+  <div class="rv-mosaic-side">
+  ${medios.map((a) => historia(a, "medium", { sizes: "(max-width: 699px) 100vw, (max-width: 899px) 50vw, 440px", kicker: subKicker(a) })).join("\n  ")}
+  </div>${compactos.length ? `
+  <ul class="rv-compact">
+${compactos.map((a) => `  <li>${historia(a, "compact", { sizes: "200px", kicker: subKicker(a), meta: "" })}</li>`).join("\n")}
+  </ul>` : ""}
+</div>`;
+  } else if (variante === "band") {
+    corpo = `<ol class="rv-band-list">
+${itens.map((a, k) => `  <li>${historia(a, "band", { sizes: "(max-width: 699px) 130vw, 500px", kicker: false, n: pad2(k + 1), meta: `${esc(a.leitura)} de leitura` })}</li>`).join("\n")}
+</ol>`;
+  } else if (variante === "solo") {
+    corpo = historia(itens[0], "solo", { sizes: "(max-width: 899px) 100vw, 680px", dek: true, leitura: true });
+  } else {
+    corpo = `<div class="rv-duo">
+${itens.map((a) => historia(a, "row", { sizes: "(max-width: 699px) 100vw, 440px", dek: true, leitura: true })).join("\n")}
+</div>`;
+  }
+  return `<section class="rv-sec rv-sec--${variante}" id="tema-${t}" aria-labelledby="tema-${t}-titulo">
+<div class="container">
+  <header class="rv-sec-head">
+    <h2 id="tema-${t}-titulo">${esc(TEMAS[t].nome)}</h2>
+    <p class="rv-sec-meta"><span class="rv-sec-n">${nGuias(n)}</span><span class="rv-sec-by"><span class="rv-sec-monos">${autoras.map((u) => monograma(u, "xs")).join("")}</span><span>Por ${listaPt(autoras.map((u) => esc(u.nome)))}</span></span></p>
+  </header>
+  ${corpo}
+</div>
+</section>`;
+}
+const tituloRevista = revistaSoCabelo ? ["Guias para ", "o teu cabelo"] : ["Guias para ", "cuidares de ti"];
 write("revista/index.html", page({
   path: "revista/",
   page: "hub",
@@ -549,19 +679,50 @@ write("revista/index.html", page({
   description: revistaSoCabelo
     ? "Guias práticos para escolher aparelhos e cuidados para o teu cabelo, sem conversa de catálogo."
     : `Guias práticos de ${listaPt(temasRevista.map(([t]) => TEMAS[t].nome.toLowerCase()))}: o que comprar, como usar e o que cada opção faz bem e onde fica aquém.`,
-  main: `${cabeca({
-    crumbs: [["Início", "../"], ["Revista"]],
-    eyebrow: "Revista",
-    h1: revistaSoCabelo ? "Guias para o teu cabelo" : "Guias para cuidares de ti",
-    lead: "Para decidires o que comprar e como usar, com o que cada opção faz bem e onde fica aquém."
-  })}
-<div class="container m-hub">
-${revistaSoCabelo
-    ? `  <div class="m-cards">\n${ARTIGOS.map((a) => cartaoArtigo(a, "h2")).join("\n")}\n  </div>`
-    : temasRevista.map(([t, xs]) => `  <section class="m-section" aria-labelledby="tema-${t}">
-    <h2 id="tema-${t}">${esc(TEMAS[t].nome)}</h2>
-    <div class="m-cards">\n${xs.map((a) => cartaoArtigo(a, "h3")).join("\n")}\n    </div>
-  </section>`).join("\n")}
+  extraHead: cssRevista("../"),
+  main: `<div class="rv-index">
+<header class="rv-mast">
+<div class="container">
+  ${migalhas([["Início", "../"], ["Revista"]])}
+  <div class="rv-mast-grid">
+    <div class="rv-mast-main">
+      <p class="rv-mast-kicker">Revista ${esc(CONFIG.SITE_NAME)}</p>
+      <h1 class="rv-mast-title">${esc(tituloRevista[0])}<em>${esc(tituloRevista[1])}</em></h1>
+    </div>
+    <div class="rv-mast-aside">
+      <p class="rv-mast-lead">Para decidires o que comprar e como usar, com o que cada opção faz bem e onde fica aquém.</p>
+      <p class="rv-mast-meta">${nGuias(ARTIGOS.length)}${SEP}atualizada a ${dataPt(revistaAtualizada)}</p>
+    </div>
+  </div>${temasRevista.length > 1 ? `
+  <nav class="rv-themes" aria-label="Temas da revista">${temasRevista.map(([t, xs]) => `<a href="#tema-${t}">${esc(TEMAS[t].nome)}<span class="rv-themes-n">${xs.length}<span class="sr-only"> ${xs.length === 1 ? "guia" : "guias"}</span></span></a>`).join("")}</nav>` : ""}
+</div>
+</header>
+
+<section class="rv-cover" aria-label="Capa da revista">
+<div class="container">
+  ${historia(capaRevista, "lead", { h: "h2", sizes: "(max-width: 899px) 100vw, 760px", eager: true, dek: true, leitura: true })}
+  <div class="rv-latest">
+    <h2 class="rv-latest-t">Acabados de publicar</h2>
+    <ol class="rv-latest-list">
+${acabados.map((a, k) => `      <li>${historia(a, "latest", { kicker: TEMAS[temaDe(a)].nome, n: pad2(k + 1), meta: `<time datetime="${a.publicado}">${dataPt(a.publicado)}</time>` })}</li>`).join("\n")}
+    </ol>
+  </div>
+</div>
+</section>
+
+${temasRevista.map(seccaoTema).join("\n\n")}
+
+<section class="rv-team" aria-labelledby="rv-team-t">
+<div class="container">
+  <div class="rv-team-head">
+    <h2 id="rv-team-t">A redação</h2>
+    <a class="rv-team-all" href="../autoras/">Conhecer a redação →</a>
+  </div>
+  <ul class="rv-team-list">
+${AUTORAS.map((u) => `    <li>${monograma(u, "m")}<div><a class="rv-team-name" href="../autoras/${u.slug}/">${esc(u.nome)}</a><p class="rv-team-role">${esc(u.papel)}</p><p class="rv-team-n">${nGuias(ARTIGOS.filter((a) => autoraDe(a) === u).length)}</p></div></li>`).join("\n")}
+  </ul>
+</div>
+</section>
 </div>`
 }));
 

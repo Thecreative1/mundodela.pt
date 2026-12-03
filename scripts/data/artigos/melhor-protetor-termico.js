@@ -36,6 +36,70 @@ module.exports = {
     ["O frizz é o teu maior problema", "redken-one-united"],
     ["Tens cabelo fino e não queres peso", "ghd-bodyguard"]
   ],
+  // Teste de 2 perguntas (03/12, pedido do utilizador, como nos outros guias de cabelo). Cada resposta sai do que o
+  // guia já diz: "Compra este se" / "Evita este se", o que a marca diz na ficha e a secção "Para cada tipo de
+  // cabelo" (fino: spray leve e pouco; oleoso: longe da raiz; frizz: um que condicione; cor: a Revlon diz que
+  // protege). A primeira regra que bate ganha; o build confirma que as 15 combinações têm resposta.
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre o teu protetor",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["fino", "Fino"],
+        ["oleoso", "Oleoso"],
+        ["seco", "Seco, com frizz ou encaracolado"],
+        ["pintado", "Pintado ou loiro"],
+        ["normal", "Normal, sem nada de especial"]
+      ] },
+      { id: "quero", texto: "O que mais te importa?", opcoes: [
+        ["leve", "Que não pese no cabelo"],
+        ["simples", "Um só frasco que também desembarace"],
+        ["frizz", "Menos frizz quando seco"]
+      ] }
+    ],
+    regras: [
+      // Que não pese: o ghd Bodyguard ("leve e invisível", segundo a ghd).
+      { se: { quero: "leve", cabelo: "seco" }, produto: "ghd-bodyguard",
+        porque: "Protege do calor sem pesar: a ghd descreve-o como leve e invisível. Foca-se na proteção: se o frizz é o que mais te incomoda, o [[redken-one-united|Redken One United]] também condiciona e disciplina." },
+      { se: { quero: "leve", cabelo: "pintado" }, produto: "ghd-bodyguard",
+        porque: "Protege do calor sem pesar: a ghd descreve-o como leve e invisível. Se também queres proteger a cor, a Revlon diz que o [[revlon-uniqone-all-in-one|UniqOne]] o faz; como é também condicionador, usa pouco." },
+      { se: { quero: "leve" }, produto: "ghd-bodyguard",
+        porque: "Protege do calor sem pesar: a ghd descreve-o como leve e invisível. Usa pouco, de meios a pontas; em cabelo oleoso, longe da raiz." },
+      // Um só frasco: o Revlon UniqOne (também condicionador: pouco e só nas pontas em cabelo fino ou oleoso).
+      { se: { quero: "simples", cabelo: "fino" }, produto: "revlon-uniqone-all-in-one",
+        porque: "Protege do calor, amacia e ajuda a desembaraçar, num só spray. Como também é condicionador, em cabelo fino usa pouco e só nas pontas; se mesmo assim pesar, o [[ghd-bodyguard|ghd Bodyguard]] é mais leve." },
+      { se: { quero: "simples", cabelo: "oleoso" }, produto: "revlon-uniqone-all-in-one",
+        porque: "Protege do calor, amacia e ajuda a desembaraçar, num só spray. Como também é condicionador, em cabelo oleoso usa pouco e só nas pontas, longe da raiz; se mesmo assim pesar, o [[ghd-bodyguard|ghd Bodyguard]] é mais leve." },
+      { se: { quero: "simples", cabelo: "pintado" }, produto: "revlon-uniqone-all-in-one",
+        porque: "Um só spray que protege do calor, amacia e ajuda a desembaraçar, e a Revlon diz que também protege a cor. Para cuidados de cor mais específicos, pergunta ao teu cabeleireiro." },
+      { se: { quero: "simples" }, produto: "revlon-uniqone-all-in-one",
+        porque: "Protege do calor, amacia e ajuda a desembaraçar, num spray sem enxaguar. Usa-se no cabelo húmido ou seco, antes do secador ou da prancha, e a Revlon diz que também controla o frizz." },
+      // Menos frizz: o Redken One United; em cabelo fino ou oleoso, o Revlon usado com pouca mão; pintado, o Revlon (cor).
+      { se: { quero: "frizz", cabelo: "fino" }, produto: "revlon-uniqone-all-in-one",
+        porque: "A Revlon diz que controla o frizz, além de proteger do calor. Como também é condicionador, em cabelo fino usa pouco e só nas pontas. O [[redken-one-united|Redken One United]] é o desta lista mais pensado para o frizz, mas para cabelo fino há opções mais leves." },
+      { se: { quero: "frizz", cabelo: "oleoso" }, produto: "revlon-uniqone-all-in-one",
+        porque: "A Revlon diz que controla o frizz, além de proteger do calor. Como também é condicionador, em cabelo oleoso usa pouco e só nas pontas, longe da raiz. O [[redken-one-united|Redken One United]] é o desta lista mais pensado para o frizz, mas para cabelo oleoso há opções mais leves." },
+      { se: { quero: "frizz", cabelo: "pintado" }, produto: "revlon-uniqone-all-in-one",
+        porque: "A Revlon diz que controla o frizz e protege a cor, além de proteger do calor, num só spray que também ajuda a desembaraçar." },
+      { se: { quero: "frizz" }, produto: "redken-one-united",
+        porque: "Para o cabelo que fica rebelde assim que o secas: protege do calor, controla o frizz e deixa-o mais fácil de pentear, num spray que não se enxagua. Aplica no cabelo lavado, de meios a pontas." }
+    ]
+  },
+  // Lado a lado (03/12): um ponto = o que a marca indica na ficha ou o nosso "Compra este se". Sem medida (só a ficha
+  // do Redken diz o volume).
+  comparar: {
+    titulo: "Os três lado a lado",
+    intro: "O que diz cada marca e para que cabelo escolhemos cada protetor. Toca no nome para ver a ficha.",
+    cabecalho: "Protetor",
+    colunas: [["frizz", "Controla o frizz"], ["desembaraca", "Desembaraça"], ["cor", "Protege a cor"], ["seco", "Também no cabelo seco"], ["fino", "Cabelo fino"]],
+    marcas: {
+      "revlon-uniqone-all-in-one": ["frizz", "desembaraca", "cor", "seco"],
+      "redken-one-united": ["frizz", "desembaraca"],
+      "ghd-bodyguard": ["fino"]
+    },
+    nota: "Um ponto quer dizer que a marca o indica na ficha ou que é para isso que escolhemos o protetor. Se o aplicas no cabelo húmido ou seco depende de cada um: lê o rótulo do teu."
+  },
   seccoes: [
     {
       id: "para-que-serve",

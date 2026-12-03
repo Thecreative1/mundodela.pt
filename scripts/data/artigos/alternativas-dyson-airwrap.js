@@ -42,6 +42,68 @@ module.exports = {
     ["Queres uma escova secadora simples e leve", "babyliss-smooth-finish-1200"],
     ["Queres volume com escova oval", "revlon-salon-one-step"]
   ],
+  // Teste de 2 perguntas (03/12, pedido do utilizador, como nos guias do óleo, do secador, das pranchas e dos
+  // modeladores). Cada resposta sai do que o guia já diz: "Compra este se" / "Evita este se", factos da ficha e a
+  // secção "Como escolher" (fino ou curto: escovas pequenas e temperaturas baixas; comprido e grosso: escovas
+  // grandes, como a oval da Revlon; caracóis: cilindros Coanda). A primeira regra que bate ganha; o build confirma
+  // que as 12 combinações têm resposta.
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre a tua alternativa",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["curto", "Curto ou fino"],
+        ["medio", "Médio"],
+        ["comprido", "Comprido ou grosso"]
+      ] },
+      { id: "quero", texto: "O que queres fazer?", opcoes: [
+        ["caracois", "Caracóis que se enrolam sozinhos"],
+        ["umso", "Secador e modelador num só"],
+        ["molhado", "Secar e alisar logo do banho"],
+        ["volume", "Um brushing liso com volume"]
+      ] }
+    ],
+    regras: [
+      // Caracóis automáticos: os cilindros Coanda da Cecotec (a mais completa).
+      { se: { quero: "caracois", cabelo: "curto" }, produto: "cecotec-ceramiccare-14in1-airglisse",
+        porque: "Para caracóis sem pinças nem placas, precisas de cilindros com efeito Coanda: esta traz dois que, segundo a Cecotec, enrolam o cabelo sozinhos, e 14 cabeças para secar, alisar e dar volume. Em cabelo curto ou fino, começa pela mais baixa das 3 temperaturas." },
+      { se: { quero: "caracois" }, produto: "cecotec-ceramiccare-14in1-airglisse",
+        porque: "A que mais se aproxima da ideia do Airwrap: dois cilindros que, segundo a Cecotec, enrolam o cabelo sozinhos, e 14 cabeças para secar, alisar e dar volume. Usa-os com o cabelo húmido, não encharcado. A comparação com o Dyson é pela ideia, não pelo resultado." },
+      // Um só aparelho: o Shark, que também seca o cabelo todo como um secador.
+      { se: { quero: "umso" }, produto: "shark-flexstyle",
+        porque: "Seca o cabelo todo como um secador normal quando tens pressa e passa a modelador quando tens tempo, com dois cilindros de caracóis automáticos (Coanda), escova redonda e concentrador. Se queres muitas cabeças diferentes, a [[cecotec-ceramiccare-14in1-airglisse|Cecotec]] traz 14." },
+      // Do banho ao liso: a Air Wand, pensada para começar no molhado.
+      { se: { quero: "molhado", cabelo: "curto" }, produto: "babyliss-air-wand",
+        porque: "Usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Tem 4 temperaturas: em cabelo curto ou fino, começa pelas mais baixas." },
+      { se: { quero: "molhado" }, produto: "babyliss-air-wand",
+        porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Leve na mão (442 g), com um modo que alterna ar quente e frio para regular a temperatura." },
+      // Brushing com volume: cabelo curto → escovas pequenas da Smooth Finish; médio a comprido → a oval da Revlon.
+      { se: { quero: "volume", cabelo: "curto" }, produto: "babyliss-smooth-finish-1200",
+        porque: "Para cabelo curto, escovas pequenas: esta traz de 20 e de 25 mm, além de uma térmica de 38 mm para dar volume, e 3 níveis de calor. A escova oval da [[revlon-salon-one-step|Revlon]] é grande para cabelo curto." },
+      { se: { quero: "volume", cabelo: "medio" }, produto: "revlon-salon-one-step",
+        porque: "A escova oval que desembaraça, seca e dá volume ao mesmo tempo, com um pente para separares as madeixas. Se preferes um aparelho mais leve, a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] pesa 426 g, contra os 730 g desta, e traz quatro escovas de tamanhos diferentes." },
+      { se: { quero: "volume" }, produto: "revlon-salon-one-step",
+        porque: "Cabelo comprido e grosso pede uma escova grande, como esta oval: desembaraça, seca e dá volume ao mesmo tempo, num brushing liso. Traz um pente para separares as madeixas." }
+    ]
+  },
+  // Lado a lado (03/12): "Caracóis automáticos" e "Também é secador" saem da ficha; nas outras colunas, um ponto é o
+  // nosso "Compra este se". Peso da ficha ("Como escolher" fala dele: segura-se com o braço levantado).
+  comparar: {
+    titulo: "As cinco lado a lado",
+    intro: "O que diz a ficha de cada aparelho e para que cabelo escolhemos cada um. Toca no nome para ver a ficha.",
+    cabecalho: "Aparelho",
+    colunas: [["caracois", "Caracóis automáticos"], ["secador", "Também é secador"], ["molhado", "Do cabelo molhado"], ["liso", "Liso com volume"], ["curto", "Cabelo curto"]],
+    marcas: {
+      "cecotec-ceramiccare-14in1-airglisse": ["caracois"],
+      "shark-flexstyle": ["caracois", "secador"],
+      "babyliss-air-wand": ["molhado", "liso"],
+      "babyliss-smooth-finish-1200": ["curto"],
+      "revlon-salon-one-step": ["liso"]
+    },
+    medida: { chave: "Peso", unidade: "g", curto: true, fonte: "Peso da página de cada aparelho na Amazon.es" },
+    nota: "Os caracóis automáticos e o modo secador vêm da ficha de cada aparelho; nas outras colunas, um ponto quer dizer que é para isso que o escolhemos. O peso conta: vais segurar o aparelho com o braço levantado."
+  },
   seccoes: [
     {
       id: "o-que-faz",

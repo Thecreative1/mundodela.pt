@@ -44,6 +44,69 @@ module.exports = {
     ["Secas liso com o secador", "ghd-the-all-rounder"],
     ["Queres volume e pontas viradas (brushing)", "beter-escova-termica-ceramica-43"]
   ],
+  // Teste de 2 perguntas (03/12, pedido do utilizador, como nos outros guias de aparelhos). Cada resposta sai do que
+  // o guia já diz: "Compra este se" / "Evita este se", factos da ficha e as secções ("Que escova para o teu tipo de
+  // cabelo": caracóis só se desembaraçam molhados, com amaciador; javali para brilho em liso ou ondulado). A primeira
+  // regra que bate ganha; o build confirma que as 20 combinações têm resposta.
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre a tua escova",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["liso", "Liso"],
+        ["ondulado", "Ondulado"],
+        ["caracois", "Com caracóis"],
+        ["fino", "Fino"]
+      ] },
+      { id: "quero", texto: "O que procuras numa escova?", opcoes: [
+        ["nos", "Desembaraçar os nós"],
+        ["brilho", "Brilho no dia a dia"],
+        ["secar", "Secar liso com o secador"],
+        ["brushing", "Volume e pontas viradas"],
+        ["mala", "Uma leve, para a mala"]
+      ] }
+    ],
+    regras: [
+      // Nós: a desembaraçadora; em caracóis, a esqueleto (desembaraça sem desfazer os caracóis).
+      { se: { quero: "nos", cabelo: "caracois" }, produto: "beter-escova-esqueleto-fibras-trigo",
+        porque: "Dentes espaçados que desembaraçam sem desfazer os caracóis. Usa-a só com o cabelo molhado e com amaciador: escovar caracóis secos desfaz a forma. Se tens mesmo muitos nós, a [[tangle-teezer-ultimate-detangler|Tangle Teezer]] também serve para cabelo encaracolado, segundo a marca." },
+      { se: { quero: "nos", cabelo: "fino" }, produto: "tangle-teezer-ultimate-detangler",
+        porque: "Em cabelo fino, uma desembaraçadora, para não partir: as cerdas flexíveis passam pelos nós com menos puxões. Molhado, o cabelo parte mais facilmente: usa amaciador e começa pelas pontas." },
+      { se: { quero: "nos" }, produto: "tangle-teezer-ultimate-detangler",
+        porque: "Passa pelos nós com menos puxões, com o cabelo seco ou acabado de lavar, e também ajuda a espalhar o amaciador ou a máscara. Começa pelas pontas e vai subindo aos poucos até à raiz." },
+      // Brilho: javali e nylon, para liso ou ondulado; em caracóis, não (desfaz a forma).
+      { se: { quero: "brilho", cabelo: "caracois" }, produto: "beter-escova-esqueleto-fibras-trigo",
+        porque: "As escovas de javali, que dão brilho, são para cabelo liso ou ondulado: em caracóis, escovar a seco desfaz a forma e deixa frizz. Para caracóis, o melhor é desembaraçar só com o cabelo molhado e amaciador, com uma esqueleto como esta." },
+      { se: { quero: "brilho", cabelo: "fino" }, produto: "olivia-garden-fingerbrush-care-iconic",
+        porque: "Javali para o brilho e nylon para desembaraçar, numa base flexível que puxa menos. A marca indica-a para cabelo liso ou ondulado, de fino a grosso." },
+      { se: { quero: "brilho" }, produto: "olivia-garden-fingerbrush-care-iconic",
+        porque: "As cerdas de javali alisam a superfície do cabelo e dão-lhe brilho; as de nylon desembaraçam. A base flexível puxa menos: é uma escova para todos os dias." },
+      // Secar liso: a raquete; volume e pontas: a redonda térmica; para a mala: a esqueleto (30 g).
+      { se: { quero: "secar" }, produto: "ghd-the-all-rounder",
+        porque: "A raquete para o fim da secagem: passas da raiz às pontas com o secador e o cabelo fica liso e polido, sem precisares da prancha. Usa protetor térmico antes e não pares muito tempo no mesmo sítio." },
+      { se: { quero: "brushing" }, produto: "beter-escova-termica-ceramica-43",
+        porque: "A escova redonda do brushing: aquece com o ar do secador, dá volume à raiz e vira as pontas para dentro. Os 43 mm são para cabelo médio ou comprido, e pede prática com as duas mãos: se nunca fizeste brushing, uma escova secadora é mais fácil." },
+      { se: { quero: "mala" }, produto: "beter-escova-esqueleto-fibras-trigo",
+        porque: "Pesa só 30 g e tem dentes espaçados que desembaraçam sem desfazer ondas e caracóis, com o cabelo húmido ou seco. Só não a uses com o secador: a própria Beter diz para não o fazer." }
+    ]
+  },
+  // Lado a lado (03/12): "Com o secador" sai da ficha; nas outras colunas, um ponto é o nosso "Compra este se".
+  // Sem medida: o peso e o tamanho não vêm em todas as fichas, e numa escova dizem pouco.
+  comparar: {
+    titulo: "As cinco lado a lado",
+    intro: "Para que serve cada escova e quais se usam com o secador. Toca no nome para ver a ficha.",
+    cabecalho: "Escova",
+    colunas: [["nos", "Muitos nós"], ["caracois", "Ondas e caracóis"], ["polido", "Liso e polido"], ["volume", "Volume"], ["secador", "Com o secador"], ["mala", "Para a mala"]],
+    marcas: {
+      "tangle-teezer-ultimate-detangler": ["nos"],
+      "beter-escova-esqueleto-fibras-trigo": ["caracois", "mala"],
+      "olivia-garden-fingerbrush-care-iconic": ["polido"],
+      "ghd-the-all-rounder": ["polido", "secador"],
+      "beter-escova-termica-ceramica-43": ["volume", "secador"]
+    },
+    nota: "«Com o secador» vem da ficha de cada escova; nas outras colunas, um ponto quer dizer que é para isso que a escolhemos. A esqueleto da Beter não é para usar com o secador, segundo a própria marca."
+  },
   seccoes: [
     {
       id: "tipos",

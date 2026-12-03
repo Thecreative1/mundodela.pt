@@ -999,21 +999,21 @@ write("index.html", page({
   </div>
 </nav>
 <div class="container m-home-body">
-  <div class="m-grid m-pillars">
-    <article class="m-card">
-      <span class="m-tag">Diretório</span>
+  <div class="m-pillars">
+    <article class="m-pillar">
+      <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">01</span><span class="m-tag">Diretório</span></p>
       <h2>Cabeleireiros perto de ti</h2>
       <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um: morada, telefone e horário de cada um${sabTardeHome ? `, e ${sabTardeHome} abrem ao sábado à tarde` : ""}. Encontra o mais perto e liga para marcar.</p>
       <a class="btn btn-primary" href="${PASTA_CAB}/">Ver no mapa</a>
     </article>
-    <article class="m-card">
-      <span class="m-tag">Revista</span>
+    <article class="m-pillar">
+      <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">02</span><span class="m-tag">Revista</span></p>
       <h2>Guias para decidir</h2>
       <p>${esc(textoPilarRevista)}</p>
       <a class="btn btn-secondary" href="revista/">Ler a revista</a>
     </article>
-    <article class="m-card">
-      <span class="m-tag">Loja</span>
+    <article class="m-pillar">
+      <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">03</span><span class="m-tag">Loja</span></p>
       <h2>Escolhidos a dedo</h2>
       <p>${PRODUTOS.length} produtos de ${listaPt(temasHome)}, cada um com um papel claro: para quem é, quando o evitar e o guia que o explica.${prendasAtivas ? " E, até ao Natal, ideias de prendas para quem gosta de cuidar de si." : ""}</p>
       <a class="btn btn-secondary" href="loja/">${prendasAtivas ? "Ver a loja e as prendas" : "Ver a loja"}</a>
@@ -1024,9 +1024,9 @@ ${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-lat
       <h2 id="m-latest-title">Últimos guias da revista</h2>
       <a class="m-card-link" href="revista/">Ver todos →</a>
     </div>
-    <div class="m-cards">
-${ultimosGuias.map((a) => `    <article class="m-card m-card--article">
-      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 110px, (max-width: 860px) 100vw, 380px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async" />` : ""}
+    <div class="m-stories">
+${ultimosGuias.map((a) => `    <article class="m-story">
+      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 104px, 400px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async" />` : ""}
       <span class="m-tag">${esc(a.eyebrow)}</span>
       <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
       <p>${esc(a.description)}</p>

@@ -604,10 +604,29 @@ body[data-page="home"] main { padding: 0 0 8px; }
 a.m-home-cities-all { color: var(--green-primary); font-weight: 700; text-decoration: none; white-space: nowrap; display: inline-block; padding: 4px 0; }
 a.m-home-cities-all:hover { text-decoration: underline; }
 
-.m-home-body { padding: 34px 0 64px; }
-.m-pillars { margin-top: 0; }
+.m-home-body { padding: clamp(40px, 5vw, 64px) 0 72px; }
 .m-card > .btn { margin-top: auto; align-self: flex-start; }
 .m-card > a.btn-primary { color: #fff; }
+
+/* Os três caminhos da homepage (03/12): eram três cartões iguais; agora um índice editorial, com os números
+   em Playfair itálico e réguas finas, como as secções da revista. Mesmos textos e links. */
+.m-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
+.m-pillar { display: flex; flex-direction: column; padding: 26px clamp(22px, 2.6vw, 38px) 6px; }
+.m-pillar:first-child { padding-left: 0; }
+.m-pillar:last-child { padding-right: 0; }
+.m-pillar + .m-pillar { border-left: 1px solid var(--border-soft); }
+.m-pillar-head { display: flex; align-items: baseline; gap: 14px; margin: 0; }
+.m-pillar-n { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-weight: 400; font-size: 2.5rem; line-height: 1; color: var(--green-primary); font-variant-numeric: lining-nums; }
+.m-pillar h2 { margin: 18px 0 10px; font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: clamp(1.45rem, 1.2vw + 0.95rem, 1.75rem); line-height: 1.15; color: var(--ink-strong); text-wrap: balance; }
+.m-pillar p:not(.m-pillar-head) { margin: 0 0 24px; max-width: 40ch; color: var(--text-secondary); line-height: 1.62; }
+.m-pillar > .btn { margin-top: auto; align-self: flex-start; }
+.m-pillar > a.btn-primary { color: #fff; }
+@media (max-width: 860px) {
+  .m-pillars { grid-template-columns: minmax(0, 1fr); }
+  .m-pillar, .m-pillar:first-child, .m-pillar:last-child { padding: 24px 0 30px; }
+  .m-pillar + .m-pillar { border-left: 0; border-top: 1px solid var(--border-soft); }
+  .m-pillar-n { font-size: 2.1rem; }
+}
 
 @media (max-width: 900px) {
   .m-home-hero-grid { grid-template-columns: minmax(0, 1fr); } /* 01/12: com 1fr, a 320 px a página ficava 21 px mais larga */
@@ -624,7 +643,7 @@ a.m-home-cities-all:hover { text-decoration: underline; }
   .m-home-photo img { height: 260px; border-radius: 18px; }
   .m-home-feature { margin: -44px 12px 0; }
   .m-home-feature strong { font-size: 1.08rem; }
-  .m-card > .btn { align-self: stretch; }
+  .m-card > .btn, .m-pillar > .btn { align-self: stretch; }
 }
 
 /* ── Faixa de topo das páginas interiores (29/11): a mesma ameixa do hero da homepage ── */
@@ -708,10 +727,31 @@ main:has(> .m-pagehead:first-child) { padding-top: 0; }
 .m-rel-cats { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 6px 0 0; padding: 0; }
 .m-rel-cats a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border: 1px solid var(--border-soft); border-radius: 999px; background: var(--bg-surface); color: var(--ink-strong); font-weight: 600; text-decoration: none; }
 .m-rel-cats a:hover { border-color: var(--green-primary); color: var(--green-primary); }
-.m-home-latest { margin-top: 44px; }
-.m-home-latest-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; margin-bottom: 16px; }
+.m-home-latest { margin-top: clamp(48px, 6vw, 80px); }
+.m-home-latest-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; margin-bottom: 18px; }
 .m-home-latest-head h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin: 0; color: var(--ink-strong); }
-.m-home-latest .m-card h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.25rem; margin: 10px 0 8px; color: var(--ink-strong); }
+
+/* Últimos guias da homepage (03/12): histórias como na revista (foto, rubrica, título), sem caixa nem sombra;
+   a história inteira leva ao guia. No telemóvel, miniatura à esquerda e réguas entre as histórias. */
+.m-stories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(22px, 2.6vw, 38px); padding-top: 24px; border-top: 1px solid var(--rule); }
+.m-story { position: relative; display: flex; flex-direction: column; }
+.m-story img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 0 0 16px; border-radius: 6px; }
+.m-story h3 { margin: 8px 0 8px; font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.3rem; line-height: 1.22; text-wrap: balance; }
+.m-story h3 a { color: var(--ink-strong); text-decoration: none; }
+.m-story h3 a::after { content: ""; position: absolute; inset: 0; }
+.m-story:hover h3 a { color: var(--green-primary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.m-story h3 a:focus-visible { outline: none; }
+.m-story:has(a:focus-visible) { outline: 3px solid var(--green-primary); outline-offset: 6px; border-radius: 6px; }
+.m-story p { margin: 0; color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; }
+@media (max-width: 640px) {
+  .m-stories { grid-template-columns: minmax(0, 1fr); padding-top: 0; }
+  .m-story { display: grid; grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 16px; align-content: start; padding: 18px 0; border-bottom: 1px solid var(--border-soft); }
+  .m-story img { grid-column: 1; grid-row: 1 / -1; width: 104px; height: 104px; aspect-ratio: 1; margin: 0; border-radius: 4px; }
+  .m-story > :not(img) { grid-column: 2; }
+  .m-story .m-tag { font-size: 0.7rem; margin-top: 2px; }
+  .m-story h3 { margin: 4px 0 6px; font-size: 1.08rem; line-height: 1.28; }
+  .m-story p { font-size: 0.9rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+}
 @media (max-width: 860px) {
   .m-rel-list { grid-template-columns: 1fr; }
   .m-rel-item { flex-direction: row; flex-wrap: wrap; align-items: center; padding: 0; gap: 0 12px; }

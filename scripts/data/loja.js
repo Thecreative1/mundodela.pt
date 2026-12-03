@@ -64,12 +64,14 @@ module.exports = {
   },
 
   // Coleções: secções desta página, por desejo ou necessidade. Cada uma liga aos guias de onde vêm os produtos.
+  // Cada produto aparece uma só vez na montra (03/12): as coleções não repetem "Os mais comprados" nem as
+  // prendas, e o build falha se repetirem.
   colecoes: [
     {
       id: "salao-em-casa",
       titulo: "Cabelo de salão em casa",
       texto: "Secar, alisar e dar forma como no cabeleireiro: o aparelho certo para o teu cabelo e o protetor térmico antes de qualquer calor.",
-      produtos: ["cecotec-bamba-ionicare-5200-aura", "babyliss-smooth-finish-1200", "remington-s8593-ecra-digital", "revlon-uniqone-all-in-one"]
+      produtos: ["remington-proluxe", "babyliss-smooth-finish-1200", "remington-shine-therapy-s8550", "ghd-bodyguard"]
     },
     {
       id: "cabelo-seco",
@@ -80,20 +82,20 @@ module.exports = {
     {
       id: "caracois-e-ondas",
       titulo: "Caracóis e ondas",
-      texto: "Para quem tem caracóis e quer defini-los, ou quer fazê-los: secar com difusor, modelar e desembaraçar sem os desfazer.",
-      produtos: ["remington-professional-one", "cecotec-surfcare-curlclip-25", "cecotec-ritualcare-2000-summer-waves", "beter-escova-esqueleto-fibras-trigo"]
+      texto: "Para quem tem caracóis e quer defini-los, ou quer fazê-los: secar com difusor e modelar, de caracóis largos a ondas de praia.",
+      produtos: ["remington-professional-one", "babyliss-c332e-32", "cecotec-ritualcare-2000-summer-waves", "remington-pearl-conico-13-25"]
     },
     {
       id: "rotina-de-pele",
       titulo: "Uma rotina de pele para começar",
       texto: "Protetor solar todas as manhãs e, se quiseres começar o retinol, devagar e à noite. Grávida, a amamentar ou com pele muito sensível? Fala primeiro com um médico ou dermatologista.",
-      produtos: ["neutrogena-hydro-boost-fluido-spf50", "isdin-fusion-water-magic-spf50", "loreal-revitalift-laser-retinol-puro", "cerave-serum-retinol"]
+      produtos: ["cerave-locao-hidratante-rosto-spf50", "isdin-fusion-water-magic-spf50", "loreal-revitalift-laser-retinol-puro", "cerave-serum-retinol"]
     },
     {
       id: "unhas-efeito-gel",
       titulo: "Unhas com efeito gel, sem lâmpada",
       texto: "Brilho e duração de gel com vernizes que secam ao ar e saem com removedor normal.",
-      produtos: ["essie-gel-couture-top-coat", "sally-hansen-miracle-gel-top-coat", "rimmel-super-gel-top-coat", "opi-infinite-shine-base-top-coat"]
+      produtos: ["sally-hansen-miracle-gel-top-coat", "rimmel-super-gel-top-coat", "opi-infinite-shine-base-top-coat", "revlon-colorstay-gel-envy-top-coat"]
     }
   ]
 };

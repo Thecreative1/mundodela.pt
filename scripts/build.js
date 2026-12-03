@@ -798,6 +798,16 @@ const heroLoja = LOJA.hero.campanhas.find(naJanela) || LOJA.hero.padrao;
 const prendasAtivas = naJanela(LOJA.prendas);
 const miniatura = (src) => src.replace(/\.jpg$/, "-480.jpg");
 const produtosDe = (slugs) => slugs.map(produto);
+// Cada produto aparece uma só vez na montra (03/12: as coleções repetiam 7 dos "mais comprados").
+{
+  const vistos = new Map();
+  const blocos = [["mais comprados", LOJA.maisComprados], ["prendas", LOJA.prendas ? LOJA.prendas.produtos : []],
+    ...LOJA.colecoes.map((c) => [`coleção ${c.id}`, c.produtos])];
+  for (const [bloco, slugs] of blocos) for (const slug of slugs) {
+    if (vistos.has(slug)) throw new Error(`loja.js: "${slug}" aparece em "${vistos.get(slug)}" e em "${bloco}": cada produto só uma vez na montra`);
+    vistos.set(slug, bloco);
+  }
+}
 const fotoCategoria = (cat) => { const g = guiaDaCategoria(cat); return g && g.capa ? g.capa : null; };
 const tileCategoria = (cat, info) => {
   const capa = fotoCategoria(cat);

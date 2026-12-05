@@ -15,7 +15,7 @@ module.exports = {
   migalha: "Sérum de vitamina C",
   botaoHome: "Ler o guia: sérum de vitamina C",
   eyebrow: "Guia de compra · Pele",
-  lead: "A vitamina C é o sérum da manhã: dá luz a uma pele baça e ajuda a uniformizar o tom, desde que venha sempre acompanhada de protetor solar. Explicamos para que serve, como a encaixar na rotina sem irritar a pele e cinco séruns escolhidos a dedo, das manchas às peles maduras.",
+  lead: "A vitamina C costuma ser o sérum da manhã: dá luz a uma pele baça e ajuda a uniformizar o tom, desde que venha sempre acompanhada de protetor solar. Explicamos para que serve, como a encaixar na rotina sem irritar a pele e cinco séruns escolhidos a dedo, das manchas às peles maduras.",
   publicado: "2026-12-05",
   modificado: "2026-12-05",
   leitura: "6 min",
@@ -45,7 +45,7 @@ module.exports = {
       id: "para-que-serve",
       titulo: "Para que serve a vitamina C no rosto",
       html: `
-<p>Em cosmética, a vitamina C é usada sobretudo como antioxidante e para dar luminosidade: é o ingrediente a que se recorre quando a pele parece cansada, baça ou com o tom pouco uniforme. Várias marcas apresentam-na também para atenuar manchas escuras, como as que ficam do sol ou de borbulhas antigas.</p>
+<p>Em cosmética, a vitamina C é usada sobretudo como antioxidante e para dar luminosidade: é o ingrediente a que se recorre quando a pele parece cansada, baça ou com o tom pouco uniforme. Várias marcas apresentam-na também para atenuar manchas escuras.</p>
 <p>Convém ter expectativas certas. Um sérum de vitamina C não apaga manchas nem rugas de um dia para o outro, e o que cada marca promete vem dos testes dela, não de uma comparação entre produtos. O que faz diferença é a regularidade: um sérum usado todas as manhãs, com protetor solar, rende mais do que um sérum caro usado de vez em quando.</p>`
     },
     {
@@ -54,8 +54,8 @@ module.exports = {
       html: `
 <ol class="m-list-no">
 <li><strong>Rosto limpo.</strong> Depois de lavar a cara de manhã, com a pele seca.</li>
-<li><strong>Poucas gotas.</strong> Duas a quatro chegam para o rosto (e o pescoço, se a marca o indicar). Mais quantidade não quer dizer mais efeito.</li>
-<li><strong>Longe dos olhos.</strong> Todas as marcas desta lista pedem para evitar o contorno dos olhos; para essa zona há <a href="../melhor-creme-de-olhos/">cremes próprios</a>.</li>
+<li><strong>Poucas gotas.</strong> A L’Oréal Paris indica duas a três e a La Roche-Posay três ou quatro, para o rosto e o pescoço. Mais quantidade não quer dizer mais efeito.</li>
+<li><strong>Longe dos olhos.</strong> As marcas que dão instruções pedem para evitar o contorno dos olhos; para essa zona há <a href="../melhor-creme-de-olhos/">cremes próprios</a>.</li>
 <li><strong>Depois, o creme.</strong> O sérum vai antes do <a href="../melhor-creme-hidratante-rosto/">creme hidratante</a>.</li>
 <li><strong>Por fim, o protetor solar.</strong> É o passo que não se salta: quem trata manchas sem proteção solar está a trabalhar contra si própria. Escolhemos seis no <a href="../melhor-protetor-solar-rosto/">guia do protetor solar de rosto</a>.</li>
 </ol>`

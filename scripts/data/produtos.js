@@ -1373,9 +1373,9 @@ module.exports = [
     nome: "Garnier Vitamina C Sérum Anti-manchas",
     categoria: "serum-vitamina-c",
     papel: "Para manchas, em pele sensível",
-    porque: "Para as manchas escuras que ficam do sol ou de borbulhas antigas: textura leve, que entra depressa e não atrasa a manhã. A Garnier apresenta-o para todos os tipos de pele, também as sensíveis.",
+    porque: "Para quando o que te incomoda são as manchas escuras: textura leve, que entra depressa e não atrasa a manhã. A Garnier apresenta-o para todos os tipos de pele, também as sensíveis.",
     factos: [
-      ["Com", "3,5% de niacinamida, derivado de vitamina C e ácido salicílico, segundo a Garnier"],
+      ["Com", "niacinamida, um derivado de vitamina C e ácido salicílico (3,5% no total), segundo a Garnier"],
       ["Para", "todos os tipos de pele, incluindo sensível; testado dermatologicamente"],
       ["O que a marca diz", "reduz visivelmente as manchas escuras e dá luminosidade"],
       ["Como se usa", "no rosto limpo, massajando, sem tocar no contorno dos olhos"]
@@ -1390,7 +1390,7 @@ module.exports = [
     nome: "L'Oréal Paris Sérum 12% Vitamina C Pura",
     categoria: "serum-vitamina-c",
     papel: "Vitamina C pura, para mais luz",
-    porque: "Para a pele baça de fim de inverno e os poros que se notam ao espelho: poucas gotas de manhã, antes do creme e do protetor solar.",
+    porque: "Para a pele baça e os poros que se notam ao espelho: duas a três gotas de manhã, antes do creme e do protetor solar.",
     factos: [
       ["Concentração", "12% de vitamina C pura, segundo a L'Oréal"],
       ["Volume", "30 ml"],
@@ -1427,7 +1427,7 @@ module.exports = [
     nome: "CeraVe Skin Renewing Sérum com Vitamina C",
     categoria: "serum-vitamina-c",
     papel: "Luminosidade, de uma marca de farmácia",
-    porque: "Para quem já confia na CeraVe e quer juntar vitamina C à rotina da manhã sem mudar de marca: um tubo de 30 ml, fácil de levar.",
+    porque: "Para quem já confia na CeraVe e quer juntar vitamina C à rotina sem mudar de marca: a CeraVe apresenta-o para iluminar a pele e dar proteção antioxidante.",
     factos: [
       ["Volume", "30 ml, em tubo"],
       ["O que a marca diz", "ilumina visivelmente a pele e dá proteção antioxidante"]
@@ -1442,7 +1442,7 @@ module.exports = [
     nome: "Babaria Sérum Facial Vitamina C",
     categoria: "serum-vitamina-c",
     papel: "Para experimentar, sem gastar muito",
-    porque: "Para experimentar a vitamina C antes de decidir se fica na rotina: textura ultraleve, que não deixa a pele pegajosa por baixo do creme.",
+    porque: "Para experimentar a vitamina C antes de decidir se fica na rotina: textura ultraleve, de absorção rápida, com ácido hialurónico e vitamina E na mesma fórmula.",
     factos: [
       ["Volume", "30 ml"],
       ["Com", "vitamina C, ácido hialurónico e vitamina E, segundo a Babaria"],

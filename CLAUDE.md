@@ -30,7 +30,7 @@ Tudo o que se escreve para a revista, a loja e os cartões de produto segue **`E
 
 Pedido do utilizador, guia a guia ("agora faz o mesmo no guia X"); cada guia foi publicado só depois do "Sim, publica" dele. São duas peças opcionais de cada artigo, `quiz` e `comparar` em `scripts/data/artigos/<slug>.js`, desenhadas por `testeHtml` e `ladoALadoHtml` em `scripts/build.js`; o JS do teste está em `site/guia.js` e só entra no `<head>` dos guias com teste. URLs, títulos, descrições, canonical e JSON-LD não mudam: é mudança de apresentação (build com `MANTER_DATAS=1`).
 
-**Estado a 05/12: 8 de 15 guias (todos de cabelo).**
+**Estado a 05/12: 9 de 15 guias (8 de cabelo e o verniz gel).**
 
 | Guia | Perguntas | Regras | Medida na tabela | Commit |
 |---|---|---|---|---|
@@ -42,8 +42,9 @@ Pedido do utilizador, guia a guia ("agora faz o mesmo no guia X"); cada guia foi
 | Escovas | 4 × 5 | 9 | sem medida | 816ec08 |
 | Protetor térmico | 5 × 3 | 11 | sem medida | 6355389 |
 | Máscara de cabelo | 5 × 3 | 8 | Volume (ml; a Pantene sem volume, "—") | 05/12 |
+| Verniz gel | tirar 3 × quero 4 | 6 | Volume (ml) | 05/12 |
 
-**Por fazer:** verniz gel (unhas); os cinco de pele (retinol, protetor solar de rosto, cosmética coreana, cremes hidratantes, creme de olhos), que assina a Helena: escrever com a voz dela (secção 13 do `EDITORIAL.md`) e com cuidado redobrado na saúde (o teste não pode dizer mais do que o guia diz: gravidez, rosácea, acne ou irritação forte → médico ou dermatologista). As prendas de Natal são um caso à parte (o teste seria "para quem", não "que cabelo"; sem preços): perguntar ao utilizador antes.
+**Por fazer:** os cinco de pele (retinol, protetor solar de rosto, cosmética coreana, cremes hidratantes, creme de olhos), que assina a Helena: escrever com a voz dela (secção 13 do `EDITORIAL.md`) e com cuidado redobrado na saúde (o teste não pode dizer mais do que o guia diz: gravidez, rosácea, acne ou irritação forte → médico ou dermatologista). As prendas de Natal são um caso à parte (o teste seria "para quem", não "que cabelo"; sem preços): perguntar ao utilizador antes.
 
 **Formato** (exemplo das pranchas, encurtado):
 

@@ -45,6 +45,49 @@ module.exports = {
     ["Queres experimentar numa marca acessível", "rimmel-super-gel-top-coat"],
     ["Queres um top coat com óleos", "revlon-colorstay-gel-envy-top-coat"]
   ],
+  // Teste e "lado a lado" (05/12): as respostas saem só do "Compra este se" / "Evita este se" e dos factos de cada
+  // ficha em produtos.js (o que é dito pela marca leva "segundo a <marca>").
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre o teu verniz efeito gel",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "tirar", texto: "Como queres tirar o verniz?", opcoes: [
+        ["comum", "Com o removedor que já tenho, sem acetona"],
+        ["acetona", "Com acetona, não me importa"],
+        ["tanto", "Tanto faz"]
+      ] },
+      { id: "quero", texto: "O que procuras?", opcoes: [
+        ["rapido", "O mais simples, em 2 passos"],
+        ["salao", "Cores de marca de salão"],
+        ["experimentar", "Experimentar numa marca acessível"],
+        ["oleos", "Um top coat com óleos"]
+      ] }
+    ],
+    regras: [
+      { se: { quero: "salao" }, produto: "opi-infinite-shine-base-top-coat", porque: "Para cores de marca de salão e uma manicure mais cuidada, com mais um passo: base, duas camadas de cor e top coat, sem lâmpada. A OPI diz que dura até 11 dias." },
+      { se: { quero: "oleos" }, produto: "revlon-colorstay-gel-envy-top-coat", porque: "Um top coat de efeito gel para a cor Gel Envy, sem base e sem lâmpada, com óleo de amêndoa, óleo de jojoba e manteiga de karité, segundo a Revlon." },
+      { se: { tirar: "comum", quero: "experimentar" }, produto: "sally-hansen-miracle-gel-top-coat", porque: "Para tirar sem acetona, a [[rimmel-super-gel-top-coat|Rimmel]] não é indicada: a Rimmel indica removedor com acetona. O Miracle Gel tira-se com removedor de verniz comum, em 2 passos e sem lâmpada." },
+      { se: { tirar: "comum", quero: "rapido" }, produto: "sally-hansen-miracle-gel-top-coat", porque: "O clássico do efeito gel: 2 passos (cor Miracle Gel e top coat), sem lâmpada, e tira-se com o removedor de verniz que já tens. A Sally Hansen diz que dura até 14 dias; na prática, depende muito das tuas mãos." },
+      { se: { quero: "experimentar" }, produto: "rimmel-super-gel-top-coat", porque: "Para experimentar o efeito gel numa marca acessível e fácil de encontrar: duas camadas de cor Super Gel e o top coat, que seca à luz ambiente. Para tirar, a Rimmel indica removedor com acetona." },
+      { se: { quero: "rapido" }, produto: "essie-gel-couture-top-coat", porque: "O efeito gel mais simples: 2 passos, a cor Gel Couture (sem base) e este top coat, sem lâmpada, com muitas cores na mesma linha. Segundo a Essie, tira-se como um verniz normal." }
+    ]
+  },
+  comparar: {
+    titulo: "Os cinco lado a lado",
+    intro: "O essencial de cada sistema numa só tabela. Nenhum precisa de lâmpada.",
+    cabecalho: "Verniz",
+    colunas: [["dois", "Sem base (2 passos)"], ["comum", "Tira-se como um verniz normal"], ["duracao", "Duração indicada pela marca"], ["oleos", "Com óleos"]],
+    marcas: {
+      "essie-gel-couture-top-coat": ["dois", "comum"],
+      "sally-hansen-miracle-gel-top-coat": ["dois", "comum", "duracao"],
+      "opi-infinite-shine-base-top-coat": ["duracao"],
+      "rimmel-super-gel-top-coat": ["dois"],
+      "revlon-colorstay-gel-envy-top-coat": ["dois", "oleos"]
+    },
+    volume: true,
+    nota: "Todas as colunas saem da ficha de cada verniz (o que diz a marca): a Sally Hansen indica até 14 dias e a OPI até 11; a Rimmel indica removedor com acetona. O volume é o da página de cada verniz na Amazon.es."
+  },
   seccoes: [
     {
       id: "com-ou-sem-lampada",

@@ -358,6 +358,45 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
 }
 
 // ── Hub de um tipo ({pasta}/): todas as cidades com página, com mapa ──────────────
+const EXPLORADOR_HEAD = `${MAPA_HEAD}
+  <link rel="stylesheet" href="../mapa-diretorio.css" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="../mapa-diretorio.js"></script>`;
+
+function exploradorCabeleireiros(todos) {
+  const regioes = ["Norte", "Centro", "Lisboa", "Alentejo", "Algarve", "Madeira", "Açores"];
+  const regiao = (c) => CIDADES[c.city].regiao === "Ilhas" ? CIDADES[c.city].distrito : CIDADES[c.city].regiao;
+  const saloes = todos.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
+  return `<section class="m-explore" aria-label="Pesquisa e mapa de cabeleireiros">
+  <div class="m-explore-panel">
+    <div data-explore-controls hidden>
+      <form class="m-explore-search">
+        <label for="pesquisa-saloes">Procura por cidade, zona ou nome</label>
+        <input id="pesquisa-saloes" type="search" />
+        <button class="btn btn-primary" type="submit">Procurar</button>
+        <button class="m-chip m-chip--ghost" type="button" data-nearby hidden>Perto de mim</button>
+      </form>
+      <div class="m-explore-regions" role="group" aria-label="Filtrar por região">
+        <button class="m-chip" type="button" data-region="" aria-pressed="true">Portugal</button>
+        ${regioes.filter((r) => todos.some((c) => regiao(c) === r)).map((r) => `<button class="m-chip" type="button" data-region="${esc(r)}" aria-pressed="false">${esc(r)} (${todos.filter((c) => regiao(c) === r).length})</button>`).join("")}
+      </div>
+    </div>
+    <h2>Resultados <span data-result-count></span></h2>
+    <p data-result-message role="status"></p>
+    <ul class="m-explore-list">
+      ${saloes.map((c) => `<li data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-zone="${esc(c.zone)}" data-salon-region="${esc(regiao(c))}" data-coords="${c.coords.join(",")}" data-approximate="${c.fontes?.some((f) => f.startsWith("OpenStreetMap: localização aproximada")) ? "true" : "false"}">
+        ${cartaoSalao(c, "../")}
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li>`).join("")}
+    </ul>
+  </div>
+  <div class="m-explore-map">
+    <div id="mapa" class="m-map" role="region" aria-label="Mapa de cabeleireiros"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p>
+  </div>
+</section>`;
+}
+
 function hub(porCidade, todos, catKey, CONFIG) {
   const cat = DIRETORIO[catKey];
   const root = "../";
@@ -370,7 +409,8 @@ function hub(porCidade, todos, catKey, CONFIG) {
     lead: `${esc(maiuscula(cat.plural))} confirmados um a um, com morada e, quando disponíveis, telefone e horário. ${nomes.length > 3 ? `Já estamos em ${nomes.length} cidades, com ${todos.length} ${esc(cat.curto)} até agora.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
   })}
 <div class="container m-hub">
-  ${mapa(todos, root, cat.nome)}
+  ${catKey === "cabeleireiro" ? exploradorCabeleireiros(todos) : mapa(todos, root, cat.nome)}
+  ${catKey === "cabeleireiro" ? '<h2 class="m-explore-cities">Explora por cidade</h2>' : ""}
   <div class="m-cards">
 ${nomes.map((nome) => `    <article class="m-card">
       <span class="m-tag">${porCidade[nome].length} ${esc(cat.curto)}</span>
@@ -389,7 +429,7 @@ ${nomes.map((nome) => `    <article class="m-card">
     title: `${cat.nome} por cidade | ${CONFIG.SITE_NAME}`,
     description: `${maiuscula(cat.plural)} confirmados um a um em ${nomes.length > 4 ? `${nomes.length} cidades, entre elas ${nomes.slice(0, 3).join(", ")} e ${nomes[3]}` : listaCidades}, com morada, telefone e horário. Vê no mapa e encontra o teu.`,
     navCurrent: `${cat.pasta}/`,
-    extraHead: MAPA_HEAD,
+    extraHead: catKey === "cabeleireiro" ? EXPLORADOR_HEAD : MAPA_HEAD,
     main
   };
 }

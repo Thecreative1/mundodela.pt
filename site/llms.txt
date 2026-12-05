@@ -1,12 +1,14 @@
 # Mundo Dela
 
-> Site de beleza para mulheres em Portugal, em português europeu: diretório de cabeleireiros confirmados um a um, revista de guias práticos de cabelo, unhas e pele e loja com links de afiliado da Amazon.es.
+> Site de beleza para mulheres em Portugal, em português europeu: diretório de cabeleireiros confirmados um a um, revista de guias práticos de cabelo, unhas, pele e maquilhagem e loja com links de afiliado da Amazon.es.
 
 - Os salões são confirmados um a um (existência, morada com código postal, horário com fonte e data). Nenhum salão paga para aparecer.
 - Os produtos são escolhidos pela procura em Portugal (Google, Google Trends) e pelas compras na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
 - Como Afiliado da Amazon, o site recebe por compras qualificadas.
 
 ## Revista
+- [Que champô anticaspa escolher?](https://mundodela.pt/revista/champo-anticaspa/): Quatro champôs anticaspa comparados pelo tipo de couro cabeludo, pela frequência de lavagem e pelo formato. Aprende a distinguir a recarga do frasco.
+- [Que máscara de pestanas escolher?](https://mundodela.pt/revista/mascara-de-pestanas/): Compara cinco máscaras pretas pelo formato da escova, pelo efeito nas pestanas e pela forma de desmaquilhar. Com uma opção tubular que sai com água morna.
 - [Sérum de vitamina C: para que serve e qual escolher?](https://mundodela.pt/revista/melhor-serum-vitamina-c/): Para que serve a vitamina C no rosto, como a usar de manhã com protetor solar, os cuidados para pele sensível e 5 séruns vendidos pela Amazon.es, das manchas às peles maduras.
 - [Cosmética coreana: por onde começar?](https://mundodela.pt/revista/cosmetica-coreana/): O que muda na cosmética coreana, uma rotina simples sem 10 passos e 7 produtos das lojas oficiais da Anua, COSRX e d'Alba: limpeza, hidratação, sérums e protetor solar.
 - [Que creme de olhos escolher?](https://mundodela.pt/revista/melhor-creme-de-olhos/): Olheiras, papos, rugas ou pele sensível: o que um creme de olhos consegue fazer, como o escolher e aplicar, e 6 cremes e sérums de contorno de olhos vendidos pela Amazon.es.
@@ -38,6 +40,8 @@
 - [Cabeleireiros em Évora](https://mundodela.pt/cabeleireiros/evora/): 5 salões
 
 ## Loja
+- [Máscaras de pestanas](https://mundodela.pt/loja/mascaras-de-pestanas/): Cinco máscaras pretas escolhidas a dedo para dar volume, definir as pontas ou tirar o rímel com água morna.
+- [Champôs anticaspa](https://mundodela.pt/loja/champos-anticaspa/): Quatro champôs escolhidos a dedo para diferentes rotinas de lavagem, do frasco de uso diário à recarga para cabelo normal a oleoso.
 - [Secadores de cabelo](https://mundodela.pt/loja/secadores/): Sete secadores escolhidos a dedo, cada um para uma situação: do mais simples ao de gama alta, com difusor ou de viagem.
 - [Protetores térmicos](https://mundodela.pt/loja/protetores-termicos/): Três protetores térmicos escolhidos a dedo: um para tudo, um para frizz e um leve para cabelo fino.
 - [Pranchas de cabelo](https://mundodela.pt/loja/pranchas/): Cinco pranchas escolhidas a dedo: com ecrã e sensor, de gama alta, leve para viajar, para cabelo grosso e de placas largas.

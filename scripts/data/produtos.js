@@ -1452,5 +1452,113 @@ module.exports = [
     compraSe: "queres experimentar um sérum de vitamina C numa marca acessível, com ácido hialurónico na mesma fórmula.",
     evitaSe: "procuras uma marca de farmácia: aí, a [[la-roche-posay-serum-vitamina-c|La Roche-Posay]] ou o [[cerave-skin-renewing-serum-vitamina-c|CeraVe]].",
     fonte: { data: "2026-12-05", vendedor: "Amazon" }
+  },
+  {
+    slug: "maybelline-sky-high-preta",
+    asin: "B08P4YPB8Q",
+    nome: "Maybelline Lash Sensational Sky High Preta",
+    categoria: "mascaras-de-pestanas",
+    papel: "Para chegar às pestanas curtas",
+    porque: "A ponta estreita da escova ajuda-te a trabalhar o canto interno do olho. A Maybelline combina essa forma cónica com uma haste flexível, para poderes acompanhar a linha das pestanas até ao canto exterior.",
+    factos: [["Escova","cónica e flexível"],["Tom","preto"],["Acabamento","comprimento e volume"]],
+    compraSe: "costumas deixar por pintar as pestanas mais pequenas junto ao nariz.",
+    evitaSe: "preferes uma escova densa para depositar bastante produto de uma vez.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.maybelline.es/todos-los-productos/maquillaje-de-ojos/mascara-de-pestanas/lash-sensational-sky-high-washable-mascara-makeup"}
+  },
+  {
+    slug: "loreal-panorama-preta",
+    asin: "B0CJ5GW8RY",
+    nome: "L'Oréal Paris Panorama Preta",
+    categoria: "mascaras-de-pestanas",
+    papel: "Para abrir o olhar em leque",
+    porque: "Quando queres dar destaque às pestanas do canto exterior, conta tanto a largura do leque como o comprimento das pontas. A Panorama privilegia o volume ao longo de toda a linha. Experimenta orientar a escova para fora na última passagem.",
+    factos: [["Efeito","volume panorâmico"],["Tom","preto"]],
+    compraSe: "gostas de um olhar marcado de uma ponta à outra da pálpebra.",
+    evitaSe: "preferes um acabamento discreto que alongue sobretudo as pontas.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.loreal-paris.es/volume-million-lashes/mascara-de-pestanas-panorama"}
+  },
+  {
+    slug: "maybelline-sky-tubes",
+    asin: "B0G52CKKMT",
+    nome: "Maybelline Lash Sensational Sky Tubes Very Black",
+    categoria: "mascaras-de-pestanas",
+    papel: "Para tirar a máscara com água morna",
+    porque: "Ao secar, a fórmula envolve cada pestana numa pequena película. Ao fim do dia, a Maybelline indica que molhes bem as pestanas com água morna e deslizes os dedos suavemente para baixo. As películas soltam-se inteiras.",
+    factos: [["Fórmula","tubular"],["Remoção","água morna"],["Tom","Very Black"]],
+    compraSe: "preferes retirar o rímel no lavatório com água morna.",
+    evitaSe: "procuras uma máscara para manter durante um banho quente.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.maybelline.com/eye-makeup/mascara/lash-sensational-sky-tubes-tubing-mascara"}
+  },
+  {
+    slug: "loreal-telescopic-extensionist",
+    asin: "B0FPX87BRC",
+    nome: "L'Oréal Paris Telescopic Extensionist Preta",
+    categoria: "mascaras-de-pestanas",
+    papel: "Para alongar e separar",
+    porque: "A escova curva acompanha a linha da pálpebra. A marca combina cerdas que penteiam as pestanas com uma fórmula com fibras, pensada para destacar as pontas. Faz sentido se gostas de ver cada pestana desenhada.",
+    factos: [["Escova","curva"],["Fórmula","com fibras"],["Tom","preto"]],
+    compraSe: "preferes comprimento visível e pestanas separadas.",
+    evitaSe: "queres sobretudo espessura na base das pestanas.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.loreal-paris.es/telescopic/extensionist"}
+  },
+  {
+    slug: "rimmel-scandaleyes-reloaded",
+    asin: "B01J1A1KNK",
+    nome: "Rimmel Scandaleyes Reloaded 001 Black",
+    categoria: "mascaras-de-pestanas",
+    papel: "Para carregar no volume",
+    porque: "Esta escova de cerdas densas deposita produto ao longo das pestanas. É uma escolha para quem gosta da linha do olho bem marcada. Se tens pouco espaço entre as pestanas e a pálpebra, uma escova mais fina pode ser mais fácil de manobrar.",
+    factos: [["Escova","cerdas densas"],["Tom","001 Black"],["Volume da embalagem","12 ml"]],
+    compraSe: "gostas de uma escova cheia e de um acabamento intenso.",
+    evitaSe: "preferes maquilhar as pestanas inferiores com uma ponta pequena.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.rimmellondon.com/en-au/eyes/mascaras/scandaleyes-reloaded-mascara"}
+  },
+  {
+    slug: "hs-menthol-fresh-duo",
+    asin: "B0CRHK7TVB",
+    nome: "H&S Menthol Fresh 2 × 1 L",
+    categoria: "champos-anticaspa",
+    papel: "Para repor o champô que já usas",
+    porque: "Dois frascos de um litro fazem sentido quando já conheces o aroma a mentol e sabes que usas o champô até ao fim. A H&S apresenta esta fórmula para uso diário. O tamanho do conjunto pesa na decisão se é a tua primeira experiência com a gama.",
+    factos: [["Embalagem","2 frascos de 1 litro"],["Aroma","mentol"],["Utilização","uso diário, segundo a marca"]],
+    compraSe: "já usas a fórmula e queres repor os dois frascos de uma vez.",
+    evitaSe: "estás a experimentar champô anticaspa ou preferes evitar aromas mentolados.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.hys.es/es-es/productos-anticaspa/champu-anticaspa/menthol-fresh/"}
+  },
+  {
+    slug: "vichy-dercos-ds-recarga",
+    asin: "B0F1FXGTVJ",
+    nome: "Vichy Dercos DS Recarga Normal a Oleoso",
+    categoria: "champos-anticaspa",
+    papel: "Para voltar a encher o frasco",
+    porque: "Se já tens o frasco Dercos DS e a fórmula para cabelo normal a oleoso te convém, podes repô-la com esta bolsa de 390 ml. Confere a indicação de tipo de cabelo na frente da embalagem antes de encomendar. Há recargas da mesma gama para cabelo seco.",
+    factos: [["Formato","recarga de 390 ml"],["Cabelo","normal a oleoso"]],
+    compraSe: "queres continuar com o Dercos DS para cabelo normal a oleoso e reaproveitar o frasco.",
+    evitaSe: "precisas do frasco com doseador ou procuras a versão para cabelo seco.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.vichy.pt/todos-os-produtos/cuidados-capilares/champos/caspa/dercos-recarga-champo-anticaspa-ds-cabelo-normal-a-oleoso"}
+  },
+  {
+    slug: "sebamed-champo-anticaspa",
+    asin: "B07ZRQDL76",
+    nome: "Sebamed Champô Anticaspa",
+    categoria: "champos-anticaspa",
+    papel: "Para caspa com raízes oleosas",
+    porque: "Se as raízes ganham oleosidade entre lavagens e tens descamação, a Sebamed aponta esta fórmula com piroctona olamina para esse perfil. Na lavagem, a marca aconselha a fazer espuma na mão, massajar suavemente o couro cabeludo e enxaguar bem.",
+    factos: [["Ingrediente","piroctona olamina"],["pH","5,5"],["Perfume","presente na fórmula"]],
+    compraSe: "queres um champô de frasco para cabelo oleoso com caspa.",
+    evitaSe: "procuras especificamente uma fórmula sem perfume.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://sebamed.com/en/p/anti-dandruff-shampoo/"}
+  },
+  {
+    slug: "isdin-zincation-anticaspa",
+    asin: "B00GY25AH6",
+    nome: "ISDIN Zincation Champô Anticaspa",
+    categoria: "champos-anticaspa",
+    papel: "Para quem alterna entre caspa seca e oleosa",
+    porque: "A ISDIN indica o Zincation para caspa visível, tanto seca como oleosa, e para uso diário. Se lavas o cabelo com frequência, tens aqui um só frasco para a rotina, sem teres de escolher entre duas versões consoante o aspeto da descamação.",
+    factos: [["Volume","400 ml"],["Indicação da marca","caspa seca e oleosa"],["Utilização","uso diário"]],
+    compraSe: "lavas o cabelo com frequência e preferes uma fórmula indicada para os dois tipos de caspa.",
+    evitaSe: "já tens uma rotina que resulta e só precisas de uma recarga para o teu frasco.",
+    fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.isdin.com/es/p/zincation-champu-anticaspa-400-ml/3201"}
   }
 ];

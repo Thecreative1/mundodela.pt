@@ -122,7 +122,7 @@ module.exports = {
       titulo: "Como escolher",
       html: `
 <h3>Motor e potência</h3>
-<p>Os modeladores "tipo Airwrap" usam motores sem escovas, que rodam muito depressa (a Cecotec indica 110 000 rpm) e empurram muito ar com menos calor. Por isso os watts não se comparam diretamente com os de um secador: 1400 W num destes não é "fraco". Nas escovas secadoras, mais watts ajudam em cabelo comprido e grosso.</p>
+<p>Os modeladores "tipo Airwrap" usam motores sem escovas, que rodam muito depressa (a Cecotec indica 110 000 rpm) e empurram muito ar com menos calor. Por isso os watts não se comparam diretamente com os de um secador: 1400 W num destes não é "fraco".</p>
 <h3>Cabeças e acessórios</h3>
 <p>Mais cabeças dão mais opções, mas também mais coisas para guardar. Pensa no que vais usar de facto: para a maioria, um cilindro de caracóis, uma escova redonda e uma de alisar chegam.</p>
 <h3>Peso</h3>
@@ -130,7 +130,7 @@ module.exports = {
 <h3>Para o teu tipo de cabelo</h3>
 <ul>
 <li><strong>Fino ou curto</strong>: escovas mais pequenas e temperaturas baixas. A Smooth Finish traz escovas de 20 e 25 mm.</li>
-<li><strong>Comprido e grosso</strong>: mais potência e escovas grandes, como a escova oval da Revlon.</li>
+<li><strong>Comprido e grosso</strong>: escovas grandes, como a escova oval da Revlon.</li>
 <li><strong>Para caracóis e ondas</strong>: cilindros com efeito Coanda ([[cecotec-ceramiccare-14in1-airglisse|Cecotec]] ou [[shark-flexstyle|Shark]]), com o cabelo húmido e não encharcado.</li>
 </ul>`
     },

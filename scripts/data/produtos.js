@@ -362,7 +362,7 @@ module.exports = [
       ["Peso", "426 g"]
     ],
     compraSe: "queres secar e dar forma com escova de forma simples, sobretudo em cabelo curto a médio, e não precisas de caracóis automáticos.",
-    evitaSe: "tens cabelo muito comprido e grosso: com 1200 W demora mais do que os aparelhos de 1400–1650 W.",
+    evitaSe: "tens cabelo muito comprido e grosso: as escovas desta são pensadas sobretudo para cabelo curto a médio; para comprido, a escova oval da [[revlon-salon-one-step|Revlon]] é maior.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -371,7 +371,7 @@ module.exports = [
     nome: "Revlon Salon One-Step (com pente seccionador)",
     categoria: "escovas-secadoras",
     papel: "Volume de brushing, em casa",
-    porque: "A escova oval que tornou o brushing em casa conhecido: desembaraça, seca e dá volume ao mesmo tempo. Traz um pente para separares as madeixas.",
+    porque: "Uma escova oval que desembaraça, seca e dá volume ao mesmo tempo, para um brushing liso em casa. Traz um pente para separares as madeixas.",
     factos: [
       ["Potência", "1100 W"],
       ["Escova", "oval, com revestimento cerâmico"],

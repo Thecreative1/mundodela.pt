@@ -42,7 +42,23 @@ const CIDADES = {
   "Câmara de Lobos": { slug: "camara-de-lobos", centro: [32.648, -16.975], raioKm: 10, cp: ["930"], em: "em Câmara de Lobos", distrito: "Madeira", regiao: "Ilhas" },
   "Machico": { slug: "machico", centro: [32.716, -16.767], raioKm: 10, cp: ["920"], em: "em Machico", distrito: "Madeira", regiao: "Ilhas" },
   "Lagos": { slug: "lagos", centro: [37.102, -8.674], raioKm: 10, cp: ["860"], em: "em Lagos", distrito: "Faro", regiao: "Algarve" },
-  "Tavira": { slug: "tavira", centro: [37.126, -7.649], raioKm: 10, cp: ["880"], em: "em Tavira", distrito: "Faro", regiao: "Algarve" }
+  "Tavira": { slug: "tavira", centro: [37.126, -7.649], raioKm: 10, cp: ["880"], em: "em Tavira", distrito: "Faro", regiao: "Algarve" },
+  "Abrantes": { slug: "abrantes", centro: [39.463, -8.197], raioKm: 10, cp: ["220"], em: "em Abrantes", distrito: "Santarém", regiao: "Centro" },
+  "Ponte de Sor": { slug: "ponte-de-sor", centro: [39.252, -8.012], raioKm: 10, cp: ["740"], em: "em Ponte de Sor", distrito: "Portalegre", regiao: "Alentejo" },
+  "Elvas": { slug: "elvas", centro: [38.881, -7.162], raioKm: 10, cp: ["735"], em: "em Elvas", distrito: "Portalegre", regiao: "Alentejo" },
+  "Estremoz": { slug: "estremoz", centro: [38.842, -7.586], raioKm: 10, cp: ["710"], em: "em Estremoz", distrito: "Évora", regiao: "Alentejo" },
+  "Moura": { slug: "moura", centro: [38.142, -7.451], raioKm: 10, cp: ["786"], em: "em Moura", distrito: "Beja", regiao: "Alentejo" },
+  "Serpa": { slug: "serpa", centro: [37.944, -7.598], raioKm: 10, cp: ["783"], em: "em Serpa", distrito: "Beja", regiao: "Alentejo" },
+  "Macedo de Cavaleiros": { slug: "macedo-de-cavaleiros", centro: [41.538, -6.962], raioKm: 10, cp: ["534"], em: "em Macedo de Cavaleiros", distrito: "Bragança", regiao: "Norte" },
+  "Mirandela": { slug: "mirandela", centro: [41.488, -7.185], raioKm: 10, cp: ["537"], em: "em Mirandela", distrito: "Bragança", regiao: "Norte" },
+  "Valpaços": { slug: "valpacos", centro: [41.607, -7.31], raioKm: 10, cp: ["543"], em: "em Valpaços", distrito: "Vila Real", regiao: "Norte" },
+  "Vila Pouca de Aguiar": { slug: "vila-pouca-de-aguiar", centro: [41.502, -7.643], raioKm: 10, cp: ["545"], em: "em Vila Pouca de Aguiar", distrito: "Vila Real", regiao: "Norte" },
+  "Lamego": { slug: "lamego", centro: [41.097, -7.81], raioKm: 10, cp: ["510"], em: "em Lamego", distrito: "Viseu", regiao: "Norte" },
+  "Seia": { slug: "seia", centro: [40.421, -7.704], raioKm: 10, cp: ["627"], em: "em Seia", distrito: "Guarda", regiao: "Centro" },
+  "Gouveia": { slug: "gouveia", centro: [40.494, -7.592], raioKm: 10, cp: ["629"], em: "em Gouveia", distrito: "Guarda", regiao: "Centro" },
+  "Fundão": { slug: "fundao", centro: [40.139, -7.501], raioKm: 10, cp: ["623"], em: "no Fundão", distrito: "Castelo Branco", regiao: "Centro" },
+  "Ribeira Brava": { slug: "ribeira-brava", centro: [32.671, -17.065], raioKm: 10, cp: ["935"], em: "na Ribeira Brava", distrito: "Madeira", regiao: "Ilhas" },
+  "Santa Cruz": { slug: "santa-cruz", centro: [32.688, -16.794], raioKm: 10, cp: ["910"], em: "em Santa Cruz", distrito: "Madeira", regiao: "Ilhas" }
 };
 // No Norte pesquisa-se bem mais "cabeleireira" (Trends 12 meses, 27/11/2026: Braga ~26 e Porto ~22 por cada 100
 // "cabeleireiro", contra ~9 em Lisboa e ~2 em Coimbra). "Cabeleireiro" continua primeiro (4× mais) e o plural
@@ -52,6 +68,11 @@ const usaFeminino = (cid) => cid.regiao === "Norte";
 // Só os tipos com `nomeNorte` (hoje, cabeleireiro) mudam no Norte.
 const rotulo = (cat, cid) => (usaFeminino(cid) && cat.nomeNorte ? cat.nomeNorte : cat.nome);
 const MIN_FICHAS_CIDADE = 3;
+const REGIOES_MAPA = ["Norte", "Centro", "Lisboa", "Alentejo", "Algarve", "Madeira", "Açores"];
+const regiaoMapa = (nome) => {
+  const cidade = CIDADES[nome];
+  return cidade.regiao === "Ilhas" ? cidade.distrito : cidade.regiao;
+};
 
 // Tipos de cada ficha: `categorias` (o 1.º é o principal e decide a pasta da ficha). Sem o campo, é cabeleireiro.
 const categoriasDe = (c) => (Array.isArray(c.categorias) && c.categorias.length ? c.categorias : ["cabeleireiro"]);
@@ -68,7 +89,7 @@ const DIAS = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domi
 const SCHEMA_DIAS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const hh = (t) => { const [h, m] = t.split(":"); return Number(h) + "h" + (m === "00" ? "" : m); };
 
-const { cabeca } = require("./layout.js");
+const { cabeca, versao } = require("./layout.js");
 const ICO_PIN = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
 const ICO_RELOGIO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg>';
 
@@ -371,15 +392,14 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
 
 // ── Hub de um tipo ({pasta}/): todas as cidades com página, com mapa ──────────────
 const EXPLORADOR_HEAD = `${MAPA_HEAD}
-  <link rel="stylesheet" href="../mapa-diretorio.css" />
+  <link rel="stylesheet" href="../${versao("mapa-diretorio.css")}" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
-  <script defer src="../mapa-diretorio.js"></script>`;
+  <script defer src="../${versao("mapa-diretorio.js")}"></script>`;
 
 function exploradorCabeleireiros(todos) {
-  const regioes = ["Norte", "Centro", "Lisboa", "Alentejo", "Algarve", "Madeira", "Açores"];
-  const regiao = (c) => CIDADES[c.city].regiao === "Ilhas" ? CIDADES[c.city].distrito : CIDADES[c.city].regiao;
+  const regiao = (c) => regiaoMapa(c.city);
   const saloes = todos.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
-  return `<section class="m-explore" aria-label="Pesquisa e mapa de cabeleireiros">
+  return `<section id="explorar" class="m-explore" aria-label="Pesquisa e mapa de cabeleireiros">
   <div class="m-explore-panel">
     <div data-explore-controls hidden>
       <form class="m-explore-search">
@@ -390,7 +410,7 @@ function exploradorCabeleireiros(todos) {
       </form>
       <div class="m-explore-regions" role="group" aria-label="Filtrar por região">
         <button class="m-chip" type="button" data-region="" aria-pressed="true">Portugal</button>
-        ${regioes.filter((r) => todos.some((c) => regiao(c) === r)).map((r) => `<button class="m-chip" type="button" data-region="${esc(r)}" aria-pressed="false">${esc(r)} (${todos.filter((c) => regiao(c) === r).length})</button>`).join("")}
+        ${REGIOES_MAPA.filter((r) => todos.some((c) => regiao(c) === r)).map((r) => `<button class="m-chip" type="button" data-region="${esc(r)}" aria-pressed="false">${esc(r)} (${todos.filter((c) => regiao(c) === r).length})</button>`).join("")}
       </div>
     </div>
     <h2>Resultados <span data-result-count></span></h2>
@@ -414,6 +434,16 @@ function hub(porCidade, todos, catKey, CONFIG) {
   const root = "../";
   const nomes = Object.keys(porCidade);
   const listaCidades = nomes.length > 1 ? nomes.slice(0, -1).join(", ") + " e " + nomes[nomes.length - 1] : nomes[0];
+  const cartaoCidade = (nome) => `<article class="m-card">
+      <span class="m-tag">${porCidade[nome].length} ${esc(cat.curto)}</span>
+      <h3><a href="${CIDADES[nome].slug}/">${esc(rotulo(cat, CIDADES[nome]))} ${esc(CIDADES[nome].em)}</a></h3>
+    </article>`;
+  const cidadesPorRegiao = REGIOES_MAPA.map((regiao) => {
+    const cidades = nomes.filter((nome) => regiaoMapa(nome) === regiao).sort((a, b) => a.localeCompare(b, "pt"));
+    if (!cidades.length) return "";
+    return `<details class="m-explore-city-group"><summary>${esc(regiao)} <span>${cidades.length} ${cidades.length === 1 ? "cidade" : "cidades"}</span></summary>
+    <div class="m-cards">${cidades.map(cartaoCidade).join("")}</div></details>`;
+  }).join("");
   const main = `${cabeca({
     crumbs: [["Início", root], [cat.nome]],
     eyebrow: `Diretório · ${cat.nome}`,
@@ -422,14 +452,8 @@ function hub(porCidade, todos, catKey, CONFIG) {
   })}
 <div class="container m-hub">
   ${catKey === "cabeleireiro" ? exploradorCabeleireiros(todos) : mapa(todos, root, cat.nome)}
-  ${catKey === "cabeleireiro" ? '<h2 class="m-explore-cities">Explora por cidade</h2>' : ""}
-  <div class="m-cards">
-${nomes.map((nome) => `    <article class="m-card">
-      <span class="m-tag">${porCidade[nome].length} ${esc(cat.curto)}</span>
-      <h2><a href="${CIDADES[nome].slug}/">${esc(rotulo(cat, CIDADES[nome]))} ${esc(CIDADES[nome].em)}</a></h2>
-      <p>${esc(porCidade[nome].slice(0, 3).map((c) => c.nome).join(", "))} e mais.</p>
-    </article>`).join("\n")}
-  </div>
+  <h2 class="m-explore-cities">Cidades por região</h2>
+  ${catKey === "cabeleireiro" ? cidadesPorRegiao : `<div class="m-cards">${nomes.map(cartaoCidade).join("")}</div>`}
   ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>A tua cidade ainda não está?</h2>
     <p>Vamos acrescentar cidades aos poucos, sempre com os ${esc(cat.curto)} confirmados. Diz-nos onde queres que comecemos: <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`${cat.nome} na minha cidade`)}">${CONFIG.EMAIL}</a>.</p>
@@ -446,4 +470,4 @@ ${nomes.map((nome) => `    <article class="m-card">
   };
 }
 
-module.exports = { CIDADES, MIN_FICHAS_CIDADE, DIRETORIO, categoriasDe, principal, urlPerfil, perfil, paginaCidade, hub, abreSabadoTarde };
+module.exports = { CIDADES, MIN_FICHAS_CIDADE, DIRETORIO, REGIOES_MAPA, regiaoMapa, categoriasDe, principal, urlPerfil, perfil, paginaCidade, hub, abreSabadoTarde };

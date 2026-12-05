@@ -141,5 +141,7 @@
   }
 
   controls.hidden = false;
+  const requestedRegion = new URLSearchParams(location.search).get("zona");
+  if (filters.some((filter) => filter.dataset.region === requestedRegion)) applyRegion(requestedRegion);
   render();
 })();

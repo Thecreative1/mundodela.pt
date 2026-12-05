@@ -969,8 +969,7 @@ const noDiretorio = Object.values(cidadesComPagina).flat();
 // ── Homepage (direção aprovada a 29/11: hero ameixa com pesquisa, cidades, três pilares) ──
 const guiaDestaque = ARTIGOS.find((a) => a.destaque) || ARTIGOS[0];
 const nomesCidades = Object.keys(cidadesComPagina);
-// Atalhos do hero: as cidades com mais procura no Trends (Lisboa 47, Porto 38, Braga 7, Coimbra 1), se tiverem página.
-const CIDADES_ATALHO = ["Lisboa", "Porto", "Braga", "Coimbra"].filter((n) => cidadesComPagina[n]);
+const REGIOES_ATALHO = DIR.REGIOES_MAPA.filter((r) => nomesCidades.some((n) => DIR.regiaoMapa(n) === r));
 const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
 // Pesquisa: cidades primeiro (ganham às fichas no "começa por"), depois os salões com perfil.
 const opcoesPesquisa = [
@@ -1021,7 +1020,7 @@ write("index.html", page({
       <p class="m-search-msg" role="status" aria-live="polite" data-m-search-msg></p>
       <div class="m-home-chips">
         <button class="m-home-chip" type="button" data-m-perto hidden>${ICONE_ALVO}Perto de mim</button>
-        ${CIDADES_ATALHO.map((n) => `<a class="m-home-chip" href="${urlCidade(n)}">${esc(n)}</a>`).join("\n        ")}
+        ${REGIOES_ATALHO.map((r) => `<a class="m-home-chip" href="${PASTA_CAB}/?zona=${encodeURIComponent(r)}#explorar">${esc(r)}</a>`).join("\n        ")}
       </div>
     </div>
     <div class="m-home-visual">
@@ -1039,15 +1038,6 @@ write("index.html", page({
     </div>
   </div>
 </section>
-<nav class="m-home-cities" aria-label="Cabeleireiros por cidade">
-  <div class="container">
-    <span class="m-home-cities-label">Cabeleireiros por cidade</span>
-    <ul>
-      ${nomesCidades.map((n) => `<li><a href="${urlCidade(n)}">${esc(n)} <span class="m-n">${cidadesComPagina[n].length}<span class="sr-only"> salões</span></span></a></li>`).join("\n      ")}
-    </ul>
-    <a class="m-home-cities-all" href="${PASTA_CAB}/">Todas no mapa →</a>
-  </div>
-</nav>
 <div class="container m-home-body">
   <div class="m-pillars">
     <article class="m-pillar">

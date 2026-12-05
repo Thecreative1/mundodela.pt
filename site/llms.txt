@@ -27,7 +27,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo à venda na Amazon.es, do mais simples ao de viagem: para que cabelo serve cada um, o que não faz e como escolher (watts, iões, difusor).
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 208 salões em 34 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 258 salões em 50 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 12 salões
@@ -62,6 +62,22 @@
 - [Cabeleireiros em Machico](https://mundodela.pt/cabeleireiros/machico/): 4 salões
 - [Cabeleireiros em Lagos](https://mundodela.pt/cabeleireiros/lagos/): 5 salões
 - [Cabeleireiros em Tavira](https://mundodela.pt/cabeleireiros/tavira/): 6 salões
+- [Cabeleireiros em Abrantes](https://mundodela.pt/cabeleireiros/abrantes/): 3 salões
+- [Cabeleireiros em Ponte de Sor](https://mundodela.pt/cabeleireiros/ponte-de-sor/): 3 salões
+- [Cabeleireiros em Elvas](https://mundodela.pt/cabeleireiros/elvas/): 3 salões
+- [Cabeleireiros em Estremoz](https://mundodela.pt/cabeleireiros/estremoz/): 3 salões
+- [Cabeleireiros em Moura](https://mundodela.pt/cabeleireiros/moura/): 3 salões
+- [Cabeleireiros em Serpa](https://mundodela.pt/cabeleireiros/serpa/): 3 salões
+- [Cabeleireiros em Macedo de Cavaleiros](https://mundodela.pt/cabeleireiros/macedo-de-cavaleiros/): 3 salões
+- [Cabeleireiros em Mirandela](https://mundodela.pt/cabeleireiros/mirandela/): 4 salões
+- [Cabeleireiros em Valpaços](https://mundodela.pt/cabeleireiros/valpacos/): 3 salões
+- [Cabeleireiros em Vila Pouca de Aguiar](https://mundodela.pt/cabeleireiros/vila-pouca-de-aguiar/): 3 salões
+- [Cabeleireiros em Lamego](https://mundodela.pt/cabeleireiros/lamego/): 3 salões
+- [Cabeleireiros em Seia](https://mundodela.pt/cabeleireiros/seia/): 3 salões
+- [Cabeleireiros em Gouveia](https://mundodela.pt/cabeleireiros/gouveia/): 3 salões
+- [Cabeleireiros no Fundão](https://mundodela.pt/cabeleireiros/fundao/): 4 salões
+- [Cabeleireiros na Ribeira Brava](https://mundodela.pt/cabeleireiros/ribeira-brava/): 3 salões
+- [Cabeleireiros em Santa Cruz](https://mundodela.pt/cabeleireiros/santa-cruz/): 3 salões
 
 ## Loja
 - [Máscaras de pestanas](https://mundodela.pt/loja/mascaras-de-pestanas/): Cinco máscaras pretas escolhidas a dedo para dar volume, definir as pontas ou tirar o rímel com água morna.

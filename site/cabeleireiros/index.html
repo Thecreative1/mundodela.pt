@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros por cidade | Mundo Dela</title>
-  <meta name="description" content="Salões de cabeleireiro confirmados um a um em 34 cidades, entre elas Lisboa, Porto, Braga e Coimbra, com morada, telefone e horário. Vê no mapa e encontra o teu." />
+  <meta name="description" content="Salões de cabeleireiro confirmados um a um em 50 cidades, entre elas Lisboa, Porto, Braga e Coimbra, com morada, telefone e horário. Vê no mapa e encontra o teu." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/" />
   <link rel="icon" href="../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros por cidade | Mundo Dela" />
-  <meta property="og:description" content="Salões de cabeleireiro confirmados um a um em 34 cidades, entre elas Lisboa, Porto, Braga e Coimbra, com morada, telefone e horário. Vê no mapa e encontra o teu." />
+  <meta property="og:description" content="Salões de cabeleireiro confirmados um a um em 50 cidades, entre elas Lisboa, Porto, Braga e Coimbra, com morada, telefone e horário. Vê no mapa e encontra o teu." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -24,9 +24,9 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
 
-  <link rel="stylesheet" href="../mapa-diretorio.css" />
+  <link rel="stylesheet" href="../mapa-diretorio.css?v=b2d32fa7" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
-  <script defer src="../mapa-diretorio.js"></script>  <script defer src="../oc-analytics.js?v=15b5990e"></script>
+  <script defer src="../mapa-diretorio.js?v=b5cf6329"></script>  <script defer src="../oc-analytics.js?v=15b5990e"></script>
 </head>
 <body data-page="hub" data-root="../">
   <a class="m-skip" href="#conteudo">Saltar para o conteúdo</a>
@@ -37,13 +37,13 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../">Início</a><span aria-hidden="true">›</span><span aria-current="page">Cabeleireiros</span></nav>
     <p class="m-pagehead-eyebrow">Diretório · Cabeleireiros</p>
     <h1>Encontra cabeleireiro ou cabeleireira na tua cidade</h1>
-    <p class="m-pagehead-lead">Salões de cabeleireiro confirmados um a um, com morada e, quando disponíveis, telefone e horário. Já estamos em 34 cidades, com 208 salões até agora.</p>
+    <p class="m-pagehead-lead">Salões de cabeleireiro confirmados um a um, com morada e, quando disponíveis, telefone e horário. Já estamos em 50 cidades, com 258 salões até agora.</p>
     
     
   </div></div>
 </header>
 <div class="container m-hub">
-  <section class="m-explore" aria-label="Pesquisa e mapa de cabeleireiros">
+  <section id="explorar" class="m-explore" aria-label="Pesquisa e mapa de cabeleireiros">
   <div class="m-explore-panel">
     <div data-explore-controls hidden>
       <form class="m-explore-search">
@@ -54,7 +54,7 @@
       </form>
       <div class="m-explore-regions" role="group" aria-label="Filtrar por região">
         <button class="m-chip" type="button" data-region="" aria-pressed="true">Portugal</button>
-        <button class="m-chip" type="button" data-region="Norte" aria-pressed="false">Norte (48)</button><button class="m-chip" type="button" data-region="Centro" aria-pressed="false">Centro (65)</button><button class="m-chip" type="button" data-region="Lisboa" aria-pressed="false">Lisboa (28)</button><button class="m-chip" type="button" data-region="Alentejo" aria-pressed="false">Alentejo (16)</button><button class="m-chip" type="button" data-region="Algarve" aria-pressed="false">Algarve (29)</button><button class="m-chip" type="button" data-region="Madeira" aria-pressed="false">Madeira (11)</button><button class="m-chip" type="button" data-region="Açores" aria-pressed="false">Açores (11)</button>
+        <button class="m-chip" type="button" data-region="Norte" aria-pressed="false">Norte (64)</button><button class="m-chip" type="button" data-region="Centro" aria-pressed="false">Centro (78)</button><button class="m-chip" type="button" data-region="Lisboa" aria-pressed="false">Lisboa (28)</button><button class="m-chip" type="button" data-region="Alentejo" aria-pressed="false">Alentejo (31)</button><button class="m-chip" type="button" data-region="Algarve" aria-pressed="false">Algarve (29)</button><button class="m-chip" type="button" data-region="Madeira" aria-pressed="false">Madeira (17)</button><button class="m-chip" type="button" data-region="Açores" aria-pressed="false">Açores (11)</button>
       </div>
     </div>
     <h2>Resultados <span data-result-count></span></h2>
@@ -88,6 +88,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Ter 10h-19h30; Qui-Sex 10h-19h30; Sáb 9h-17h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351253261320" data-oc-click="phone" data-oc-slug="a-e-m-cabeleireiro-e-estetica">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/a-e-m-cabeleireiro-e-estetica/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Abel Cabeleireiros" data-city="Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8782014,-7.1629716" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/abel-cabeleireiros-elvas/">Abel Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. de Alcamim 61a 7350, 7350-074 Elvas</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351268621191" data-oc-click="phone" data-oc-slug="abel-cabeleireiros-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/abel-cabeleireiros-elvas/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Adriana Revez Hairstylist" data-city="Tavira" data-zone="Hotel Maria Nova" data-salon-region="Algarve" data-coords="37.1298457,-7.6514113" data-approximate="true">
@@ -140,6 +150,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351259374648" data-oc-click="phone" data-oc-slug="amabila-cabeleireiro-vila-real">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/amabila-cabeleireiro-vila-real/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Ana Cabeleireiro" data-city="Abrantes" data-zone="" data-salon-region="Centro" data-coords="39.4665007,-8.2090596" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/ana-cabeleireiro-abrantes/">Ana Cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Cidade de Parthenay, 2200-238 Abrantes</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351938037752" data-oc-click="phone" data-oc-slug="ana-cabeleireiro-abrantes">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ana-cabeleireiro-abrantes/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Ana Carolina Hairstyle" data-city="Coimbra" data-zone="" data-salon-region="Centro" data-coords="40.21224,-8.4315793" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/ana-carolina-hairstyle/">Ana Carolina Hairstyle</a></h3>
@@ -170,6 +190,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351919965542" data-oc-click="phone" data-oc-slug="ana-raquel-4hair">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ana-raquel-4hair/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Ana Rodrigues Cabeleireiros" data-city="Valpaços" data-zone="" data-salon-region="Norte" data-coords="41.6106163,-7.3123144" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/ana-rodrigues-cabeleireiros-valpacos/">Ana Rodrigues Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Dona Maria do Carmo Carmona N°30, 5430-469 Valpaços</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351278717088" data-oc-click="phone" data-oc-slug="ana-rodrigues-cabeleireiros-valpacos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ana-rodrigues-cabeleireiros-valpacos/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Ana Saramago Cabeleireiros" data-city="Caldas da Rainha" data-zone="" data-salon-region="Centro" data-coords="39.4133716,-9.1368563" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/ana-saramago-cabeleireiros-caldas-da-rainha/">Ana Saramago Cabeleireiros</a></h3>
@@ -178,6 +208,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351262835758" data-oc-click="phone" data-oc-slug="ana-saramago-cabeleireiros-caldas-da-rainha">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ana-saramago-cabeleireiros-caldas-da-rainha/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Ana Sofia Cabeleireiro" data-city="Lamego" data-zone="" data-salon-region="Norte" data-coords="41.0948432,-7.8047976" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/ana-sofia-cabeleireiro-lamego/">Ana Sofia Cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. de Cardoso Avelino 136, 5100-125 Lamego</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351254102476" data-oc-click="phone" data-oc-slug="ana-sofia-cabeleireiro-lamego">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ana-sofia-cabeleireiro-lamego/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Ana Valente Cabeleireiros" data-city="Beja" data-zone="" data-salon-region="Alentejo" data-coords="38.0055216,-7.8588013" data-approximate="true">
@@ -290,6 +330,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351966921531" data-oc-click="phone" data-oc-slug="beauty-center-by-elizabeth-souza-albufeira">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/beauty-center-by-elizabeth-souza-albufeira/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Beauty for you" data-city="Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8766485,-7.1595698" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/beauty-for-you-elvas/">Beauty for you</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. do Rossio do Meio 7350, 7350-135 Elvas</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351938343829" data-oc-click="phone" data-oc-slug="beauty-for-you-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/beauty-for-you-elvas/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Beauty Shop" data-city="Lisboa" data-zone="" data-salon-region="Lisboa" data-coords="38.7446837,-9.1402753" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/beauty-shop/">Beauty Shop</a></h3>
@@ -298,6 +348,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 8h30-19h; Sáb 8h30-13h</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351217933030" data-oc-click="phone" data-oc-slug="beauty-shop">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/beauty-shop/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Bebiano Cabeleireiros" data-city="Mirandela" data-zone="" data-salon-region="Norte" data-coords="41.4835119,-7.1786786" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/bebiano-cabeleireiros-mirandela/">Bebiano Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Amoreiras 371 Lj nr8, 5370-202 Mirandela</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351961105550" data-oc-click="phone" data-oc-slug="bebiano-cabeleireiros-mirandela">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/bebiano-cabeleireiros-mirandela/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Beldet Cabeleireiros" data-city="Viseu" data-zone="" data-salon-region="Centro" data-coords="40.6586164,-7.9158648" data-approximate="false">
@@ -460,6 +520,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351259325647" data-oc-click="phone" data-oc-slug="cabeleireiro-roma-vila-real">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiro-roma-vila-real/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Cabeleireiro Rosa" data-city="Estremoz" data-zone="" data-salon-region="Alentejo" data-coords="38.8441206,-7.5853576" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/cabeleireiro-rosa-estremoz/">Cabeleireiro Rosa</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. 25 de Abril 5, 7100-105 Estremoz</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiro-rosa-estremoz/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Cabeleireiro Rute" data-city="Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2777217,-7.4287227" data-approximate="true">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/cabeleireiro-rute-portalegre/">Cabeleireiro Rute</a></h3>
@@ -470,6 +540,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351969022318" data-oc-click="phone" data-oc-slug="cabeleireiro-rute-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiro-rute-portalegre/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Cabeleireiro Solimar Unisexo" data-city="Santa Cruz" data-zone="" data-salon-region="Madeira" data-coords="32.6884082,-16.7895341" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/cabeleireiro-solimar-unisexo-santa-cruz/">Cabeleireiro Solimar Unisexo</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Bela de São José, 9100-105 Santa Cruz</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiro-solimar-unisexo-santa-cruz/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Cabeleireiro Sónia e Natacha" data-city="Lisboa" data-zone="" data-salon-region="Lisboa" data-coords="38.7320135,-9.1481879" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/cabeleireiro-sonia-e-natacha/">Cabeleireiro Sónia e Natacha</a></h3>
@@ -478,6 +558,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351213160425" data-oc-click="phone" data-oc-slug="cabeleireiro-sonia-e-natacha">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiro-sonia-e-natacha/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Cabeleireiro Sousa" data-city="Vila Pouca de Aguiar" data-zone="" data-salon-region="Norte" data-coords="41.5004777,-7.644907" data-approximate="false">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/cabeleireiro-sousa-vila-pouca-de-aguiar/">Cabeleireiro Sousa</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Duque d'Ávila e Bolama 97, 5450-019 Vila Pouca de Aguiar</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351939383547" data-oc-click="phone" data-oc-slug="cabeleireiro-sousa-vila-pouca-de-aguiar">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiro-sousa-vila-pouca-de-aguiar/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Cabeleireiro Susana Ribeiro" data-city="Faro" data-zone="" data-salon-region="Algarve" data-coords="37.0263802,-7.9270979" data-approximate="false">
@@ -508,6 +598,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-17h30</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351253268110" data-oc-click="phone" data-oc-slug="cabeleireiros-benvinda">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiros-benvinda/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Cabeleireiros Ely Cabeleireiros Ribeira Brava" data-city="Ribeira Brava" data-zone="" data-salon-region="Madeira" data-coords="32.6769174,-17.0610259" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/cabeleireiros-ely-cabeleireiros-ribeira-brava/">Cabeleireiros Ely Cabeleireiros Ribeira Brava</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Ed Vila Nova, Rua 6 de Maio 40, 9350-208 Ribeira Brava</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351965104925" data-oc-click="phone" data-oc-slug="cabeleireiros-ely-cabeleireiros-ribeira-brava">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cabeleireiros-ely-cabeleireiros-ribeira-brava/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Camarim - Estética e Cabelo" data-city="Bragança" data-zone="" data-salon-region="Norte" data-coords="41.8069527,-6.7597383" data-approximate="true">
@@ -560,6 +660,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351964422592" data-oc-click="phone" data-oc-slug="carly-cabeleireiro">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/carly-cabeleireiro/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Carmen Dalila Cabeleireiro" data-city="Macedo de Cavaleiros" data-zone="" data-salon-region="Norte" data-coords="41.538956,-6.9656289" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/carmen-dalila-cabeleireiro-macedo-de-cavaleiros/">Carmen Dalila Cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua da juventude 8 res/ chão esquerdo, R. da Juventude 8 res / chão esquerdo, 5340-243 Macedo de Cavaleiros</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351278108290" data-oc-click="phone" data-oc-slug="carmen-dalila-cabeleireiro-macedo-de-cavaleiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/carmen-dalila-cabeleireiro-macedo-de-cavaleiros/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Carol Rocha Salão de Beleza" data-city="Faro" data-zone="" data-salon-region="Algarve" data-coords="37.0270417,-7.9404258" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/carol-rocha-salao-de-beleza/">Carol Rocha Salão de Beleza</a></h3>
@@ -568,6 +678,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sex 10h-19h30; Sáb 9h-17h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351938237978" data-oc-click="phone" data-oc-slug="carol-rocha-salao-de-beleza">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/carol-rocha-salao-de-beleza/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Carolina Reis" data-city="Vila Pouca de Aguiar" data-zone="" data-salon-region="Norte" data-coords="41.5002735,-7.6434845" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/carolina-reis-vila-pouca-de-aguiar/">Carolina Reis</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Duque d'Ávila e Bolama n° 12 loja 7, 5450-030 Vila Pouca de Aguiar</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351937742990" data-oc-click="phone" data-oc-slug="carolina-reis-vila-pouca-de-aguiar">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/carolina-reis-vila-pouca-de-aguiar/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Catarina Medeiros Cabeleireiro" data-city="Ponta Delgada" data-zone="" data-salon-region="Açores" data-coords="37.7511244,-25.6573671" data-approximate="true">
@@ -630,6 +750,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351926084227" data-oc-click="phone" data-oc-slug="ckamura-lisboa">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ckamura-lisboa/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="CLARA SOUSA - Cabeleireiros" data-city="Gouveia" data-zone="" data-salon-region="Centro" data-coords="40.496755,-7.5907488" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/clara-sousa-cabeleireiros-gouveia/">CLARA SOUSA - Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua 5 de Outubro 10, 6290-525 Gouveia</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351238492417" data-oc-click="phone" data-oc-slug="clara-sousa-cabeleireiros-gouveia">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/clara-sousa-cabeleireiros-gouveia/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Corinne Grego Cabeleireiro" data-city="Aveiro" data-zone="" data-salon-region="Centro" data-coords="40.6253646,-8.6443841" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/corinne-grego-cabeleireiro/">Corinne Grego Cabeleireiro</a></h3>
@@ -648,6 +778,26 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../cabeleireiros/creative-porto/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="CUT Style cabeleireiros Serpa" data-city="Serpa" data-zone="" data-salon-region="Alentejo" data-coords="37.9404421,-7.5948849" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/cut-style-cabeleireiros-serpa/">CUT Style cabeleireiros Serpa</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Largo 25 de Abril 12A, 7830-371 Serpa</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351967628991" data-oc-click="phone" data-oc-slug="cut-style-cabeleireiros-serpa">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/cut-style-cabeleireiros-serpa/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Danyelle Lima Salão de beleza" data-city="Seia" data-zone="" data-salon-region="Centro" data-coords="40.413197,-7.7086789" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/danyelle-lima-salao-de-beleza-seia/">Danyelle Lima Salão de beleza</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. dos Bombeiros Voluntários 32 R/CH, 6270-425 Seia</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351927976917" data-oc-click="phone" data-oc-slug="danyelle-lima-salao-de-beleza-seia">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/danyelle-lima-salao-de-beleza-seia/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Dendaflore" data-city="Lisboa" data-zone="" data-salon-region="Lisboa" data-coords="38.7254288,-9.1297357" data-approximate="false">
@@ -700,6 +850,26 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351239714016" data-oc-click="phone" data-oc-slug="doryarte-cabeleireiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/doryarte-cabeleireiros/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Dunia Glam Cabeleireiro" data-city="Ribeira Brava" data-zone="" data-salon-region="Madeira" data-coords="32.675727,-17.0620445" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/dunia-glam-cabeleireiro-ribeira-brava/">Dunia Glam Cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua 6 de Maio, 9350-090 Ribeira Brava</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351291957388" data-oc-click="phone" data-oc-slug="dunia-glam-cabeleireiro-ribeira-brava">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/dunia-glam-cabeleireiro-ribeira-brava/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Edite Cabeleireiros" data-city="Moura" data-zone="" data-salon-region="Alentejo" data-coords="38.1397281,-7.4499857" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/edite-cabeleireiros-moura/">Edite Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Lgo de Santa Clara 7, 7860-201 Moura</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../cabeleireiros/edite-cabeleireiros-moura/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Eduarda &amp; Sandra Cabeleireiros" data-city="Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2984125,-7.4310324" data-approximate="true">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/">Eduarda &amp; Sandra Cabeleireiros</a></h3>
@@ -708,6 +878,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351245205782" data-oc-click="phone" data-oc-slug="eduarda-sandra-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Element's Nubelia Hair Stylist" data-city="Ribeira Brava" data-zone="" data-salon-region="Madeira" data-coords="32.6746815,-17.0634731" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/element-s-nubelia-hair-stylist-ribeira-brava/">Element's Nubelia Hair Stylist</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. de São Pedro 1, 9350-210 Ribeira Brava</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351291645840" data-oc-click="phone" data-oc-slug="element-s-nubelia-hair-stylist-ribeira-brava">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/element-s-nubelia-hair-stylist-ribeira-brava/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Eliana Cabeleireiros" data-city="Viana do Castelo" data-zone="" data-salon-region="Norte" data-coords="41.6967395,-8.8413225" data-approximate="true">
@@ -738,6 +918,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351914188319" data-oc-click="phone" data-oc-slug="elizabeth-hair-madeira-camara-de-lobos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/elizabeth-hair-madeira-camara-de-lobos/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="EntreFios cabeleireira Unissexo" data-city="Valpaços" data-zone="" data-salon-region="Norte" data-coords="41.6085638,-7.308837" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/entrefios-cabeleireira-unissexo-valpacos/">EntreFios cabeleireira Unissexo</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Eng. Luís de Castro Saraiva, 5430-491 Valpaços</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351936940871" data-oc-click="phone" data-oc-slug="entrefios-cabeleireira-unissexo-valpacos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/entrefios-cabeleireira-unissexo-valpacos/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Epicus Hairstudio" data-city="Viseu" data-zone="" data-salon-region="Centro" data-coords="40.6539354,-7.9258344" data-approximate="false">
@@ -850,6 +1040,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351265232983" data-oc-click="phone" data-oc-slug="fatima-afonso-cabeleireiro">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/fatima-afonso-cabeleireiro/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Felipe Santos" data-city="Seia" data-zone="" data-salon-region="Centro" data-coords="40.4132023,-7.7090992" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/felipe-santos-seia/">Felipe Santos</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. dos Bombeiros Voluntários 7, 6270-461 Seia</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351963425873" data-oc-click="phone" data-oc-slug="felipe-santos-seia">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/felipe-santos-seia/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Félix Cabeleireiros" data-city="Aveiro" data-zone="" data-salon-region="Centro" data-coords="40.6402601,-8.610884" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/felix-cabeleireiros/">Félix Cabeleireiros</a></h3>
@@ -948,6 +1148,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351910767746" data-oc-click="phone" data-oc-slug="glamstudio-by-daniela-marques">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/glamstudio-by-daniela-marques/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Glow by Kat" data-city="Vila Pouca de Aguiar" data-zone="" data-salon-region="Norte" data-coords="41.49827,-7.6420189" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/glow-by-kat-vila-pouca-de-aguiar/">Glow by Kat</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Gen. Humberto Delgado, 5450-004 Vila Pouca de Aguiar</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351939002766" data-oc-click="phone" data-oc-slug="glow-by-kat-vila-pouca-de-aguiar">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/glow-by-kat-vila-pouca-de-aguiar/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Gracinda Cabeleireiros" data-city="Leiria" data-zone="" data-salon-region="Centro" data-coords="39.734252,-8.7994815" data-approximate="false">
@@ -1090,6 +1300,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351282049333" data-oc-click="phone" data-oc-slug="imperato-hair-studio-portimao">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/imperato-hair-studio-portimao/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Inácia Mendes Cabeleireiros" data-city="Macedo de Cavaleiros" data-zone="" data-salon-region="Norte" data-coords="41.5350134,-6.9634394" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/inacia-mendes-cabeleireiros-macedo-de-cavaleiros/">Inácia Mendes Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Comendador António Joaquim Ferreira 5 r/c, 5340-241 Macedo de Cavaleiros</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351278107181" data-oc-click="phone" data-oc-slug="inacia-mendes-cabeleireiros-macedo-de-cavaleiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/inacia-mendes-cabeleireiros-macedo-de-cavaleiros/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Inédito Cabeleireiros" data-city="Viseu" data-zone="" data-salon-region="Centro" data-coords="40.6611924,-7.9151783" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/inedito-cabeleireiros/">Inédito Cabeleireiros</a></h3>
@@ -1098,6 +1318,26 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 9h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351232421528" data-oc-click="phone" data-oc-slug="inedito-cabeleireiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/inedito-cabeleireiros/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Inês Canhão Hair &amp; Beauty" data-city="Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8695643,-7.1622291" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/ines-canhao-hair-beauty-elvas/">Inês Canhão Hair &amp; Beauty</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua Dom Augusto Eduardo Nunes, 7350-128 Elvas</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351963432070" data-oc-click="phone" data-oc-slug="ines-canhao-hair-beauty-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ines-canhao-hair-beauty-elvas/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Inês Oliveira - Hair and Beauty" data-city="Ponte de Sor" data-zone="" data-salon-region="Alentejo" data-coords="39.2569256,-8.0129823" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/ines-oliveira-hair-and-beauty-ponte-de-sor/">Inês Oliveira - Hair and Beauty</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Alexandre Robalo Cardoso A, 7400-212 Ponte de Sor</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351964857404" data-oc-click="phone" data-oc-slug="ines-oliveira-hair-and-beauty-ponte-de-sor">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ines-oliveira-hair-and-beauty-ponte-de-sor/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Infante Real — Cabeleireiro e Centro de Estética" data-city="Ponta Delgada" data-zone="" data-salon-region="Açores" data-coords="37.7397703,-25.6689949" data-approximate="true">
@@ -1180,6 +1420,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351965189980" data-oc-click="phone" data-oc-slug="iva-cabeleireira">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/iva-cabeleireira/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="J&amp;C Cabeleireiros Unissexo - Cabeleireiro e terapeuta Capilar o em Mirandela" data-city="Mirandela" data-zone="" data-salon-region="Norte" data-coords="41.487704,-7.1794851" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/j-c-cabeleireiros-unissexo-cabeleireiro-e-terapeuta-capilar-o-em-mirandela/">J&amp;C Cabeleireiros Unissexo - Cabeleireiro e terapeuta Capilar o em Mirandela</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. República 128, 5370-347 Mirandela</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351937464941" data-oc-click="phone" data-oc-slug="j-c-cabeleireiros-unissexo-cabeleireiro-e-terapeuta-capilar-o-em-mirandela">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/j-c-cabeleireiros-unissexo-cabeleireiro-e-terapeuta-capilar-o-em-mirandela/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Jolinda Cabeleireiro" data-city="Viana do Castelo" data-zone="" data-salon-region="Norte" data-coords="41.6918254,-8.8294104" data-approximate="true">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/jolinda-cabeleireiro-viana-do-castelo/">Jolinda Cabeleireiro</a></h3>
@@ -1200,6 +1450,26 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351253512033" data-oc-click="phone" data-oc-slug="jorge-silva-hair-concept-guimaraes">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/jorge-silva-hair-concept-guimaraes/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="JQ Brazilian Beauty" data-city="Fundão" data-zone="" data-salon-region="Centro" data-coords="40.14096,-7.4974959" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/jq-brazilian-beauty-fundao/">JQ Brazilian Beauty</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. da Liberdade 7, 6230-398 Fundão</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351964950311" data-oc-click="phone" data-oc-slug="jq-brazilian-beauty-fundao">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/jq-brazilian-beauty-fundao/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Ju Cabeleireiros Salão de Belezaa" data-city="Ponte de Sor" data-zone="" data-salon-region="Alentejo" data-coords="39.248221,-8.0077662" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/ju-cabeleireiros-salao-de-belezaa-ponte-de-sor/">Ju Cabeleireiros Salão de Belezaa</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Damião de Góis 11, 7400-242 Ponte de Sor</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351933405979" data-oc-click="phone" data-oc-slug="ju-cabeleireiros-salao-de-belezaa-ponte-de-sor">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/ju-cabeleireiros-salao-de-belezaa-ponte-de-sor/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Karol Cabeleireiros" data-city="Viseu" data-zone="" data-salon-region="Centro" data-coords="40.653989,-7.9142184" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/karol-cabeleireiros/">Karol Cabeleireiros</a></h3>
@@ -1208,6 +1478,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Ter 9h-19h; Qui-Sáb 9h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351927962233" data-oc-click="phone" data-oc-slug="karol-cabeleireiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/karol-cabeleireiros/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Kátia cabeleireiro" data-city="Serpa" data-zone="" data-salon-region="Alentejo" data-coords="37.9436871,-7.5990108" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/katia-cabeleireiro-serpa/">Kátia cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. das Portas de Beja 32b, 7830-431 Serpa</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969246224" data-oc-click="phone" data-oc-slug="katia-cabeleireiro-serpa">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/katia-cabeleireiro-serpa/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Katy Cabeleireiros e Estética" data-city="Coimbra" data-zone="" data-salon-region="Centro" data-coords="40.2079994,-8.4303774" data-approximate="false">
@@ -1250,6 +1530,26 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351964636077" data-oc-click="phone" data-oc-slug="kontraste-cabeleireiro-by-isabel-galvao-albufeira">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/kontraste-cabeleireiro-by-isabel-galvao-albufeira/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Krisline Cabeleireiro &amp; Estética" data-city="Fundão" data-zone="" data-salon-region="Centro" data-coords="40.1388201,-7.5053232" data-approximate="false">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/krisline-cabeleireiro-estetica-fundao/">Krisline Cabeleireiro &amp; Estética</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Monsenhor Santos Carreto 4 R/C Esq., 6230, 6230-297 Fundão</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351275771715" data-oc-click="phone" data-oc-slug="krisline-cabeleireiro-estetica-fundao">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/krisline-cabeleireiro-estetica-fundao/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="La Bella - Cabeleireira e Estética" data-city="Seia" data-zone="" data-salon-region="Centro" data-coords="40.4201998,-7.7129906" data-approximate="false">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/la-bella-cabeleireira-e-estetica-seia/">La Bella - Cabeleireira e Estética</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua da Fonte BL, 1 LJC, 6270-479 Seia</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351925012899" data-oc-click="phone" data-oc-slug="la-bella-cabeleireira-e-estetica-seia">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/la-bella-cabeleireira-e-estetica-seia/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Leila Moreno HairStylist" data-city="Loulé" data-zone="" data-salon-region="Algarve" data-coords="37.1393898,-8.0198627" data-approximate="true">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/leila-moreno-hairstylist-loule/">Leila Moreno HairStylist</a></h3>
@@ -1278,6 +1578,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351968014789" data-oc-click="phone" data-oc-slug="lima-hair-studio-lagos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/lima-hair-studio-lagos/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="LM Cabeleireira Macedo de Cavaleiros" data-city="Macedo de Cavaleiros" data-zone="" data-salon-region="Norte" data-coords="41.5384607,-6.9635229" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/lm-cabeleireira-macedo-de-cavaleiros/">LM Cabeleireira Macedo de Cavaleiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Alameda Nossa Sra. de Fátima 15, 5340-201 Macedo de Cavaleiros</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351925671845" data-oc-click="phone" data-oc-slug="lm-cabeleireira-macedo-de-cavaleiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/lm-cabeleireira-macedo-de-cavaleiros/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Loft Hair" data-city="Porto" data-zone="" data-salon-region="Norte" data-coords="41.1626233,-8.6664173" data-approximate="false">
@@ -1328,6 +1638,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351291092294" data-oc-click="phone" data-oc-slug="lucrecia-abreu-cabeleireiro-camara-de-lobos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/lucrecia-abreu-cabeleireiro-camara-de-lobos/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Luifer" data-city="Valpaços" data-zone="" data-salon-region="Norte" data-coords="41.6058054,-7.3123888" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/luifer-valpacos/">Luifer</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Edif. Póvoa, Av. Engenheiro Adelino Amaro da Costa 2 R/C, 5430-409 Valpaços</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351965391524" data-oc-click="phone" data-oc-slug="luifer-valpacos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/luifer-valpacos/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Luís Rocha Cabeleireiro" data-city="Horta" data-zone="" data-salon-region="Açores" data-coords="38.5408164,-28.6259995" data-approximate="true">
@@ -1410,6 +1730,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351253824050" data-oc-click="phone" data-oc-slug="marlene-miranda-cabeleireiros-barcelos">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/marlene-miranda-cabeleireiros-barcelos/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Marta Gomes Cabeleireiros" data-city="Lamego" data-zone="" data-salon-region="Norte" data-coords="41.0972836,-7.8101801" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/marta-gomes-cabeleireiros-lamego/">Marta Gomes Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. 5 de Outubro 49, 5100-131 Lamego</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351912626942" data-oc-click="phone" data-oc-slug="marta-gomes-cabeleireiros-lamego">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/marta-gomes-cabeleireiros-lamego/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Martin Cabeleireiros" data-city="Angra do Heroísmo" data-zone="" data-salon-region="Açores" data-coords="38.6543013,-27.2203869" data-approximate="true">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/martin-cabeleireiros-angra-do-heroismo/">Martin Cabeleireiros</a></h3>
@@ -1450,6 +1780,16 @@
   <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../cabeleireiros/mjc-cabeleireiros/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Nazaré Jesus Cabeleireiro" data-city="Santa Cruz" data-zone="" data-salon-region="Madeira" data-coords="32.6888999,-16.7931309" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/nazare-jesus-cabeleireiro-santa-cruz/">Nazaré Jesus Cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. do Bom Jesus 18, 9100-152 Santa Cruz</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351965013468" data-oc-click="phone" data-oc-slug="nazare-jesus-cabeleireiro-santa-cruz">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/nazare-jesus-cabeleireiro-santa-cruz/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Neia Cabeleireiro" data-city="Setúbal" data-zone="" data-salon-region="Lisboa" data-coords="38.5241774,-8.8894623" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/neia-cabeleireiro/">Neia Cabeleireiro</a></h3>
@@ -1470,6 +1810,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351271223563" data-oc-click="phone" data-oc-slug="new-look-cabeleireiros-maria-da-luz-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/new-look-cabeleireiros-maria-da-luz-guarda/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Nova Era-cabeleireiros" data-city="Gouveia" data-zone="" data-salon-region="Centro" data-coords="40.4962567,-7.5913542" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/nova-era-cabeleireiros-gouveia/">Nova Era-cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua 5 de Outubro, 6290-525 Gouveia</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351238491745" data-oc-click="phone" data-oc-slug="nova-era-cabeleireiros-gouveia">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/nova-era-cabeleireiros-gouveia/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Novolook Cabeleireiro Estética" data-city="Coimbra" data-zone="" data-salon-region="Centro" data-coords="40.2023015,-8.4348886" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/novolook-cabeleireiro-estetica/">Novolook Cabeleireiro Estética</a></h3>
@@ -1478,6 +1828,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351239811001" data-oc-click="phone" data-oc-slug="novolook-cabeleireiro-estetica">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/novolook-cabeleireiro-estetica/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Novomilenio cabeleireiros by Cidália Antunes" data-city="Fundão" data-zone="" data-salon-region="Centro" data-coords="40.1351904,-7.4984679" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/novomilenio-cabeleireiros-by-cidalia-antunes-fundao/">Novomilenio cabeleireiros by Cidália Antunes</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. dos Restauradores lote9 rch frt, 6230-496 Fundão</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351275771437" data-oc-click="phone" data-oc-slug="novomilenio-cabeleireiros-by-cidalia-antunes-fundao">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/novomilenio-cabeleireiros-by-cidalia-antunes-fundao/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="NS Cabeleireiro Profissional" data-city="Câmara de Lobos" data-zone="" data-salon-region="Madeira" data-coords="32.6588829,-16.9676631" data-approximate="true">
@@ -1498,6 +1858,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
   
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351253546208" data-oc-click="phone" data-oc-slug="nuance-cabeleireiros-guimaraes">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/nuance-cabeleireiros-guimaraes/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Oficina da Beleza - Estremoz" data-city="Estremoz" data-zone="" data-salon-region="Alentejo" data-coords="38.8429266,-7.5888465" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/oficina-da-beleza-estremoz/">Oficina da Beleza - Estremoz</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Largo da Liberdade, 7100-112 Estremoz</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351935204780" data-oc-click="phone" data-oc-slug="oficina-da-beleza-estremoz">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/oficina-da-beleza-estremoz/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Olga Sobral Clínica de Beleza e Cabeleireiro" data-city="Viseu" data-zone="" data-salon-region="Centro" data-coords="40.6593639,-7.9177077" data-approximate="false">
@@ -1540,6 +1910,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351253467923" data-oc-click="phone" data-oc-slug="orlanda-rodrigues-cabeleireiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/orlanda-rodrigues-cabeleireiros/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Pablo Cabeleireiro e Estética" data-city="Mirandela" data-zone="" data-salon-region="Norte" data-coords="41.4888009,-7.1826798" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/pablo-cabeleireiro-e-estetica-mirandela/">Pablo Cabeleireiro e Estética</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Joaquim Teófilo Braga 762 198, 5370-198 Mirandela</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351936835338" data-oc-click="phone" data-oc-slug="pablo-cabeleireiro-e-estetica-mirandela">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/pablo-cabeleireiro-e-estetica-mirandela/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Palmeiras Foz Cabeleireiros" data-city="Porto" data-zone="Foz" data-salon-region="Norte" data-coords="41.1500569,-8.6647367" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/palmeiras-foz-cabeleireiros/">Palmeiras Foz Cabeleireiros</a></h3>
@@ -1558,6 +1938,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 9h-20h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351916918925" data-oc-click="phone" data-oc-slug="paulos-hairstyling">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/paulos-hairstyling/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Philipe HairStudio" data-city="Abrantes" data-zone="" data-salon-region="Centro" data-coords="39.4618491,-8.2007551" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/philipe-hairstudio-abrantes/">Philipe HairStudio</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Praceta do Chafariz 8A, 2200-235 Abrantes</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../cabeleireiros/philipe-hairstudio-abrantes/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="PINKROOM by Dora - Cabeleireiro Caldas da Rainha" data-city="Caldas da Rainha" data-zone="" data-salon-region="Centro" data-coords="39.4066097,-9.1391622" data-approximate="true">
@@ -1638,6 +2028,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 8h-20h; Sáb 8h-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351932419242" data-oc-click="phone" data-oc-slug="rolos-e-rolinhos-cabeleireiros">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/rolos-e-rolinhos-cabeleireiros/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Romero Cabeleireiros" data-city="Moura" data-zone="" data-salon-region="Alentejo" data-coords="38.1397632,-7.445911" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/romero-cabeleireiros-moura/">Romero Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. São João de Deus 29 Lj n.º4, 7860-301 Moura</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351939809532" data-oc-click="phone" data-oc-slug="romero-cabeleireiros-moura">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/romero-cabeleireiros-moura/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Rosário e Zé Manuel Cabeleireiros" data-city="Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5374475,-7.2663602" data-approximate="true">
@@ -1730,6 +2130,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351233422836" data-oc-click="phone" data-oc-slug="salao-chapeu-figueira-da-foz">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/salao-chapeu-figueira-da-foz/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Salão Dália - Cabeleireiros" data-city="Fundão" data-zone="" data-salon-region="Centro" data-coords="40.1425452,-7.5014363" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/salao-dalia-cabeleireiros-fundao/">Salão Dália - Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Fernando Pessoa 125, 6230-459 Fundão</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969681727" data-oc-click="phone" data-oc-slug="salao-dalia-cabeleireiros-fundao">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/salao-dalia-cabeleireiros-fundao/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Salão de Vanicelos" data-city="Setúbal" data-zone="" data-salon-region="Lisboa" data-coords="38.538872,-8.8966184" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/salao-de-vanicelos/">Salão de Vanicelos</a></h3>
@@ -1768,6 +2178,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 9h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351239193704" data-oc-click="phone" data-oc-slug="salao-isabel-marques">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/salao-isabel-marques/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Salao Jovem" data-city="Lamego" data-zone="" data-salon-region="Norte" data-coords="41.0970945,-7.8099854" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/salao-jovem-lamego/">Salao Jovem</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. 5 de Outubro 39, 5100-065 Lamego</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351966641618" data-oc-click="phone" data-oc-slug="salao-jovem-lamego">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/salao-jovem-lamego/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Salão Magui" data-city="Porto" data-zone="" data-salon-region="Norte" data-coords="41.1561222,-8.6187661" data-approximate="false">
@@ -1830,6 +2250,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351296653010" data-oc-click="phone" data-oc-slug="sandra-almeida-salao-de-beleza-ponta-delgada">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sandra-almeida-salao-de-beleza-ponta-delgada/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Sandra Cabeleireiros" data-city="Santa Cruz" data-zone="" data-salon-region="Madeira" data-coords="32.7000395,-16.7754409" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/sandra-cabeleireiros-santa-cruz/">Sandra Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. da Torre, 9100-105 Santa Cruz</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969166261" data-oc-click="phone" data-oc-slug="sandra-cabeleireiros-santa-cruz">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sandra-cabeleireiros-santa-cruz/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Sandra Santos Cabeleireiro" data-city="Lisboa" data-zone="" data-salon-region="Lisboa" data-coords="38.7455235,-9.1760717" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/sandra-santos-cabeleireiro/">Sandra Santos Cabeleireiro</a></h3>
@@ -1840,6 +2270,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351926732811" data-oc-click="phone" data-oc-slug="sandra-santos-cabeleireiro">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sandra-santos-cabeleireiro/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Sandy salon - cabeleireira" data-city="Moura" data-zone="" data-salon-region="Alentejo" data-coords="38.1414103,-7.4503515" data-approximate="false">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/sandy-salon-cabeleireira-moura/">Sandy salon - cabeleireira</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. da República, 7860-144 Moura</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351928032354" data-oc-click="phone" data-oc-slug="sandy-salon-cabeleireira-moura">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sandy-salon-cabeleireira-moura/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Sara Salgueiro Cabeleireiros Unisexo" data-city="Leiria" data-zone="" data-salon-region="Centro" data-coords="39.7395328,-8.8067817" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/sara-salgueiro-cabeleireiros-unisexo/">Sara Salgueiro Cabeleireiros Unisexo</a></h3>
@@ -1848,6 +2288,26 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg 9h-19h; Qua-Sex 9h-19h; Sáb 8h-15h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351914968045" data-oc-click="phone" data-oc-slug="sara-salgueiro-cabeleireiros-unisexo">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sara-salgueiro-cabeleireiros-unisexo/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Satihe Cabeleireiros" data-city="Abrantes" data-zone="" data-salon-region="Centro" data-coords="39.4618318,-8.1986817" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/satihe-cabeleireiros-abrantes/">Satihe Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Monteiro de Lima, 2200-421 Abrantes</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351964805027" data-oc-click="phone" data-oc-slug="satihe-cabeleireiros-abrantes">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/satihe-cabeleireiros-abrantes/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="SC Concept" data-city="Serpa" data-zone="" data-salon-region="Alentejo" data-coords="37.9407928,-7.5995797" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/sc-concept-serpa/">SC Concept</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Dom Manuel de Moura, 7830-460 Serpa</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351925499611" data-oc-click="phone" data-oc-slug="sc-concept-serpa">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sc-concept-serpa/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Secretas Vaidades Cabeleireiro e Estética" data-city="Setúbal" data-zone="" data-salon-region="Lisboa" data-coords="38.5280615,-8.8750565" data-approximate="false">
@@ -1868,6 +2328,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 9h-13h e 14h30-19h30</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351234428098" data-oc-click="phone" data-oc-slug="sector-c">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/sector-c/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Senhorita Cabeleireiro &amp; Estética" data-city="Ponte de Sor" data-zone="" data-salon-region="Alentejo" data-coords="39.2479834,-8.0121561" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/senhorita-cabeleireiro-estetica-ponte-de-sor/">Senhorita Cabeleireiro &amp; Estética</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. João de Deus 27A, 7400-263 Ponte de Sor</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351928165131" data-oc-click="phone" data-oc-slug="senhorita-cabeleireiro-estetica-ponte-de-sor">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/senhorita-cabeleireiro-estetica-ponte-de-sor/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Sílvia Cardoso Cabeleireiros" data-city="Santarém" data-zone="" data-salon-region="Alentejo" data-coords="39.2312101,-8.6834371" data-approximate="true">
@@ -2070,6 +2540,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351962322992" data-oc-click="phone" data-oc-slug="the-vanity-beauty-studio-funchal">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/the-vanity-beauty-studio-funchal/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Tina Cabeleireiros- Leontina Mesquita" data-city="Mirandela" data-zone="" data-salon-region="Norte" data-coords="41.4835038,-7.1787595" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/tina-cabeleireiros-leontina-mesquita-mirandela/">Tina Cabeleireiros- Leontina Mesquita</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Avenida das Amoreiras n374 loja 3/4 1, ºandar, 5370-204 Mirandela</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351278263860" data-oc-click="phone" data-oc-slug="tina-cabeleireiros-leontina-mesquita-mirandela">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/tina-cabeleireiros-leontina-mesquita-mirandela/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Toque Brasileiro" data-city="Portimão" data-zone="" data-salon-region="Algarve" data-coords="37.1312954,-8.5423146" data-approximate="true">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/toque-brasileiro-portimao/">Toque Brasileiro</a></h3>
@@ -2098,6 +2578,16 @@
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg 9h-19h; Qua-Sex 9h-19h; Sáb 10h-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351961411979" data-oc-click="phone" data-oc-slug="vanessa-ferreira-cabeleireiro-e-estetica">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/vanessa-ferreira-cabeleireiro-e-estetica/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="Victor Cabeleireiros" data-city="Gouveia" data-zone="" data-salon-region="Centro" data-coords="40.493719,-7.5930464" data-approximate="false">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/victor-cabeleireiros-gouveia/">Victor Cabeleireiros</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Tv. do Loureiro 4, 6290-534 Gouveia</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351238031998" data-oc-click="phone" data-oc-slug="victor-cabeleireiros-gouveia">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/victor-cabeleireiros-gouveia/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Viviane cabeleireiros e estética" data-city="Tavira" data-zone="" data-salon-region="Algarve" data-coords="37.1322346,-7.644381" data-approximate="true">
@@ -2130,6 +2620,16 @@
   <div class="m-salon-actions"><a class="m-chip" href="tel:+351938525472" data-oc-click="phone" data-oc-slug="zeduardo-cabeleireiro">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/zeduardo-cabeleireiro/">Ver ficha</a></div>
 </article>
         <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
+      </li><li data-salao="ZITA - Cabeleireiro" data-city="Estremoz" data-zone="" data-salon-region="Alentejo" data-coords="38.8400345,-7.582404" data-approximate="true">
+        <article class="m-salon">
+  <h3><a href="../cabeleireiros/zita-cabeleireiro-estremoz/">ZITA - Cabeleireiro</a></h3>
+  
+  <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. de Santo António 37, 7100-106 Estremoz</span></p>
+  <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Horário ainda por confirmar</span></p>
+  
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351268322113" data-oc-click="phone" data-oc-slug="zita-cabeleireiro-estremoz">Ligar</a><a class="m-chip m-chip--ghost" href="../cabeleireiros/zita-cabeleireiro-estremoz/">Ver ficha</a></div>
+</article>
+        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
       </li><li data-salao="Zita Pantaleão Alho Cabeleireira" data-city="Coimbra" data-zone="Baixa" data-salon-region="Centro" data-coords="40.2072272,-8.4294635" data-approximate="false">
         <article class="m-salon">
   <h3><a href="../cabeleireiros/zita-pantaleao-alho-cabeleireira/">Zita Pantaleão Alho Cabeleireira</a></h3>
@@ -2148,179 +2648,165 @@
     <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p>
   </div>
 </section>
-  <h2 class="m-explore-cities">Explora por cidade</h2>
-  <div class="m-cards">
-    <article class="m-card">
-      <span class="m-tag">18 salões</span>
-      <h2><a href="lisboa/">Cabeleireiros em Lisboa</a></h2>
-      <p>Slash, Dendaflore, &amp;SoWhat Organic Hair Concept e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">15 salões</span>
-      <h2><a href="porto/">Cabeleireiros e cabeleireiras no Porto</a></h2>
-      <p>Oporto Look, Estúdio 541, Salão Bello Capelli e mais.</p>
-    </article>
-    <article class="m-card">
+  <h2 class="m-explore-cities">Cidades por região</h2>
+  <details class="m-explore-city-group"><summary>Norte <span>13 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="barcelos/">Cabeleireiros e cabeleireiras em Barcelos</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">12 salões</span>
-      <h2><a href="braga/">Cabeleireiros e cabeleireiras em Braga</a></h2>
-      <p>Orlanda Rodrigues Cabeleireiros, Cabeleireiro Pedro Ferreira, Espaço A - Cabeleireiro e Estética e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="braga/">Cabeleireiros e cabeleireiras em Braga</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="braganca/">Cabeleireiros e cabeleireiras em Bragança</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="guimaraes/">Cabeleireiros e cabeleireiras em Guimarães</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="lamego/">Cabeleireiros e cabeleireiras em Lamego</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="macedo-de-cavaleiros/">Cabeleireiros e cabeleireiras em Macedo de Cavaleiros</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="mirandela/">Cabeleireiros e cabeleireiras em Mirandela</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">15 salões</span>
+      <h3><a href="porto/">Cabeleireiros e cabeleireiras no Porto</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="valpacos/">Cabeleireiros e cabeleireiras em Valpaços</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="viana-do-castelo/">Cabeleireiros e cabeleireiras em Viana do Castelo</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="vila-nova-de-famalicao/">Cabeleireiros e cabeleireiras em Vila Nova de Famalicão</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="vila-pouca-de-aguiar/">Cabeleireiros e cabeleireiras em Vila Pouca de Aguiar</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="vila-real/">Cabeleireiros e cabeleireiras em Vila Real</a></h3>
+    </article></div></details><details class="m-explore-city-group"><summary>Centro <span>12 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="abrantes/">Cabeleireiros em Abrantes</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">10 salões</span>
+      <h3><a href="aveiro/">Cabeleireiros em Aveiro</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="caldas-da-rainha/">Cabeleireiros nas Caldas da Rainha</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="castelo-branco/">Cabeleireiros em Castelo Branco</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">19 salões</span>
-      <h2><a href="coimbra/">Cabeleireiros em Coimbra</a></h2>
-      <p>Iva Cabeleireira, S. A. Cabeleireiros (Salão Azul), Paulo's Hairstyling e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">10 salões</span>
-      <h2><a href="aveiro/">Cabeleireiros em Aveiro</a></h2>
-      <p>Félix Cabeleireiros, Corinne Grego Cabeleireiro, Espelho Mágico Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">10 salões</span>
-      <h2><a href="setubal/">Cabeleireiros em Setúbal</a></h2>
-      <p>Fátima Afonso Cabeleireiro, Dolores Diogo, Zé Nunes Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="coimbra/">Cabeleireiros em Coimbra</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="figueira-da-foz/">Cabeleireiros na Figueira da Foz</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="fundao/">Cabeleireiros no Fundão</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="gouveia/">Cabeleireiros em Gouveia</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="guarda/">Cabeleireiros na Guarda</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="leiria/">Cabeleireiros em Leiria</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="seia/">Cabeleireiros em Seia</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">17 salões</span>
-      <h2><a href="viseu/">Cabeleireiros em Viseu</a></h2>
-      <p>Beldet Cabeleireiros, Karol Cabeleireiros, Forlife Cabeleireiro e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="viseu/">Cabeleireiros em Viseu</a></h3>
+    </article></div></details><details class="m-explore-city-group"><summary>Lisboa <span>2 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
+      <span class="m-tag">18 salões</span>
+      <h3><a href="lisboa/">Cabeleireiros em Lisboa</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">10 salões</span>
+      <h3><a href="setubal/">Cabeleireiros em Setúbal</a></h3>
+    </article></div></details><details class="m-explore-city-group"><summary>Alentejo <span>9 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
       <span class="m-tag">4 salões</span>
-      <h2><a href="leiria/">Cabeleireiros em Leiria</a></h2>
-      <p>Gracinda Cabeleireiros, Sara Salgueiro Cabeleireiros Unisexo, Angela Lopes Cabeleireiro e Estética e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="faro/">Cabeleireiros em Faro</a></h2>
-      <p>MJ Essência, Cabeleireiro Susana Ribeiro, Glamour Cabeleireiro &amp; Estética e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="beja/">Cabeleireiros em Beja</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="elvas/">Cabeleireiros em Elvas</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="estremoz/">Cabeleireiros em Estremoz</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">5 salões</span>
-      <h2><a href="evora/">Cabeleireiros em Évora</a></h2>
-      <p>Hair Studio Elisabete &amp; Maria José, Espaço C.M Cabeleireiro e Estética, Dora Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="viana-do-castelo/">Cabeleireiros e cabeleireiras em Viana do Castelo</a></h2>
-      <p>Studio Golden Hair, Jolinda Cabeleireiro, Maria do Céu Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="vila-real/">Cabeleireiros e cabeleireiras em Vila Real</a></h2>
-      <p>Amabila Cabeleireiro, Carla Cabeleireiros, Cabeleireiro Roma e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="braganca/">Cabeleireiros e cabeleireiras em Bragança</a></h2>
-      <p>Mariana Cabeleireiros, Backstage by Gabriel Oliveira, Salão Onda Jovem e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="guarda/">Cabeleireiros na Guarda</a></h2>
-      <p>Rosário e Zé Manuel Cabeleireiros, Charme Cabeleireiros e Estética, New Look Cabeleireiros - Maria da Luz e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="castelo-branco/">Cabeleireiros em Castelo Branco</a></h2>
-      <p>Gisela Cabeleireiros, FR Cabeleireiros, Essência Feminina e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="evora/">Cabeleireiros em Évora</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">3 salões</span>
-      <h2><a href="santarem/">Cabeleireiros em Santarém</a></h2>
-      <p>Dora Cabeleireiros, Espaço Clara Rodrigues, Sílvia Cardoso Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="moura/">Cabeleireiros em Moura</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="ponte-de-sor/">Cabeleireiros em Ponte de Sor</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">4 salões</span>
-      <h2><a href="portalegre/">Cabeleireiros em Portalegre</a></h2>
-      <p>Cabeleireiro Rute, Cabeleireiro João Cândido, Alice Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="portalegre/">Cabeleireiros em Portalegre</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="santarem/">Cabeleireiros em Santarém</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="serpa/">Cabeleireiros em Serpa</a></h3>
+    </article></div></details><details class="m-explore-city-group"><summary>Algarve <span>6 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
       <span class="m-tag">4 salões</span>
-      <h2><a href="beja/">Cabeleireiros em Beja</a></h2>
-      <p>Ana Valente Cabeleireiros, Isabel Cabeleireiros - Beja, OLISSIPPO Cabeleireiro &amp; Estética e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="albufeira/">Cabeleireiros em Albufeira</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">4 salões</span>
-      <h2><a href="funchal/">Cabeleireiros no Funchal</a></h2>
-      <p>Hair &amp; Beauty, The Vanity Beauty Studio, Cabeleireiro Helena Pinheiro e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="faro/">Cabeleireiros em Faro</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">5 salões</span>
-      <h2><a href="ponta-delgada/">Cabeleireiros em Ponta Delgada</a></h2>
-      <p>Sandra Almeida Salão de Beleza, Infante Real — Cabeleireiro e Centro de Estética, 5AV Hair Studio Carla Vieira e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="angra-do-heroismo/">Cabeleireiros em Angra do Heroísmo</a></h2>
-      <p>AngraStudio, Angellus Cabeleireiro Hair Designer, Martin Cabeleireiros e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="horta/">Cabeleireiros na Horta</a></h2>
-      <p>Luís Rocha Cabeleireiro, Cintia Trocades Cabeleireiro, Suzete cabeleireiro e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="guimaraes/">Cabeleireiros e cabeleireiras em Guimarães</a></h2>
-      <p>Alcino Cortez Cabeleireiros, Nuance Cabeleireiros, Jorge Silva Hair Concept e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="vila-nova-de-famalicao/">Cabeleireiros e cabeleireiras em Vila Nova de Famalicão</a></h2>
-      <p>Cabeleireira Cristina Carvalho, Inspires - Hair&amp;Beauty Salon Cabeleireiro, Matriz Cabeleireiros &amp; Estética e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="barcelos/">Cabeleireiros e cabeleireiras em Barcelos</a></h2>
-      <p>Teresa Costa - Centro De Dermoestética &amp; Cabeleireiro, Marlene Miranda Cabeleireiros, Cabeleireiro Hollywood e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="lagos/">Cabeleireiros em Lagos</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">4 salões</span>
-      <h2><a href="caldas-da-rainha/">Cabeleireiros nas Caldas da Rainha</a></h2>
-      <p>Ana Saramago Cabeleireiros, Pretty Hair and Beauty by Alda &amp;comp. - Caldas da Rainha, PINKROOM by Dora - Cabeleireiro Caldas da Rainha e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="figueira-da-foz/">Cabeleireiros na Figueira da Foz</a></h2>
-      <p>Salão Chapéu, Salão Brasil - Figueira da Foz, Gi Giríssimas e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="loule/">Cabeleireiros em Loulé</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">6 salões</span>
-      <h2><a href="portimao/">Cabeleireiros em Portimão</a></h2>
-      <p>Studio One 1, Toque Brasileiro, Imperato Hair Studio e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="loule/">Cabeleireiros em Loulé</a></h2>
-      <p>Leila Moreno HairStylist, Cabeleireiro/Hairdresser - André Philippe HairConcept, HairLab by Luísa Rosa e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="albufeira/">Cabeleireiros em Albufeira</a></h2>
-      <p>Lucia Fagundes Studio de Beleza, Lu Freitas Hairstylist, Beauty Center By Elizabeth Souza e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">3 salões</span>
-      <h2><a href="camara-de-lobos/">Cabeleireiros em Câmara de Lobos</a></h2>
-      <p>Elizabeth Hair Madeira, NS Cabeleireiro Profissional, Lucrécia Abreu Cabeleireiro - Câmara de Lobos e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">4 salões</span>
-      <h2><a href="machico/">Cabeleireiros em Machico</a></h2>
-      <p>FS Beauty - Machico, Alive Hair Studio, Chic Hair &amp; Beauty Salon e mais.</p>
-    </article>
-    <article class="m-card">
-      <span class="m-tag">5 salões</span>
-      <h2><a href="lagos/">Cabeleireiros em Lagos</a></h2>
-      <p>Lima hair studio, Cabeleireiro Lagos - Victor Picardo Hairstyling Group, Lídia Cabeleireiro e mais.</p>
-    </article>
-    <article class="m-card">
+      <h3><a href="portimao/">Cabeleireiros em Portimão</a></h3>
+    </article><article class="m-card">
       <span class="m-tag">6 salões</span>
-      <h2><a href="tavira/">Cabeleireiros em Tavira</a></h2>
-      <p>Adriana Revez Hairstylist, Beauty Brasil Cabeleireiros / Sil Gomes, Tânia Nascimento Hair Concept e mais.</p>
-    </article>
-  </div>
+      <h3><a href="tavira/">Cabeleireiros em Tavira</a></h3>
+    </article></div></details><details class="m-explore-city-group"><summary>Madeira <span>5 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="camara-de-lobos/">Cabeleireiros em Câmara de Lobos</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="funchal/">Cabeleireiros no Funchal</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">4 salões</span>
+      <h3><a href="machico/">Cabeleireiros em Machico</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="ribeira-brava/">Cabeleireiros na Ribeira Brava</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="santa-cruz/">Cabeleireiros em Santa Cruz</a></h3>
+    </article></div></details><details class="m-explore-city-group"><summary>Açores <span>3 cidades</span></summary>
+    <div class="m-cards"><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="angra-do-heroismo/">Cabeleireiros em Angra do Heroísmo</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">3 salões</span>
+      <h3><a href="horta/">Cabeleireiros na Horta</a></h3>
+    </article><article class="m-card">
+      <span class="m-tag">5 salões</span>
+      <h3><a href="ponta-delgada/">Cabeleireiros em Ponta Delgada</a></h3>
+    </article></div></details>
   
 </div>
 </main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos para o teu cabelo, as tuas unhas e a tua pele, escolhidos a dedo.</p></div><div class="footer-links"><a href="../cabeleireiros/">Cabeleireiros</a><a href="../revista/">Revista</a><a href="../loja/">Loja</a><a href="../autoras/">A redação</a><a href="../sobre/">Sobre</a><a href="../perguntas-frequentes/">Perguntas frequentes</a><a href="../privacidade/">Privacidade</a></div></div></footer></div>

@@ -5655,5 +5655,1255 @@ module.exports = [
     "ultima_validacao": "2026-12-05",
     "status": "confirmado",
     "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Inês Oliveira - Hair and Beauty",
+    "slug": "ines-oliveira-hair-and-beauty-ponte-de-sor",
+    "city": "Ponte de Sor",
+    "zone": null,
+    "morada": "R. Alexandre Robalo Cardoso A, 7400-212 Ponte de Sor",
+    "codigo_postal": "7400-212",
+    "telefone": "+351 964 857 404",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      39.2569256,
+      -8.0129823
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/In%C3%AAs+Oliveira+-+Hair+and+Beauty/data=!4m7!3m6!1s0xd183b2bb019798b:0xa12d3ca716cc8144!8m2!3d39.2569734!4d-8.0129931!16s%2Fg%2F11x5yqzmb7!19sChIJi3kZsCs7GA0RRIHMFqc8LaE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/140015790"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Senhorita Cabeleireiro & Estética",
+    "slug": "senhorita-cabeleireiro-estetica-ponte-de-sor",
+    "city": "Ponte de Sor",
+    "zone": null,
+    "morada": "R. João de Deus 27A, 7400-263 Ponte de Sor",
+    "codigo_postal": "7400-263",
+    "telefone": "+351 928 165 131",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php",
+    "coords": [
+      39.2479834,
+      -8.0121561
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Senhorita+Cabeleireiro+%26+Est%C3%A9tica/data=!4m7!3m6!1s0xd183b5a0270131b:0xb9a6f8b5d7393fad!8m2!3d39.2479322!4d-8.0121568!16s%2Fg%2F11kh_vdvd0!19sChIJGxNwAlo7GA0RrT8517X4prk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/154732769"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Ju Cabeleireiros Salão de Belezaa",
+    "slug": "ju-cabeleireiros-salao-de-belezaa-ponte-de-sor",
+    "city": "Ponte de Sor",
+    "zone": null,
+    "morada": "R. Damião de Góis 11, 7400-242 Ponte de Sor",
+    "codigo_postal": "7400-242",
+    "telefone": "+351 933 405 979",
+    "website": null,
+    "instagram": null,
+    "facebook": "http://www.facebook.com/jucabeleireirosss/",
+    "coords": [
+      39.248221,
+      -8.0077662
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ju+Cabeleireiros+Sal%C3%A3o+de+Belezaa/data=!4m7!3m6!1s0xd183a540e34464d:0x21cf5c41e1a4ec23!8m2!3d39.2481762!4d-8.0077568!16s%2Fg%2F11c6tzkrgy!19sChIJTUY0DlQ6GA0RI-yk4UFczyE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/150388632"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Beauty for you",
+    "slug": "beauty-for-you-elvas",
+    "city": "Elvas",
+    "zone": null,
+    "morada": "R. do Rossio do Meio 7350, 7350-135 Elvas",
+    "codigo_postal": "7350-135",
+    "telefone": "+351 938 343 829",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.8766485,
+      -7.1595698
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Beauty+for+you/data=!4m7!3m6!1s0xd171d2dbab5e5c1:0x772a21d09eebf8b!8m2!3d38.8766208!4d-7.1596492!16s%2Fg%2F11j25dk4kj!19sChIJweW1ui0dFw0Ri7_uCR2icgc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/27772752"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Abel Cabeleireiros",
+    "slug": "abel-cabeleireiros-elvas",
+    "city": "Elvas",
+    "zone": null,
+    "morada": "R. de Alcamim 61a 7350, 7350-074 Elvas",
+    "codigo_postal": "7350-074",
+    "telefone": "+351 268 621 191",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.8782014,
+      -7.1629716
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Abel+Cabeleireiros/data=!4m7!3m6!1s0xd171c694d42f549:0xadbf51b33a5019da!8m2!3d38.8782073!4d-7.1629327!16s%2Fg%2F11c2rcy_w7!19sChIJSfVCTWkcFw0R2hlQOrNRv60?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/114285019"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Inês Canhão Hair & Beauty",
+    "slug": "ines-canhao-hair-beauty-elvas",
+    "city": "Elvas",
+    "zone": null,
+    "morada": "Rua Dom Augusto Eduardo Nunes, 7350-128 Elvas",
+    "codigo_postal": "7350-128",
+    "telefone": "+351 963 432 070",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.8695643,
+      -7.1622291
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/In%C3%AAs+Canh%C3%A3o+Hair+%26+Beauty/data=!4m7!3m6!1s0xd171d9c479de569:0xac5facb1fbb3b2a2!8m2!3d38.8696448!4d-7.1617218!16s%2Fg%2F11zy1r9592!19sChIJaeWdR5wdFw0RorKz-7GsX6w?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/101941683"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cabeleireiro Rosa",
+    "slug": "cabeleireiro-rosa-estremoz",
+    "city": "Estremoz",
+    "zone": null,
+    "morada": "Av. 25 de Abril 5, 7100-105 Estremoz",
+    "codigo_postal": "7100-105",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.8441206,
+      -7.5853576
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Rosa/data=!4m7!3m6!1s0xd176f4135187901:0x3703a27860034d3!8m2!3d38.8440382!4d-7.5852734!16s%2Fg%2F11j6ys1jl4!19sChIJAXkYNUFvFw0R0zQAhic6cAM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/101158591"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Oficina da Beleza - Estremoz",
+    "slug": "oficina-da-beleza-estremoz",
+    "city": "Estremoz",
+    "zone": null,
+    "morada": "Largo da Liberdade, 7100-112 Estremoz",
+    "codigo_postal": "7100-112",
+    "telefone": "+351 935 204 780",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Oficina-da-Beleza-337553667036601/",
+    "coords": [
+      38.8429266,
+      -7.5888465
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Oficina+da+Beleza+-+Estremoz/data=!4m7!3m6!1s0xd176f114b287a1f:0x17d2ded419018d3d!8m2!3d38.8429737!4d-7.5888735!16s%2Fg%2F11h4cvn98z!19sChIJH3ooSxFvFw0RPY0BGdTe0hc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/645463345"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "ZITA - Cabeleireiro",
+    "slug": "zita-cabeleireiro-estremoz",
+    "city": "Estremoz",
+    "zone": null,
+    "morada": "Av. de Santo António 37, 7100-106 Estremoz",
+    "codigo_postal": "7100-106",
+    "telefone": "+351 268 322 113",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.8400345,
+      -7.582404
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/ZITA+-+Cabeleireiro/data=!4m7!3m6!1s0xd176f3b93dae569:0xe0bcc79f0f89443d!8m2!3d38.8397935!4d-7.5826582!16s%2Fg%2F11cltby5wy!19sChIJaeXakztvFw0RPUSJD5_HvOA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/239161428"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Edite Cabeleireiros",
+    "slug": "edite-cabeleireiros-moura",
+    "city": "Moura",
+    "zone": null,
+    "morada": "Lgo de Santa Clara 7, 7860-201 Moura",
+    "codigo_postal": "7860-201",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.1397281,
+      -7.4499857
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Edite+Cabeleireiros/data=!4m7!3m6!1s0xd10bf6895dde497:0x64f71f861fe38f11!8m2!3d38.1397517!4d-7.44999!16s%2Fg%2F11qsfz1xcr!19sChIJl-TdlWi_EA0REY_jH4Yf92Q?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/289654486"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Sandy salon - cabeleireira",
+    "slug": "sandy-salon-cabeleireira-moura",
+    "city": "Moura",
+    "zone": null,
+    "morada": "R. da República, 7860-144 Moura",
+    "codigo_postal": "7860-144",
+    "telefone": "+351 928 032 354",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.1414103,
+      -7.4503515
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sandy+salon+-+cabeleireira/data=!4m7!3m6!1s0xd10bf40ff5c925b:0x4d19303d3060444a!8m2!3d38.1414896!4d-7.4503937!16s%2Fg%2F11j000645t!19sChIJW5Jc_0C_EA0RSkRgMD0wGU0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: salão https://www.openstreetmap.org/node/7112817385"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Romero Cabeleireiros",
+    "slug": "romero-cabeleireiros-moura",
+    "city": "Moura",
+    "zone": null,
+    "morada": "R. São João de Deus 29 Lj n.º4, 7860-301 Moura",
+    "codigo_postal": "7860-301",
+    "telefone": "+351 939 809 532",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.1397632,
+      -7.445911
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/ROMERO+CABELEIREIROS/data=!4m7!3m6!1s0xd10bf007565041d:0x3f84b721390b1030!8m2!3d38.139882!4d-7.4459527!16s%2Fg%2F11ld87vr8l!19sChIJHQRldQC_EA0RMBALOSG3hD8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/110575291"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "CUT Style cabeleireiros Serpa",
+    "slug": "cut-style-cabeleireiros-serpa",
+    "city": "Serpa",
+    "zone": null,
+    "morada": "Largo 25 de Abril 12A, 7830-371 Serpa",
+    "codigo_postal": "7830-371",
+    "telefone": "+351 967 628 991",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      37.9404421,
+      -7.5948849
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/CUT+Style+cabeleireiros+Serpa/data=!4m7!3m6!1s0xd10919aac000ddf:0xdc0b96d2d7457f3!8m2!3d37.9402503!4d-7.5942794!16s%2Fg%2F11kv7_01xx!19sChIJ3w0ArJqREA0R81d0LW25wA0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/289953781"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "SC Concept",
+    "slug": "sc-concept-serpa",
+    "city": "Serpa",
+    "zone": null,
+    "morada": "R. Dom Manuel de Moura, 7830-460 Serpa",
+    "codigo_postal": "7830-460",
+    "telefone": "+351 925 499 611",
+    "website": null,
+    "instagram": "https://www.instagram.com/scconcepttt",
+    "facebook": null,
+    "coords": [
+      37.9407928,
+      -7.5995797
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/SC+Concept/data=!4m7!3m6!1s0xd1091962885145b:0xedba65da93b0b849!8m2!3d37.9407632!4d-7.5994049!16s%2Fg%2F11lyk4zv5h!19sChIJWxSFKJaREA0RSbiwk9pluu0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/96056502"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Kátia cabeleireiro",
+    "slug": "katia-cabeleireiro-serpa",
+    "city": "Serpa",
+    "zone": null,
+    "morada": "R. das Portas de Beja 32b, 7830-431 Serpa",
+    "codigo_postal": "7830-431",
+    "telefone": "+351 969 246 224",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      37.9436871,
+      -7.5990108
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/K%C3%A1tia+cabeleireiro/data=!4m7!3m6!1s0xd109062968b1131:0x1d3b030074a59149!8m2!3d37.9437167!4d-7.5989996!16s%2Fg%2F11fym9sf66!19sChIJMRGLlmKQEA0RSZGldAADOx0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/75447354"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "LM Cabeleireira Macedo de Cavaleiros",
+    "slug": "lm-cabeleireira-macedo-de-cavaleiros",
+    "city": "Macedo de Cavaleiros",
+    "zone": null,
+    "morada": "Alameda Nossa Sra. de Fátima 15, 5340-201 Macedo de Cavaleiros",
+    "codigo_postal": "5340-201",
+    "telefone": "+351 925 671 845",
+    "website": null,
+    "instagram": "https://www.instagram.com/lm_cabeleireira_macedo",
+    "facebook": null,
+    "coords": [
+      41.5384607,
+      -6.9635229
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/LM+Cabeleireira+Macedo+de+Cavaleiros/data=!4m7!3m6!1s0xd3ba5fc4f34ec55:0x664ee9ad1ad0abb9!8m2!3d41.5384265!4d-6.9635697!16s%2Fg%2F11zyznpydb!19sChIJVew0T_ylOw0RuavQGq3pTmY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/136276821"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Inácia Mendes Cabeleireiros",
+    "slug": "inacia-mendes-cabeleireiros-macedo-de-cavaleiros",
+    "city": "Macedo de Cavaleiros",
+    "zone": null,
+    "morada": "Av. Comendador António Joaquim Ferreira 5 r/c, 5340-241 Macedo de Cavaleiros",
+    "codigo_postal": "5340-241",
+    "telefone": "+351 278 107 181",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5350134,
+      -6.9634394
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/In%C3%A1cia+Mendes+Cabeleireiros/data=!4m7!3m6!1s0xd3ba57602b0fb81:0xc215bafd727ba6c2!8m2!3d41.5357756!4d-6.9637733!16s%2Fg%2F1tfr1qrh!19sChIJgfuwAnalOw0RwqZ7cv26FcI?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/184402641"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Carmen Dalila Cabeleireiro",
+    "slug": "carmen-dalila-cabeleireiro-macedo-de-cavaleiros",
+    "city": "Macedo de Cavaleiros",
+    "zone": null,
+    "morada": "Rua da juventude 8 res/ chão esquerdo, R. da Juventude 8 res / chão esquerdo, 5340-243 Macedo de Cavaleiros",
+    "codigo_postal": "5340-243",
+    "telefone": "+351 278 108 290",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Carmen-Dalila-Cabeleireiro-1558612111097100/",
+    "coords": [
+      41.538956,
+      -6.9656289
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Carmen+Dalila+Cabeleireiro/data=!4m7!3m6!1s0xd3ba53e194c46b5:0x3048cc2479579b75!8m2!3d41.5391195!4d-6.9655407!16s%2Fg%2F11hy9jpwyb!19sChIJtUZMGT6lOw0RdZtXeSTMSDA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/123336897"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Bebiano Cabeleireiros",
+    "slug": "bebiano-cabeleireiros-mirandela",
+    "city": "Mirandela",
+    "zone": null,
+    "morada": "Av. Amoreiras 371 Lj nr8, 5370-202 Mirandela",
+    "codigo_postal": "5370-202",
+    "telefone": "+351 961 105 550",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.4835119,
+      -7.1786786
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Bebiano+Cabeleireiros/data=!4m7!3m6!1s0xd3b09e35e146f67:0x71027bf4b560bb35!8m2!3d41.4838263!4d-7.1787423!16s%2Fg%2F11sfrxb1b5!19sChIJZ28UXuMJOw0RNbtgtfR7AnE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/126637523"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "J&C Cabeleireiros Unissexo - Cabeleireiro e terapeuta Capilar o em Mirandela",
+    "slug": "j-c-cabeleireiros-unissexo-cabeleireiro-e-terapeuta-capilar-o-em-mirandela",
+    "city": "Mirandela",
+    "zone": null,
+    "morada": "R. República 128, 5370-347 Mirandela",
+    "codigo_postal": "5370-347",
+    "telefone": "+351 937 464 941",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.487704,
+      -7.1794851
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/J%26C+Cabeleireiros+Unissexo+-+Cabeleireiro+e+terapeuta+Capilar+o+em+Mirandela/data=!4m7!3m6!1s0xd3b0fbf5bf068f5:0x9986a7bb01885584!8m2!3d41.4876019!4d-7.1794557!16s%2Fg%2F11sbwzls2f!19sChIJ9WjwW78POw0RhFWIAbunhpk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/10501954"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Pablo Cabeleireiro e Estética",
+    "slug": "pablo-cabeleireiro-e-estetica-mirandela",
+    "city": "Mirandela",
+    "zone": null,
+    "morada": "R. Joaquim Teófilo Braga 762 198, 5370-198 Mirandela",
+    "codigo_postal": "5370-198",
+    "telefone": "+351 936 835 338",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.4888009,
+      -7.1826798
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Pablo+Cabeleireiro+e+Est%C3%A9tica/data=!4m7!3m6!1s0xd3b0ed249ba0975:0x146a4c093b2e70a2!8m2!3d41.4888976!4d-7.1827665!16s%2Fg%2F11g88b19yd!19sChIJdQm6SdIOOw0RonAuOwlMahQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/10501900"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Tina Cabeleireiros- Leontina Mesquita",
+    "slug": "tina-cabeleireiros-leontina-mesquita-mirandela",
+    "city": "Mirandela",
+    "zone": null,
+    "morada": "Avenida das Amoreiras n374 loja 3/4 1, ºandar, 5370-204 Mirandela",
+    "codigo_postal": "5370-204",
+    "telefone": "+351 278 263 860",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.4835038,
+      -7.1787595
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Tina+Cabeleireiros-+Leontina+Mesquita/data=!4m7!3m6!1s0xd3b0f51e4eb7f93:0x1537bb538225b192!8m2!3d41.4833913!4d-7.1787617!16s%2Fg%2F11fn1mfx1f!19sChIJk3_r5FEPOw0RkrElglO7NxU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/126637523"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Ana Rodrigues Cabeleireiros",
+    "slug": "ana-rodrigues-cabeleireiros-valpacos",
+    "city": "Valpaços",
+    "zone": null,
+    "morada": "Av. Dona Maria do Carmo Carmona N°30, 5430-469 Valpaços",
+    "codigo_postal": "5430-469",
+    "telefone": "+351 278 717 088",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.6106163,
+      -7.3123144
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Rodrigues+Cabeleireiros/data=!4m7!3m6!1s0xd3b1c7ee14b62f3:0x18f51de8af4d66db!8m2!3d41.6106414!4d-7.3122139!16s%2Fg%2F11gfkl_qbs!19sChIJ82JL4X4cOw0R22ZNr-gd9Rg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/100155306"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Luifer",
+    "slug": "luifer-valpacos",
+    "city": "Valpaços",
+    "zone": null,
+    "morada": "Edif. Póvoa, Av. Engenheiro Adelino Amaro da Costa 2 R/C, 5430-409 Valpaços",
+    "codigo_postal": "5430-409",
+    "telefone": "+351 965 391 524",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.6058054,
+      -7.3123888
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Luifer/data=!4m7!3m6!1s0xd3b1b80e29921f3:0x15fc11266aeaa7ea!8m2!3d41.6058238!4d-7.3123641!16s%2Fg%2F11dxnv4844!19sChIJ8yGZ4oAbOw0R6qfqaiYR_BU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/109468377"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "EntreFios cabeleireira Unissexo",
+    "slug": "entrefios-cabeleireira-unissexo-valpacos",
+    "city": "Valpaços",
+    "zone": null,
+    "morada": "Av. Eng. Luís de Castro Saraiva, 5430-491 Valpaços",
+    "codigo_postal": "5430-491",
+    "telefone": "+351 936 940 871",
+    "website": "https://entrefios-cabeleireira-unissexo.buk.pt/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.6085638,
+      -7.308837
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/EntreFios+cabeleireira+Unissexo/data=!4m7!3m6!1s0xd3b1d056fe1b075:0x7030bb45f3a546fc!8m2!3d41.6082461!4d-7.3085946!16s%2Fg%2F11nqpdk01s!19sChIJdbDhbwUdOw0R_Eal80W7MHA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/184576221"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cabeleireiro Sousa",
+    "slug": "cabeleireiro-sousa-vila-pouca-de-aguiar",
+    "city": "Vila Pouca de Aguiar",
+    "zone": null,
+    "morada": "R. Duque d'Ávila e Bolama 97, 5450-019 Vila Pouca de Aguiar",
+    "codigo_postal": "5450-019",
+    "telefone": "+351 939 383 547",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5004777,
+      -7.644907
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Sousa/data=!4m7!3m6!1s0xd3b302f42128bdb:0x50ab720121d58b64!8m2!3d41.5004679!4d-7.6449032!16s%2Fg%2F11bxb49y4t!19sChIJ24sSQi8wOw0RZIvVIQFyq1A?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: salão https://www.openstreetmap.org/node/11159848090"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Carolina Reis",
+    "slug": "carolina-reis-vila-pouca-de-aguiar",
+    "city": "Vila Pouca de Aguiar",
+    "zone": null,
+    "morada": "R. Duque d'Ávila e Bolama n° 12 loja 7, 5450-030 Vila Pouca de Aguiar",
+    "codigo_postal": "5450-030",
+    "telefone": "+351 937 742 990",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.5002735,
+      -7.6434845
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Carolina+Reis/data=!4m7!3m6!1s0xd3b3195c411ce59:0xf9b1b8c9d39c3355!8m2!3d41.5005189!4d-7.6434098!16s%2Fg%2F11npqnxqd6!19sChIJWc4RxJUxOw0RVTOc08m4sfk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/437801334"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Glow by Kat",
+    "slug": "glow-by-kat-vila-pouca-de-aguiar",
+    "city": "Vila Pouca de Aguiar",
+    "zone": null,
+    "morada": "Av. Gen. Humberto Delgado, 5450-004 Vila Pouca de Aguiar",
+    "codigo_postal": "5450-004",
+    "telefone": "+351 939 002 766",
+    "website": "https://glow-by-kat.buk.pt/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.49827,
+      -7.6420189
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Glow+by+Kat/data=!4m7!3m6!1s0xd3b3157f5eae8bd:0xb980fb06cc1460f5!8m2!3d41.4981848!4d-7.6420594!16s%2Fg%2F11zb7fy7m1!19sChIJvejq9VcxOw0R9WAUzAb7gLk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/157382137"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Salao Jovem",
+    "slug": "salao-jovem-lamego",
+    "city": "Lamego",
+    "zone": null,
+    "morada": "Av. 5 de Outubro 39, 5100-065 Lamego",
+    "codigo_postal": "5100-065",
+    "telefone": "+351 966 641 618",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/salaojovemtoze/",
+    "coords": [
+      41.0970945,
+      -7.8099854
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Salao+Jovem/data=!4m7!3m6!1s0xd24ac9e52ebc8c3:0x9af3264c3176b15e!8m2!3d41.0970405!4d-7.8100777!16s%2Fg%2F11dxm6jlpb!19sChIJw8jrUp6sJA0RXrF2MUwm85o?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/85784532"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Ana Sofia Cabeleireiro",
+    "slug": "ana-sofia-cabeleireiro-lamego",
+    "city": "Lamego",
+    "zone": null,
+    "morada": "R. de Cardoso Avelino 136, 5100-125 Lamego",
+    "codigo_postal": "5100-125",
+    "telefone": "+351 254 102 476",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      41.0948432,
+      -7.8047976
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Sofia+Cabeleireiro/data=!4m7!3m6!1s0xd24abd95d7f5993:0x795a85fa507117e2!8m2!3d41.0948948!4d-7.8046869!16s%2Fg%2F11hdk_lk02!19sChIJk1l_XdmrJA0R4hdxUPqFWnk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/46620917"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Marta Gomes Cabeleireiros",
+    "slug": "marta-gomes-cabeleireiros-lamego",
+    "city": "Lamego",
+    "zone": null,
+    "morada": "Av. 5 de Outubro 49, 5100-131 Lamego",
+    "codigo_postal": "5100-131",
+    "telefone": "+351 912 626 942",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/srsilvacosta@hotmail.com",
+    "coords": [
+      41.0972836,
+      -7.8101801
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Marta+Gomes+Cabeleireiros/data=!4m7!3m6!1s0xd24ade26b4a44d1:0xb82ad1c5d45127c9!8m2!3d41.0972332!4d-7.8102663!16s%2Fg%2F11qn81l61v!19sChIJ0URKa-KtJA0RySdR1MXRKrg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/85784532"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Philipe HairStudio",
+    "slug": "philipe-hairstudio-abrantes",
+    "city": "Abrantes",
+    "zone": null,
+    "morada": "Praceta do Chafariz 8A, 2200-235 Abrantes",
+    "codigo_postal": "2200-235",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/PhilipHairStudio",
+    "coords": [
+      39.4618491,
+      -8.2007551
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Philipe+HairStudio/data=!4m7!3m6!1s0xd186c14c004bf3f:0x34f6c99fa5c455b3!8m2!3d39.461829!4d-8.2006708!16s%2Fg%2F11_t6q8ph!19sChIJP78EwBRsGA0Rs1XEpZ_J9jQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/159812700"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Ana Cabeleireiro",
+    "slug": "ana-cabeleireiro-abrantes",
+    "city": "Abrantes",
+    "zone": null,
+    "morada": "R. Cidade de Parthenay, 2200-238 Abrantes",
+    "codigo_postal": "2200-238",
+    "telefone": "+351 938 037 752",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      39.4665007,
+      -8.2090596
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Cabeleireiro/data=!4m7!3m6!1s0xd186c3d413d2db9:0x636cc5f2429eef79!8m2!3d39.466352!4d-8.2090623!16s%2Fg%2F11gfdqd_hm!19sChIJuS09QT1sGA0Ree-eQvLFbGM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/373786243"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Satihe Cabeleireiros",
+    "slug": "satihe-cabeleireiros-abrantes",
+    "city": "Abrantes",
+    "zone": null,
+    "morada": "R. Monteiro de Lima, 2200-421 Abrantes",
+    "codigo_postal": "2200-421",
+    "telefone": "+351 964 805 027",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      39.4618318,
+      -8.1986817
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Satihe+Cabeleireiros/data=!4m7!3m6!1s0xd186c6b56561ca5:0x534dbb987e70d391!8m2!3d39.4618555!4d-8.1986944!16s%2Fg%2F11f38d732z!19sChIJpRxWVmtsGA0RkdNwfpi7TVM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/102592358"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Felipe Santos",
+    "slug": "felipe-santos-seia",
+    "city": "Seia",
+    "zone": null,
+    "morada": "Av. dos Bombeiros Voluntários 7, 6270-461 Seia",
+    "codigo_postal": "6270-461",
+    "telefone": "+351 963 425 873",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.4132023,
+      -7.7090992
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Felipe+Santos/data=!4m7!3m6!1s0xd3cd5d1f9449fb3:0xa0eba301891e623d!8m2!3d40.4133325!4d-7.7090964!16s%2Fg%2F11cn8rv97h!19sChIJs59E-dHVPA0RPWIeiQGj66A?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/199214316"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Danyelle Lima Salão de beleza",
+    "slug": "danyelle-lima-salao-de-beleza-seia",
+    "city": "Seia",
+    "zone": null,
+    "morada": "Av. dos Bombeiros Voluntários 32 R/CH, 6270-425 Seia",
+    "codigo_postal": "6270-425",
+    "telefone": "+351 927 976 917",
+    "website": null,
+    "instagram": "https://www.instagram.com/danyelle.alisamentos",
+    "facebook": null,
+    "coords": [
+      40.413197,
+      -7.7086789
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Danyelle+Lima+Sal%C3%A3o+de+beleza/data=!4m7!3m6!1s0xd3cd500016b15b7:0x3c0682dd70dea339!8m2!3d40.4130128!4d-7.7086829!16s%2Fg%2F11zh9tmzqs!19sChIJtxVrAQDVPA0ROaPecN2CBjw?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/199214316"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "La Bella - Cabeleireira e Estética",
+    "slug": "la-bella-cabeleireira-e-estetica-seia",
+    "city": "Seia",
+    "zone": null,
+    "morada": "Rua da Fonte BL, 1 LJC, 6270-479 Seia",
+    "codigo_postal": "6270-479",
+    "telefone": "+351 925 012 899",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.4201998,
+      -7.7129906
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/La+Bella+-+Cabeleireira+e+Est%C3%A9tica/data=!4m7!3m6!1s0xd3cd54060861885:0x479a449e6ad8093f!8m2!3d40.4201839!4d-7.7129534!16s%2Fg%2F11h0bk911p!19sChIJhRiGYEDVPA0RPwnYap5Emkc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: salão https://www.openstreetmap.org/node/7346886123"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Nova Era-cabeleireiros",
+    "slug": "nova-era-cabeleireiros-gouveia",
+    "city": "Gouveia",
+    "zone": null,
+    "morada": "Rua 5 de Outubro, 6290-525 Gouveia",
+    "codigo_postal": "6290-525",
+    "telefone": "+351 238 491 745",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.4962567,
+      -7.5913542
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Nova+Era-cabeleireiros+Lda/data=!4m7!3m6!1s0xd3cd7bf3417284b:0xef15c2dc2dc667be!8m2!3d40.4962536!4d-7.5913711!16s%2Fg%2F1tgnncl2!19sChIJSygXNL_XPA0RvmfGLdzCFe8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/255472369"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Victor Cabeleireiros",
+    "slug": "victor-cabeleireiros-gouveia",
+    "city": "Gouveia",
+    "zone": null,
+    "morada": "Tv. do Loureiro 4, 6290-534 Gouveia",
+    "codigo_postal": "6290-534",
+    "telefone": "+351 238 031 998",
+    "website": null,
+    "instagram": null,
+    "facebook": "http://www.facebook.com/Victorcabeleireiros",
+    "coords": [
+      40.493719,
+      -7.5930464
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Victor+Cabeleireiros/data=!4m7!3m6!1s0xd3cda690f3f5b8b:0x484bc77a9a06bde0!8m2!3d40.4937143!4d-7.5930241!16s%2Fg%2F11d_w86rcz!19sChIJi1s_D2naPA0R4L0GmnrHS0g?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: salão https://www.openstreetmap.org/node/13841840429"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "CLARA SOUSA - Cabeleireiros",
+    "slug": "clara-sousa-cabeleireiros-gouveia",
+    "city": "Gouveia",
+    "zone": null,
+    "morada": "Rua 5 de Outubro 10, 6290-525 Gouveia",
+    "codigo_postal": "6290-525",
+    "telefone": "+351 238 492 417",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.496755,
+      -7.5907488
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/CLARA+SOUSA+-+Cabeleireiros/data=!4m7!3m6!1s0xd3cda686b9ad371:0x876040ffd828e461!8m2!3d40.4967489!4d-7.5907435!16s%2Fg%2F1v96n2n4!19sChIJcdOaa2jaPA0RYeQo2P9AYIc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/255472369"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "JQ Brazilian Beauty",
+    "slug": "jq-brazilian-beauty-fundao",
+    "city": "Fundão",
+    "zone": null,
+    "morada": "Av. da Liberdade 7, 6230-398 Fundão",
+    "codigo_postal": "6230-398",
+    "telefone": "+351 964 950 311",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.14096,
+      -7.4974959
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/JQ+Brazilian+Beauty/data=!4m7!3m6!1s0xd3d3f90be75aef3:0x362c29edb377e48c!8m2!3d40.1409088!4d-7.4974177!16s%2Fg%2F11vj5mvcmq!19sChIJ8651vpA_PQ0RjOR3s-0pLDY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/75249368"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Krisline Cabeleireiro & Estética",
+    "slug": "krisline-cabeleireiro-estetica-fundao",
+    "city": "Fundão",
+    "zone": null,
+    "morada": "Av. Monsenhor Santos Carreto 4 R/C Esq., 6230, 6230-297 Fundão",
+    "codigo_postal": "6230-297",
+    "telefone": "+351 275 771 715",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.1388201,
+      -7.5053232
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Krisline+Cabeleireiro+%26+Est%C3%A9tica/data=!4m7!3m6!1s0xd3d3fb9fae5b3e1:0x6342a73bc2c26bcc!8m2!3d40.1389051!4d-7.5053284!16s%2Fg%2F11h0w7jtn5!19sChIJ4bPl-rk_PQ0RzGvCwjunQmM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: salão https://www.openstreetmap.org/node/13039613345"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Novomilenio cabeleireiros by Cidália Antunes",
+    "slug": "novomilenio-cabeleireiros-by-cidalia-antunes-fundao",
+    "city": "Fundão",
+    "zone": null,
+    "morada": "R. dos Restauradores lote9 rch frt, 6230-496 Fundão",
+    "codigo_postal": "6230-496",
+    "telefone": "+351 275 771 437",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.1351904,
+      -7.4984679
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Novomilenio+cabeleireiros+by+Cid%C3%A1lia+Antunes/data=!4m7!3m6!1s0xd3d3f1bc304f511:0xc769bc4072614feb!8m2!3d40.1352727!4d-7.498366!16s%2Fg%2F11h11c8wvk!19sChIJEfUEwxs_PQ0R609hckC8acc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/216240793"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Salão Dália - Cabeleireiros",
+    "slug": "salao-dalia-cabeleireiros-fundao",
+    "city": "Fundão",
+    "zone": null,
+    "morada": "R. Fernando Pessoa 125, 6230-459 Fundão",
+    "codigo_postal": "6230-459",
+    "telefone": "+351 969 681 727",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Sal%C3%A3o-D%C3%A1lia-Cabeleireiros-627698267265280",
+    "coords": [
+      40.1425452,
+      -7.5014363
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sal%C3%A3o+D%C3%A1lia+-+Cabeleireiros/data=!4m7!3m6!1s0xd3d3f81a067cdd9:0x323db4bf7d4eb8a0!8m2!3d40.1422063!4d-7.5008583!16s%2Fg%2F11g2nhjv_b!19sChIJ2c1noIE_PQ0RoLhOfb-0PTI?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/179610807"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cabeleireiros Ely Cabeleireiros Ribeira Brava",
+    "slug": "cabeleireiros-ely-cabeleireiros-ribeira-brava",
+    "city": "Ribeira Brava",
+    "zone": null,
+    "morada": "Ed Vila Nova, Rua 6 de Maio 40, 9350-208 Ribeira Brava",
+    "codigo_postal": "9350-208",
+    "telefone": "+351 965 104 925",
+    "website": "https://elycabeleireiro.com/index.html",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      32.6769174,
+      -17.0610259
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiros+Ely+Cabeleireiros+Ribeira+Brava/data=!4m7!3m6!1s0xc60593cc2d3f82d:0x46b63c442e854165!8m2!3d32.6768652!4d-17.0609176!16s%2Fg%2F11fd8gckyl!19sChIJLfjTwjxZYAwRZUGFLkQ8tkY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/235117630"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Dunia Glam Cabeleireiro",
+    "slug": "dunia-glam-cabeleireiro-ribeira-brava",
+    "city": "Ribeira Brava",
+    "zone": null,
+    "morada": "Rua 6 de Maio, 9350-090 Ribeira Brava",
+    "codigo_postal": "9350-090",
+    "telefone": "+351 291 957 388",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      32.675727,
+      -17.0620445
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/DUNIA+GLAM+CABELEIREIRO/data=!4m7!3m6!1s0xc60597f2c283b7d:0x61650f3bd5b63b68!8m2!3d32.6757927!4d-17.0621397!16s%2Fg%2F11kb_fvhdh!19sChIJfTsoLH9ZYAwRaDu21TsPZWE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/279536021"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Element's Nubelia Hair Stylist",
+    "slug": "element-s-nubelia-hair-stylist-ribeira-brava",
+    "city": "Ribeira Brava",
+    "zone": null,
+    "morada": "R. de São Pedro 1, 9350-210 Ribeira Brava",
+    "codigo_postal": "9350-210",
+    "telefone": "+351 291 645 840",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      32.6746815,
+      -17.0634731
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Element%27s+Nubelia+Hair+Stylist/data=!4m7!3m6!1s0xc6059a484488505:0x49334dc098ac09a5!8m2!3d32.6746077!4d-17.0635178!16s%2Fg%2F11gg_vdl5l!19sChIJBYVIhKRZYAwRpQmsmMBNM0k?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/577558450"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Sandra Cabeleireiros",
+    "slug": "sandra-cabeleireiros-santa-cruz",
+    "city": "Santa Cruz",
+    "zone": null,
+    "morada": "R. da Torre, 9100-105 Santa Cruz",
+    "codigo_postal": "9100-105",
+    "telefone": "+351 969 166 261",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      32.7000395,
+      -16.7754409
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/SANDRA+CABELEIREIROS/data=!4m7!3m6!1s0xc6063a221f127a1:0xc47ff5f000be0a99!8m2!3d32.7000869!4d-16.7760401!16s%2Fg%2F11j2nk81pr!19sChIJoSfxIaJjYAwRmQq-APD1f8Q?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/293465723"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cabeleireiro Solimar Unisexo",
+    "slug": "cabeleireiro-solimar-unisexo-santa-cruz",
+    "city": "Santa Cruz",
+    "zone": null,
+    "morada": "R. Bela de São José, 9100-105 Santa Cruz",
+    "codigo_postal": "9100-105",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      32.6884082,
+      -16.7895341
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Solimar+Unisexo/data=!4m7!3m6!1s0xc60630b2aff2797:0xb876ecf0f84dbd4f!8m2!3d32.6884878!4d-16.7895312!16s%2Fg%2F11ll11j363!19sChIJlyf_KgtjYAwRT71N-PDsdrg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/558590019"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Nazaré Jesus Cabeleireiro",
+    "slug": "nazare-jesus-cabeleireiro-santa-cruz",
+    "city": "Santa Cruz",
+    "zone": null,
+    "morada": "R. do Bom Jesus 18, 9100-152 Santa Cruz",
+    "codigo_postal": "9100-152",
+    "telefone": "+351 965 013 468",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php",
+    "coords": [
+      32.6888999,
+      -16.7931309
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Nazar%C3%A9+Jesus+Cabeleireiro/data=!4m7!3m6!1s0xc6063deec7aae61:0x5a4caf22c87a66ae!8m2!3d32.6890574!4d-16.7930464!16s%2Fg%2F11sxy6gsts!19sChIJYa567N5jYAwRrmZ6yCKvTFo?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+      "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/361068184"
+    ],
+    "ultima_validacao": "2026-12-05",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
   }
 ];

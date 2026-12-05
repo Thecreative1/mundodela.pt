@@ -49,6 +49,10 @@
   scrollbar-gutter: stable;
 }
 .m-explore-cities { margin-bottom: 16px; }
+.m-explore-city-group { border-top: 1px solid var(--border-soft); }
+.m-explore-city-group summary { padding: 14px 0; font-weight: 700; cursor: pointer; }
+.m-explore-city-group summary span { margin-inline-start: 8px; color: var(--muted-soft); font-weight: 400; }
+.m-explore-city-group .m-cards { margin: 4px 0 16px; }
 @media (max-width: 760px) {
   .m-explore { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .m-explore-map .m-map { height: 370px; }

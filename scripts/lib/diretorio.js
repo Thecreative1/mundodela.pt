@@ -158,6 +158,7 @@ function resumoHorario(c) {
 function linksDoSalao(c) {
   const out = [];
   if (c.booking) out.push({ tipo: "booking", label: "Marcar online", href: c.booking });
+  if (c.whatsapp) out.push({ tipo: "whatsapp", label: "WhatsApp", href: c.whatsapp });
   if (c.instagram) out.push({ tipo: "instagram", label: "Instagram", href: c.instagram });
   if (c.facebook) out.push({ tipo: "facebook", label: "Facebook", href: c.facebook });
   if (c.website) out.push({ tipo: "website", label: "Site", href: c.website });
@@ -198,6 +199,10 @@ function perfil(c, comPerfil, CONFIG) {
   const onde = c.zone ? `${c.zone}, ${c.city}` : c.city;
   const sem = semana(c);
   const links = linksDoSalao(c);
+  const piloto = c.city === "Albufeira" && catKey === "cabeleireiro";
+  const marcacao = links.find((l) => l.tipo === "booking" || l.tipo === "whatsapp");
+  const linkContacto = (l, classe) => `<a class="btn ${classe}" href="${esc(l.href)}" rel="nofollow noopener" target="_blank" data-oc-click="${l.tipo}-resumo">${esc(l.label)} ↗</a>`;
+  const ligar = (classe) => c.telefone ? `<a class="btn ${classe}" href="${telHref(c.telefone)}" data-oc-click="phone-resumo">Ligar ${esc(c.telefone)}</a>` : "";
   const vizinhos = comPerfil.filter((o) => o.city === c.city && o.slug !== c.slug && categoriasDe(o).includes(catKey))
     .sort((a, b) => km(a.coords, c.coords) - km(b.coords, c.coords)).slice(0, 6);
   const tipos = [...new Set(categoriasDe(c).map((k) => DIRETORIO[k].schema))];
@@ -211,7 +216,7 @@ function perfil(c, comPerfil, CONFIG) {
 
   const horarioHtml = sem
     ? `<table class="m-hours"><tbody>${sem.map((ivs, d) => `<tr data-d="${d}"><th scope="row">${DIAS[d]}</th><td>${ivs.length ? ivs.map((i) => `${hh(i[0])}–${hh(i[1])}`).join(" e ") : "Fechado"}</td></tr>`).join("")}</tbody></table>
-<p class="m-source">Segundo o ${esc(c.horario_fonte.nome)}, consultado a ${dataPt(c.horario_fonte.data)}. Confirma antes de ir.</p>
+<p class="m-source">${c.horario_fonte.url ? `Fonte do horário: <a href="${esc(c.horario_fonte.url)}" rel="noopener">${esc(c.horario_fonte.nome)}</a>, consultada` : `Segundo o ${esc(c.horario_fonte.nome)}, consultado`} a ${dataPt(c.horario_fonte.data)}. Confirma antes de ir.</p>
 <script>(function () { var d = (new Date().getDay() + 6) % 7, r = document.querySelector('.m-hours tr[data-d="' + d + '"]'); if (!r) return; r.classList.add("is-today"); var th = r.querySelector("th"), s = document.createElement("span"); s.className = "m-today"; s.textContent = "hoje"; th.appendChild(s); })();</script>`
     : `<p>O horário ainda não está confirmado. Liga antes de ir${c.telefone ? "" : ` ou vê as redes do ${cat.casa}`}.</p>`;
 
@@ -223,10 +228,10 @@ function perfil(c, comPerfil, CONFIG) {
 
   const assunto = encodeURIComponent(`Ficha: ${c.nome} (${c.city})`);
   const acoes = `<section class="m-pagehead-actions" aria-labelledby="pronto">
-      <h2 id="pronto">Pronta para marcar?</h2>
+      <h2 id="pronto">Pronta para marcar?</h2>${piloto && sem ? '\n      <p data-ready-hours hidden></p>' : ""}
       <div class="m-ready-actions">
-        ${c.telefone ? `<a class="btn btn-primary" href="${telHref(c.telefone)}" data-oc-click="phone-resumo">Ligar ${esc(c.telefone)}</a>` : ""}
-        ${links[0] ? `<a class="btn btn-secondary" href="${esc(links[0].href)}" rel="nofollow noopener" target="_blank" data-oc-click="${links[0].tipo}-resumo">${esc(links[0].label)} ↗</a>` : ""}
+        ${piloto && marcacao ? linkContacto(marcacao, "btn-primary") + ligar("btn-secondary") : ligar("btn-primary")}
+        ${!piloto && links[0] ? linkContacto(links[0], "btn-secondary") : ""}
         <a class="btn btn-secondary" href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa-resumo">Como chegar ↗</a>
       </div>
     </section>`;
@@ -250,7 +255,24 @@ function perfil(c, comPerfil, CONFIG) {
       <h2 id="horario">Horário</h2>
       ${horarioHtml}
     </section>
-  </div>
+  </div>${piloto && sem ? `
+
+  <script>
+  (function () {
+    const weekday = new Intl.DateTimeFormat("en", { weekday: "short", timeZone: "Europe/Lisbon" }).format(new Date());
+    const index = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(weekday);
+    const hours = document.querySelector('.m-hours tr[data-d="' + index + '"] td');
+    const summary = document.querySelector("[data-ready-hours]");
+    if (!hours || !summary) return;
+    summary.textContent = "Horário habitual de hoje · " + hours.textContent;
+    summary.hidden = false;
+  })();
+  </script>` : ""}${piloto ? `
+
+  <aside class="m-section" aria-labelledby="cuidados-guia">
+    <h2 id="cuidados-guia">Cuida do cabelo entre visitas</h2>
+    <p>Se as pontas ficam secas entre lavagens, vê <a class="m-card-link" href="${root}revista/melhor-mascara-de-cabelo/" data-oc-click="guia-mascara-de-cabelo">como escolher uma máscara para o teu cabelo</a>.</p>
+  </aside>` : ""}
 
   ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>Trabalhas neste ${esc(cat.casa)}?</h2>

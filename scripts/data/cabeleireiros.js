@@ -4414,16 +4414,20 @@ module.exports = [
     "morada": "Av. Sá Carneiro 153, 8200-340 Albufeira",
     "codigo_postal": "8200-340",
     "telefone": "+351 967 341 410",
-    "website": "https://wa.link/0yomok",
+    "website": null,
+    "whatsapp": "https://wa.me/351967341410",
+    "booking": "https://www.treatwell.pt/estabelecimento/studio-lucia-fagundes/",
     "instagram": null,
     "facebook": null,
     "coords": [
       37.0962538,
       -8.2284383
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h-19h",
+    "horario_fonte": { "nome": "Treatwell", "data": "2026-12-05", "url": "https://www.treatwell.pt/estabelecimento/studio-lucia-fagundes/" },
     "fontes": [
+      "Treatwell (marcação online e horário): https://www.treatwell.pt/estabelecimento/studio-lucia-fagundes/",
+      "WhatsApp publicado na ficha Google Maps: https://wa.link/0yomok",
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Lucia+Fagundes+Studio+de+Beleza/data=!4m7!3m6!1s0xd1acd9b68ca1ff7:0xab3c1db195974973!8m2!3d37.0962392!4d-8.2286504!16s%2Fg%2F11z22gdsn5!19sChIJ9x_KaJvNGg0Rc0mXlbEdPKs?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/74357657"
     ],
@@ -4440,15 +4444,18 @@ module.exports = [
     "codigo_postal": "8200-291",
     "telefone": "+351 936 120 245",
     "website": "https://www.lu-freitas.pt/",
+    "whatsapp": "https://wa.me/351936120245",
     "instagram": null,
     "facebook": null,
     "coords": [
       37.0967192,
       -8.2239543
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h30-17h; Ter 9h30-19h; Qua 9h30-18h; Qui 9h-19h30; Sex 9h30-19h; Sáb 10h-18h",
+    "horario_fonte": { "nome": "Fresha e Google Maps", "data": "2026-12-05", "url": "https://www.fresha.com/lvp/lu-freitas-hairstylist-estrada-de-santa-eulalia-albufeira-9R57gE" },
     "fontes": [
+      "Site do salão (botão de agendamento por WhatsApp): https://lu-freitas.pt/",
+      "Fresha (horário): https://www.fresha.com/lvp/lu-freitas-hairstylist-estrada-de-santa-eulalia-albufeira-9R57gE",
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/LU+FREITAS+HAIRSTYLIST/data=!4m7!3m6!1s0xd1acdf30b951669:0xff57b2766b082c21!8m2!3d37.0966061!4d-8.2240725!16s%2Fg%2F11q9s9j448!19sChIJaRaVC_PNGg0RISwIa3ayV_8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/182240425"
     ],
@@ -4496,8 +4503,8 @@ module.exports = [
       37.0914184,
       -8.2402978
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 10h-18h",
+    "horario_fonte": { "nome": "Google Maps e Estética Perto", "data": "2026-12-05", "url": "https://esteticaperto.com/cabeleireiros/albufeira/kontraste-cabeleireiro-by-isabel-galvao/" },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/KONTRASTE+CABELEIREIRO+by+Isabel+Galv%C3%A3o/data=!4m7!3m6!1s0xd1acc1ed6648a5f:0x952c4e53bb893c04!8m2!3d37.0912762!4d-8.2402532!16s%2Fg%2F11sdv5nkht!19sChIJX4pk1h7MGg0RBDyJu1NOLJU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1024020663"

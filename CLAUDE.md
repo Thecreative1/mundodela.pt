@@ -242,6 +242,16 @@ O utilizador (27/11): "este subdomínio vai ter a mesma forma do OndeCortar, mas
 - Por confirmar: Jean Louis David (Coimbra Shopping e Fórum Coimbra — marca em subida no Trends), Helena Selgas e Claudia Vaz (morada OSM ≠ Maps), Teresa Cabeleireiros (Braga, sem morada no OSM), BelaEssência (instituto de beleza). ~50 candidatos de Coimbra e ~75 de Braga ainda por ver.
 - Sem formulário ainda: "Trabalhas neste salão?" e "Falta o teu salão?" vão para `mailto:` com o `EMAIL` de `site.config.js` (`contacto@mundodela.pt`). GoatCounter: `clique-phone/<slug>`, `clique-instagram/<slug>`, `clique-mapa/<slug>`, `…-resumo` no cartão do topo.
 
+### Piloto de marcação e revista nos perfis de Albufeira · 05/12/2026
+
+O piloto abrange as quatro fichas de Albufeira. Antes da alteração, as quatro tinham telefone, nenhuma mostrava horário e nenhuma apresentava uma ação de marcação dedicada. Este é o ponto de partida das fichas. Os valores de visitas, cliques e comissões antes da alteração ainda não foram recolhidos.
+
+- Lucia Fagundes: «Marcar online» para o Treatwell, com telefone e WhatsApp nos contactos. Lu Freitas: «WhatsApp», com a ligação confirmada no site do salão. Kontraste e Elizabeth Souza: «Ligar». «Como chegar» fica disponível nos quatro perfis. Lucia, Lu Freitas e Kontraste mostram o horário habitual do dia. O horário de Elizabeth Souza fica pendente de confirmação.
+- O bloco «Cuida do cabelo entre visitas» aparece a seguir aos contactos e ao horário. Tem um único link editorial para `/revista/melhor-mascara-de-cabelo/`.
+- No GoatCounter, somar visitas aos quatro perfis. Contar cliques nos botões de telefone, WhatsApp e marcação (`clique-phone*`, `clique-whatsapp*`, `clique-booking*`) apenas para os quatro slugs. Contar à parte os pedidos de direções (`clique-mapa*`) e os cliques no guia (`clique-guia-mascara-de-cabelo/<slug>`). Comparar cada total por 100 visitas e usar janelas com a mesma duração. As ações são cliques e podem repetir-se na mesma visita.
+- Rever aos 7 dias (12/12) e aos 30 dias (04/01/2027). Registar datas, visitas, cliques por tipo e por 100 visitas, e a decisão de manter, ajustar ou alargar. Se houver pouco tráfego, indicar o tamanho da amostra e continuar a medir. Comparar com as fichas de Lagos e Portimão como referência de contexto, tendo em conta diferenças de cidade e de oferta.
+- Ver também os cliques para a Amazon do guia (`amazon/article/melhor-mascara-de-cabelo/…`) e as comissões gerais do identificador `mundodela-21`. O fluxo atual mede a saída do perfil para o guia e os cliques do guia para a Amazon de forma agregada. A atribuição de compras a estes perfis exigiria medição adicional. Os resultados do piloto ficam por recolher.
+
 ## Estrutura
 
 | Caminho | Papel |

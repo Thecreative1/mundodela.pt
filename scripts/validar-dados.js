@@ -47,6 +47,7 @@ for (const c of DADOS) {
   }
   if (c.telefone && !/^\+351 [29]\d{2} \d{3} \d{3}$/.test(c.telefone)) e(`telefone com formato inesperado: ${c.telefone}`);
   for (const k of ["website", "instagram", "facebook", "booking"]) if (c[k] && !/^https?:\/\//.test(c[k])) e(`${k} não é um link`);
+  if (c.whatsapp && !/^https:\/\/wa\.me\/351[29]\d{8}$/.test(c.whatsapp)) e("WhatsApp sem ligação direta para um número português");
   if (c.instagram && !/instagram\.com\//.test(c.instagram)) e("instagram não aponta para instagram.com");
   if (c.facebook && !/facebook\.com\//.test(c.facebook)) e("facebook não aponta para facebook.com");
   // Salões confirmados sem o Google Maps (pedido do utilizador a 01/12: salões só com redes sociais):

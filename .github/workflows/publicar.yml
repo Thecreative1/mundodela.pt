@@ -5,7 +5,9 @@
 #
 # Fotos dos produtos (02/12): depois da verificação, scripts/fotos-amazon.js pede as fotos à Creators API e
 # põe-nas no lugar que o build deixou. O endereço de uma foto só pode ser guardado até 24 horas (regras da
-# Amazon), por isso o site volta a ser publicado a cada 12 horas, com fotos frescas. Sem credenciais ou sem
+# Amazon), por isso o site volta a ser publicado a cada 4 horas, com fotos frescas (05/12: era a cada 12 horas,
+# mas o GitHub atrasa ou salta execuções agendadas: a 04/12 a das 05:23 saiu às 14:02 e a de 05/12 não saiu;
+# de 4 em 4 horas, mesmo saltando várias, as fotos nunca passam das 24 horas). Sem credenciais ou sem
 # acesso à API, o site sai sem fotos (como antes) e o resumo do job diz porquê.
 # Nota: o GitHub desliga os horários de um repositório público ao fim de 60 dias sem commits.
 name: Publicar no GitHub Pages
@@ -14,7 +16,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "23 5,17 * * *"
+    - cron: "23 1,5,9,13,17,21 * * *"
   workflow_dispatch:
 
 permissions:

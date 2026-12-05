@@ -1,7 +1,7 @@
 {
   "index.html": {
-    "hash": "1cf2cd8d3ea68ff041377c892dcd00e9ba41dc1a",
-    "date": "2026-12-02"
+    "hash": "98b7af7f747459a9dbbd109a9c4d635cdf8ac902",
+    "date": "2026-12-05"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
     "hash": "7755bc758b8bafd29f38f1f944b12190ea559bec",
@@ -388,8 +388,8 @@
     "date": "2026-12-02"
   },
   "revista/index.html": {
-    "hash": "31e05df2f028a904f11f8f08409dcd5dc971cd3f",
-    "date": "2026-12-02"
+    "hash": "89fb8bac79072f96bba46388ce72bf48b655e8b6",
+    "date": "2026-12-05"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
     "hash": "c560016071c57cbbcad211bdb63d724949aa0d95",
@@ -564,20 +564,20 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "89ba4ae5f5bd053f0574fe965391727190eb61f5",
-    "date": "2026-12-03"
+    "hash": "78a0bd50baf6a5e4b4494759337bb161bb79a18c",
+    "date": "2026-12-05"
   },
   "revista/prendas-de-natal-para-mulher/index.html": {
     "hash": "c575b461d6142811da074b7dbb08ba26016408ab",
     "date": "2026-12-02"
   },
   "autoras/index.html": {
-    "hash": "31e922f999fa7c983c20508d7f8d61c4cd4e9e7a",
-    "date": "2026-12-02"
+    "hash": "a0c41920fbf14806fcc21eda5c1af913246ee3c7",
+    "date": "2026-12-05"
   },
   "autoras/helena-valmont/index.html": {
-    "hash": "1b26114fefac0a9ce7ea6595f8ecaa7436c5ea1c",
-    "date": "2026-12-02"
+    "hash": "93b7a9e2386d9704774917f14a27a328e08a7ec3",
+    "date": "2026-12-05"
   },
   "autoras/sofia-almeida/index.html": {
     "hash": "106e7c4f33e9833e8a0ea654716917a68cdffcb5",
@@ -594,5 +594,9 @@
   "revista/melhor-creme-de-olhos/index.html": {
     "hash": "c08b5ddff60b71d6a72127f2a3382d02535e3706",
     "date": "2026-12-02"
+  },
+  "revista/melhor-serum-vitamina-c/index.html": {
+    "hash": "7aa7e927e90c75d5ff9febb7a1d6fd16b40f5821",
+    "date": "2026-12-05"
   }
 }

@@ -1365,5 +1365,92 @@ module.exports = [
     compraSe: "as tuas olheiras são arroxeadas ou escuras e queres um creme pensado sobretudo para elas e para as bolsas.",
     evitaSe: "procuras um creme antirrugas: a ISDIN apresenta-o sobretudo para olheiras e bolsas; para rugas, o [[eucerin-hyaluron-filler-elasticity-olhos|Eucerin Hyaluron-Filler]]. Olheiras de família ou muito fundas pedem mais do que um creme: fala com um dermatologista.",
     fonte: { data: "2026-12-02", vendedor: "Amazon" }
+  },
+  // Sérum de vitamina C (05/12): confirmados na Amazon.es a 05/12, em stock, vendidos e enviados pela Amazon.
+  {
+    slug: "garnier-vitamina-c-serum-antimanchas",
+    asin: "B09BD7L35V",
+    nome: "Garnier Vitamina C Sérum Anti-manchas",
+    categoria: "serum-vitamina-c",
+    papel: "Para manchas, em pele sensível",
+    porque: "Para as manchas escuras que ficam do sol ou de borbulhas antigas: textura leve, que entra depressa e não atrasa a manhã. A Garnier apresenta-o para todos os tipos de pele, também as sensíveis.",
+    factos: [
+      ["Com", "3,5% de niacinamida, derivado de vitamina C e ácido salicílico, segundo a Garnier"],
+      ["Para", "todos os tipos de pele, incluindo sensível; testado dermatologicamente"],
+      ["O que a marca diz", "reduz visivelmente as manchas escuras e dá luminosidade"],
+      ["Como se usa", "no rosto limpo, massajando, sem tocar no contorno dos olhos"]
+    ],
+    compraSe: "o que te incomoda são manchas escuras e queres começar com uma marca fácil de encontrar e uma textura leve.",
+    evitaSe: "queres vitamina C pura e em concentração alta: este usa um derivado; para isso, o [[loreal-serum-12-vitamina-c-pura|L'Oréal Paris 12%]].",
+    fonte: { data: "2026-12-05", vendedor: "Amazon" }
+  },
+  {
+    slug: "loreal-serum-12-vitamina-c-pura",
+    asin: "B0BSH3Z6PQ",
+    nome: "L'Oréal Paris Sérum 12% Vitamina C Pura",
+    categoria: "serum-vitamina-c",
+    papel: "Vitamina C pura, para mais luz",
+    porque: "Para a pele baça de fim de inverno e os poros que se notam ao espelho: poucas gotas de manhã, antes do creme e do protetor solar.",
+    factos: [
+      ["Concentração", "12% de vitamina C pura, segundo a L'Oréal"],
+      ["Volume", "30 ml"],
+      ["O que a marca diz", "pele mais luminosa e poros menos visíveis, num teste da marca com 63 pessoas durante 8 semanas"],
+      ["Para", "todos os tipos e tons de pele, incluindo sensíveis, segundo a marca"],
+      ["Como se usa", "2 a 3 gotas no rosto e no pescoço limpos, longe dos olhos"],
+      ["De dia", "a L'Oréal indica creme com proteção solar FPS 20, no mínimo"]
+    ],
+    compraSe: "queres vitamina C pura, numa concentração indicada pela marca, para mais luminosidade e poros menos visíveis.",
+    evitaSe: "a tua pele reage com facilidade e nunca usaste vitamina C: começa por uma fórmula mais suave, como a [[garnier-vitamina-c-serum-antimanchas|Garnier]], e vê como a pele responde.",
+    fonte: { data: "2026-12-05", vendedor: "Amazon" }
+  },
+  {
+    slug: "la-roche-posay-serum-vitamina-c",
+    asin: "B07PM79MSC",
+    nome: "La Roche-Posay Sérum de Vitamina C antioxidante",
+    categoria: "serum-vitamina-c",
+    papel: "Para peles maduras",
+    porque: "Para quando as linhas de expressão já se notam e a pele perdeu viço: usa-se de manhã ou à noite, no rosto, no pescoço e no decote.",
+    factos: [
+      ["Volume", "30 ml"],
+      ["Com", "vitamina C e ácido salicílico, segundo a La Roche-Posay"],
+      ["Para", "peles maduras, segundo a marca"],
+      ["O que a marca diz", "ilumina, suaviza as linhas de expressão e melhora a textura e o tom"],
+      ["Como se usa", "3 ou 4 gotas, de manhã ou à noite, no rosto, pescoço e decote, longe dos olhos"]
+    ],
+    compraSe: "tens pele madura e procuras um sérum de vitamina C de marca de farmácia, para usar também no pescoço e no decote.",
+    evitaSe: "tens pele jovem e o que procuras é sobretudo atenuar manchas: a [[garnier-vitamina-c-serum-antimanchas|Garnier]] é apresentada para isso.",
+    fonte: { data: "2026-12-05", vendedor: "Amazon" }
+  },
+  {
+    slug: "cerave-skin-renewing-serum-vitamina-c",
+    asin: "B0FHPZ4KGH",
+    nome: "CeraVe Skin Renewing Sérum com Vitamina C",
+    categoria: "serum-vitamina-c",
+    papel: "Luminosidade, de uma marca de farmácia",
+    porque: "Para quem já confia na CeraVe e quer juntar vitamina C à rotina da manhã sem mudar de marca: um tubo de 30 ml, fácil de levar.",
+    factos: [
+      ["Volume", "30 ml, em tubo"],
+      ["O que a marca diz", "ilumina visivelmente a pele e dá proteção antioxidante"]
+    ],
+    compraSe: "já usas CeraVe (o [[cerave-serum-retinol|sérum de retinol]] ou a [[cerave-locao-hidratante-rosto-spf50|loção com SPF 50]]) e queres a vitamina C da mesma marca.",
+    evitaSe: "queres saber a concentração exata de vitamina C antes de comprar: a [[loreal-serum-12-vitamina-c-pura|L'Oréal Paris]] indica os 12%.",
+    fonte: { data: "2026-12-05", vendedor: "Amazon" }
+  },
+  {
+    slug: "babaria-serum-vitamina-c",
+    asin: "B07K6XHDB5",
+    nome: "Babaria Sérum Facial Vitamina C",
+    categoria: "serum-vitamina-c",
+    papel: "Para experimentar, sem gastar muito",
+    porque: "Para experimentar a vitamina C antes de decidir se fica na rotina: textura ultraleve, que não deixa a pele pegajosa por baixo do creme.",
+    factos: [
+      ["Volume", "30 ml"],
+      ["Com", "vitamina C, ácido hialurónico e vitamina E, segundo a Babaria"],
+      ["O que a marca diz", "dá brilho à pele baça, atenua as manchas e melhora a firmeza"],
+      ["Textura", "ultraleve, de absorção rápida"]
+    ],
+    compraSe: "queres experimentar um sérum de vitamina C numa marca acessível, com ácido hialurónico na mesma fórmula.",
+    evitaSe: "procuras uma marca de farmácia: aí, a [[la-roche-posay-serum-vitamina-c|La Roche-Posay]] ou o [[cerave-skin-renewing-serum-vitamina-c|CeraVe]].",
+    fonte: { data: "2026-12-05", vendedor: "Amazon" }
   }
 ];

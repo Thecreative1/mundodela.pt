@@ -130,6 +130,13 @@ const CATEGORIAS = {
     plural: "os cremes de olhos",
     lead: "Seis cremes e sérums de olhos escolhidos a dedo: para os olhos inchados de manhã, papos, olheiras, pele sensível, primeiras rugas e firmeza.",
     guia: "melhor-creme-de-olhos"
+  },
+  "serum-vitamina-c": {
+    tema: "pele",
+    titulo: "Sérum de vitamina C",
+    plural: "os séruns de vitamina C",
+    lead: "Cinco séruns de vitamina C escolhidos a dedo: para manchas, para pele sensível, para mais luminosidade e para peles maduras.",
+    guia: "melhor-serum-vitamina-c"
   }
 };
 const produto = (slug) => {
@@ -243,7 +250,7 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
   "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "ghd", "Redken", "BaByliss", "Shark",
   "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
-  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX"].sort((a, b) => b.length - a.length);
+  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "Garnier", "Babaria"].sort((a, b) => b.length - a.length);
 function marcaDe(p) {
   const m = MARCAS.find((x) => p.nome.startsWith(x + " "));
   if (!m) throw new Error(`${p.slug}: marca desconhecida em "${p.nome}" (juntar a MARCAS no build)`);
@@ -867,7 +874,7 @@ const filaProdutos = (ps) => `    <div class="m-shop-row m-bq-row">
     </div>`;
 const capaHero = ["secadores", "vernizes", "retinol"].map(fotoCategoria).filter(Boolean);
 const guiasLoja = ARTIGOS.slice(0, 4);
-const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, cremes hidratantes, contorno de olhos, retinol, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
+const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, cremes hidratantes, contorno de olhos, retinol, séruns de vitamina C, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
 write("loja/index.html", page({
   path: "loja/",
   page: "store",

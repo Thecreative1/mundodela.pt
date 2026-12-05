@@ -55,7 +55,7 @@ scripts/data/   →   node scripts/build.js   →   site/   →   GitHub Pages (
 | `scripts/fotos-amazon.js` | Põe as fotos dos produtos (Creators API da Amazon) **só no momento de publicar** |
 | `site.config.js` | Domínio, nome, email, GoatCounter e tracking ID da Amazon: o único sítio onde estes valores estão |
 | `site/mulher.css`, `site/revista.css`, `site/commerce.css` | Estilos (o `revista.css` só carrega na revista) |
-| `radar/`, `trabalho/` | Notas de pesquisa e de trabalho: **não estão no Git** (`.gitignore`) |
+| `radar/`, `trabalho/` | Notas de pesquisa e de trabalho: **não estão no Git** (`.gitignore`); o método do radar está em [`RADAR.md`](RADAR.md) |
 
 ## Publicar
 

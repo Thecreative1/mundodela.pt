@@ -19,7 +19,13 @@ module.exports = {
   publicado: "2026-12-05",
   modificado: "2026-12-05",
   leitura: "6 min",
-  capa: null,
+  capa: {
+    src: "imagens/revista/conta-gotas-serum-amarelo.jpg",
+    largura: 1200,
+    altura: 675,
+    alt: "Conta-gotas de vidro com sérum amarelo, sobre fundo cinzento-claro",
+    credito: "Foto: Ajeet Mishad / Unsplash" // https://unsplash.com/photos/4SgNC6PLAAA, Unsplash License vista a 05/12; cortada para 16:9
+  },
   escolhas: [
     "garnier-vitamina-c-serum-antimanchas",
     "loreal-serum-12-vitamina-c-pura",

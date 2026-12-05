@@ -414,6 +414,10 @@ main .rv-toc a:hover, main .rv-toc a.is-active { color: var(--rv-ink); }
 }
 .rv-grid .m-next a.btn-secondary:hover { background: var(--rv-ink); color: var(--rv-cream); }
 .rv-grid .m-next a.btn-secondary:focus-visible { outline: 3px solid var(--rv-rose); outline-offset: 3px; }
+/* 05/12: "Encontra um cabeleireiro" no fim dos guias de cabelo (liga a revista ao diretório). */
+.rv-grid .m-also--dir { margin: 40px 0 0; padding-top: 28px; border-top: 1px solid var(--rv-line); }
+.rv-grid .m-also--dir h2 { font-family: var(--rv-serif); }
+.rv-grid .m-also--dir p { margin: 0 0 14px; max-width: 60ch; }
 
 /* Continua a ler: faixa ameixa a toda a largura no fim do guia. */
 .rv-more { padding: clamp(64px, 8vw, 104px) 0 clamp(72px, 9vw, 112px); background: var(--rv-plum); color: var(--rv-cream); }

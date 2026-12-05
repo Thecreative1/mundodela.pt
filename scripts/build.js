@@ -560,7 +560,7 @@ ${a.fimLoja
     : `    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
     <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>`}
   </aside>
-</div>
+${cabeleireirosHtml(a)}</div>
 </div>
 ${relacionadosHtml(a)}
 </article>`;
@@ -599,6 +599,40 @@ ${relacionadosHtml(a)}
       }
     ]
   });
+}
+// ── Diretório: um bloco por tipo de espaço (data/categorias.js) ──────────────
+// Regras: a página de cidade de um tipo conta as fichas cujo tipo PRINCIPAL é esse (≥ MIN_FICHAS_CIDADE);
+// uma ficha só tem página quando o seu tipo principal tem página na cidade dela; as fichas com esse tipo
+// como secundário também aparecem na lista (ex.: cabeleireiro que também faz unhas). Sem fichas, nada.
+const principalDe = (c) => DIR.categoriasDe(c)[0];
+const cidadesComTipo = {}; // tipo → Set de cidades com página
+for (const tipo of Object.keys(DIR.DIRETORIO)) {
+  const conta = {};
+  for (const c of FICHAS) if (principalDe(c) === tipo) conta[c.city] = (conta[c.city] || 0) + 1;
+  cidadesComTipo[tipo] = new Set(Object.keys(conta).filter((n) => conta[n] >= DIR.MIN_FICHAS_CIDADE));
+}
+const comPerfil = FICHAS.filter((c) => cidadesComTipo[principalDe(c)].has(c.city));
+const paginasDir = {}; // tipo → { cidade → fichas }, pela ordem de DIR.CIDADES (ordem do hub e da homepage)
+for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
+  paginasDir[tipo] = Object.fromEntries(Object.keys(DIR.CIDADES).filter((n) => cidadesComTipo[tipo].has(n))
+    .map((n) => [n, comPerfil.filter((c) => c.city === n && DIR.categoriasDe(c).includes(tipo))]));
+}
+
+// 05/12 (revisão: a revista e o diretório não se ligavam): os guias de cabelo acabam com as cidades do diretório,
+// e cada página de cidade lista os guias de cabelo. Só links; os guias de prendas (fimLoja) ficam de fora.
+const GUIAS_CABELO = ARTIGOS.filter((a) => temaDe(a) === "cabelo" && !a.fimLoja);
+const CIDADES_CAB = paginasDir.cabeleireiro;
+function cabeleireirosHtml(a) {
+  if (!GUIAS_CABELO.includes(a)) return "";
+  const nomes = Object.keys(CIDADES_CAB);
+  if (!nomes.length) return "";
+  const total = new Set(Object.values(CIDADES_CAB).flat()).size;
+  return `  <aside class="m-also m-also--dir" aria-labelledby="encontra-cabeleireiro">
+    <h2 id="encontra-cabeleireiro">Encontra um cabeleireiro</h2>
+    <p>Para o corte, a cor ou o que não se resolve em casa: ${total} salões em ${nomes.length} cidades, confirmados um a um, com morada e mapa.</p>
+    <div class="m-also-links">${nomes.map((n) => `<a href="../../${DIR.DIRETORIO.cabeleireiro.pasta}/${DIR.CIDADES[n].slug}/">${esc(n)} <span>${CIDADES_CAB[n].length}</span></a>`).join("")}</div>
+  </aside>
+`;
 }
 for (const a of ARTIGOS) write(`revista/${a.slug}/index.html`, renderArtigo(a));
 
@@ -893,31 +927,16 @@ ${guiasLoja.map((a) => `      <article class="m-card m-card--article">
 </div>`
 }));
 
-// ── Diretório: um bloco por tipo de espaço (data/categorias.js) ──────────────
-// Regras: a página de cidade de um tipo conta as fichas cujo tipo PRINCIPAL é esse (≥ MIN_FICHAS_CIDADE);
-// uma ficha só tem página quando o seu tipo principal tem página na cidade dela; as fichas com esse tipo
-// como secundário também aparecem na lista (ex.: cabeleireiro que também faz unhas). Sem fichas, nada.
-const principalDe = (c) => DIR.categoriasDe(c)[0];
-const cidadesComTipo = {}; // tipo → Set de cidades com página
-for (const tipo of Object.keys(DIR.DIRETORIO)) {
-  const conta = {};
-  for (const c of FICHAS) if (principalDe(c) === tipo) conta[c.city] = (conta[c.city] || 0) + 1;
-  cidadesComTipo[tipo] = new Set(Object.keys(conta).filter((n) => conta[n] >= DIR.MIN_FICHAS_CIDADE));
-}
-const comPerfil = FICHAS.filter((c) => cidadesComTipo[principalDe(c)].has(c.city));
+// ── Diretório: os perfis (as contas por cidade estão antes dos guias, que as usam) ──
 for (const c of comPerfil) write(`${DIR.urlPerfil(c)}index.html`, page(DIR.perfil(c, comPerfil, CONFIG)));
-const paginasDir = {}; // tipo → { cidade → fichas }, pela ordem de DIR.CIDADES (ordem do hub e da homepage)
-for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
-  paginasDir[tipo] = Object.fromEntries(Object.keys(DIR.CIDADES).filter((n) => cidadesComTipo[tipo].has(n))
-    .map((n) => [n, comPerfil.filter((c) => c.city === n && DIR.categoriasDe(c).includes(tipo))]));
-}
 for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
   const cidades = paginasDir[tipo];
   if (!Object.keys(cidades).length) continue;
   for (const [nome, lista] of Object.entries(cidades)) {
     const outros = Object.entries(DIR.DIRETORIO).filter(([t]) => t !== tipo && paginasDir[t][nome])
       .map(([t, o]) => ({ nome: o.nome, url: `${o.pasta}/${DIR.CIDADES[nome].slug}/`, n: paginasDir[t][nome].length }));
-    write(`${cat.pasta}/${DIR.CIDADES[nome].slug}/index.html`, page(DIR.paginaCidade(nome, lista, tipo, CONFIG, outros)));
+    const guias = tipo === "cabeleireiro" ? GUIAS_CABELO.map((a) => ({ nome: a.migalha || a.h1, url: `revista/${a.slug}/` })) : [];
+    write(`${cat.pasta}/${DIR.CIDADES[nome].slug}/index.html`, page(DIR.paginaCidade(nome, lista, tipo, CONFIG, outros, guias)));
   }
   write(`${cat.pasta}/index.html`, page(DIR.hub(cidades, [...new Set(Object.values(cidades).flat())], tipo, CONFIG)));
 }

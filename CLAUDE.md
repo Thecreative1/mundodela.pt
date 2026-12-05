@@ -110,7 +110,7 @@ Pedido do utilizador: "vamos olhar agora só para o design" e "corrigir o que te
 - **Botão "Descobrir na Amazon.es" da boutique** (mesmo commit 0127bdb): com `nowrap`, saía do cartão a 320 px, entre 900 e 1100 px na montra e a 1100 px nas categorias. Agora pode partir em duas linhas (`max-width: 100%`); a montra só passa a grelha de 4 a partir de 1200 px (antes, 900 px) e as categorias pedem cartões de 260 px (antes, 240 px). Medido de 320 a 1440 px: nenhum botão fora do cartão.
 
 **Visto e deixado em aberto (decidir com o utilizador):**
-- A revista e o diretório não se ligam: nenhum guia leva a um salão e nenhuma página de cidade leva a um guia.
+- ~~A revista e o diretório não se ligam~~ (feito a 05/12, pedido do utilizador na revisão "vamos avaliar e fazer melhorias"): os 8 guias de cabelo (fora o de prendas, que tem `fimLoja`) acabam com "Encontra um cabeleireiro" (as 10 cidades com o n.º de salões; `cabeleireirosHtml` no build, `.m-also--dir` no `revista.css`) e as 10 páginas de cidade têm "Para cuidares do cabelo entre visitas" com os 8 guias (`guias` em `paginaCidade`). O cálculo das cidades (`paginasDir`) passou para antes dos guias no build. Só links: build com `MANTER_DATAS=1`, sem datas novas no `lastmod.json`.
 - As páginas de cidade não têm filtros (ex.: "abre ao sábado à tarde", que já existe como etiqueta).
 - No telemóvel, a abertura de cada guia (lead em itálico) ocupa ~8 linhas antes da foto. Faz parte do redesign aprovado; não se mexeu.
 - O `commerce.css` tem 5 621 linhas, muitas do site dos homens sem uso (`.store-note`, `.oc-quick-decision`, páginas de produto; as 5 riscas laterais grossas do CSS estão aí e não aparecem em nenhuma página). A limpeza fica para outra ronda, com cuidado: muda o `?v=` de todas as páginas.
@@ -250,7 +250,7 @@ O utilizador (27/11): "este subdomínio vai ter a mesma forma do OndeCortar, mas
 - Logótipo próprio (o de 29/11 é provisório).
 - Identidade visual (`mulher.css` é um rascunho de 27/11).
 - `scripts/check.js` tem de passar (links internos, frase de afiliado da Amazon, nenhuma menção ao OndeCortar nos ficheiros publicados).
-- Pontos em aberto da revisão de design de 03/12 (revista ↔ diretório, filtros nas cidades, limpeza do `commerce.css`): ver «🎨 Revisão de design de 03/12».
+- Pontos em aberto da revisão de design de 03/12 (filtros nas cidades, limpeza do `commerce.css`): ver «🎨 Revisão de design de 03/12».
 - Teste e "lado a lado" nos 8 guias que faltam (máscara, verniz gel, os cinco de pele; as prendas de Natal só se o utilizador quiser): estado e passo a passo em «🧪 Teste e "lado a lado" nos guias».
 
 ## Decisões deste site

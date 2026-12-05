@@ -243,7 +243,8 @@ function abreSabadoTarde(c) { const s = semana(c); return !!(s && s[5].some(([, 
 function fechaSegunda(c) { const s = semana(c); return !!(s && !s[0].length); }
 
 // outros: [{ nome, url, n }] dos outros tipos com página nesta cidade (url relativa à raiz do site).
-function paginaCidade(nome, lista, catKey, CONFIG, outros = []) {
+// guias: [{ nome, url }] dos guias da revista ligados a este tipo (05/12: só os de cabelo, nos cabeleireiros).
+function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
   const cid = CIDADES[nome];
   const cat = DIRETORIO[catKey];
   const root = "../../";
@@ -286,6 +287,11 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = []) {
   ${outros.length ? `<nav class="m-also" aria-label="Também ${esc(cid.em)}">
     <h2>Também ${esc(cid.em)}</h2>
     <div class="m-also-links">${outros.map((o) => `<a href="${root}${o.url}">${esc(o.nome)} <span>${o.n}</span></a>`).join("")}</div>
+  </nav>` : ""}
+  ${guias.length ? `<nav class="m-also m-also--guias" aria-labelledby="guias-revista">
+    <h2 id="guias-revista">Para cuidares do cabelo entre visitas</h2>
+    <p>Os guias da revista ajudam-te a escolher o que usar em casa, do secador ao óleo.</p>
+    <div class="m-also-links">${guias.map((g) => `<a href="${root}${g.url}">${esc(g.nome)}</a>`).join("")}</div>
   </nav>` : ""}
   ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
     <h2>Falta o teu ${esc(cat.casa)}?</h2>

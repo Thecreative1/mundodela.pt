@@ -2,6 +2,22 @@
 
 Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; projeto e marca próprios desde 29/11): revista sobre cabelo, loja de produtos (afiliados Amazon.es) e, mais tarde, diretório de cabeleireiros. Site estático (HTML/CSS/JS puro), sem framework, sem servidor. Criado a 2026-11-27, ainda **não publicado**.
 
+> **Quem chega agora:** começa pelo [README.md](README.md) (como o projeto funciona, comandos, publicar, tarefas comuns, armadilhas). Este ficheiro é o diário do projeto: decisões do utilizador (o dono), regras e estado. As secções estão por tema e, dentro de cada uma, por data; o que está **a negrito com data** é decisão dele e não se desfaz sem lhe perguntar.
+
+## 🔎 Revisão um a um (desde 05/12)
+
+Pedido do utilizador (05/12): "quero qualidade, não quantidade", e rever os guias "um a um". Para cada guia: `node scripts/ver-guia.js <slug>` imprime a entrada, as secções, a FAQ, os cartões (papel, porque, compra/evita, factos) e o teste em texto simples. Lê-se frase a frase contra a ficha e corrigem-se **só** erros de facto, contradições e afirmações sem fonte (a regra "artigo que já traz cliques não se mexe" deixa corrigir erros). Depois, build normal (o texto mudou), `npm test`, commit, push e confirmar no ar.
+
+| Guia | Estado | O que se corrigiu |
+|---|---|---|
+| Sérum de vitamina C | revisto 05/12 (ee55f0f) | Garnier: os 3,5% são o total dos três ativos (não só a niacinamida); fora "pegajosa" (Babaria), "fácil de levar" (CeraVe), "borbulhas antigas" e "todas as marcas pedem…"; as gotas passaram a ser as indicadas por cada marca |
+| Alternativas ao Airwrap | revisto 05/12 (cf51b23) | "Mais potência… como a Revlon" (a Revlon tem 1100 W, a menos potente da lista); Smooth Finish "demora mais" com 1200 W (contradizia a Revlon recomendada para cabelo comprido); Revlon "tornou o brushing em casa conhecido" (sem fonte) |
+| Secador, óleo, pranchas, protetor térmico, modelador, máscara, escova, verniz gel, retinol, protetor solar de rosto, cosmética coreana, creme hidratante, creme de olhos, prendas de Natal | **por rever** | Primeiro os que têm impressões no Search Console (secador 47, óleo 22), depois os outros |
+
+**Erros típicos a procurar** (todos apanhados nesta ronda): exemplos que contradizem a regra que ilustram (potência, tamanho); percentagens lidas mal na página da Amazon; benefícios que soam bem mas não estão na ficha (textura, portabilidade, causas das manchas); generalizações "todas as marcas…" sem as ter lido todas; superlativos históricos ("tornou conhecido", "o original").
+
+**Limite:** a Amazon.es não abre no browser da app ("not allowed due to safety restrictions"); para confirmar fichas usa-se o Chrome do utilizador. A 05/12 o separador do Chrome ficou bloqueado depois de ler a Amazon.
+
 ## ✍️ Constituição editorial (02/12, obrigatória)
 
 Tudo o que se escreve para a revista, a loja e os cartões de produto segue **`EDITORIAL.md`** (personalidade de editora sénior, tom, profundidade, rigor, afiliação sem pressão, expressões proibidas e o controlo de qualidade de 10 perguntas antes de publicar). Ler antes de escrever ou rever qualquer texto. Junta-se às regras deste ficheiro; não as substitui.
@@ -240,12 +256,19 @@ O utilizador (27/11): "este subdomínio vai ter a mesma forma do OndeCortar, mas
 | `scripts/data/artigos/*.js` | Um ficheiro por artigo (texto, secções, FAQ, escolhas) |
 | `scripts/data/produtos.js` | Catálogo: factos da marca na Amazon.es, "Compra este se / Evita este se", data da consulta |
 | `scripts/check.js` | Verificações (`npm test`); `npm run publicar` = portão antes de publicar (falha sem GoatCounter e sem tracking ID); `--fotos-amazon` na publicação, `--site <pasta>` para verificar uma cópia |
+| `scripts/ver-guia.js` | `node scripts/ver-guia.js <slug>`: o guia em texto simples, com os cartões e as fichas, para rever frase a frase (05/12; só local) |
 | `scripts/ver-teste.js` | `node scripts/ver-teste.js <slug>`: o que o teste de um guia responde a cada combinação e que escolhas nunca saem (03/12; só local, não vai para o site) |
 | `scripts/fotos-amazon.js` | Fotos dos produtos pela Creators API, **só na publicação** (workflow `publicar.yml`, também a cada 12 horas). `--mapa <json> --teste --site <cópia>` para testar sem a API |
 | `scripts/data/lastmod.json` | Hash e data de cada página indexável: o `lastmod` do sitemap só muda quando o conteúdo muda |
 | `PRODUCT.md` | Público, tom e identidade visual |
 
 ## Por fazer (o site está no ar desde 01/12)
+
+- **Revisão um a um dos guias** (05/12): 2 de 16 feitos; estado na secção «🔎 Revisão um a um».
+- **"de 2026" nos títulos dos 16 guias:** decidir com o utilizador antes de 01/01/2027 (passar a 2027 depois de rever as escolhas, ou tirar o ano). Mexe no `<title>`: explicar o risco antes.
+- **Build a 25/12** para tirar a campanha de Natal da loja e a capa de prendas da revista (o site é estático).
+- **Sérum de vitamina C:** confirmar o nome exato do La Roche-Posay (ASIN B07PM79MSC; o título da Amazon não o diz, deve ser o Pure Vitamin C10); teste e "lado a lado".
+- **Search Console:** pedir a indexação de `revista/melhor-serum-vitamina-c/` e da `sobre/`.
 
 - ~~Tracking ID próprio na Amazon~~ (`mundodela-21`, 01/12). ~~Site próprio no GoatCounter~~ (`mundodela`, 01/12).
 - Domínio `mundodela.pt`: está na conta do utilizador no dominios.pt (o painel DNS abre com a sessão dele). Falta a caixa `contacto@mundodela.pt` criada e testada → `EMAIL_ATIVO: true`.

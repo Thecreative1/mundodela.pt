@@ -42,6 +42,52 @@ module.exports = {
     ["O teu cabelo parte com facilidade", "wella-fusion-mascara"],
     ["Tens cabelo muito seco, fino a médio", "kerastase-nutritive-masquintense"]
   ],
+  // Teste e "lado a lado" (05/12): as respostas saem só do "Compra este se" / "Evita este se" e dos factos de cada
+  // ficha em produtos.js (o que é dito pela marca leva "segundo a <marca>").
+  quiz: {
+    kicker: "Teste rápido · 2 perguntas",
+    titulo: "Descobre a tua máscara",
+    resultado: "A nossa sugestão",
+    perguntas: [
+      { id: "cabelo", texto: "Como é o teu cabelo?", opcoes: [
+        ["pintado", "Pintado ou com madeixas"],
+        ["parte", "Parte quando o escovo ou penteio"],
+        ["fino", "Fino a médio e muito seco"],
+        ["grosso", "Grosso e seco"],
+        ["natural", "Natural, só seco e sem brilho"]
+      ] },
+      { id: "quero", texto: "O que procuras numa máscara?", opcoes: [
+        ["simples", "Uma simples, para uma ou duas vezes por semana"],
+        ["experimentar", "Experimentar sem gastar muito"],
+        ["salao", "Uma marca de cabeleireiro"]
+      ] }
+    ],
+    regras: [
+      { se: { cabelo: "pintado" }, produto: "loreal-professionnel-metal-detox-mascara", porque: "É pensada para cabelo pintado, segundo a ficha, e a L'Oréal Professionnel diz que neutraliza os metais da água dura, hidrata e reduz a quebra. Usa-se no cabelo molhado, de meios a pontas, 2 a 5 minutos." },
+      { se: { cabelo: "parte" }, produto: "wella-fusion-mascara", porque: "Para cabelo que parte quando o escovas ou penteias: segundo a Wella, protege contra a quebra ao escovar e contra os metais da água, e ainda ajuda a desembaraçar." },
+      { se: { cabelo: "fino", quero: "salao" }, produto: "kerastase-nutritive-masquintense", porque: "Uma máscara de gama alta que não pesa, que a Kérastase indica para cabelo muito seco, de fino a médio. Fica 3 a 5 minutos nos comprimentos e pontas." },
+      { se: { cabelo: "fino", quero: "experimentar" }, produto: "ziaja-mascara-cabelo-proteinas-leite", porque: "Para experimentar sem gastar muito: com queratina e proteínas de leite, segundo a Ziaja, para cabelo baço e seco. Se mais tarde quiseres gama alta, a [[kerastase-nutritive-masquintense|Kérastase Masquintense]] é indicada para o teu tipo de cabelo." },
+      { se: { cabelo: "natural", quero: "salao" }, produto: "kerastase-nutritive-masquintense", porque: "Nutrição de salão para cabelo muito seco, sem pesar. A Kérastase indica-a para cabelo fino a médio; se o teu é grosso, vê a [[wella-fusion-mascara|Wella Fusion]]." },
+      { se: { cabelo: "grosso", quero: "salao" }, produto: "wella-fusion-mascara", porque: "Uma máscara de marca profissional para cabelo seco e danificado, segundo a Wella. A Kérastase Masquintense é indicada para cabelo fino a médio, por isso para cabelo grosso sugerimos esta." },
+      { se: { quero: "experimentar" }, produto: "ziaja-mascara-cabelo-proteinas-leite", porque: "Para experimentar máscaras sem gastar muito, quando o cabelo está sobretudo seco e sem brilho: tem queratina e proteínas de leite, segundo a Ziaja." },
+      { se: { quero: "simples" }, produto: "pantene-repara-protege-mascara", porque: "Uma máscara simples para usar uma ou duas vezes por semana, sem ir para as marcas de cabeleireiro: com queratina, segundo a Pantene, para cabelo seco, com quebra ou pontas danificadas." }
+    ]
+  },
+  comparar: {
+    titulo: "As cinco lado a lado",
+    intro: "O essencial de cada máscara numa só tabela, para veres depressa qual responde ao que o teu cabelo pede.",
+    cabecalho: "Máscara",
+    colunas: [["pintado", "Para cabelo pintado"], ["quebra", "Contra a quebra"], ["queratina", "Com queratina"], ["salao", "Marca de cabeleireiro"]],
+    marcas: {
+      "loreal-professionnel-metal-detox-mascara": ["pintado", "quebra", "salao"],
+      "pantene-repara-protege-mascara": ["quebra", "queratina"],
+      "ziaja-mascara-cabelo-proteinas-leite": ["queratina"],
+      "wella-fusion-mascara": ["quebra", "salao"],
+      "kerastase-nutritive-masquintense": ["salao"]
+    },
+    volume: true,
+    nota: "\"Para cabelo pintado\", \"Contra a quebra\" e \"Com queratina\" saem da ficha de cada máscara (o que diz a marca); \"Marca de cabeleireiro\" é a nossa leitura do \"Compra este se\". O volume é o da página de cada máscara na Amazon.es."
+  },
   seccoes: [
     {
       id: "como-usar",

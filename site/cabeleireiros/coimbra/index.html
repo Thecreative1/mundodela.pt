@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros em Coimbra: 19 salões com morada e horário | Mundo Dela</title>
-  <meta name="description" content="19 cabeleireiros em Coimbra confirmados um a um: morada, telefone e horário, 12 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta name="description" content="19 cabeleireiros em Coimbra confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/coimbra/" />
   <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros em Coimbra: 19 salões com morada e horário | Mundo Dela" />
-  <meta property="og:description" content="19 cabeleireiros em Coimbra confirmados um a um: morada, telefone e horário, 12 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta property="og:description" content="19 cabeleireiros em Coimbra confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/coimbra/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -47,20 +47,30 @@
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
   if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[40.20079,-8.4071879,"Iva Cabeleireira","../../cabeleireiros/iva-cabeleireira/","Coimbra"],[40.2136636,-8.4142905,"S. A. Cabeleireiros (Salão Azul)","../../cabeleireiros/s-a-cabeleireiros-salao-azul/","Celas"],[40.2131757,-8.4130658,"Paulo's Hairstyling","../../cabeleireiros/paulos-hairstyling/","Coimbra"],[40.2162107,-8.4360762,"Ártemis","../../cabeleireiros/artemis/","Coimbra"],[40.21224,-8.4315793,"Ana Carolina Hairstyle","../../cabeleireiros/ana-carolina-hairstyle/","Coimbra"],[40.2079994,-8.4303774,"Katy Cabeleireiros e Estética","../../cabeleireiros/katy-cabeleireiros-e-estetica/","Coimbra"],[40.213132,-8.4306537,"Salão Maria Teresa","../../cabeleireiros/salao-maria-teresa/","Coimbra"],[40.195747,-8.4048069,"Still Cabeleireiro","../../cabeleireiros/still-cabeleireiro/","Coimbra"],[40.1954746,-8.4044186,"Ancora Piu Bella Beauty Center","../../cabeleireiros/ancora-piu-bella-beauty-center/","Coimbra"],[40.1958642,-8.4034467,"Doryarte Cabeleireiros","../../cabeleireiros/doryarte-cabeleireiros/","Coimbra"],[40.2044704,-8.413171,"Eric Stipa by Nela Cabeleireiros","../../cabeleireiros/eric-stipa-by-nela-cabeleireiros/","Coimbra"],[40.1928705,-8.4057948,"Isabel Lemos Cabeleireiro","../../cabeleireiros/isabel-lemos-cabeleireiro/","Alto de São João"],[40.1966098,-8.408499,"Cabeleireiro Paula Simões","../../cabeleireiros/cabeleireiro-paula-simoes/","Coimbra"],[40.2036249,-8.4049705,"Salão Isabel Marques","../../cabeleireiros/salao-isabel-marques/","Fonte da Cheira"],[40.2023015,-8.4348886,"Novolook Cabeleireiro Estética","../../cabeleireiros/novolook-cabeleireiro-estetica/","Coimbra"],[40.2136722,-8.4266699,"Salão Zénite","../../cabeleireiros/salao-zenite/","Coimbra"],[40.1937954,-8.4197622,"Glamstudio by Daniela Marques","../../cabeleireiros/glamstudio-by-daniela-marques/","Coimbra"],[40.1993816,-8.4022325,"Isabel Ferreira Cabeleireiro e Estética","../../cabeleireiros/isabel-ferreira-cabeleireiro-e-estetica/","Coimbra"],[40.2072272,-8.4294635,"Zita Pantaleão Alho Cabeleireira","../../cabeleireiros/zita-pantaleao-alho-cabeleireira/","Baixa"]];
+  var pts = [[40.20079,-8.4071879,"Iva Cabeleireira","../../cabeleireiros/iva-cabeleireira/","Coimbra","Continente",false],[40.2136636,-8.4142905,"S. A. Cabeleireiros (Salão Azul)","../../cabeleireiros/s-a-cabeleireiros-salao-azul/","Celas","Continente",false],[40.2131757,-8.4130658,"Paulo's Hairstyling","../../cabeleireiros/paulos-hairstyling/","Coimbra","Continente",false],[40.2162107,-8.4360762,"Ártemis","../../cabeleireiros/artemis/","Coimbra","Continente",false],[40.21224,-8.4315793,"Ana Carolina Hairstyle","../../cabeleireiros/ana-carolina-hairstyle/","Coimbra","Continente",false],[40.2079994,-8.4303774,"Katy Cabeleireiros e Estética","../../cabeleireiros/katy-cabeleireiros-e-estetica/","Coimbra","Continente",false],[40.213132,-8.4306537,"Salão Maria Teresa","../../cabeleireiros/salao-maria-teresa/","Coimbra","Continente",false],[40.195747,-8.4048069,"Still Cabeleireiro","../../cabeleireiros/still-cabeleireiro/","Coimbra","Continente",false],[40.1954746,-8.4044186,"Ancora Piu Bella Beauty Center","../../cabeleireiros/ancora-piu-bella-beauty-center/","Coimbra","Continente",false],[40.1958642,-8.4034467,"Doryarte Cabeleireiros","../../cabeleireiros/doryarte-cabeleireiros/","Coimbra","Continente",false],[40.2044704,-8.413171,"Eric Stipa by Nela Cabeleireiros","../../cabeleireiros/eric-stipa-by-nela-cabeleireiros/","Coimbra","Continente",false],[40.1928705,-8.4057948,"Isabel Lemos Cabeleireiro","../../cabeleireiros/isabel-lemos-cabeleireiro/","Alto de São João","Continente",false],[40.1966098,-8.408499,"Cabeleireiro Paula Simões","../../cabeleireiros/cabeleireiro-paula-simoes/","Coimbra","Continente",false],[40.2036249,-8.4049705,"Salão Isabel Marques","../../cabeleireiros/salao-isabel-marques/","Fonte da Cheira","Continente",false],[40.2023015,-8.4348886,"Novolook Cabeleireiro Estética","../../cabeleireiros/novolook-cabeleireiro-estetica/","Coimbra","Continente",false],[40.2136722,-8.4266699,"Salão Zénite","../../cabeleireiros/salao-zenite/","Coimbra","Continente",false],[40.1937954,-8.4197622,"Glamstudio by Daniela Marques","../../cabeleireiros/glamstudio-by-daniela-marques/","Coimbra","Continente",false],[40.1993816,-8.4022325,"Isabel Ferreira Cabeleireiro e Estética","../../cabeleireiros/isabel-ferreira-cabeleireiro-e-estetica/","Coimbra","Continente",false],[40.2072272,-8.4294635,"Zita Pantaleão Alho Cabeleireira","../../cabeleireiros/zita-pantaleao-alho-cabeleireira/","Baixa","Continente",false]];
   var map = L.map(el, { scrollWheelZoom: false });
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>
   <section class="m-section" aria-labelledby="lista">

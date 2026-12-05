@@ -18,7 +18,19 @@ const CIDADES = {
   Viseu: { slug: "viseu", centro: [40.6566, -7.9125], raioKm: 10, cp: ["350", "351"], em: "em Viseu", distrito: "Viseu", regiao: "Centro" },
   Leiria: { slug: "leiria", centro: [39.7436, -8.8071], raioKm: 10, cp: ["240", "241"], em: "em Leiria", distrito: "Leiria", regiao: "Centro" },
   Faro: { slug: "faro", centro: [37.0194, -7.9304], raioKm: 10, cp: ["800"], em: "em Faro", distrito: "Faro", regiao: "Algarve" },
-  "Évora": { slug: "evora", centro: [38.5714, -7.9135], raioKm: 10, cp: ["700"], em: "em Évora", distrito: "Évora", regiao: "Alentejo" }
+  "Évora": { slug: "evora", centro: [38.5714, -7.9135], raioKm: 10, cp: ["700"], em: "em Évora", distrito: "Évora", regiao: "Alentejo" },
+  "Viana do Castelo": { slug: "viana-do-castelo", centro: [41.694, -8.833], raioKm: 10, cp: ["490"], em: "em Viana do Castelo", distrito: "Viana do Castelo", regiao: "Norte" },
+  "Vila Real": { slug: "vila-real", centro: [41.301, -7.743], raioKm: 10, cp: ["500"], em: "em Vila Real", distrito: "Vila Real", regiao: "Norte" },
+  "Bragança": { slug: "braganca", centro: [41.806, -6.757], raioKm: 10, cp: ["530"], em: "em Bragança", distrito: "Bragança", regiao: "Norte" },
+  Guarda: { slug: "guarda", centro: [40.537, -7.267], raioKm: 10, cp: ["630"], em: "na Guarda", distrito: "Guarda", regiao: "Centro" },
+  "Castelo Branco": { slug: "castelo-branco", centro: [39.824, -7.493], raioKm: 10, cp: ["600"], em: "em Castelo Branco", distrito: "Castelo Branco", regiao: "Centro" },
+  "Santarém": { slug: "santarem", centro: [39.237, -8.686], raioKm: 10, cp: ["200"], em: "em Santarém", distrito: "Santarém", regiao: "Alentejo" },
+  Portalegre: { slug: "portalegre", centro: [39.296, -7.429], raioKm: 10, cp: ["730"], em: "em Portalegre", distrito: "Portalegre", regiao: "Alentejo" },
+  Beja: { slug: "beja", centro: [38.015, -7.864], raioKm: 10, cp: ["780"], em: "em Beja", distrito: "Beja", regiao: "Alentejo" },
+  Funchal: { slug: "funchal", centro: [32.651, -16.91], raioKm: 10, cp: ["900", "905", "902", "906"], em: "no Funchal", distrito: "Madeira", regiao: "Ilhas" },
+  "Ponta Delgada": { slug: "ponta-delgada", centro: [37.743, -25.669], raioKm: 10, cp: ["950"], em: "em Ponta Delgada", distrito: "Açores", regiao: "Ilhas" },
+  "Angra do Heroísmo": { slug: "angra-do-heroismo", centro: [38.655, -27.218], raioKm: 10, cp: ["970"], em: "em Angra do Heroísmo", distrito: "Açores", regiao: "Ilhas" },
+  Horta: { slug: "horta", centro: [38.534, -28.629], raioKm: 10, cp: ["990"], em: "na Horta", distrito: "Açores", regiao: "Ilhas" }
 };
 // No Norte pesquisa-se bem mais "cabeleireira" (Trends 12 meses, 27/11/2026: Braga ~26 e Porto ~22 por cada 100
 // "cabeleireiro", contra ~9 em Lisboa e ~2 em Coimbra). "Cabeleireiro" continua primeiro (4× mais) e o plural
@@ -60,8 +72,17 @@ const MAPA_HEAD = `  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/a
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
 `;
 function mapa(pontos, root, rotuloMapa) {
-  const dados = pontos.map((c) => [c.coords[0], c.coords[1], c.nome, `${root}${urlPerfil(c)}`, c.zone || c.city]);
-  return `<div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: ${esc(rotuloMapa)}"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
+  const dados = pontos.map((c) => {
+    const cidade = CIDADES[c.city];
+    const area = cidade.regiao === "Ilhas" ? cidade.distrito : "Continente";
+    const aproximada = c.fontes?.some((fonte) => fonte.startsWith("OpenStreetMap: localização aproximada na rua"));
+    return [c.coords[0], c.coords[1], c.nome, `${root}${urlPerfil(c)}`, c.zone || c.city, area, !!aproximada];
+  });
+  const areas = [...new Set(dados.map((p) => p[5]))];
+  const atalhos = areas.length > 1 ? `<div data-map-areas hidden><div class="m-salon-actions" role="group" aria-label="Zonas do mapa">
+    ${["Portugal", ...areas].map((area) => `<button class="m-chip" type="button" data-map-area="${esc(area)}" aria-controls="mapa">${esc(area)}</button>`).join("")}
+  </div></div>` : "";
+  return `<div class="m-map-shell">${atalhos}<div id="mapa" class="m-map" role="region" aria-label="Mapa: ${esc(rotuloMapa)}"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
 <script>
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
@@ -71,15 +92,25 @@ window.addEventListener("load", function () {
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>`;
 }
@@ -305,7 +336,7 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
     page: "city",
     slug: cid.slug,
     title: `${rot} ${cid.em}: ${n} ${cat.curto} com morada e horário | ${CONFIG.SITE_NAME}`,
-    description: `${fem ? `Procuras ${cat.procuraNorte} ${cid.em}? ` : ""}${n} ${fem ? cat.curto : `${cat.procuraPlural} ${cid.em}`} confirmados um a um: morada, telefone e horário${sabTarde ? `, ${sabTarde} abertos ao sábado à tarde` : ""}. Vê no mapa e liga para marcar.`,
+    description: `${fem ? `Procuras ${cat.procuraNorte} ${cid.em}? ` : ""}${n} ${fem ? cat.curto : `${cat.procuraPlural} ${cid.em}`} confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis.`,
     navCurrent: `${cat.pasta}/`,
     extraHead: MAPA_HEAD,
     main,
@@ -336,7 +367,7 @@ function hub(porCidade, todos, catKey, CONFIG) {
     crumbs: [["Início", root], [cat.nome]],
     eyebrow: `Diretório · ${cat.nome}`,
     h1: cat.hubH1,
-    lead: `${esc(maiuscula(cat.plural))} confirmados um a um, com morada, telefone e horário. ${nomes.length > 3 ? `Já estamos em ${nomes.length} cidades, com ${todos.length} ${esc(cat.curto)} até agora; vamos juntando mais.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
+    lead: `${esc(maiuscula(cat.plural))} confirmados um a um, com morada e, quando disponíveis, telefone e horário. ${nomes.length > 3 ? `Já estamos em ${nomes.length} cidades, com ${todos.length} ${esc(cat.curto)} até agora.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
   })}
 <div class="container m-hub">
   ${mapa(todos, root, cat.nome)}

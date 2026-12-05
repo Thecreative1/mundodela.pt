@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros em Viseu: 17 salões com morada e horário | Mundo Dela</title>
-  <meta name="description" content="17 cabeleireiros em Viseu confirmados um a um: morada, telefone e horário, 15 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta name="description" content="17 cabeleireiros em Viseu confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/viseu/" />
   <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros em Viseu: 17 salões com morada e horário | Mundo Dela" />
-  <meta property="og:description" content="17 cabeleireiros em Viseu confirmados um a um: morada, telefone e horário, 15 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta property="og:description" content="17 cabeleireiros em Viseu confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/viseu/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -47,20 +47,30 @@
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
   if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[40.6586164,-7.9158648,"Beldet Cabeleireiros","../../cabeleireiros/beldet-cabeleireiros/","Viseu"],[40.653989,-7.9142184,"Karol Cabeleireiros","../../cabeleireiros/karol-cabeleireiros/","Viseu"],[40.6432571,-7.9118601,"Forlife Cabeleireiro","../../cabeleireiros/forlife-cabeleireiro/","Viseu"],[40.6593639,-7.9177077,"Olga Sobral Clínica de Beleza e Cabeleireiro","../../cabeleireiros/olga-sobral-clinica-de-beleza-e-cabeleireiro/","Viseu"],[40.6607936,-7.9137009,"Guida Cabeleireiros Unissexo","../../cabeleireiros/guida-cabeleireiros-unissexo/","Viseu"],[40.6611924,-7.9151783,"Inédito Cabeleireiros","../../cabeleireiros/inedito-cabeleireiros/","Viseu"],[40.6544442,-7.9232307,"Rostos Simétricos","../../cabeleireiros/rostos-simetricos/","Viseu"],[40.6467509,-7.9158871,"Inspire Cabeleireiros","../../cabeleireiros/inspire-cabeleireiros/","Viseu"],[40.6481013,-7.9147234,"Carly Cabeleireiro","../../cabeleireiros/carly-cabeleireiro/","Viseu"],[40.6590492,-7.9078493,"Cabeleireiro Reflextendência","../../cabeleireiros/cabeleireiro-reflextendencia/","Viseu"],[40.6558254,-7.8953354,"Beleza 32 Cabeleireiro & Estética","../../cabeleireiros/beleza-32-cabeleireiro-e-estetica/","Viseu"],[40.6539354,-7.9258344,"Epicus Hairstudio","../../cabeleireiros/epicus-hairstudio/","Viseu"],[40.6551698,-7.8970324,"Talo HairStudio by Tânia Lopes","../../cabeleireiros/talo-hairstudio-by-tania-lopes/","Viseu"],[40.6468162,-7.9089704,"Vanessa Ferreira Cabeleireiro & Estética","../../cabeleireiros/vanessa-ferreira-cabeleireiro-e-estetica/","Viseu"],[40.644953,-7.9127959,"Sofia Costa Cabeleireiros","../../cabeleireiros/sofia-costa-cabeleireiros/","Viseu"],[40.6580656,-7.9119816,"MarcAntónio Estúdio de Beleza","../../cabeleireiros/marcantonio-estudio-de-beleza/","Viseu"],[40.6383689,-7.92792,"Exótico Cabeleireiro e Estética","../../cabeleireiros/exotico-cabeleireiro-e-estetica/","Repeses"]];
+  var pts = [[40.6586164,-7.9158648,"Beldet Cabeleireiros","../../cabeleireiros/beldet-cabeleireiros/","Viseu","Continente",false],[40.653989,-7.9142184,"Karol Cabeleireiros","../../cabeleireiros/karol-cabeleireiros/","Viseu","Continente",false],[40.6432571,-7.9118601,"Forlife Cabeleireiro","../../cabeleireiros/forlife-cabeleireiro/","Viseu","Continente",false],[40.6593639,-7.9177077,"Olga Sobral Clínica de Beleza e Cabeleireiro","../../cabeleireiros/olga-sobral-clinica-de-beleza-e-cabeleireiro/","Viseu","Continente",false],[40.6607936,-7.9137009,"Guida Cabeleireiros Unissexo","../../cabeleireiros/guida-cabeleireiros-unissexo/","Viseu","Continente",false],[40.6611924,-7.9151783,"Inédito Cabeleireiros","../../cabeleireiros/inedito-cabeleireiros/","Viseu","Continente",false],[40.6544442,-7.9232307,"Rostos Simétricos","../../cabeleireiros/rostos-simetricos/","Viseu","Continente",false],[40.6467509,-7.9158871,"Inspire Cabeleireiros","../../cabeleireiros/inspire-cabeleireiros/","Viseu","Continente",false],[40.6481013,-7.9147234,"Carly Cabeleireiro","../../cabeleireiros/carly-cabeleireiro/","Viseu","Continente",false],[40.6590492,-7.9078493,"Cabeleireiro Reflextendência","../../cabeleireiros/cabeleireiro-reflextendencia/","Viseu","Continente",false],[40.6558254,-7.8953354,"Beleza 32 Cabeleireiro & Estética","../../cabeleireiros/beleza-32-cabeleireiro-e-estetica/","Viseu","Continente",false],[40.6539354,-7.9258344,"Epicus Hairstudio","../../cabeleireiros/epicus-hairstudio/","Viseu","Continente",false],[40.6551698,-7.8970324,"Talo HairStudio by Tânia Lopes","../../cabeleireiros/talo-hairstudio-by-tania-lopes/","Viseu","Continente",false],[40.6468162,-7.9089704,"Vanessa Ferreira Cabeleireiro & Estética","../../cabeleireiros/vanessa-ferreira-cabeleireiro-e-estetica/","Viseu","Continente",false],[40.644953,-7.9127959,"Sofia Costa Cabeleireiros","../../cabeleireiros/sofia-costa-cabeleireiros/","Viseu","Continente",false],[40.6580656,-7.9119816,"MarcAntónio Estúdio de Beleza","../../cabeleireiros/marcantonio-estudio-de-beleza/","Viseu","Continente",false],[40.6383689,-7.92792,"Exótico Cabeleireiro e Estética","../../cabeleireiros/exotico-cabeleireiro-e-estetica/","Repeses","Continente",false]];
   var map = L.map(el, { scrollWheelZoom: false });
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>
   <section class="m-section" aria-labelledby="lista">

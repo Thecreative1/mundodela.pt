@@ -42,7 +42,7 @@ for (const c of DADOS) {
   if (!Array.isArray(c.coords) || c.coords.length !== 2) e("sem coords");
   else {
     const [la, lo] = c.coords;
-    if (la < 36.9 || la > 42.2 || lo < -9.6 || lo > -6.1) e("coords fora de Portugal continental");
+    if (!Number.isFinite(la) || !Number.isFinite(lo)) e("coords inválidas");
     else if (cidade && km(c.coords, cidade.centro) > cidade.raioKm) e(`coords a ${km(c.coords, cidade.centro).toFixed(1)} km do centro de ${c.city}`);
   }
   if (c.telefone && !/^\+351 [29]\d{2} \d{3} \d{3}$/.test(c.telefone)) e(`telefone com formato inesperado: ${c.telefone}`);

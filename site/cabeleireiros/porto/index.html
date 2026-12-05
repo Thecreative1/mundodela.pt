@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros e cabeleireiras no Porto: 15 salões com morada e horário | Mundo Dela</title>
-  <meta name="description" content="Procuras cabeleireira no Porto? 15 salões confirmados um a um: morada, telefone e horário, 11 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta name="description" content="Procuras cabeleireira no Porto? 15 salões confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/porto/" />
   <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros e cabeleireiras no Porto: 15 salões com morada e horário | Mundo Dela" />
-  <meta property="og:description" content="Procuras cabeleireira no Porto? 15 salões confirmados um a um: morada, telefone e horário, 11 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta property="og:description" content="Procuras cabeleireira no Porto? 15 salões confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/porto/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -47,20 +47,30 @@
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
   if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[41.1638552,-8.6623641,"Oporto Look","../../cabeleireiros/oporto-look/","Porto"],[41.1562146,-8.6196495,"Estúdio 541","../../cabeleireiros/estudio-541/","Porto"],[41.166816,-8.6123573,"Salão Bello Capelli","../../cabeleireiros/salao-bello-capelli/","Porto"],[41.1616861,-8.602281,"Creative Porto","../../cabeleireiros/creative-porto/","Porto"],[41.1748789,-8.5839902,"Ana Raquel 4Hair","../../cabeleireiros/ana-raquel-4hair/","Porto"],[41.1673646,-8.6235546,"Talento Cabeleireiros","../../cabeleireiros/talento-cabeleireiros/","Porto"],[41.1421207,-8.616367,"Cabeleireiro Arte D'Ouro","../../cabeleireiros/cabeleireiro-arte-douro/","Porto"],[41.149644,-8.6204554,"Hair Identity","../../cabeleireiros/hair-identity/","Porto"],[41.1500569,-8.6647367,"Palmeiras Foz Cabeleireiros","../../cabeleireiros/palmeiras-foz-cabeleireiros/","Foz"],[41.1506739,-8.6079943,"Ricardo Meireles Hair Stylist","../../cabeleireiros/ricardo-meireles-hair-stylist/","Porto"],[41.1628632,-8.593877,"George's Cabeleireiros","../../cabeleireiros/georges-cabeleireiros/","Porto"],[41.1561222,-8.6187661,"Salão Magui","../../cabeleireiros/salao-magui/","Porto"],[41.1620082,-8.6148298,"Fernanda Pascoal Cabeleireiro","../../cabeleireiros/fernanda-pascoal-cabeleireiro/","Porto"],[41.1626233,-8.6664173,"Loft Hair","../../cabeleireiros/loft-hair/","Porto"],[41.1562221,-8.6013228,"Rodrigo Toledo Hairstylist","../../cabeleireiros/rodrigo-toledo-hairstylist/","Porto"]];
+  var pts = [[41.1638552,-8.6623641,"Oporto Look","../../cabeleireiros/oporto-look/","Porto","Continente",false],[41.1562146,-8.6196495,"Estúdio 541","../../cabeleireiros/estudio-541/","Porto","Continente",false],[41.166816,-8.6123573,"Salão Bello Capelli","../../cabeleireiros/salao-bello-capelli/","Porto","Continente",false],[41.1616861,-8.602281,"Creative Porto","../../cabeleireiros/creative-porto/","Porto","Continente",false],[41.1748789,-8.5839902,"Ana Raquel 4Hair","../../cabeleireiros/ana-raquel-4hair/","Porto","Continente",false],[41.1673646,-8.6235546,"Talento Cabeleireiros","../../cabeleireiros/talento-cabeleireiros/","Porto","Continente",false],[41.1421207,-8.616367,"Cabeleireiro Arte D'Ouro","../../cabeleireiros/cabeleireiro-arte-douro/","Porto","Continente",false],[41.149644,-8.6204554,"Hair Identity","../../cabeleireiros/hair-identity/","Porto","Continente",false],[41.1500569,-8.6647367,"Palmeiras Foz Cabeleireiros","../../cabeleireiros/palmeiras-foz-cabeleireiros/","Foz","Continente",false],[41.1506739,-8.6079943,"Ricardo Meireles Hair Stylist","../../cabeleireiros/ricardo-meireles-hair-stylist/","Porto","Continente",false],[41.1628632,-8.593877,"George's Cabeleireiros","../../cabeleireiros/georges-cabeleireiros/","Porto","Continente",false],[41.1561222,-8.6187661,"Salão Magui","../../cabeleireiros/salao-magui/","Porto","Continente",false],[41.1620082,-8.6148298,"Fernanda Pascoal Cabeleireiro","../../cabeleireiros/fernanda-pascoal-cabeleireiro/","Porto","Continente",false],[41.1626233,-8.6664173,"Loft Hair","../../cabeleireiros/loft-hair/","Porto","Continente",false],[41.1562221,-8.6013228,"Rodrigo Toledo Hairstylist","../../cabeleireiros/rodrigo-toledo-hairstylist/","Porto","Continente",false]];
   var map = L.map(el, { scrollWheelZoom: false });
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>
   <section class="m-section" aria-labelledby="lista">

@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros em Leiria: 4 salões com morada e horário | Mundo Dela</title>
-  <meta name="description" content="4 cabeleireiros em Leiria confirmados um a um: morada, telefone e horário, 3 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta name="description" content="4 cabeleireiros em Leiria confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/leiria/" />
   <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros em Leiria: 4 salões com morada e horário | Mundo Dela" />
-  <meta property="og:description" content="4 cabeleireiros em Leiria confirmados um a um: morada, telefone e horário, 3 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta property="og:description" content="4 cabeleireiros em Leiria confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/leiria/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -47,20 +47,30 @@
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
   if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[39.734252,-8.7994815,"Gracinda Cabeleireiros","../../cabeleireiros/gracinda-cabeleireiros/","Leiria"],[39.7395328,-8.8067817,"Sara Salgueiro Cabeleireiros Unisexo","../../cabeleireiros/sara-salgueiro-cabeleireiros-unisexo/","Leiria"],[39.7448602,-8.8078724,"Angela Lopes Cabeleireiro e Estética","../../cabeleireiros/angela-lopes-cabeleireiro-e-estetica/","Leiria"],[39.7565657,-8.8236089,"Elisabete Fonseca Cabeleireiro","../../cabeleireiros/elisabete-fonseca-cabeleireiro/","Leiria"]];
+  var pts = [[39.734252,-8.7994815,"Gracinda Cabeleireiros","../../cabeleireiros/gracinda-cabeleireiros/","Leiria","Continente",false],[39.7395328,-8.8067817,"Sara Salgueiro Cabeleireiros Unisexo","../../cabeleireiros/sara-salgueiro-cabeleireiros-unisexo/","Leiria","Continente",false],[39.7448602,-8.8078724,"Angela Lopes Cabeleireiro e Estética","../../cabeleireiros/angela-lopes-cabeleireiro-e-estetica/","Leiria","Continente",false],[39.7565657,-8.8236089,"Elisabete Fonseca Cabeleireiro","../../cabeleireiros/elisabete-fonseca-cabeleireiro/","Leiria","Continente",false]];
   var map = L.map(el, { scrollWheelZoom: false });
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>
   <section class="m-section" aria-labelledby="lista">

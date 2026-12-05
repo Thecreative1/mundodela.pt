@@ -27,7 +27,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo à venda na Amazon.es, do mais simples ao de viagem: para que cabelo serve cada um, o que não faz e como escolher (watts, iões, difusor).
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 114 salões em 10 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 158 salões em 22 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 12 salões
@@ -38,6 +38,18 @@
 - [Cabeleireiros em Leiria](https://mundodela.pt/cabeleireiros/leiria/): 4 salões
 - [Cabeleireiros em Faro](https://mundodela.pt/cabeleireiros/faro/): 4 salões
 - [Cabeleireiros em Évora](https://mundodela.pt/cabeleireiros/evora/): 5 salões
+- [Cabeleireiros em Viana do Castelo](https://mundodela.pt/cabeleireiros/viana-do-castelo/): 4 salões
+- [Cabeleireiros em Vila Real](https://mundodela.pt/cabeleireiros/vila-real/): 4 salões
+- [Cabeleireiros em Bragança](https://mundodela.pt/cabeleireiros/braganca/): 4 salões
+- [Cabeleireiros na Guarda](https://mundodela.pt/cabeleireiros/guarda/): 4 salões
+- [Cabeleireiros em Castelo Branco](https://mundodela.pt/cabeleireiros/castelo-branco/): 4 salões
+- [Cabeleireiros em Santarém](https://mundodela.pt/cabeleireiros/santarem/): 3 salões
+- [Cabeleireiros em Portalegre](https://mundodela.pt/cabeleireiros/portalegre/): 4 salões
+- [Cabeleireiros em Beja](https://mundodela.pt/cabeleireiros/beja/): 4 salões
+- [Cabeleireiros no Funchal](https://mundodela.pt/cabeleireiros/funchal/): 4 salões
+- [Cabeleireiros em Ponta Delgada](https://mundodela.pt/cabeleireiros/ponta-delgada/): 3 salões
+- [Cabeleireiros em Angra do Heroísmo](https://mundodela.pt/cabeleireiros/angra-do-heroismo/): 3 salões
+- [Cabeleireiros na Horta](https://mundodela.pt/cabeleireiros/horta/): 3 salões
 
 ## Loja
 - [Máscaras de pestanas](https://mundodela.pt/loja/mascaras-de-pestanas/): Cinco máscaras pretas escolhidas a dedo para dar volume, definir as pontas ou tirar o rímel com água morna.

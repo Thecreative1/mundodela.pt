@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros e cabeleireiras em Braga: 12 salões com morada e horário | Mundo Dela</title>
-  <meta name="description" content="Procuras cabeleireira em Braga? 12 salões confirmados um a um: morada, telefone e horário, 10 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta name="description" content="Procuras cabeleireira em Braga? 12 salões confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/braga/" />
   <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros e cabeleireiras em Braga: 12 salões com morada e horário | Mundo Dela" />
-  <meta property="og:description" content="Procuras cabeleireira em Braga? 12 salões confirmados um a um: morada, telefone e horário, 10 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta property="og:description" content="Procuras cabeleireira em Braga? 12 salões confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/braga/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -47,20 +47,30 @@
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
   if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[41.5625727,-8.3829933,"Orlanda Rodrigues Cabeleireiros","../../cabeleireiros/orlanda-rodrigues-cabeleireiros/","Tenões"],[41.5591194,-8.4049706,"Cabeleireiro Pedro Ferreira","../../cabeleireiros/cabeleireiro-pedro-ferreira/","Braga"],[41.5303964,-8.4102786,"Espaço A - Cabeleireiro e Estética","../../cabeleireiros/espaco-a-cabeleireiro-e-estetica/","Braga"],[41.5548865,-8.4054179,"Studio FAM Cabeleireiro & Estética","../../cabeleireiros/studio-fam-cabeleireiro-e-estetica/","Braga"],[41.5862795,-8.4287907,"Kombeleza - Cabeleireiro e Estética","../../cabeleireiros/kombeleza-cabeleireiro-e-estetica/","Palmeira"],[41.5424259,-8.4155456,"Zeduardo Cabeleireiro","../../cabeleireiros/zeduardo-cabeleireiro/","Braga"],[41.5579634,-8.4188506,"Espaço Ellegance","../../cabeleireiros/espaco-ellegance/","Braga"],[41.5511854,-8.4242057,"Cabeleireiros Benvinda","../../cabeleireiros/cabeleireiros-benvinda/","Braga"],[41.5549973,-8.4265975,"Skorpius Cabeleireiro e Estética Unissexo","../../cabeleireiros/skorpius-cabeleireiro-e-estetica/","Braga"],[41.5555231,-8.4254729,"Relive Cabeleireiro","../../cabeleireiros/relive-cabeleireiro/","São Vicente"],[41.5439012,-8.4007625,"A & M Cabeleireiro e Estética","../../cabeleireiros/a-e-m-cabeleireiro-e-estetica/","Lamaçães"],[41.5929792,-8.4282508,"Art & Style Cabeleireiro e Tattoo","../../cabeleireiros/art-e-style-cabeleireiro/","Palmeira"]];
+  var pts = [[41.5625727,-8.3829933,"Orlanda Rodrigues Cabeleireiros","../../cabeleireiros/orlanda-rodrigues-cabeleireiros/","Tenões","Continente",false],[41.5591194,-8.4049706,"Cabeleireiro Pedro Ferreira","../../cabeleireiros/cabeleireiro-pedro-ferreira/","Braga","Continente",false],[41.5303964,-8.4102786,"Espaço A - Cabeleireiro e Estética","../../cabeleireiros/espaco-a-cabeleireiro-e-estetica/","Braga","Continente",false],[41.5548865,-8.4054179,"Studio FAM Cabeleireiro & Estética","../../cabeleireiros/studio-fam-cabeleireiro-e-estetica/","Braga","Continente",false],[41.5862795,-8.4287907,"Kombeleza - Cabeleireiro e Estética","../../cabeleireiros/kombeleza-cabeleireiro-e-estetica/","Palmeira","Continente",false],[41.5424259,-8.4155456,"Zeduardo Cabeleireiro","../../cabeleireiros/zeduardo-cabeleireiro/","Braga","Continente",false],[41.5579634,-8.4188506,"Espaço Ellegance","../../cabeleireiros/espaco-ellegance/","Braga","Continente",false],[41.5511854,-8.4242057,"Cabeleireiros Benvinda","../../cabeleireiros/cabeleireiros-benvinda/","Braga","Continente",false],[41.5549973,-8.4265975,"Skorpius Cabeleireiro e Estética Unissexo","../../cabeleireiros/skorpius-cabeleireiro-e-estetica/","Braga","Continente",false],[41.5555231,-8.4254729,"Relive Cabeleireiro","../../cabeleireiros/relive-cabeleireiro/","São Vicente","Continente",false],[41.5439012,-8.4007625,"A & M Cabeleireiro e Estética","../../cabeleireiros/a-e-m-cabeleireiro-e-estetica/","Lamaçães","Continente",false],[41.5929792,-8.4282508,"Art & Style Cabeleireiro e Tattoo","../../cabeleireiros/art-e-style-cabeleireiro/","Palmeira","Continente",false]];
   var map = L.map(el, { scrollWheelZoom: false });
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>
   <section class="m-section" aria-labelledby="lista">

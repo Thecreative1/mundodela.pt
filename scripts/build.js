@@ -1053,7 +1053,7 @@ write("index.html", page({
     <article class="m-pillar">
       <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">01</span><span class="m-tag">Diretório</span></p>
       <h2>Cabeleireiros perto de ti</h2>
-      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um: morada, telefone e horário de cada um${sabTardeHome ? `, e ${sabTardeHome} abrem ao sábado à tarde` : ""}. Encontra o mais perto e liga para marcar.</p>
+      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um. Vê a morada de cada salão e consulta o telefone e o horário quando disponíveis.${sabTardeHome ? ` Há ${sabTardeHome} salões com horário confirmado ao sábado à tarde.` : ""}</p>
       <a class="btn btn-primary" href="${PASTA_CAB}/">Ver no mapa</a>
     </article>
     <article class="m-pillar">

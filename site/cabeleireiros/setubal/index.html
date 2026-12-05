@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Cabeleireiros em Setúbal: 10 salões com morada e horário | Mundo Dela</title>
-  <meta name="description" content="10 cabeleireiros em Setúbal confirmados um a um: morada, telefone e horário, 4 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta name="description" content="10 cabeleireiros em Setúbal confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <link rel="canonical" href="https://mundodela.pt/cabeleireiros/setubal/" />
   <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
   <meta property="og:title" content="Cabeleireiros em Setúbal: 10 salões com morada e horário | Mundo Dela" />
-  <meta property="og:description" content="10 cabeleireiros em Setúbal confirmados um a um: morada, telefone e horário, 4 abertos ao sábado à tarde. Vê no mapa e liga para marcar." />
+  <meta property="og:description" content="10 cabeleireiros em Setúbal confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis." />
   <meta property="og:url" content="https://mundodela.pt/cabeleireiros/setubal/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -47,20 +47,30 @@
 window.addEventListener("load", function () {
   var el = document.getElementById("mapa");
   if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[38.5235112,-8.8990904,"Fátima Afonso Cabeleireiro","../../cabeleireiros/fatima-afonso-cabeleireiro/","Setúbal"],[38.5254706,-8.8888942,"Dolores Diogo","../../cabeleireiros/dolores-diogo/","Setúbal"],[38.5245872,-8.8751358,"Zé Nunes Cabeleireiros","../../cabeleireiros/ze-nunes-cabeleireiros/","Setúbal"],[38.538872,-8.8966184,"Salão de Vanicelos","../../cabeleireiros/salao-de-vanicelos/","Setúbal"],[38.5241774,-8.8894623,"Neia Cabeleireiro","../../cabeleireiros/neia-cabeleireiro/","Setúbal"],[38.537543,-8.8776808,"Cidália Cabeleireiros (Alegro Setúbal)","../../cabeleireiros/cidalia-cabeleireiros-alegro-setubal/","Setúbal"],[38.5312329,-8.8858376,"Cabeleireiro Avelino","../../cabeleireiros/cabeleireiro-avelino/","Setúbal"],[38.5280615,-8.8750565,"Secretas Vaidades Cabeleireiro e Estética","../../cabeleireiros/secretas-vaidades-cabeleireiro-e-estetica/","Setúbal"],[38.5307723,-8.8751718,"Imagem Perfeita","../../cabeleireiros/imagem-perfeita/","Setúbal"],[38.5361494,-8.8674785,"Isabel Caldeira Cabeleireiro","../../cabeleireiros/isabel-caldeira-cabeleireiro/","Setúbal"]];
+  var pts = [[38.5235112,-8.8990904,"Fátima Afonso Cabeleireiro","../../cabeleireiros/fatima-afonso-cabeleireiro/","Setúbal","Continente",false],[38.5254706,-8.8888942,"Dolores Diogo","../../cabeleireiros/dolores-diogo/","Setúbal","Continente",false],[38.5245872,-8.8751358,"Zé Nunes Cabeleireiros","../../cabeleireiros/ze-nunes-cabeleireiros/","Setúbal","Continente",false],[38.538872,-8.8966184,"Salão de Vanicelos","../../cabeleireiros/salao-de-vanicelos/","Setúbal","Continente",false],[38.5241774,-8.8894623,"Neia Cabeleireiro","../../cabeleireiros/neia-cabeleireiro/","Setúbal","Continente",false],[38.537543,-8.8776808,"Cidália Cabeleireiros (Alegro Setúbal)","../../cabeleireiros/cidalia-cabeleireiros-alegro-setubal/","Setúbal","Continente",false],[38.5312329,-8.8858376,"Cabeleireiro Avelino","../../cabeleireiros/cabeleireiro-avelino/","Setúbal","Continente",false],[38.5280615,-8.8750565,"Secretas Vaidades Cabeleireiro e Estética","../../cabeleireiros/secretas-vaidades-cabeleireiro-e-estetica/","Setúbal","Continente",false],[38.5307723,-8.8751718,"Imagem Perfeita","../../cabeleireiros/imagem-perfeita/","Setúbal","Continente",false],[38.5361494,-8.8674785,"Isabel Caldeira Cabeleireiro","../../cabeleireiros/isabel-caldeira-cabeleireiro/","Setúbal","Continente",false]];
   var map = L.map(el, { scrollWheelZoom: false });
   L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
     maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
   }).addTo(map);
-  var bounds = [];
   pts.forEach(function (p) {
     var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
     var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4]; d.appendChild(document.createElement("br")); d.appendChild(s);
+    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
     m.bindPopup(d);
-    bounds.push([p[0], p[1]]);
   });
-  if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28] });
+  function verArea(area) {
+    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
+    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+  }
+  var atalhos = el.parentElement.querySelector("[data-map-areas]");
+  if (atalhos) {
+    atalhos.hidden = false;
+    atalhos.addEventListener("click", function (ev) {
+      var botao = ev.target.closest("[data-map-area]");
+      if (botao) verArea(botao.dataset.mapArea);
+    });
+  }
+  verArea("Portugal");
 });
 </script>
   <section class="m-section" aria-labelledby="lista">

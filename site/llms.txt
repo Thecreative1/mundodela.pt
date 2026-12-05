@@ -27,7 +27,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo à venda na Amazon.es, do mais simples ao de viagem: para que cabelo serve cada um, o que não faz e como escolher (watts, iões, difusor).
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 158 salões em 22 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 208 salões em 34 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 12 salões
@@ -47,9 +47,21 @@
 - [Cabeleireiros em Portalegre](https://mundodela.pt/cabeleireiros/portalegre/): 4 salões
 - [Cabeleireiros em Beja](https://mundodela.pt/cabeleireiros/beja/): 4 salões
 - [Cabeleireiros no Funchal](https://mundodela.pt/cabeleireiros/funchal/): 4 salões
-- [Cabeleireiros em Ponta Delgada](https://mundodela.pt/cabeleireiros/ponta-delgada/): 3 salões
+- [Cabeleireiros em Ponta Delgada](https://mundodela.pt/cabeleireiros/ponta-delgada/): 5 salões
 - [Cabeleireiros em Angra do Heroísmo](https://mundodela.pt/cabeleireiros/angra-do-heroismo/): 3 salões
 - [Cabeleireiros na Horta](https://mundodela.pt/cabeleireiros/horta/): 3 salões
+- [Cabeleireiros em Guimarães](https://mundodela.pt/cabeleireiros/guimaraes/): 3 salões
+- [Cabeleireiros em Vila Nova de Famalicão](https://mundodela.pt/cabeleireiros/vila-nova-de-famalicao/): 3 salões
+- [Cabeleireiros em Barcelos](https://mundodela.pt/cabeleireiros/barcelos/): 3 salões
+- [Cabeleireiros nas Caldas da Rainha](https://mundodela.pt/cabeleireiros/caldas-da-rainha/): 4 salões
+- [Cabeleireiros na Figueira da Foz](https://mundodela.pt/cabeleireiros/figueira-da-foz/): 3 salões
+- [Cabeleireiros em Portimão](https://mundodela.pt/cabeleireiros/portimao/): 6 salões
+- [Cabeleireiros em Loulé](https://mundodela.pt/cabeleireiros/loule/): 4 salões
+- [Cabeleireiros em Albufeira](https://mundodela.pt/cabeleireiros/albufeira/): 4 salões
+- [Cabeleireiros em Câmara de Lobos](https://mundodela.pt/cabeleireiros/camara-de-lobos/): 3 salões
+- [Cabeleireiros em Machico](https://mundodela.pt/cabeleireiros/machico/): 4 salões
+- [Cabeleireiros em Lagos](https://mundodela.pt/cabeleireiros/lagos/): 5 salões
+- [Cabeleireiros em Tavira](https://mundodela.pt/cabeleireiros/tavira/): 6 salões
 
 ## Loja
 - [Máscaras de pestanas](https://mundodela.pt/loja/mascaras-de-pestanas/): Cinco máscaras pretas escolhidas a dedo para dar volume, definir as pontas ou tirar o rímel com água morna.

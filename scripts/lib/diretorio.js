@@ -30,7 +30,19 @@ const CIDADES = {
   Funchal: { slug: "funchal", centro: [32.651, -16.91], raioKm: 10, cp: ["900", "905", "902", "906"], em: "no Funchal", distrito: "Madeira", regiao: "Ilhas" },
   "Ponta Delgada": { slug: "ponta-delgada", centro: [37.743, -25.669], raioKm: 10, cp: ["950"], em: "em Ponta Delgada", distrito: "Açores", regiao: "Ilhas" },
   "Angra do Heroísmo": { slug: "angra-do-heroismo", centro: [38.655, -27.218], raioKm: 10, cp: ["970"], em: "em Angra do Heroísmo", distrito: "Açores", regiao: "Ilhas" },
-  Horta: { slug: "horta", centro: [38.534, -28.629], raioKm: 10, cp: ["990"], em: "na Horta", distrito: "Açores", regiao: "Ilhas" }
+  Horta: { slug: "horta", centro: [38.534, -28.629], raioKm: 10, cp: ["990"], em: "na Horta", distrito: "Açores", regiao: "Ilhas" },
+  "Guimarães": { slug: "guimaraes", centro: [41.442, -8.295], raioKm: 10, cp: ["480","481"], em: "em Guimarães", distrito: "Braga", regiao: "Norte" },
+  "Vila Nova de Famalicão": { slug: "vila-nova-de-famalicao", centro: [41.408, -8.52], raioKm: 10, cp: ["476","477"], em: "em Vila Nova de Famalicão", distrito: "Braga", regiao: "Norte" },
+  "Barcelos": { slug: "barcelos", centro: [41.532, -8.619], raioKm: 10, cp: ["475"], em: "em Barcelos", distrito: "Braga", regiao: "Norte" },
+  "Caldas da Rainha": { slug: "caldas-da-rainha", centro: [39.403, -9.135], raioKm: 10, cp: ["250"], em: "nas Caldas da Rainha", distrito: "Leiria", regiao: "Centro" },
+  "Figueira da Foz": { slug: "figueira-da-foz", centro: [40.15, -8.858], raioKm: 10, cp: ["308","309"], em: "na Figueira da Foz", distrito: "Coimbra", regiao: "Centro" },
+  "Portimão": { slug: "portimao", centro: [37.138, -8.537], raioKm: 10, cp: ["850"], em: "em Portimão", distrito: "Faro", regiao: "Algarve" },
+  "Loulé": { slug: "loule", centro: [37.139, -8.023], raioKm: 10, cp: ["810"], em: "em Loulé", distrito: "Faro", regiao: "Algarve" },
+  "Albufeira": { slug: "albufeira", centro: [37.089, -8.247], raioKm: 10, cp: ["820"], em: "em Albufeira", distrito: "Faro", regiao: "Algarve" },
+  "Câmara de Lobos": { slug: "camara-de-lobos", centro: [32.648, -16.975], raioKm: 10, cp: ["930"], em: "em Câmara de Lobos", distrito: "Madeira", regiao: "Ilhas" },
+  "Machico": { slug: "machico", centro: [32.716, -16.767], raioKm: 10, cp: ["920"], em: "em Machico", distrito: "Madeira", regiao: "Ilhas" },
+  "Lagos": { slug: "lagos", centro: [37.102, -8.674], raioKm: 10, cp: ["860"], em: "em Lagos", distrito: "Faro", regiao: "Algarve" },
+  "Tavira": { slug: "tavira", centro: [37.126, -7.649], raioKm: 10, cp: ["880"], em: "em Tavira", distrito: "Faro", regiao: "Algarve" }
 };
 // No Norte pesquisa-se bem mais "cabeleireira" (Trends 12 meses, 27/11/2026: Braga ~26 e Porto ~22 por cada 100
 // "cabeleireiro", contra ~9 em Lisboa e ~2 em Coimbra). "Cabeleireiro" continua primeiro (4× mais) e o plural

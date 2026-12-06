@@ -2,7 +2,7 @@
 // São nomes de assinatura da publicação, não pessoas: nada de cursos, carreiras, experiências pessoais nem
 // testes de produtos. Só a Sobre ("#redacao") diz que são pseudónimos, numa frase no fim da secção (decisão do
 // utilizador, 02/12); as páginas das autoras e as assinaturas dos guias não repetem o aviso.
-// Nova autora só com pedido do utilizador (CLAUDE.md, "Redação").
+// Novas assinaturas por decisão editorial (EDITORIAL.md, secção 13).
 //
 // Campos: slug (URL autoras/{slug}/), nome, iniciais (monograma), papel (uma linha), temas (temas da revista que
 // assina por omissão: um artigo pode escolher outra com `autora`), especialidades, apresentacao (HTML, o texto
@@ -43,5 +43,17 @@ module.exports = [
 <p>Escreve com tempo, mas sem floreados: cada sugestão tem de fazer sentido para quem a recebe.</p>`,
     estilo: "Sofisticada, inspiradora e culturalmente curiosa. Abre com contexto (a ocasião, o gesto, o costume) e chega depressa ao concreto. Imagens e referências culturais com moderação; nunca exagero comercial nem falsa urgência. Respeita orçamentos diferentes.",
     cor: "#3a2227"
+  },
+  {
+    slug: "duarte-vale",
+    nome: "Duarte Vale",
+    iniciais: "DV",
+    papel: "Convidado editorial de estilo",
+    temas: [],
+    especialidades: ["Penteados de ocasião", "Roupa e acessórios", "Estilo pessoal"],
+    apresentacao: `<p>Duarte Vale assina peças de ocasião como convidado editorial do Mundo Dela. Escreve sobre o desenho de um penteado, o que acontece quando o cabelo volta a cair sobre um brinco ou como uma nuca à vista pode mudar a maneira de olhar para um vestido.</p>
+<p>As suas sugestões começam no que tens no armário, no cabelo com que te sentes bem e na festa a que vais.</p>`,
+    estilo: "Escreve com frases depuradas e exemplos de cor, textura e proporção. Parte das ocasiões e dos lugares que a leitora reconhece em Portugal.",
+    cor: "#49333e"
   }
 ];

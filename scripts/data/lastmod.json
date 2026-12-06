@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "5cf2bf4af60593407f298fb743a4835f62a9b46b",
+    "hash": "daea749f92d6dfb362163df3b0c9988cccfc0538",
     "date": "2026-12-06"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -388,7 +388,7 @@
     "date": "2026-12-05"
   },
   "revista/index.html": {
-    "hash": "0d7527f86c6afbd561e0f82f7ac40f5ee9d9290e",
+    "hash": "7bd83c45c4797dc22a82875db7a5c1c72815e297",
     "date": "2026-12-06"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
@@ -564,7 +564,7 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "d1717f02fe81d3a68cb2aec1a52b5a359ec889f7",
+    "hash": "db90204d49d9852802b566d0981793a47749772f",
     "date": "2026-12-06"
   },
   "revista/prendas-de-natal-para-mulher/index.html": {
@@ -572,7 +572,7 @@
     "date": "2026-12-02"
   },
   "autoras/index.html": {
-    "hash": "f8c2bea485fb053b513e80e61d3c5a27701b9672",
+    "hash": "f8c1ffe0bb1c2e467c015d17bb04b0f8e4e5b737",
     "date": "2026-12-06"
   },
   "autoras/helena-valmont/index.html": {
@@ -1349,6 +1349,10 @@
   },
   "revista/creme-de-corpo/index.html": {
     "hash": "3dbec4029678b9a5493fc921c98e26ff4b7fb297",
+    "date": "2026-12-06"
+  },
+  "revista/penteado-para-festa-cabelo-solto-ou-apanhado/index.html": {
+    "hash": "c04738246790cdb0cd342fb64d0f5893e9b8d3cd",
     "date": "2026-12-06"
   }
 }

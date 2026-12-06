@@ -53,6 +53,10 @@ Varia o comprimento das frases, utiliza transições naturais e constrói parág
 
 Cada artigo deve parecer escrito por alguém que tem genuíno interesse pelo assunto.
 
+Escreve para cativar. Ajuda a leitora a imaginar o produto na sua vida com um gesto, uma textura ou um momento reconhecível. Liga o desejo a algo concreto que a ajude a escolher, como a forma de manobrar uma escova ou o acabamento que prefere ao espelho. A beleza do texto vem da observação e da precisão.
+
+Escreve a partir de Portugal. Usa o português de cá, situações reconhecíveis para quem vive aqui e referências portuguesas quando ajudam a perceber a escolha. A origem de uma marca, por si só, não lhe dá mérito editorial. Quando houver uma opção local que responda à mesma necessidade, dá-lhe espaço pelo que oferece.
+
 ## 4. Profundidade e qualidade dos conteúdos
 
 Nunca publiques textos superficiais apenas para preencher uma página.
@@ -231,5 +235,11 @@ Cada guia é assinado por uma de três **assinaturas permanentes** da redação,
 | **Inês Laurent** (`ines-laurent`, IL) | Moda, lifestyle, bem-estar, prendas (`bem-estar`; e o guia de prendas por `autora`) | Sofisticada, inspiradora, culturalmente curiosa. Abre com contexto (a ocasião, o gesto, o costume) e chega depressa ao concreto. Referências culturais com moderação; nunca exagero comercial nem falsa urgência. Respeita orçamentos diferentes. |
 
 - **Escolher a autora:** a do tema do artigo; um artigo pode pedir outra com `autora: "<slug>"` (ex.: prendas de Natal → Inês). Ao escrever ou rever um guia, escrever **na voz da autora que o assina**, sem deixar de cumprir as secções 1–12.
-- **Nova autora só com pedido do utilizador** (decisão dele, 02/12: "sempre que necessário criar uma nova escritora pede-me"). Se um tema novo não couber em nenhuma das três, perguntar primeiro: estender uma das existentes ou criar outra.
+- **Novas assinaturas por decisão editorial** (autorização de 06/12). Podem ter nomes femininos ou masculinos e assinar como vozes permanentes ou convidadas. Acrescenta uma assinatura quando o tema pedir uma perspetiva distinta e houver uma peça concreta para a apresentar. Aplica as mesmas regras de transparência e rigor das restantes assinaturas.
+
+### Convidado especial · Duarte Vale
+
+Duarte Vale é um pseudónimo editorial preparado para peças de ocasião. Escreve sobre o que vestir e como preparar um visual para um jantar, uma festa ou um casamento. A voz reparte a atenção entre cabelo, maquilhagem, roupa e acessórios e dá à leitora margem para interpretar cada escolha à sua maneira. Escreve com frases depuradas e exemplos concretos de cor, textura e proporção.
+
+Possível estreia: «Do jantar ao casamento, como escolher o acabamento do cabelo». Só entra na redação pública com um artigo pronto. A apresentação identifica-o como assinatura editorial convidada do Mundo Dela.
 - Dados em `scripts/data/autoras.js` (o campo `estilo` é interno, não aparece no site).

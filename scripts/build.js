@@ -433,8 +433,9 @@ ${linhas}
 // e `estilo: "nota"` (caixa, para saúde e avisos).
 // `src600`: versão de 600 px para o telemóvel (srcset); o build recusa se o ficheiro não existir.
 const fotoSeccao = (f) => {
-  if (f.src600 && !fs.existsSync(path.join(SITE, f.src600))) throw new Error("Foto em falta: site/" + f.src600);
-  const srcset = f.src600 ? ` srcset="../../${f.src600} 600w, ../../${f.src} ${f.largura}w" sizes="(max-width: 820px) calc(100vw - 32px), 780px"` : "";
+  const miniatura = f.src480 || f.src600;
+  if (miniatura && !fs.existsSync(path.join(SITE, miniatura))) throw new Error("Foto em falta: site/" + miniatura);
+  const srcset = miniatura ? ` srcset="../../${miniatura} ${f.src480 ? 480 : 600}w, ../../${f.src} ${f.largura}w" sizes="(max-width: 820px) calc(100vw - 32px), 780px"` : "";
   return `
     <figure class="m-figure">
       <img src="../../${f.src}"${srcset} width="${f.largura}" height="${f.altura}" alt="${esc(f.alt)}" loading="lazy" decoding="async" />
@@ -515,11 +516,12 @@ function renderArtigo(a) {
   const url = CONFIG.SITE_URL + pathRel;
   // Sem capa (ainda sem foto aprovada): sem figura nem imagem no schema; o og:image fica o logótipo.
   const imgAbs = a.capa ? CONFIG.SITE_URL + a.capa.src : null;
-  const escolhas = a.escolhas.map(produto);
-  const ctxGuia = { naPagina: a.escolhas, root: "../../" };
+  const editorial = a.editorial === true;
+  const escolhas = editorial ? [] : a.escolhas.map(produto);
+  const ctxGuia = { naPagina: a.escolhas || [], root: "../../" };
   const autora = autoraDe(a);
-  if (!CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
-  const toc = [["escolhas", `As ${escolhas.length} escolhas`]].concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
+  if (!editorial && !CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
+  const toc = (editorial ? [] : [["escolhas", `As ${escolhas.length} escolhas`]]).concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
 
   // 03/12 (redesign da revista): abertura de revista em papel (kicker, título grande, entrada em itálico, assinatura
   // discreta) com a capa ao lado no computador; o corpo numa coluna de leitura com o índice fixo à esquerda
@@ -542,16 +544,16 @@ function renderArtigo(a) {
   </div>
 </header>
 <div class="container">
-<div class="m-article rv-grid">
+<div class="m-article rv-grid">${editorial ? "" : `
   <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
-
+`}
   <nav class="rv-toc" aria-label="Neste guia">
     <details class="rv-toc-box">
       <summary class="rv-toc-sum">Neste guia <span class="rv-toc-n">${toc.length} secções</span></summary>
       <ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol>
     </details>
   </nav>
-  <script>(function (d) { if (d && window.matchMedia && matchMedia("(min-width: 1100px)").matches) d.open = true; })(document.querySelector(".rv-toc-box"));</script>
+  <script>(function (d) { if (d && window.matchMedia && matchMedia("(min-width: 1100px)").matches) d.open = true; })(document.querySelector(".rv-toc-box"));</script>${editorial ? "" : `
 
   <section class="m-quick" aria-labelledby="resposta-rapida">
     <h2 id="resposta-rapida">Resposta rápida</h2>
@@ -566,21 +568,21 @@ ${testeHtml(a)}
     <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1, ctx: ctxGuia })).join("\n")}</div>
   </section>
 
-${ladoALadoHtml(a, escolhas)}
+${ladoALadoHtml(a, escolhas)}`}
 
 ${a.seccoes.map((s) => seccaoHtml(s, ctxGuia)).join("\n\n")}
 
   <section id="perguntas" class="m-section m-section--n m-faq">
     <h2>Perguntas frequentes</h2>
 ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLigado(r, ctxGuia)}</p></details>`).join("\n")}
-  </section>
+  </section>${editorial ? "" : `
 
   <section id="como-escolhemos" class="m-section m-method">
     <h2>Como escolhemos</h2>
     <p>Começamos pelo que as pessoas procuram em Portugal (sugestões do Google e Google Trends) e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica sobre os seus modelos, confirmamos que estão à venda e são enviados pela própria Amazon, e dizemos-te para quem serve cada um e onde fica aquém. Nenhuma marca paga para aparecer aqui. ${AVISO_AFILIADO}</p>
-  </section>
+  </section>`}
 
-  <aside class="m-signature" aria-label="Sobre a autora">
+  <aside class="m-signature" aria-label="${autora.slug === "duarte-vale" ? "Sobre o convidado" : "Sobre a autora"}">
     ${monograma(autora, "m")}
     <div>
       <p class="m-signature-name">Texto de <a href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a></p>
@@ -588,13 +590,13 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLiga
     </div>
   </aside>
 
-  <aside class="m-next">
+  ${editorial ? "" : `<aside class="m-next">
 ${a.fimLoja
     ? `    <p>${esc(a.fimLoja.texto)}</p>
     <a class="btn btn-secondary" href="../../${a.fimLoja.href}">${esc(a.fimLoja.botao)}</a>`
     : `    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
     <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>`}
-  </aside>
+  </aside>`}
 ${cabeleireirosHtml(a)}</div>
 </div>
 ${relacionadosHtml(a)}
@@ -655,7 +657,7 @@ for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
 
 // 05/12 (revisão: a revista e o diretório não se ligavam): os guias de cabelo acabam com as cidades do diretório,
 // e cada página de cidade lista os guias de cabelo. Só links; os guias de prendas (fimLoja) ficam de fora.
-const GUIAS_CABELO = ARTIGOS.filter((a) => temaDe(a) === "cabelo" && !a.fimLoja);
+const GUIAS_CABELO = ARTIGOS.filter((a) => temaDe(a) === "cabelo" && !a.fimLoja && !a.editorial);
 const CIDADES_CAB = paginasDir.cabeleireiro;
 function cabeleireirosHtml(a) {
   if (!GUIAS_CABELO.includes(a)) return "";

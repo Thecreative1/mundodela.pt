@@ -32,6 +32,20 @@ const ARTIGOS = fs.readdirSync(path.join(__dirname, "data", "artigos"))
 // Categorias da loja. `tema` (data/categorias.js) agrupa a loja quando houver mais de um.
 // `plural` é como o fim de cada guia fala da categoria ("Queres ver só os secadores, lado a lado?").
 const CATEGORIAS = {
+  "cremes-de-corpo": {
+    tema: "pele",
+    titulo: "Cremes de corpo",
+    plural: "os cremes de corpo",
+    lead: "Cinco cuidados corporais escolhidos a dedo, da loção leve para depois do banho ao bálsamo para pele muito seca.",
+    guia: "creme-de-corpo"
+  },
+  "agua-micelar": {
+    tema: "pele",
+    titulo: "Águas micelares",
+    plural: "as águas micelares",
+    lead: "Quatro águas micelares escolhidas a dedo, da fórmula clássica sem enxaguamento à bifásica para maquilhagem resistente à água.",
+    guia: "agua-micelar"
+  },
   "mascaras-de-pestanas": {
     tema: "maquilhagem",
     titulo: "Máscaras de pestanas",
@@ -264,7 +278,7 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
   "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "ghd", "Redken", "BaByliss", "Shark",
   "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
-  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed"].sort((a, b) => b.length - a.length);
+  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden"].sort((a, b) => b.length - a.length);
 function marcaDe(p) {
   const m = MARCAS.find((x) => p.nome.startsWith(x + " "));
   if (!m) throw new Error(`${p.slug}: marca desconhecida em "${p.nome}" (juntar a MARCAS no build)`);

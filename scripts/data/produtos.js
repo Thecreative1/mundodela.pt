@@ -1560,5 +1560,113 @@ module.exports = [
     compraSe: "lavas o cabelo com frequência e preferes uma fórmula indicada para os dois tipos de caspa.",
     evitaSe: "já tens uma rotina que resulta e só precisas de uma recarga para o teu frasco.",
     fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.isdin.com/es/p/zincation-champu-anticaspa-400-ml/3201"}
+  },
+  {
+    slug: "neutrogena-cica-corpo-duo",
+    asin: "B0D1GK2ZKB",
+    nome: "Neutrogena Fórmula Norueguesa CICA 2 × 750 ml",
+    categoria: "cremes-de-corpo",
+    papel: "Para as zonas que repuxam no inverno",
+    porque: "As canelas a repuxar depois do banho pedem um cuidado diferente do que procuras quando só queres espalhar uma loção e vestir-te. A Neutrogena apresenta o bálsamo CICA para pele muito seca. Começa pelas zonas que sentes mais desconfortáveis, como os cotovelos, os joelhos e as canelas, e segue as instruções da embalagem. O formato merece tanta atenção como a fórmula. Dois frascos de 750 ml são uma reposição generosa para quem já conhece o produto, mas exigem espaço e comprometem-te com a mesma textura durante bastante tempo. Se ainda estás a descobrir que consistência te agrada, uma embalagem individual permite experimentar sem acumular quase litro e meio de creme no armário.",
+    factos: [["Formato da oferta","2 × 750 ml"],["Tipo","bálsamo corporal"],["Indicação da marca","pele muito seca"]],
+    compraSe: "já usas regularmente um bálsamo corporal para pele muito seca e queres repor a fórmula em dois frascos.",
+    evitaSe: "estás a experimentar ou procuras uma loção leve para aplicar antes de te vestires. A [[nivea-hidratacao-express-corpo|Nivea Express]] tem outro perfil.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.neutrogena.es/productos-cuidado-corporal/reparacion/neutrogena-reparacion-intensa-balsamo-cica"}
+  },
+  {
+    slug: "elizabeth-arden-green-tea-corpo",
+    asin: "B002SSDHUW",
+    nome: "Elizabeth Arden Green Tea Honey Drops 500 ml",
+    categoria: "cremes-de-corpo",
+    papel: "Para quem também escolhe pelo aroma",
+    porque: "Há quem queira que o creme desapareça logo depois de o aplicar e há quem goste de continuar a sentir o aroma na pele. Este boião da Elizabeth Arden destina-se ao segundo grupo. A marca descreve uma textura rica com mel e extrato aromático de chá verde. Pensa na ocasião em que o usarias. Ao fim do dia, com tempo para espalhar o creme, o boião pode assentar bem na rotina. De manhã, se já usas um perfume cujo cheiro queres preservar, o aroma do creme pode competir com ele. O boião de 500 ml também pede mais espaço do que um frasco pequeno. A razão editorial para o escolher é a combinação de textura e fragrância que procuras de propósito.",
+    factos: [["Formato","boião de 500 ml"],["Textura","creme rico"],["Com","mel e extrato de chá verde, segundo a marca"]],
+    compraSe: "gostas do aroma Green Tea e procuras um creme rico que também faça parte do teu ritual de perfume.",
+    evitaSe: "preferes cuidados corporais sem fragrância. Nesse caso, vê a [[neutrogena-hipoalergenica-corpo-duo|loção sem perfume da Neutrogena]].",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.elizabetharden.com/products/green-tea-honey-drops-body-cream"}
+  },
+  {
+    slug: "nivea-body-milk-corpo",
+    asin: "B0DH595MYF",
+    nome: "Nivea Body Milk Nutritivo 625 ml",
+    categoria: "cremes-de-corpo",
+    papel: "Para a pele seca de todos os dias",
+    porque: "O Body Milk Nutritivo faz sentido quando a secura não se limita a um cotovelo ou a uma canela e preferes uma loção para aplicar nos braços e nas pernas todos os dias. A Nivea indica esta versão para pele seca a muito seca e destaca o óleo de amêndoas e o ácido hialurónico. O frasco de 625 ml é uma escolha prática se fazes a aplicação de corpo inteiro com regularidade. Se alternas produtos consoante a estação ou viajaste só com bagagem de mão, é um volume menos conveniente. A decisão aqui é simples. Escolhe pelo conforto que pretendes ao longo da rotina e pela facilidade de acabar o frasco, sem te deixares guiar pelo tamanho apenas.",
+    factos: [["Volume","625 ml"],["Indicação","pele seca a muito seca"],["Com","óleo de amêndoas e ácido hialurónico, segundo a marca"]],
+    compraSe: "costumas hidratar braços e pernas depois do banho e queres um frasco individual de maior capacidade.",
+    evitaSe: "precisas de um formato pequeno ou preferes uma textura declaradamente ultraleve para te vestires depressa.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.nivea.es/productos/body-milk-nutritivo-625ml-40060000859200244.html"}
+  },
+  {
+    slug: "nivea-hidratacao-express-corpo",
+    asin: "B0GD2L7SRV",
+    nome: "Nivea Hidratação Express 400 ml",
+    categoria: "cremes-de-corpo",
+    papel: "Para aplicar e vestir logo a seguir",
+    porque: "A tua rotina não tem de ter cinco minutos reservados para o creme. Às vezes a melhor escolha é aquela que usas mesmo, entre sair do duche e vestir as calças. A Nivea descreve a Express como uma loção ultraleve para pele normal a seca. O frasco individual de 400 ml também reduz o compromisso para quem está a experimentar. Observa como a pele se sente ao fim de um dia normal. Se a textura te agrada nos braços mas continuas a querer um cuidado mais rico nas canelas, podes usar a loção na maior parte do corpo e reservar uma fórmula mais rica só para onde a sentes necessária. É um modo simples de ajustar a rotina sem a tornar mais demorada.",
+    factos: [["Volume","400 ml"],["Textura","loção ultraleve"],["Indicação","pele normal a seca"]],
+    compraSe: "valorizas uma loção leve e tens pele normal a seca.",
+    evitaSe: "preferes a sensação de um bálsamo nas zonas mais secas ou queres uma fórmula explicitamente sem perfume.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.nivea.es/productos/locion-corporal-hidratante-express-40059009585250244.html"}
+  },
+  {
+    slug: "neutrogena-hipoalergenica-corpo-duo",
+    asin: "B00CD1ZEOQ",
+    nome: "Neutrogena Hidratação Profunda Hipoalergénica 2 × 750 ml",
+    categoria: "cremes-de-corpo",
+    papel: "Para uma rotina sem perfume",
+    porque: "Esta loção interessa a quem quer hidratar a pele seca sem acrescentar outro aroma ao banho. A Neutrogena apresenta a versão hipoalergénica como uma loção sem perfume. É o pormenor a confirmar no rótulo, porque a família Hidratação Profunda inclui outras versões com nomes muito parecidos. Se gostas de usar o teu perfume depois de te vestires, uma loção sem fragrância é mais fácil de encaixar. O formato de duas unidades serve sobretudo para repor uma fórmula que já conheces. A palavra «hipoalergénica» identifica a versão da marca e a tolerância continua a ser pessoal. Se a tua pele reage a determinados ingredientes, vale a pena ler a lista da embalagem antes de comprar o conjunto.",
+    factos: [["Formato da oferta","2 × 750 ml"],["Textura","loção corporal"],["Perfume","sem perfume, segundo a marca"]],
+    compraSe: "já sabes que te dás bem com esta loção e queres um conjunto sem perfume.",
+    evitaSe: "preferes testar uma unidade antes de te comprometeres com dois frascos de 750 ml.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.neutrogena.es/cuerpo/hidratacion-profunda-piel-seca/neutrogena-hidratacion-profunda-locion-hipoalergenica"}
+  },
+  {
+    slug: "garnier-micelar-classica-700",
+    asin: "B01MFA51IR",
+    nome: "Garnier Água Micelar Clássica 700 ml",
+    categoria: "agua-micelar",
+    papel: "Para a limpeza e maquilhagem do dia a dia",
+    porque: "O frasco rosa é a escolha mais direta se procuras uma água micelar que possas usar no rosto, nos olhos e nos lábios. A Garnier apresenta a fórmula Tudo em 1 como uma limpeza sem enxaguamento, adequada também a pele sensível. A versão de 700 ml é a que faz sentido deixar no lavatório se já usas este gesto quase todos os dias. Pensa sobretudo no tipo de maquilhagem que tiras. Para uma base leve ou um dia em que praticamente só usaste batom, começa com um disco humedecido e passa-o sem esfregar. Se usas máscara resistente à água e precisas de insistir junto às pestanas, vale a pena escolher uma fórmula com essa indicação expressa.",
+    factos: [["Volume","700 ml"],["Zonas","rosto, olhos e lábios"],["Enxaguamento","dispensável segundo a Garnier"]],
+    compraSe: "queres a versão clássica num frasco grande para uso regular em casa.",
+    evitaSe: "procuras um frasco de viagem ou uma fórmula bifásica para retirar maquilhagem resistente à água.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.garnier.pt/as-nossas-marcas/skin-active/familia-micelar/agua-micelar-tudo-em-1"}
+  },
+  {
+    slug: "nivea-micelar-skin-glow",
+    asin: "B0D2XQ4VDX",
+    nome: "Nivea Água Micelar Bifásica Skin Glow 400 ml",
+    categoria: "agua-micelar",
+    papel: "Para maquilhagem resistente à água",
+    porque: "Quando o rímel fica no disco só depois da terceira passagem, convém resolver o problema na escolha do desmaquilhante, antes de começares a esfregar os olhos. A Nivea indica a Skin Glow bifásica para maquilhagem resistente à água. Como são duas fases, agita o frasco antes de molhares o disco para as misturar. A marca destaca também as vitaminas C e E na fórmula. Para decidir entre esta e uma água micelar clássica, daria mais peso ao tipo de maquilhagem que usas do que à lista de vitaminas. Se pintas as pestanas com frequência e a tua máscara é resistente à água, a diferença está na remoção. Para um dia sem maquilhagem, uma fórmula simples pode servir perfeitamente.",
+    factos: [["Volume","400 ml"],["Fórmula","bifásica"],["Indicação da marca","maquilhagem resistente à água"]],
+    compraSe: "usas frequentemente maquilhagem resistente à água e gostas de uma fórmula bifásica.",
+    evitaSe: "só queres uma água micelar simples para retirar maquilhagem ligeira e preferes dispensar o gesto de agitar.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.nivea.es/productos/agua-micelar-con-serum-skin-glow-40060000731560244.html"}
+  },
+  {
+    slug: "isdin-micellar-solution",
+    asin: "B0771RDWY3",
+    nome: "ISDIN Micellar Solution 400 ml",
+    categoria: "agua-micelar",
+    papel: "Para limpar rosto, olhos e lábios com o mesmo frasco",
+    porque: "A ISDIN propõe uma solução para os três pontos onde costumamos retirar maquilhagem, rosto, olhos e lábios. A marca sugere mudar de disco entre zonas, um pormenor útil se queres evitar espalhar restos de batom ou rímel pelo resto do rosto. Esta é uma alternativa de 400 ml para quem quer um produto que já tem instruções claras para esse gesto. A marca apresenta-o como um cuidado sem enxaguamento. Se a tua rotina já funciona com uma água micelar clássica e preferes comprar em formato maior, compara primeiro o volume. Se o que te faz escolher é a limpeza das três zonas com poucos passos, o tamanho intermédio pode ser mais fácil de acabar e de guardar.",
+    factos: [["Volume","400 ml"],["Zonas","rosto, olhos e lábios"],["Enxaguamento","dispensável segundo a ISDIN"]],
+    compraSe: "já procuravas uma solução micelar da ISDIN para desmaquilhar rosto, olhos e lábios.",
+    evitaSe: "preferes um frasco maior e a tua prioridade é uma fórmula clássica para usar todos os dias.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.isdin.com/pt/p/micellar-solution-400-ml/2970"}
+  },
+  {
+    slug: "cerave-agua-micelar-hidratante",
+    asin: "B07HB7G4JP",
+    nome: "CeraVe Água Micelar Hidratante 295 ml",
+    categoria: "agua-micelar",
+    papel: "Para quem prefere desmaquilhar sem perfume",
+    porque: "É uma escolha fácil de reconhecer pela indicação «sem perfume». A CeraVe lista também niacinamida, glicerina e três ceramidas na fórmula e apresenta-a para todos os tipos de pele. O frasco de 295 ml é o menor das quatro escolhas. Tem interesse se queres experimentar uma nova fórmula sem reservar grandes volumes no lavatório. Se costumas usar maquilhagem ligeira, o foco da decisão pode ser simplesmente o conforto da limpeza e a ausência de perfume. Quando o objetivo principal é tirar uma máscara resistente à água, começa pelas instruções de remoção do próprio rímel e escolhe o desmaquilhante por esse critério. A composição ajuda a decidir entre fórmulas parecidas depois de resolveres essa questão.",
+    factos: [["Volume","295 ml"],["Perfume","sem perfume"],["Com","niacinamida e três ceramidas, segundo a CeraVe"]],
+    compraSe: "procuras uma fórmula sem perfume e preferes começar por um frasco mais pequeno.",
+    evitaSe: "o que te falta é um desmaquilhante especificamente bifásico para a tua maquilhagem resistente à água.",
+    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.cerave.pt/todos-os-produtos/agua-micelar"}
   }
 ];

@@ -6912,5 +6912,68 @@ module.exports = [
     "ultima_validacao": "2026-12-05",
     "status": "confirmado",
     "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Maison826 Pedro Remy",
+    "slug": "maison826-pedro-remy-braga",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Praceta João XXI 826, 4715-036 Braga",
+    "codigo_postal": "4715-036",
+    "telefone": "+351 253 610 300",
+    "website": "https://www.pedroremy.com/",
+    "coords": [41.546788, -8.4190276],
+    "horario": "Ter-Sáb 9h-13h, 15h-19h",
+    "horario_fonte": { "nome": "Site do salão", "data": "2026-12-07", "url": "https://www.pedroremy.com/contato" },
+    "fontes": [
+      "Site do salão (morada, telefone e horário, a 2026-12-07): https://www.pedroremy.com/contato",
+      "Site do salão (coordenadas na ficha estruturada e coleção de mulher): https://www.pedroremy.com/",
+      "Código postal da Avenida João XXI, números pares até 826: https://www.codigo-postal.pt/4715-036/",
+      "Ficha pública com referência às avaliações do Google: https://esteticaperto.com/cabeleireiros/braga/maison826-pedro-remy/"
+    ],
+    "ultima_validacao": "2026-12-07",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Hair Core",
+    "slug": "hair-core-braga",
+    "city": "Braga",
+    "zone": null,
+    "morada": "Largo de São João do Souto 14, 4700-326 Braga",
+    "codigo_postal": "4700-326",
+    "telefone": "+351 932 342 673",
+    "booking": "https://www.fresha.com/pt/a/hair-core-braga-largo-de-sao-joao-do-souto-14-l29og8i3",
+    "coords": [41.5503234, -8.4248373],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Fresha, ficha do salão (morada, corte feminino e marcação a 2026-12-07): https://www.fresha.com/pt/a/hair-core-braga-largo-de-sao-joao-do-souto-14-l29og8i3",
+      "Local Portugal (telefone, coordenadas e referência à ficha Google): https://localportugal.net/empresa/haircore-braga",
+      "Ficha de serviços Fresha (código postal): https://www.fresha.com/lp/pt-PT/tt/women%27s-haircut/pt-braga"
+    ],
+    "ultima_validacao": "2026-12-07",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Marias Studio Viseu",
+    "slug": "marias-studio-viseu",
+    "city": "Viseu",
+    "zone": null,
+    "morada": "Rua Alexandre Herculano 192, 3500-035 Viseu",
+    "codigo_postal": "3500-035",
+    "telefone": "+351 968 623 737",
+    "booking": "https://www.fresha.com/a/marias-viseu-rua-alexandre-herculano-192-hx49x0d5",
+    "coords": [40.65198898, -7.9160676],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Fresha, ficha do salão (morada, coordenadas, cortes, coloração, penteados e marcação a 2026-12-07): https://www.fresha.com/a/marias-viseu-rua-alexandre-herculano-192-hx49x0d5",
+      "Ficha pública (código postal, telefone e referência às avaliações do Google): https://esteticaperto.com/unhas-de-gel/viseu/marias-studio-viseu/"
+    ],
+    "ultima_validacao": "2026-12-07",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
   }
 ];

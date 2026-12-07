@@ -279,6 +279,10 @@ O piloto abrange as quatro fichas de Albufeira. Antes da alteração, as quatro 
 - Rever aos 7 dias (12/12) e aos 30 dias (04/01/2027). Registar datas, visitas, cliques por tipo e por 100 visitas, e a decisão de manter, ajustar ou alargar. Se houver pouco tráfego, indicar o tamanho da amostra e continuar a medir. Comparar com as fichas de Lagos e Portimão como referência de contexto, tendo em conta diferenças de cidade e de oferta.
 - Ver também os cliques para a Amazon do guia (`amazon/article/melhor-mascara-de-cabelo/…`) e as comissões gerais do identificador `mundodela-21`. O fluxo atual mede a saída do perfil para o guia e os cliques do guia para a Amazon de forma agregada. A atribuição de compras a estes perfis exigiria medição adicional. Os resultados do piloto ficam por recolher.
 
+## Diretório: primeira ronda por sinais de procura (07/12)
+
+Braga e Viseu tiveram, respetivamente, 119 e 129 impressões no retrato inicial do Search Console. A ronda acrescenta Maison826 Pedro Remy e Hair Core em Braga, e Marias Studio Viseu em Viseu. Os três tinham serviços de cabelo para mulher e ainda não constavam do diretório. Para priorizar os candidatos, usámos referências públicas às avaliações no Google de cerca de 169, 107 e 73, respetivamente. São contagens observadas em diretórios que citam o Google, não volumes de pesquisa por salão. Confirmámos as fichas com os sites do salão ou de marcação e registámos as fontes nos dados. O horário de Hair Core e Marias ficou por preencher por haver divergências entre as fontes. O diretório passa de 258 para 261 salões em 50 cidades.
+
 ## Estrutura
 
 | Caminho | Papel |

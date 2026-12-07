@@ -24,8 +24,9 @@ Depois (decisão do utilizador, 29/11, já preparado no código): o diretório a
 - Tratamento: **por tu**, português europeu. Nunca «você». Legais neutros.
 - Identidade visual (**rascunho de 27/11/2026, por aprovar**): clara e quente, para se distinguir do tema escuro e masculino do diretório dos homens.
   - Fundo marfim rosado `#F6ECE6`, cartões `#FDF8F5`, texto café `#231815`, texto secundário `#5A4640`.
-  - Acento pau-rosa `#8E3F43` (botões e links), dourado `#A6772D` só em detalhes.
+  - Acento pau-rosa `#8E3F43` (botões e links). Em fundo claro, usar o dourado escuro `#8A5A1F` nas etiquetas editoriais.
   - **Ameixa `#3A2227`** (29/11, direção aprovada pelo utilizador): cabeçalho, rodapé e hero da homepage, com texto creme `#FBF6F2` e destaques rosa-claro `#E3B9AE`. Dá o ar elegante sem cair no "tudo cor-de-rosa".
+  - **Dourado champanhe `#D8B77E`** (07/12, aprovado): nas etiquetas curtas sobre ameixa, como «Pronta para marcar?», e no sufixo `.pt` da marca. Reservar o creme para os títulos principais e o rosa para os botões principais sobre ameixa. A cor deve ajudar a ler a hierarquia da página, sem acrescentar ornamentos.
   - Títulos Playfair Display, corpo Plus Jakarta Sans (fontes locais).
 - Marca (29/11): **Mundo Dela**, marca própria, sem ligação visível ao OndeCortar. Texto: "Mundo Dela"; logótipo de texto "MundoDela.pt" com ".pt" em destaque; símbolo provisório "M" creme sobre pau-rosa.
 

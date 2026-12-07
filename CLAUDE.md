@@ -4,6 +4,10 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 
 > **Quem chega agora:** começa pelo [README.md](README.md) (como o projeto funciona, comandos, publicar, tarefas comuns, armadilhas). Este ficheiro é o diário do projeto: decisões do utilizador (o dono), regras e estado. As secções estão por tema e, dentro de cada uma, por data; o que está **a negrito com data** é decisão dele e não se desfaz sem lhe perguntar.
 
+## Opinião e decisões (07/12)
+
+**O dono do projeto quer uma opinião franca em cada pedido.** Se uma proposta prejudicar a experiência, a marca ou o negócio, diz onde discordas, explica porquê e recomenda uma alternativa concreta. Quando houver números verificados que ajudem a decidir, apresenta-os. Explica também o motivo quando concordares.
+
 ## 🔎 Revisão um a um (desde 05/12)
 
 Pedido do utilizador (05/12): "quero qualidade, não quantidade", e rever os guias "um a um". Para cada guia: `node scripts/ver-guia.js <slug>` imprime a entrada, as secções, a FAQ, os cartões (papel, porque, compra/evita, factos) e o teste em texto simples. Lê-se frase a frase contra a ficha e corrigem-se **só** erros de facto, contradições e afirmações sem fonte (a regra "artigo que já traz cliques não se mexe" deixa corrigir erros). Depois, build normal (o texto mudou), `npm test`, commit, push e confirmar no ar.

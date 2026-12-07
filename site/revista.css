@@ -153,7 +153,7 @@ main .rv-themes a:hover { color: var(--rv-rose); text-decoration: underline; tex
 .rv-sec--band .rv-sec-head { border-bottom-color: var(--rv-line-plum); }
 .rv-sec--band .rv-sec-head h2 { color: var(--rv-cream); }
 .rv-sec--band .rv-sec-meta { color: var(--rv-blush-mute); }
-.rv-sec--band .rv-sec-n { color: var(--rv-blush); }
+.rv-sec--band .rv-sec-n { color: var(--gold-on-plum); }
 .rv-sec--band .m-mono--xs { box-shadow: 0 0 0 2px var(--rv-plum), 0 0 0 3px var(--rv-gold-line); }
 .rv-band-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: clamp(36px, 4vw, 48px) clamp(20px, 2.4vw, 32px); margin: 0; padding: 0; list-style: none; }
 .rv-story--band .rv-story-media { aspect-ratio: 4 / 5; margin: 0 0 18px; background: #4a2e33; }
@@ -426,7 +426,7 @@ main .rv-toc a:hover, main .rv-toc a.is-active { color: var(--rv-ink); }
 main a.rv-more-all { color: var(--rv-blush); }
 .rv-more-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3vw, 48px); }
 .rv-story--more .rv-story-media { aspect-ratio: 1; margin: 0 0 20px; background: #4a2e33; }
-.rv-story--more .rv-kicker { color: var(--rv-blush); }
+.rv-story--more .rv-kicker { color: var(--gold-on-plum); }
 .rv-story--more .rv-story-title { font-size: clamp(1.25rem, 1.8vw, 1.55rem); line-height: 1.18; color: var(--rv-cream); }
 .rv-story--more .rv-by { color: var(--rv-blush-mute); }
 main .rv-more .rv-story:hover .rv-story-title a { text-decoration-color: var(--rv-blush); }

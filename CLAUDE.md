@@ -8,6 +8,29 @@ Site **para mulheres** (nasceu a 27/11 como lado feminino do OndeCortar.pt; proj
 
 **O dono do projeto quer uma opinião franca em cada pedido.** Se uma proposta prejudicar a experiência, a marca ou o negócio, diz onde discordas, explica porquê e recomenda uma alternativa concreta. Quando houver números verificados que ajudem a decidir, apresenta-os. Explica também o motivo quando concordares.
 
+## Crescimento: primeiro retrato de dezembro
+
+**07/12/2026.** Números lidos na propriedade de domínio [mundodela.pt no Search Console](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Amundodela.pt), pesquisa Web. A [estratégia de crescimento](PRODUCT.md#estratégia-de-crescimento) define como usar estes dados.
+
+| Janela mostrada no relatório | Cliques | Impressões | CTR | Posição média |
+|---|---:|---:|---:|---:|
+| Vista de 7 dias, dados apresentados de 30/11 a 05/12 | 13 | 1,44 mil | 0,9% | 15,9 |
+| Últimas 24 h, de 06/12 a 07/12 | 6 | 474 | 1,3% | 17,5 |
+
+| Página | 7 dias, cliques / impressões | 24 h, cliques / impressões |
+|---|---:|---:|
+| Alternativas ao Dyson Airwrap | 4 / 218 | 2 / 72 |
+| Melhor secador de cabelo | 4 / 313 | 0 / 75 |
+| Melhor óleo de cabelo | 3 / 71 | 1 / 27 |
+| Cabeleireiros em Viseu | 0 / 129 | 0 / 29 |
+| Cabeleireiros em Braga | 0 / 119 | 0 / 33 |
+
+Há um sinal inicial de procura. Os três guias de cabelo da tabela concentraram 11 dos 13 cliques na vista de sete dias. A recomendação é verificar primeiro as saídas para a Amazon no Airwrap, que teve cliques nas duas janelas, e ler as consultas do secador antes de decidir se faz sentido rever o título ou o conteúdo. Na maquilhagem, os cinco guias mais recentes trouxeram 25 produtos ao catálogo. A leitura de indexação e desempenho por guia fica para a próxima revisão.
+
+**Por recolher:** consultas e posições por página do secador, Viseu e Braga, saídas para a Amazon no Airwrap e resultados do identificador `mundodela-21`. Próxima leitura proposta em 14/12, comparando janelas completas equivalentes. O piloto de Albufeira tem revisão própria em 12/12 e 04/01/2027.
+
+**Secador, revisão factual de 07/12 preparada localmente.** A secção sobre leveza fica no guia existente enquanto falta a leitura da consulta específica. A [ficha da Cecotec](https://cecoshowcase-prod.s3.eu-west-1.amazonaws.com/document/f9e5ee69_Cecotec_HairDryers_2026_EN.pdf#page=38) distingue 430 g na Berry de 440 g na Mint. A variante já ligada no catálogo é a Berry. A [ficha do Remington D3198](https://uk.remington-europe.com/ionic-dry-hair-dryer-d3198-uk) confirma 2200 W e os ajustes, sem indicar os 580 g antes citados. A [ficha do D1500](https://pt.remington-europe.com/produtos/d1500-secador-compacto-on-the-go-2000) confirma 2000 W, formato dobrável e duas posições combinadas. A secção usa os três produtos existentes.
+
 ## 🔎 Revisão um a um (desde 05/12)
 
 Pedido do utilizador (05/12): "quero qualidade, não quantidade", e rever os guias "um a um". Para cada guia: `node scripts/ver-guia.js <slug>` imprime a entrada, as secções, a FAQ, os cartões (papel, porque, compra/evita, factos) e o teste em texto simples. Lê-se frase a frase contra a ficha e corrigem-se **só** erros de facto, contradições e afirmações sem fonte (a regra "artigo que já traz cliques não se mexe" deixa corrigir erros). Depois, build normal (o texto mudou), `npm test`, commit, push e confirmar no ar.

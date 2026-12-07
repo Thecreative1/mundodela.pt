@@ -57,17 +57,18 @@ module.exports = [
     nome: "Cecotec DryNova 3in1",
     categoria: "secadores",
     papel: "Pequeno e leve, ao estilo Dyson",
-    porque: "Pequeno, leve e com um motor de alta velocidade: seca com mais ar e menos calor, a ideia dos secadores ao estilo Dyson, sem o preço de um Dyson. Traz uma escova para dar volume à raiz.",
+    porque: "A Cecotec indica 430 g para a versão Berry. É compacto e traz difusor, concentrador e uma escova para dar volume à raiz.",
     factos: [
       ["Potência", "1600 W"],
       ["Motor", "sem escovas (brushless), 110 000 rpm"],
       ["Ajustes", "2 velocidades e 4 temperaturas, incluindo ar frio"],
       ["Acessórios", "difusor, concentrador e escova de volume para a raiz"],
       ["Iões", "sim (gerador de iões)"],
+      ["Peso", "430 g na versão Berry, segundo a Cecotec"],
       ["Tamanho", "compacto: cerca de 24 cm de altura, segundo a Cecotec"]
     ],
     compraSe: "queres um secador leve e pequeno, gostas da ideia dos secadores de alta velocidade e não queres pagar por um Dyson.",
-    evitaSe: "esperas o mesmo que um Dyson: a semelhança é a tecnologia, não o resultado. Com 1600 W aquece menos do que os de 2300–2400 W, por isso em cabelo muito grosso pode demorar mais.",
+    evitaSe: "queres cilindros que enrolem o cabelo para fazer caracóis. Os três acessórios servem para dirigir ou espalhar o ar e dar volume à raiz.",
     fonte: { data: "2026-11-27", vendedor: "Amazon" }
   },
   {
@@ -94,18 +95,17 @@ module.exports = [
     asin: "B08DJ18C85",
     nome: "Remington Ionic Dry 2200 (D3198)",
     categoria: "secadores",
-    papel: "Leve, simples e sem surpresas",
-    porque: "Leve na mão e sem botões a mais: seca, tem ar frio e traz difusor e concentrador. Para quem quer um secador que simplesmente funciona, todos os dias.",
+    papel: "Simples, com difusor e concentrador",
+    porque: "Tem ajustes separados de temperatura e velocidade, botão de ar frio e dois acessórios na caixa. Podes alternar entre secar com difusor e trabalhar madeixa a madeixa.",
     factos: [
       ["Potência", "2200 W"],
       ["Ajustes", "3 temperaturas e 2 velocidades, com jato de ar frio"],
       ["Acessórios", "concentrador e difusor"],
       ["Iões", "sim"],
-      ["Peso", "580 g, segundo a ficha técnica"],
       ["Cabo", "1,8 m, com argola para pendurar"],
       ["Filtro", "grelha de trás amovível, para limpar"]
     ],
-    compraSe: "queres um secador leve e sem complicações para o dia a dia, com difusor para os dias de ondas ou caracóis.",
+    compraSe: "queres um secador para o dia a dia, com controlo separado da temperatura e da velocidade e difusor para ondas ou caracóis.",
     evitaSe: "tens muito cabelo, comprido e grosso, e secas todos os dias: o [[remington-proluxe|PROluxe]] tem mais potência e um cabo mais comprido.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
@@ -126,7 +126,7 @@ module.exports = [
       ["Extras", "cabo giratório 360°, argola para pendurar e bolsa para guardar"]
     ],
     compraSe: "tens caracóis ou ondas, usas difusor quase sempre e queres afinar o calor e a velocidade em vez de secar no máximo.",
-    evitaSe: "queres um secador leve: a ficha técnica indica 930 g, bem mais do que os 580 g do [[remington-ionic-dry-2200|Ionic Dry 2200]]. Se só secas e pronto, os acessórios a mais ficam na gaveta.",
+    evitaSe: "queres um secador leve: a ficha técnica indica 930 g. Se costumas usar só um difusor, confirma se vais aproveitar os acessórios adicionais.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {

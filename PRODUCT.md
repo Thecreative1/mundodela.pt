@@ -45,3 +45,16 @@ Depois (decisão do utilizador, 29/11, já preparado no código): o diretório a
 - Procura primeiro, página depois.
 - Páginas estáticas sem framework; HTML/CSS puro.
 - Mobile importa tanto como desktop.
+
+## Estratégia de crescimento
+
+A prioridade é transformar pesquisa orgânica em ações úteis. Na revista, ajudar a escolher e medir se a leitora segue para o produto. No diretório, facilitar o contacto com o salão e medir se o perfil também desperta interesse por um guia. O [primeiro retrato e as decisões em curso](CLAUDE.md#crescimento-primeiro-retrato-de-dezembro) ficam no diário do projeto.
+
+| Frente | Decisão de trabalho | Como avaliar |
+|---|---|---|
+| Revista e loja | Começar pelo guia de alternativas ao Airwrap. Rever no telemóvel a passagem da recomendação para o produto e confirmar se o link abre o modelo certo. | Search Console para a chegada do Google, GoatCounter para as saídas para a Amazon e Afiliados Amazon para encomendas e comissões do identificador `mundodela-21`. |
+| Oportunidade de pesquisa | No secador, abrir as consultas da própria página e ver onde se concentram as impressões e quais as posições. Aplicar a mesma leitura a Viseu e Braga. | Comparar as mesmas pesquisas e páginas em períodos completos de sete dias. Usar as últimas 24 horas como sinal complementar. |
+| Maquilhagem | Acompanhar os cinco guias recentes. Verificar indexação e eventos de saída antes de decidir o próximo lote. Usar sempre o Radar para novos produtos, com números de procura e vendas confirmados, e cumprir as regras editoriais. | Impressões, cliques do Google e saídas para a Amazon por guia. Comissões no relatório de afiliados, com a atribuição disponível. |
+| Diretório | Acompanhar o piloto de quatro perfis em Albufeira. Em futuras rondas, combinar cidades turísticas fora de Lisboa e Porto com localidades menos cobertas no continente, na Madeira e nos Açores. | Visitas por perfil, ações de contacto e direções, e cliques para a revista por 100 visitas. Confirmar os dados de cada salão e manter a inclusão gratuita. |
+
+Na revisão semanal, registar a janela de datas, as contagens e a decisão sobre cada frente. Distinguir cliques da pesquisa, saídas para a Amazon, encomendas e comissões. Com poucas visitas, registar a dimensão da amostra e continuar a medir. Tratar os resultados do piloto de Albufeira segundo as datas e métricas já definidas no diário.

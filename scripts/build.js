@@ -32,6 +32,41 @@ const ARTIGOS = fs.readdirSync(path.join(__dirname, "data", "artigos"))
 // Categorias da loja. `tema` (data/categorias.js) agrupa a loja quando houver mais de um.
 // `plural` é como o fim de cada guia fala da categoria ("Queres ver só os secadores, lado a lado?").
 const CATEGORIAS = {
+  "corretores-de-olheiras": {
+    tema: "maquilhagem",
+    titulo: "Corretores de olheiras",
+    plural: "os corretores",
+    lead: "Cinco corretores para olheiras e imperfeições. Aprende a escolher o tom, a dosear a cobertura e a perceber se te faz falta um corretor de cor.",
+    guia: "corretor-de-olheiras"
+  },
+  "fixadores-de-maquilhagem": {
+    tema: "maquilhagem",
+    titulo: "Sprays fixadores de maquilhagem",
+    plural: "os fixadores",
+    lead: "Cinco fixadores comparados por acabamento, formato e ocasião. Vê quando um spray mate ou de acabamento natural faz sentido.",
+    guia: "spray-fixador-de-maquilhagem"
+  },
+  "blushes": {
+    tema: "maquilhagem",
+    titulo: "Blushes",
+    plural: "os blushes",
+    lead: "Cinco blushes em pó, stick e líquido. Aprende a controlar a quantidade, a escolher a cor e a combinar o acabamento com a tua base.",
+    guia: "blush"
+  },
+  "bases-de-maquilhagem": {
+    tema: "maquilhagem",
+    titulo: "Bases de maquilhagem",
+    plural: "as bases",
+    lead: "Compara cinco bases e séruns com cor por tom, subtom, acabamento e cobertura. Vê como testar junto ao maxilar antes de comprar.",
+    guia: "base-de-maquilhagem"
+  },
+  "glosses-de-labios": {
+    tema: "maquilhagem",
+    titulo: "Glosses de lábios",
+    plural: "os glosses",
+    lead: "Cinco glosses, do transparente à cor e ao efeito de volume. Vê como escolher e reaplicar sem perder o contorno.",
+    guia: "gloss-de-labios"
+  },
   "cremes-de-corpo": {
     tema: "pele",
     titulo: "Cremes de corpo",
@@ -278,7 +313,8 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
   "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "ghd", "Redken", "BaByliss", "Shark",
   "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
-  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden"].sort((a, b) => b.length - a.length);
+  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden",
+  "Catrice", "Essence", "NYX Professional Makeup", "Urban Decay", "Revolution Beauty", "KIKO Milano", "Wet n Wild", "e.l.f."].sort((a, b) => b.length - a.length);
 function marcaDe(p) {
   const m = MARCAS.find((x) => p.nome.startsWith(x + " "));
   if (!m) throw new Error(`${p.slug}: marca desconhecida em "${p.nome}" (juntar a MARCAS no build)`);

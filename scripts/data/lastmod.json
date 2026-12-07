@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "daea749f92d6dfb362163df3b0c9988cccfc0538",
+    "hash": "9930b9927de2f3709e9145f452dc20b67891fe2b",
     "date": "2026-12-06"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -388,8 +388,8 @@
     "date": "2026-12-05"
   },
   "revista/index.html": {
-    "hash": "7bd83c45c4797dc22a82875db7a5c1c72815e297",
-    "date": "2026-12-06"
+    "hash": "2929af96f9003f14e8d581780a9368d21844a380",
+    "date": "2026-12-07"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
     "hash": "25a17806ac0062dc56cacf32c64138f08df97ecd",
@@ -564,15 +564,15 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "db90204d49d9852802b566d0981793a47749772f",
-    "date": "2026-12-06"
+    "hash": "ea3b6b966dccdb8e44b74902d01fdf3f0f2cac84",
+    "date": "2026-12-07"
   },
   "revista/prendas-de-natal-para-mulher/index.html": {
     "hash": "c575b461d6142811da074b7dbb08ba26016408ab",
     "date": "2026-12-02"
   },
   "autoras/index.html": {
-    "hash": "f8c1ffe0bb1c2e467c015d17bb04b0f8e4e5b737",
+    "hash": "96aaa77fb1c9c6c25cbaaa2fb1cdf89d5bd559fb",
     "date": "2026-12-06"
   },
   "autoras/helena-valmont/index.html": {
@@ -580,8 +580,8 @@
     "date": "2026-12-06"
   },
   "autoras/sofia-almeida/index.html": {
-    "hash": "4acdacbfcffbb99a63b6994a4877af8df0f77868",
-    "date": "2026-12-05"
+    "hash": "07bac427f04119b85c5d648326517d84da48bee3",
+    "date": "2026-12-06"
   },
   "revista/cosmetica-coreana/index.html": {
     "hash": "2296794cbcaff72d7a975a549689d2351a3da924",
@@ -1354,5 +1354,25 @@
   "revista/penteado-para-festa-cabelo-solto-ou-apanhado/index.html": {
     "hash": "c04738246790cdb0cd342fb64d0f5893e9b8d3cd",
     "date": "2026-12-06"
+  },
+  "revista/base-de-maquilhagem/index.html": {
+    "hash": "bf3b877439a1d529afc928b28aeda0785baf9de8",
+    "date": "2026-12-07"
+  },
+  "revista/blush/index.html": {
+    "hash": "4d4df60e6f2642ae2cbd356ab6b773bbcdd3c169",
+    "date": "2026-12-07"
+  },
+  "revista/corretor-de-olheiras/index.html": {
+    "hash": "8d9642fd0eb45a710e958e3d2a09824a17559237",
+    "date": "2026-12-07"
+  },
+  "revista/gloss-de-labios/index.html": {
+    "hash": "585ed43143f8887f4379d458b5cf61345944cc61",
+    "date": "2026-12-07"
+  },
+  "revista/spray-fixador-de-maquilhagem/index.html": {
+    "hash": "6e4ed51dd8a3598b3c519fb351eb22e797ae6fe3",
+    "date": "2026-12-07"
   }
 }

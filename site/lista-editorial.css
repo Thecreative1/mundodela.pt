@@ -1,0 +1,13 @@
+.rv-shopping-list { list-style: none; padding: 0; margin: 24px 0 0; }
+.rv-shopping-list > li {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 32px);
+  padding: 22px 0;
+  border-top: 1px solid var(--rv-line);
+  scroll-margin-top: 5rem;
+}
+.rv-shopping-list .m-foto { flex: 0 0 clamp(80px, 16vw, 130px); margin: 0; }
+.rv-shopping-list .m-foto img { display: block; width: 100%; height: auto; max-height: 135px; object-fit: contain; }
+.rv-grid .rv-shopping-list h3 { margin: 0 0 4px; }
+.rv-grid .rv-shopping-list p { margin: 0 0 10px; color: var(--rv-soft); }

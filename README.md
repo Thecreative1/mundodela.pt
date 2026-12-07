@@ -2,7 +2,7 @@
 
 Site para mulheres, em português europeu, com três partes:
 
-- **Revista** (`revista/`): guias de compra de cabelo, unhas e pele ("os melhores X"), assinados por três autoras.
+- **Revista** (`revista/`): guias de compra e peças editoriais de cabelo, maquilhagem, unhas e pele, incluindo a rubrica Estilo das Estrelas.
 - **Loja** (`loja/`): os produtos dos guias, com links de afiliado da Amazon.es.
 - **Diretório** (`cabeleireiros/`): cabeleireiros confirmados um a um em 10 cidades, com mapa.
 
@@ -14,6 +14,8 @@ Site para mulheres, em português europeu, com três partes:
 > 3. **[`EDITORIAL.md`](EDITORIAL.md)**: como se escreve (tom, rigor, expressões proibidas e o controlo de qualidade antes de publicar).
 >
 > O [`PRODUCT.md`](PRODUCT.md) descreve o público e a identidade visual.
+
+Para criar uma peça da rubrica de Amália Belmonte, segue [Como publicar o próximo artigo de Estilo das Estrelas](ESTILO-DAS-ESTRELAS.md). O guia inclui o piloto, o registo de direitos de imagem, a lista de compras e as verificações em produção.
 
 ---
 

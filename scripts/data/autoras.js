@@ -45,6 +45,18 @@ module.exports = [
     cor: "#3a2227"
   },
   {
+    slug: "amalia-belmonte",
+    nome: "Amália Belmonte",
+    iniciais: "AB",
+    papel: "Estilo das Estrelas",
+    temas: [],
+    especialidades: ["Maquilhagem de celebridades", "Cabelo e unhas", "Moda e acessórios"],
+    apresentacao: `<p>Amália Belmonte assina <a href="../../revista/estilo-das-estrelas/">Estilo das Estrelas</a>. O ponto de partida pode ser tão pequeno como a dobra de uma manga ou a luz que fica na face quando alguém se vira para a câmara. A seguir vem a pergunta que interessa ao espelho de casa: como se faz?</p>
+<p>«A elegância não tem de custar uma fortuna.» Nas peças da Amália, há sempre lugar para o batom que já tens, para outra maneira de prender o cabelo ou para uma boa razão para guardar o dinheiro.</p>`,
+    estilo: "Observa um detalhe de luz, corte ou proporção e explica como o adaptar. Atribui os produtos usados numa ocasião à fonte e à data. As sugestões da redação entram junto do gesto que ajudam a reproduzir.",
+    cor: "#54323b"
+  },
+  {
     slug: "duarte-vale",
     nome: "Duarte Vale",
     iniciais: "DV",

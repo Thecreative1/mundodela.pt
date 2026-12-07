@@ -11,6 +11,13 @@ const DIR = require("./lib/diretorio.js");
 // Fichas do diretório (hoje só cabeleireiros; o tipo de cada uma vem de `categorias`, ver data/categorias.js).
 const FICHAS = require("./data/cabeleireiros.js").filter((c) => c.mostrar_no_mapa !== false && c.status === "confirmado");
 const { TEMAS } = require("./data/categorias.js");
+const { validarImagemEditorial } = require("./lib/imagens-editoriais.js");
+const RUBRICAS = {
+  "estilo-das-estrelas": {
+    nome: "Estilo das Estrelas",
+    descricao: "Um corte de cabelo, a curva de um delineado, a forma de usar um lenço. Amália Belmonte olha de perto para o estilo das celebridades e mostra como o podes adaptar ao teu."
+  }
+};
 // Tema de um artigo ou de uma categoria da loja (sem o campo, é cabelo). Um tema que não existe pára o build.
 const temaDe = (x) => {
   const t = x.tema || "cabelo";
@@ -32,6 +39,13 @@ const ARTIGOS = fs.readdirSync(path.join(__dirname, "data", "artigos"))
 // Categorias da loja. `tema` (data/categorias.js) agrupa a loja quando houver mais de um.
 // `plural` é como o fim de cada guia fala da categoria ("Queres ver só os secadores, lado a lado?").
 const CATEGORIAS = {
+  iluminadores: {
+    tema: "maquilhagem",
+    titulo: "Iluminadores de rosto",
+    plural: "os iluminadores",
+    lead: "Para dar um toque de luz ao alto da face. Vê o tom, a textura e onde aplicar o iluminador no nosso tutorial.",
+    guia: "maquilhagem-jennifer-lopez"
+  },
   "corretores-de-olheiras": {
     tema: "maquilhagem",
     titulo: "Corretores de olheiras",
@@ -256,7 +270,7 @@ function ligarProdutos(html, ctx) {
     if (!p) throw new Error(`Menção a um produto que não existe: [[${slug}|${txt}]]`);
     if ((ctx.naPagina || []).includes(slug)) return `<a href="#${slug}">${txt}</a>`;
     const g = guiaDaCategoria(p.categoria);
-    if (!g || !g.escolhas.includes(slug)) throw new Error(`Menção a "${slug}": o produto não está no guia da categoria dele`);
+    if (!g || !(g.escolhas?.includes(slug) || (g.editorial && g.seccoes.some((s) => s.produto === slug)))) throw new Error(`Menção a "${slug}": o produto não está no guia da categoria dele`);
     return `<a href="${ctx.root}revista/${g.slug}/#${slug}">${txt}</a>`;
   });
 }
@@ -468,6 +482,14 @@ ${linhas}
 // Secções do guia: `foto` (fotografia editorial no topo), `destaque` (frase do próprio texto, em grande, a seguir)
 // e `estilo: "nota"` (caixa, para saúde e avisos).
 // `src600`: versão de 600 px para o telemóvel (srcset); o build recusa se o ficheiro não existir.
+function creditoImagem(f) {
+  if (!f.direitos) return esc(f.credito);
+  const d = f.direitos;
+  const origem = d.tipo === "fotografia"
+    ? `<a href="${esc(d.fonte)}">${esc(d.autor)}</a> · <a rel="license" href="${esc(d.urlLicenca)}">${esc(d.licenca)}</a>. ${esc(d.alteracoes)}`
+    : `Demonstração gerada por IA para ${esc(d.autor)}.`;
+  return `${esc(f.legenda)} <span>${origem}</span>`;
+}
 const fotoSeccao = (f) => {
   const miniatura = f.src480 || f.src600;
   if (miniatura && !fs.existsSync(path.join(SITE, miniatura))) throw new Error("Foto em falta: site/" + miniatura);
@@ -475,11 +497,12 @@ const fotoSeccao = (f) => {
   return `
     <figure class="m-figure">
       <img src="../../${f.src}"${srcset} width="${f.largura}" height="${f.altura}" alt="${esc(f.alt)}" loading="lazy" decoding="async" />
-      <figcaption>${esc(f.credito)}</figcaption>
+      <figcaption>${creditoImagem(f)}</figcaption>
     </figure>`;
 };
 const seccaoHtml = (s, ctx) => `  <section id="${s.id}" class="m-section m-section--n${s.estilo ? " m-section--" + s.estilo : ""}">
-    <h2>${esc(s.titulo)}</h2>${s.foto ? fotoSeccao(s.foto) : ""}${ligarProdutos(s.html, ctx)}
+    <h2>${esc(s.titulo)}</h2>${s.foto ? fotoSeccao(s.foto) : ""}${ligarProdutos(s.html, ctx)}${s.produto ? `
+    <p class="rv-editorial-buy"><a href="${amazonUrl(produto(s.produto).asin)}" ${AMAZON_REL} aria-label="${esc(produto(s.produto).nome)}: ver preço na Amazon.es">Ver preço na Amazon.es <span aria-hidden="true">↗</span></a></p>` : ""}
   </section>${s.destaque ? `
   <aside class="m-pull" aria-hidden="true"><p>${esc(s.destaque)}</p></aside>` : ""}`;
 
@@ -527,6 +550,7 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
+  "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",
   "imagens/revista/mascara-tecido-rosto.jpg": "24% 50%",
   "imagens/revista/creme-rosto-fundo-claro.jpg": "42% 40%",
   "imagens/revista/olheira-luz-quente.jpg": "40% 50%",
@@ -553,11 +577,18 @@ function renderArtigo(a) {
   // Sem capa (ainda sem foto aprovada): sem figura nem imagem no schema; o og:image fica o logótipo.
   const imgAbs = a.capa ? CONFIG.SITE_URL + a.capa.src : null;
   const editorial = a.editorial === true;
+  const rubrica = RUBRICAS[a.rubrica];
+  if (a.rubrica && !rubrica) throw new Error(a.slug + ": rubrica desconhecida");
+  if (rubrica) {
+    if (!a.capa) throw new Error(a.slug + ": falta a capa editorial");
+    [a.capa, ...a.seccoes.map((s) => s.foto).filter(Boolean)].forEach(validarImagemEditorial);
+  }
   const escolhas = editorial ? [] : a.escolhas.map(produto);
-  const ctxGuia = { naPagina: a.escolhas || [], root: "../../" };
+  const selecao = editorial ? [...new Set(a.seccoes.map((s) => s.produto).filter(Boolean))].map(produto) : [];
+  const ctxGuia = { naPagina: editorial ? selecao.map((p) => p.slug) : a.escolhas, root: "../../" };
   const autora = autoraDe(a);
   if (!editorial && !CATEGORIAS[escolhas[0].categoria]) throw new Error(`${a.slug}: a categoria "${escolhas[0].categoria}" não existe em CATEGORIAS (build.js) — criar a categoria da loja antes do guia`);
-  const toc = (editorial ? [] : [["escolhas", `As ${escolhas.length} escolhas`]]).concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), [["perguntas", "Perguntas frequentes"]]);
+  const toc = (editorial ? [] : [["escolhas", `As ${escolhas.length} escolhas`]]).concat(a.comparar ? [["lado-a-lado", a.comparar.titulo]] : [], a.seccoes.map((s) => [s.id, s.titulo]), selecao.length ? [["lista-de-compras", "Os produtos deste visual"]] : [], [["perguntas", "Perguntas frequentes"]]);
 
   // 03/12 (redesign da revista): abertura de revista em papel (kicker, título grande, entrada em itálico, assinatura
   // discreta) com a capa ao lado no computador; o corpo numa coluna de leitura com o índice fixo à esquerda
@@ -567,7 +598,7 @@ function renderArtigo(a) {
 <header class="rv-open${a.capa ? "" : " rv-open--text"}">
   <div class="container rv-open-grid">
     <div class="rv-open-text">
-      ${migalhas([["Início", "../../"], ["Revista", "../"], [a.migalha || a.h1]])}
+      ${migalhas([["Início", "../../"], ["Revista", "../"], ...(rubrica ? [[rubrica.nome, "../" + a.rubrica + "/"]] : []), [a.migalha || a.h1]])}
       <p class="rv-kicker">${esc(a.eyebrow)}</p>
       <h1 class="rv-open-title">${esc(a.h1)}</h1>
       <p class="rv-dek">${esc(a.lead)}</p>
@@ -575,12 +606,12 @@ function renderArtigo(a) {
     </div>
     ${a.capa ? `<figure class="rv-open-media">
       ${fotoCapa(a, "../../", { sizes: "(max-width: 1099px) 100vw, 720px", alt: true, eager: true })}
-      <figcaption>${esc(a.capa.credito)}</figcaption>
+      <figcaption>${creditoImagem(a.capa)}</figcaption>
     </figure>` : ""}
   </div>
 </header>
 <div class="container">
-<div class="m-article rv-grid">${editorial ? "" : `
+<div class="m-article rv-grid">${editorial ? (selecao.length ? `<p class="m-disclosure">${AVISO_AFILIADO} <a href="#lista-de-compras">Ver os produtos deste visual</a></p>` : "") : `
   <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
 `}
   <nav class="rv-toc" aria-label="Neste guia">
@@ -606,7 +637,18 @@ ${testeHtml(a)}
 
 ${ladoALadoHtml(a, escolhas)}`}
 
-${a.seccoes.map((s) => seccaoHtml(s, ctxGuia)).join("\n\n")}
+${a.seccoes.map((s) => seccaoHtml(s, ctxGuia)).join("\n\n")}${selecao.length ? `
+  <section id="lista-de-compras" class="m-section m-section--n" data-oc-secao="lista-de-compras">
+    <h2>Os produtos deste visual</h2>
+    <p>As escolhas de ${esc(autora.nome)} para acompanhares o tutorial. Na loja Mundo Dela encontras a ficha de cada produto. A compra é feita na Amazon.es.</p>
+    <ul class="rv-shopping-list">${selecao.map((p) => `<li id="${p.slug}">
+      ${marcaFoto(p.asin, "teste")}
+      <div><h3><a href="../../loja/${p.categoria}/#${p.slug}">${esc(p.nome)}</a></h3>
+        <p>${esc(p.papel)}</p>
+        <a class="m-bq-buy" href="${amazonUrl(p.asin)}" ${AMAZON_REL} aria-label="${esc(p.nome)}: ver preço na Amazon.es">Ver preço na Amazon.es <span aria-hidden="true">↗</span></a>
+      </div>
+    </li>`).join("\n")}</ul>
+  </section>` : ""}
 
   <section id="perguntas" class="m-section m-section--n m-faq">
     <h2>Perguntas frequentes</h2>
@@ -648,12 +690,16 @@ ${relacionadosHtml(a)}
     ogImage: imgAbs || undefined,
     navCurrent: "revista/",
     // revista.css e revista.js só na revista (03/12); guia.js só nos guias com teste.
-    extraHead: cssRevista("../../") + `  <script defer src="../../${versao("revista.js")}"></script>\n` + (a.quiz ? `  <script defer src="../../${versao("guia.js")}"></script>\n` : ""),
+    extraHead: cssRevista("../../") + (selecao.length ? `  <link rel="stylesheet" href="../../${versao("lista-editorial.css")}" />\n` : "") + `  <script defer src="../../${versao("revista.js")}"></script>\n` + (a.quiz ? `  <script defer src="../../${versao("guia.js")}"></script>\n` : ""),
     main,
     jsonLd: [
       {
         "@context": "https://schema.org", "@type": "BlogPosting",
-        headline: a.h1, description: a.description, ...(imgAbs ? { image: imgAbs } : {}), mainEntityOfPage: url,
+        headline: a.h1, description: a.description, ...(imgAbs ? { image: a.capa.direitos?.tipo === "fotografia" ? {
+          "@type": "ImageObject", contentUrl: imgAbs, license: a.capa.direitos.urlLicenca, sameAs: a.capa.direitos.fonte,
+          creator: { "@type": "Person", name: a.capa.direitos.autor }, creditText: a.capa.direitos.autor,
+          caption: a.capa.legenda, width: a.capa.largura, height: a.capa.altura
+        } : imgAbs } : {}), mainEntityOfPage: url,
         datePublished: a.publicado, dateModified: a.modificado, inLanguage: "pt-PT",
         author: { "@type": "Person", name: autora.nome, url: CONFIG.SITE_URL + "autoras/" + autora.slug + "/" },
         publisher: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL, logo: { "@type": "ImageObject", url: CONFIG.SITE_URL + "imagens/logo-mundodela-512.png" } }
@@ -663,7 +709,8 @@ ${relacionadosHtml(a)}
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Início", item: CONFIG.SITE_URL },
           { "@type": "ListItem", position: 2, name: "Revista", item: CONFIG.SITE_URL + "revista/" },
-          { "@type": "ListItem", position: 3, name: a.h1, item: url }
+          ...(rubrica ? [{ "@type": "ListItem", position: 3, name: rubrica.nome, item: CONFIG.SITE_URL + "revista/" + a.rubrica + "/" }] : []),
+          { "@type": "ListItem", position: rubrica ? 4 : 3, name: a.h1, item: url }
         ]
       },
       {
@@ -794,6 +841,37 @@ ${itens.map((a) => historia(a, "row", { sizes: "(max-width: 699px) 100vw, 440px"
 </section>`;
 }
 const tituloRevista = revistaSoCabelo ? ["Guias para ", "o teu cabelo"] : ["Guias para ", "cuidares de ti"];
+const rubricasAtivas = Object.entries(RUBRICAS).filter(([slug]) => ARTIGOS.some((a) => a.rubrica === slug));
+for (const [slug, rubrica] of rubricasAtivas) {
+  const artigos = ARTIGOS.filter((a) => a.rubrica === slug);
+  const rel = "revista/" + slug + "/";
+  const url = CONFIG.SITE_URL + rel;
+  const caminho = [["Início", CONFIG.SITE_URL], ["Revista", CONFIG.SITE_URL + "revista/"], [rubrica.nome, url]];
+  write(rel + "index.html", page({
+    path: rel, page: "hub", navCurrent: "revista/", noindex: artigos.length < MIN_ITENS_INDEX,
+    title: rubrica.nome + " | " + CONFIG.SITE_NAME, description: rubrica.descricao,
+    extraHead: cssRevista("../../"), ogImage: CONFIG.SITE_URL + artigos[0].capa.src,
+    main: `<div class="rv-index">
+<header class="rv-mast"><div class="container">
+  ${migalhas([["Início", "../../"], ["Revista", "../"], [rubrica.nome]])}
+  <div class="rv-mast-grid"><h1 class="rv-mast-title">${esc(rubrica.nome)}</h1>
+    <p class="rv-mast-lead">${esc(rubrica.descricao)}</p></div>
+</div></header>
+<div class="container m-hub">
+${artigos.map((a) => `<article class="rv-story rv-story--solo">
+  <div class="rv-story-media">${fotoCapa(a, "../../", { sizes: "(max-width: 899px) 100vw, 680px", eager: a === artigos[0] })}</div>
+  <div class="rv-story-body"><p class="rv-kicker">${esc(TEMAS[temaDe(a)].nome)}</p>
+    <h2 class="rv-story-title"><a href="../${a.slug}/">${esc(a.h1)}</a></h2>
+    <p class="rv-dek">${esc(a.lead)}</p><p class="rv-by">Por ${esc(autoraDe(a).nome)}${SEP}${esc(a.leitura)} de leitura</p>
+  </div></article>`).join("\n")}
+</div></div>`,
+    jsonLd: [
+      { "@context": "https://schema.org", "@type": "CollectionPage", name: rubrica.nome, url, description: rubrica.descricao,
+        inLanguage: "pt-PT", hasPart: artigos.map((a) => ({ "@type": "BlogPosting", headline: a.h1, url: CONFIG.SITE_URL + "revista/" + a.slug + "/" })) },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: caminho.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) }
+    ]
+  }));
+}
 write("revista/index.html", page({
   path: "revista/",
   page: "hub",
@@ -817,7 +895,7 @@ write("revista/index.html", page({
       <p class="rv-mast-meta">${nGuias(ARTIGOS.length)}${SEP}atualizada a ${dataPt(revistaAtualizada)}</p>
     </div>
   </div>${temasRevista.length > 1 ? `
-  <nav class="rv-themes" aria-label="Temas da revista">${temasRevista.map(([t, xs]) => `<a href="#tema-${t}">${esc(TEMAS[t].nome)}<span class="rv-themes-n">${xs.length}<span class="sr-only"> ${xs.length === 1 ? "guia" : "guias"}</span></span></a>`).join("")}</nav>` : ""}
+  <nav class="rv-themes" aria-label="Temas da revista">${temasRevista.map(([t, xs]) => `<a href="#tema-${t}">${esc(TEMAS[t].nome)}<span class="rv-themes-n">${xs.length}<span class="sr-only"> ${xs.length === 1 ? "guia" : "guias"}</span></span></a>`).join("")}${rubricasAtivas.map(([slug, r]) => `<a href="${slug}/">${esc(r.nome)}</a>`).join("")}</nav>` : ""}
 </div>
 </header>
 
@@ -882,7 +960,7 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
 <div class="container m-hub">
   <section class="m-bq-section" aria-labelledby="escolhas-titulo">
     <div class="m-bq-intro">
-      <p class="m-shop-eyebrow">${itens.length} produtos</p>
+      <p class="m-shop-eyebrow">${itens.length} ${itens.length === 1 ? "produto" : "produtos"}</p>
       <h2 id="escolhas-titulo">Escolhas da Redação</h2>
       ${guia ? `<p class="m-bq-by">${monograma(autoraDe(guia), "s")}<span>Selecionados por <a href="../../autoras/${autoraDe(guia).slug}/">${esc(autoraDe(guia).nome)}</a> para o <a href="../../revista/${guia.slug}/">guia ${esc(info.plural.replace(/^(os|as) /, "d$1 "))}</a>.</span></p>` : ""}
     </div>
@@ -915,11 +993,11 @@ const produtosDe = (slugs) => slugs.map(produto);
     vistos.set(slug, bloco);
   }
 }
-const fotoCategoria = (cat) => { const g = guiaDaCategoria(cat); return g && g.capa ? g.capa : null; };
+const fotoCategoria = (cat) => { const g = guiaDaCategoria(cat); return g && !g.rubrica ? g.capa : null; };
 const tileCategoria = (cat, info) => {
   const capa = fotoCategoria(cat);
   const n = PRODUTOS.filter((p) => p.categoria === cat).length;
-  return `<a class="m-tile" href="${cat}/">${capa ? `<img src="../${miniatura(capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async" />` : ""}<span class="m-tile-name">${esc(info.vitrine || info.titulo)}</span><span class="m-tile-n">${n} produtos</span></a>`;
+  return `<a class="m-tile" href="${cat}/">${capa ? `<img src="../${miniatura(capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async" />` : ""}<span class="m-tile-name">${esc(info.vitrine || info.titulo)}</span><span class="m-tile-n">${n} ${n === 1 ? "produto" : "produtos"}</span></a>`;
 };
 const datasMaisComprados = produtosDe(LOJA.maisComprados).map((p) => p.fonte.data).sort();
 const periodoPt = (a, b) => {
@@ -939,7 +1017,7 @@ const filaProdutos = (ps) => `    <div class="m-shop-row m-bq-row">
     ${ps.map((p) => cartaoBoutique(p, "h3", { root: "../", assinatura: true })).join("\n    ")}
     </div>`;
 const capaHero = ["secadores", "vernizes", "retinol"].map(fotoCategoria).filter(Boolean);
-const guiasLoja = ARTIGOS.slice(0, 4);
+const guiasLoja = ARTIGOS.filter((a) => !a.rubrica).slice(0, 4);
 const LOJA_DESC = "Secadores, pranchas, óleos, máscaras, protetores solares, cremes hidratantes, contorno de olhos, retinol, séruns de vitamina C, cosmética coreana e vernizes efeito gel escolhidos a dedo, com o que cada um faz bem e onde fica aquém.";
 write("loja/index.html", page({
   path: "loja/",

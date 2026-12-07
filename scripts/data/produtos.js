@@ -1958,6 +1958,18 @@ module.exports = [
     fonte: {"data":"2026-12-07","vendedor":"Amazon","marca":"https://www.rimmellondon.com/en-au/lips/lip-gloss/oh-my-gloss"}
   },
   {
+    slug: "loreal-lumi-glotion-medium",
+    asin: "B0CPT5TB7K",
+    nome: "L'Oréal Paris Lumi Glotion Medium",
+    categoria: "iluminadores",
+    papel: "Para dar um reflexo suave ao alto da face",
+    porque: "Uma pequena quantidade deste iluminador líquido permite escolher onde a luz aparece. Pousa um ponto acima do blush e esbate a borda com a ponta do dedo. A ficha abre no tom Medium. Observa a cor de frente e de lado, sobretudo se costumas preferir reflexos mais claros ou mais profundos.",
+    compraSe: "gostas de aplicar iluminador com os dedos e o tom Medium se funde com a tua pele.",
+    evitaSe: "preferes um iluminador compacto em pó ou já tens um que te dá o reflexo que procuras.",
+    factos: [["Formato","Iluminador líquido"],["Tom da referência","Medium"]],
+    fonte: {data: "2026-12-07", vendedor: "Amazon", marca: "https://www.lorealparis.pt/maquilhagem-rosto/lumi-glotion"}
+  },
+  {
     slug: "essence-what-the-fake",
     asin: "B09ZBB9KGR",
     nome: "Essence What the Fake! Plumping Lip Filler",

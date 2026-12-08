@@ -1478,13 +1478,13 @@ module.exports = [
   {
     slug: "la-roche-posay-serum-vitamina-c",
     asin: "B07PM79MSC",
-    nome: "La Roche-Posay Sérum de Vitamina C antioxidante",
+    nome: "La Roche-Posay Pure Vitamin C12 sérum antioxidante",
     categoria: "serum-vitamina-c",
     papel: "Para peles maduras",
     porque: "Para quando as linhas de expressão já se notam e a pele perdeu viço: usa-se de manhã ou à noite, no rosto, no pescoço e no decote.",
     factos: [
       ["Volume", "30 ml"],
-      ["Com", "vitamina C e ácido salicílico, segundo a La Roche-Posay"],
+      ["Com", "vitamina C pura e ácido salicílico, segundo a La Roche-Posay"],
       ["Para", "peles maduras, segundo a marca"],
       ["O que a marca diz", "ilumina, suaviza as linhas de expressão e melhora a textura e o tom"],
       ["Como se usa", "3 ou 4 gotas, de manhã ou à noite, no rosto, pescoço e decote, longe dos olhos"]

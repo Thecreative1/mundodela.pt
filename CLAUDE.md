@@ -330,10 +330,10 @@ Braga e Viseu tiveram, respetivamente, 119 e 129 impressões no retrato inicial 
 
 ## Por fazer (o site está no ar desde 01/12)
 
-- ~~Revisão um a um dos guias~~ (feita a 08/12: todos os guias; estado na secção «🔎 Revisão um a um»). Fica por confirmar o nome do sérum La Roche-Posay.
+- ~~Revisão um a um dos guias~~ (feita a 08/12: todos os guias; estado na secção «🔎 Revisão um a um»).
 - **"de 2026" nos títulos dos 16 guias:** decidir com o utilizador antes de 01/01/2027 (passar a 2027 depois de rever as escolhas, ou tirar o ano). Mexe no `<title>`: explicar o risco antes.
 - **Build a 25/12** para tirar a campanha de Natal da loja e a capa de prendas da revista (o site é estático).
-- **Sérum de vitamina C:** confirmar o nome exato do La Roche-Posay (ASIN B07PM79MSC; o título da Amazon não o diz, deve ser o Pure Vitamin C10); teste e "lado a lado".
+- **Sérum de vitamina C:** teste e "lado a lado". (O La Roche-Posay, B07PM79MSC, é o Pure Vitamin C12: título confirmado pela Creators API a 08/12, vendido pela Amazon e em stock.)
 - **Search Console:** pedir a indexação de `revista/melhor-serum-vitamina-c/` e da `sobre/`.
 
 - ~~Tracking ID próprio na Amazon~~ (`mundodela-21`, 01/12). ~~Site próprio no GoatCounter~~ (`mundodela`, 01/12).

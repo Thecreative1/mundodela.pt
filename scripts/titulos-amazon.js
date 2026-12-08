@@ -132,6 +132,15 @@ async function procurar(termos) {
   return respostas;
 }
 
+// Lugar no ranking de vendas: a categoria mais específica com lugar e o lugar geral na Amazon.es.
+function ranking(info) {
+  if (!info) return "";
+  const lugar = (o) => pick(o, "salesRank", "SalesRank");
+  const nos = (pick(info, "browseNodes", "BrowseNodes") || []).filter(lugar).sort((a, b) => lugar(a) - lugar(b));
+  const geral = lugar(pick(info, "websiteSalesRank", "WebsiteSalesRank"));
+  return [nos[0] && `${lugar(nos[0])}.º em ${pick(nos[0], "displayName", "DisplayName")}`, geral && `${geral}.º geral`].filter(Boolean).join("; ");
+}
+
 function ler(respostas) {
   const itens = {};
   const erros = [];
@@ -147,6 +156,7 @@ function ler(respostas) {
         vendedor: String(pick(pick(listing, "merchantInfo", "MerchantInfo"), "name", "Name") || ""),
         disponibilidade: String(pick(pick(listing, "availability", "Availability"), "message", "Message", "type", "Type") || ""),
         caracteristicas: (pick(pick(info, "features", "Features"), "displayValues", "DisplayValues") || []).map(String),
+        vendas: ranking(pick(item, "browseNodeInfo", "BrowseNodeInfo")),
         tecnicos: [pick(info, "productInfo", "ProductInfo"), pick(info, "technicalInfo", "TechnicalInfo"), pick(item, "browseNodeInfo", "BrowseNodeInfo")].filter(Boolean).map((o) => JSON.stringify(o))
       };
     }
@@ -179,10 +189,10 @@ async function mainPesquisa(termos) {
   const todos = {};
   respostas.forEach((json, i) => {
     const { itens, erros } = ler([json]);
-    linhas.push("", `### «${termos[i] || "?"}»`, "", "| ASIN | Título | Marca | Vendido por | Disponibilidade |", "|---|---|---|---|---|");
+    linhas.push("", `### «${termos[i] || "?"}»`, "", `| ASIN | Título | Marca | Vendido por | Disponibilidade |${DETALHES ? " Vendas (lugar) |" : ""}`, `|---|---|---|---|---|${DETALHES ? "---|" : ""}`);
     for (const [a, it] of Object.entries(itens)) {
       todos[a] = it;
-      linhas.push(`| ${a}${noCatalogo.has(a) ? " (no catálogo)" : ""} | ${celula(it.titulo)} | ${celula(it.marca)} | ${celula(it.vendedor)} | ${celula(it.disponibilidade)} |`);
+      linhas.push(`| ${a}${noCatalogo.has(a) ? " (no catálogo)" : ""} | ${celula(it.titulo)} | ${celula(it.marca)} | ${celula(it.vendedor)} | ${celula(it.disponibilidade)} |${DETALHES ? ` ${celula(it.vendas)} |` : ""}`);
     }
     if (!Object.keys(itens).length) linhas.push("| — | sem resultados | | | |");
     if (erros.length) linhas.push("", ...erros.map((e) => `- ${e}`));
@@ -208,13 +218,13 @@ async function main() {
   const linhas = [
     `## Títulos da Amazon.es (Creators API), ${new Date().toISOString().slice(0, 10)}`, "",
     `${Object.keys(itens).length} de ${asins.length} produtos devolvidos pela API.`, "",
-    "| Produto (catálogo) | ASIN | Título na Amazon.es | Marca | Vendido por | Disponibilidade |",
-    "|---|---|---|---|---|---|"
+    `| Produto (catálogo) | ASIN | Título na Amazon.es | Marca | Vendido por | Disponibilidade |${DETALHES ? " Vendas (lugar) |" : ""}`,
+    `|---|---|---|---|---|---|${DETALHES ? "---|" : ""}`
   ];
   for (const asin of asins) {
     const p = porAsin.get(asin);
     const i = itens[asin] || {};
-    linhas.push(`| ${celula(p ? `${p.nome} (${p.slug})` : "fora do catálogo")} | ${asin} | ${celula(i.titulo || (itens[asin] ? "" : "não devolvido"))} | ${celula(i.marca)} | ${celula(i.vendedor)} | ${celula(i.disponibilidade)} |`);
+    linhas.push(`| ${celula(p ? `${p.nome} (${p.slug})` : "fora do catálogo")} | ${asin} | ${celula(i.titulo || (itens[asin] ? "" : "não devolvido"))} | ${celula(i.marca)} | ${celula(i.vendedor)} | ${celula(i.disponibilidade)} |${DETALHES ? ` ${celula(i.vendas)} |` : ""}`);
   }
   const semResposta = asins.filter((a) => !itens[a]);
   if (semResposta.length) linhas.push("", `Sem resposta (ASIN inválido, sem stock ou fora do marketplace): ${semResposta.join(", ")}`);

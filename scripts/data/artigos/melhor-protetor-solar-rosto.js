@@ -84,7 +84,7 @@ module.exports = {
 <li><strong>Mista ou oleosa</strong>: textura fluida e acabamento mate ([[isdin-fusion-water-magic-spf50|ISDIN Fusion Water MAGIC]]).</li>
 <li><strong>Oleosa com borbulhas</strong>: um protetor feito para pele acneica, não comedogénico ([[eucerin-oil-control-dry-touch-fps50|Eucerin Oil Control]]).</li>
 <li><strong>Sensível</strong>: prefere os sem perfume e experimenta primeiro numa zona pequena.</li>
-<li><strong>Praia, piscina, neve ou desporto</strong>: um resistente à água e ao suor ([[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay Anthelios UVMune 400]]).</li>
+<li><strong>Praia, piscina, neve ou desporto</strong>: um resistente à água e ao suor ([[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay Anthelios UVMune 400]], com cor).</li>
 <li><strong>Com cor</strong>: dá para trocar a base nos dias mais simples ([[isdin-fusion-water-magic-color-spf50|ISDIN MAGIC Color]]).</li>
 </ul>`
     },

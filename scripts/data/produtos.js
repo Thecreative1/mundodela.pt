@@ -1072,21 +1072,22 @@ module.exports = [
   },
   {
     slug: "la-roche-posay-anthelios-uvmune-400-fluido",
-    asin: "B0CX245CRL",
-    nome: "La Roche-Posay Anthelios UVMune 400 Fluido Invisível SPF 50+",
+    asin: "B09SLGZDXH",
+    nome: "La Roche-Posay Anthelios UVMune 400 Fluido com Cor SPF 50+",
     categoria: "protetores-solares",
     papel: "Para a praia e o desporto",
-    porque: "Para quando estás mesmo ao sol: resiste à água, ao suor e à areia, e não deixa marcas brancas. Para a praia, a neve ou o treino.",
+    porque: "Para quando estás mesmo ao sol: resiste à água, ao suor e à areia, e tem um toque de cor. Para a praia, a neve ou o treino.",
     factos: [
-      ["Proteção", "SPF 50+, UVA (incluindo UVA longos), UVB e IR-A, segundo a marca"],
+      ["Proteção", "SPF 50+, UVA (incluindo UVA ultralongos), UVB e IR-A, segundo a marca"],
       ["Resistência", "à água, ao suor e à areia"],
-      ["Textura", "fluido leve, acabamento invisível"],
-      ["Pele", "todos os tipos, segundo a marca"],
+      ["Cor", "com cor, acabamento natural"],
+      ["Textura", "fluido leve"],
+      ["Pele", "também sensível ou com tendência a alergias solares, segundo a marca"],
       ["Volume", "50 ml"]
     ],
     compraSe: "precisas de um protetor de rosto para a praia, a piscina, a neve ou o desporto, que aguente o suor sem escorrer para os olhos.",
-    evitaSe: "procuras um creme que também hidrate a pele seca no dia a dia: é um fluido de proteção, não um hidratante.",
-    fonte: { data: "2026-12-08", vendedor: "Amazon (título lido pela Creators API)" }
+    evitaSe: "procuras um creme que também hidrate a pele seca no dia a dia (é um fluido de proteção, não um hidratante) ou queres um protetor sem cor.",
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
     slug: "isdin-fusion-water-magic-color-spf50",

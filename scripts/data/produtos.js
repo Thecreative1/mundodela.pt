@@ -14,6 +14,30 @@
 // forma de uso e avisos publicados pela marca.
 module.exports = [
   {
+    slug: "nyx-epic-ink-liner-preto",
+    asin: "B074Y8LM6T",
+    nome: "NYX Professional Makeup Epic Ink Liner Preto",
+    categoria: "delineadores-de-olhos",
+    papel: "Para desenhar uma asa fina com pincel flexível",
+    porque: "Para uma asa curta, usa só a ponta do pincel. Quando a direção estiver marcada, muda ligeiramente a inclinação da caneta para unir o traço à raiz das pestanas.",
+    compraSe: "gostas de uma ponta flexível e queres variar a espessura do traço.",
+    evitaSe: "preferes um lápis esfumável ou uma ponta rígida para marcar o canto.",
+    factos: [["Tom", "Preto"], ["Aplicador", "Pincel flexível"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.nyxcosmetics.co.uk/eyes/eyeliner/epic-ink-liner/NYX_409.html?dwvar_NYX__409_color=Black"}
+  },
+  {
+    slug: "essence-24ever-ink-liner-preto",
+    asin: "B084GXC77H",
+    nome: "Essence 24ever Ink Liner Intense Black",
+    categoria: "delineadores-de-olhos",
+    papel: "Para um traço preto de acabamento mate",
+    porque: "A Essence descreve um delineador líquido preto de acabamento mate. Podes fazer pequenos traços desde o canto exterior até às pestanas e unir apenas os pontos que ainda precisarem de cor.",
+    compraSe: "procuras um acabamento mate numa caneta de delineador líquido.",
+    evitaSe: "costumas esbater o traço com um pincel ou preferes um acabamento castanho.",
+    factos: [["Tom", "Intense Black"], ["Acabamento", "Mate"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.essence.eu/en-gb/p/925436/24ever-ink-liner"}
+  },
+  {
     slug: "rimmel-lasting-finish-cappuccino",
     asin: "B08CFSS35N",
     nome: "Rimmel Lasting Finish Lápis de Lábios 705 Cappuccino",

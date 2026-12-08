@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "12fa4cfe7e447d2f775786db1c73595722276182",
+    "hash": "6426e3fad27cca55c2729f00a47a331c824c0996",
     "date": "2026-12-08"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -388,7 +388,7 @@
     "date": "2026-12-07"
   },
   "revista/index.html": {
-    "hash": "e2a7039b13651be52d48ea301b6bf092c351800a",
+    "hash": "de9a124512902164acada1337ae8a24f3f281ce8",
     "date": "2026-12-08"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
@@ -564,7 +564,7 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "70a15b6634c89b3e55c3895d9e9fe7d0e7447559",
+    "hash": "cc7313ca9bf7d567d68ec7f81605f3e5140347f4",
     "date": "2026-12-08"
   },
   "revista/prendas-de-natal-para-mulher/index.html": {
@@ -572,7 +572,7 @@
     "date": "2026-12-02"
   },
   "autoras/index.html": {
-    "hash": "e51345b6e0986bc8fb8ff4489dee9378d167889d",
+    "hash": "811a27ee67d142bdb2e7f1327b2cdd633ec52d85",
     "date": "2026-12-08"
   },
   "autoras/helena-valmont/index.html": {
@@ -1400,15 +1400,19 @@
     "date": "2026-12-08"
   },
   "revista/estilo-das-estrelas/index.html": {
-    "hash": "f9805610426d11559003f3ec38115217eee3114a",
+    "hash": "16e98771b35d90940d124a311213c640c17d4d5a",
     "date": "2026-12-08"
   },
   "autoras/amalia-belmonte/index.html": {
-    "hash": "3ab487597e96d49753af943c2b970c6d010f0263",
+    "hash": "8cb1f70c0ab0894e8abebe2684ee0e394cbfd053",
     "date": "2026-12-08"
   },
   "revista/labios-nude-kim-kardashian/index.html": {
     "hash": "ecbf6e879b4c0ad76c0af24ef8f8300f30b12178",
+    "date": "2026-12-08"
+  },
+  "revista/delineado-adele/index.html": {
+    "hash": "6938e9345178f4bebfcb6cc36a25839dc07350ab",
     "date": "2026-12-08"
   }
 }

@@ -43,7 +43,7 @@ Pedido do utilizador (05/12): "quero qualidade, não quantidade", e rever os gui
 
 **Erros típicos a procurar** (todos apanhados nesta ronda): exemplos que contradizem a regra que ilustram (potência, tamanho); percentagens lidas mal na página da Amazon; benefícios que soam bem mas não estão na ficha (textura, portabilidade, causas das manchas); generalizações "todas as marcas…" sem as ter lido todas; superlativos históricos ("tornou conhecido", "o original").
 
-**Limite:** a Amazon.es não abre no browser da app ("not allowed due to safety restrictions"); para confirmar fichas usa-se o Chrome do utilizador. A 05/12 o separador do Chrome ficou bloqueado depois de ler a Amazon.
+**Limite:** a 08/12 a Amazon.es também deixou de abrir no Chrome do utilizador; para confirmar títulos, vendedor e stock usa-se `scripts/titulos-amazon.js` (workflow "Títulos da Amazon"). Antes: a Amazon.es não abre no browser da app ("not allowed due to safety restrictions"); para confirmar fichas usa-se o Chrome do utilizador. A 05/12 o separador do Chrome ficou bloqueado depois de ler a Amazon.
 
 ## ✍️ Constituição editorial (02/12, obrigatória)
 
@@ -323,6 +323,7 @@ Braga e Viseu tiveram, respetivamente, 119 e 129 impressões no retrato inicial 
 | `scripts/check.js` | Verificações (`npm test`); `npm run publicar` = portão antes de publicar (falha sem GoatCounter e sem tracking ID); `--fotos-amazon` na publicação, `--site <pasta>` para verificar uma cópia |
 | `scripts/ver-guia.js` | `node scripts/ver-guia.js <slug>`: o guia em texto simples, com os cartões e as fichas, para rever frase a frase (05/12; só local) |
 | `scripts/ver-teste.js` | `node scripts/ver-teste.js <slug>`: o que o teste de um guia responde a cada combinação e que escolhas nunca saem (03/12; só local, não vai para o site) |
+| `scripts/titulos-amazon.js` | Título, marca, vendedor e disponibilidade de cada ASIN pela Creators API, sem browser (08/12: a Amazon.es deixou de abrir também no Chrome). Credenciais só nos segredos: `gh workflow run titulos-amazon.yml [-f asins=<ASIN ou slug,…>]` e ler o resumo do job (público: sem preços). Só lê, não muda nada |
 | `scripts/fotos-amazon.js` | Fotos dos produtos pela Creators API, **só na publicação** (workflow `publicar.yml`, também a cada 12 horas). `--mapa <json> --teste --site <cópia>` para testar sem a API |
 | `scripts/data/lastmod.json` | Hash e data de cada página indexável: o `lastmod` do sitemap só muda quando o conteúdo muda |
 | `PRODUCT.md` | Público, tom e identidade visual |

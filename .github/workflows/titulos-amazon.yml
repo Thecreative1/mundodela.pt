@@ -1,0 +1,33 @@
+name: Títulos da Amazon
+
+# Confirma o título, a marca, o vendedor e a disponibilidade dos produtos do catálogo pela Creators API
+# (scripts/titulos-amazon.js), sem browser. Só lê: não muda dados nem o site. Corre-se à mão:
+#   gh workflow run titulos-amazon.yml                      todos os produtos
+#   gh workflow run titulos-amazon.yml -f asins=B07PM79MSC  só estes (ASINs ou slugs, separados por vírgula)
+# O relatório fica no resumo do job (o repositório é público: só títulos e vendedores, sem preços).
+
+on:
+  workflow_dispatch:
+    inputs:
+      asins:
+        description: "ASINs ou slugs do catálogo, separados por vírgula (vazio = todos)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  titulos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Pedir os títulos à Creators API
+        env:
+          AMAZON_CREATORS_ID: ${{ secrets.AMAZON_CREATORS_ID }}
+          AMAZON_CREATORS_SECRET: ${{ secrets.AMAZON_CREATORS_SECRET }}
+          ASINS: ${{ inputs.asins }}
+        run: node scripts/titulos-amazon.js $ASINS

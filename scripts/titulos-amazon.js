@@ -97,15 +97,17 @@ async function chamar(token, url, body) {
 }
 
 // Pede um lote; se a API recusar os recursos das ofertas ou das características, segue sem eles.
-let recursos = [...BASE, ...OFERTAS, ...(DETALHES ? [FEATURES] : [])];
+const TECNICOS = ["itemInfo.productInfo", "itemInfo.technicalInfo"]; // com --detalhes: medidas, peso e dados técnicos
+let recursos = [...BASE, ...OFERTAS, ...(DETALHES ? [FEATURES, ...TECNICOS] : [])];
 async function pedirLote(token, url, corpo) {
   for (;;) {
     try {
       return await chamar(token, url, { ...corpo, marketplace: MARKETPLACE, partnerTag: CONFIG.AMAZON_TAG, resources: recursos });
     } catch (e) {
-      if (recursos.length === BASE.length || !/resource|offers|features/i.test(e.message)) throw e;
-      console.log(`Aviso: a API recusou recursos (${e.message.slice(0, 160)}); segue só com título e marca.`);
-      recursos = [...BASE];
+      if (recursos.length === BASE.length || !/resource|offers|features|info/i.test(e.message)) throw e;
+      const menos = recursos.some((r) => TECNICOS.includes(r)) ? recursos.filter((r) => !TECNICOS.includes(r)) : [...BASE];
+      console.log(`Aviso: a API recusou recursos (${e.message.slice(0, 160)}); segue sem ${recursos.filter((r) => !menos.includes(r)).join(", ")}.`);
+      recursos = menos;
     }
   }
 }
@@ -144,7 +146,8 @@ function ler(respostas) {
         marca: texto(pick(byLine, "brand", "Brand")) || texto(pick(byLine, "manufacturer", "Manufacturer")),
         vendedor: String(pick(pick(listing, "merchantInfo", "MerchantInfo"), "name", "Name") || ""),
         disponibilidade: String(pick(pick(listing, "availability", "Availability"), "message", "Message", "type", "Type") || ""),
-        caracteristicas: (pick(pick(info, "features", "Features"), "displayValues", "DisplayValues") || []).map(String)
+        caracteristicas: (pick(pick(info, "features", "Features"), "displayValues", "DisplayValues") || []).map(String),
+        tecnicos: [pick(info, "productInfo", "ProductInfo"), pick(info, "technicalInfo", "TechnicalInfo")].filter(Boolean).map((o) => JSON.stringify(o))
       };
     }
     for (const e of pick(json, "errors", "Errors") || []) erros.push(`${pick(e, "code", "Code") || "?"}: ${pick(e, "message", "Message") || ""}`);
@@ -158,7 +161,7 @@ function publicar(linhas, itens) {
   if (DETALHES) {
     linhas.push("", "### Características da ficha");
     for (const [a, it] of Object.entries(itens)) {
-      if (it.caracteristicas.length) linhas.push("", `**${a}**: ${it.titulo.slice(0, 90)}`, ...it.caracteristicas.map((c) => `- ${c.replace(/\s+/g, " ")}`));
+      if (it.caracteristicas.length || it.tecnicos.length) linhas.push("", `**${a}**: ${it.titulo.slice(0, 90)}`, ...it.caracteristicas.map((c) => `- ${c.replace(/\s+/g, " ")}`), ...it.tecnicos.map((t) => `- Dados técnicos: ${t.slice(0, 800)}`));
     }
   }
   const out = linhas.join("\n") + "\n";

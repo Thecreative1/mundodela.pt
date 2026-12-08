@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "fb54a89ad9a5965f7b50c8dd8cd2274bf0fdc20f",
+    "hash": "f4043da49cfa1b4eb13d40f294d790d749653bd2",
     "date": "2026-12-08"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -388,7 +388,7 @@
     "date": "2026-12-07"
   },
   "revista/index.html": {
-    "hash": "a8af727fe31a302a043bfd1a0f3edf73f71c9ad0",
+    "hash": "6dd4e9dd23572f9eb80f8b9b73bf01972a510539",
     "date": "2026-12-08"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
@@ -572,7 +572,7 @@
     "date": "2026-12-02"
   },
   "autoras/index.html": {
-    "hash": "21b03bf3084676fd0dcc86b6f1fb56ee7aedbb60",
+    "hash": "b92a763e117d201f1c2f8a3ecca73014f748aa52",
     "date": "2026-12-08"
   },
   "autoras/helena-valmont/index.html": {
@@ -1392,7 +1392,19 @@
     "date": "2026-12-08"
   },
   "revista/unhas-peroladas-hailey-bieber/index.html": {
-    "hash": "b81b4af3d061ed1e0a06329a11ecf280abb574e7",
+    "hash": "8abec881341017a4b66498af2c1bb696ce513907",
+    "date": "2026-12-08"
+  },
+  "revista/corte-rachel-jennifer-aniston/index.html": {
+    "hash": "f6d04cb887c6e51badcb1d3e7e0d6236c4fac48e",
+    "date": "2026-12-08"
+  },
+  "revista/estilo-das-estrelas/index.html": {
+    "hash": "a086143399a6547055dc5c5dbd319e7f8fd92f0f",
+    "date": "2026-12-08"
+  },
+  "autoras/amalia-belmonte/index.html": {
+    "hash": "b18c2194299e4d6984dc34792e37828f3777e8a9",
     "date": "2026-12-08"
   }
 }

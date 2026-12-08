@@ -557,6 +557,7 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
+  "imagens/revista/jennifer-aniston-estreia-2009.jpg": "50% 24%",
   "imagens/revista/hailey-bieber-met-gala-2026.jpg": "38% 6%",
   "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",
   "imagens/revista/mascara-tecido-rosto.jpg": "24% 50%",

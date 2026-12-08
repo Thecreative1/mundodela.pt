@@ -51,15 +51,15 @@ module.exports = [
   },
   {
     slug: "revlon-super-lustrous-blushing-nude",
-    asin: "B07XLMVNXJ",
+    asin: "B07K5GGDDP",
     nome: "Revlon Super Lustrous 637 Blushing Nude",
     categoria: "batons-e-lapis-de-labios",
     papel: "Para preencher com uma camada de cor cremosa",
     porque: "O Blushing Nude é uma opção em barra cremosa para aplicar no centro e levar aos poucos na direção do contorno. Compara a cor junto a uma janela e experimenta a primeira camada antes de acrescentares gloss.",
     compraSe: "preferes um batom em barra para construir a cor em camadas.",
     evitaSe: "procuras um acabamento totalmente mate ou um nude mais claro do que esta referência.",
-    factos: [["Tom", "637 Blushing Nude"], ["Formato", "Barra cremosa"]],
-    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.revlon.com/products/super-lustrous-lipstick-with-moisturizing-formula"}
+    factos: [["Tom", "637 Blushing Nude"], ["Formato", "Barra cremosa"], ["Peso", "4,2 g"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon (título lido pela Creators API)", marca: "https://www.revlon.com/products/super-lustrous-lipstick-with-moisturizing-formula"}
   },
   {
     slug: "opi-funny-bunny-nail-lacquer",

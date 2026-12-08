@@ -13,7 +13,7 @@ module.exports = {
   description: "Aprende a criar uma pele luminosa com base leve e blush em creme. Vê onde pousar a cor e como adaptar o efeito glow de Jennifer Lopez ao que já tens.",
   lead: "No rosto de Jennifer Lopez, a luz desenha uma curva no alto da face. Experimenta virar-te ligeiramente para uma janela. O sítio onde a luz te toca primeiro é onde começa esta maquilhagem.",
   publicado: "2026-12-07",
-  modificado: "2026-12-07",
+  modificado: "2026-12-08",
   leitura: "4 min",
   capa: {
     src: "imagens/revista/jennifer-lopez-toronto.jpg",
@@ -43,13 +43,13 @@ module.exports = {
     {
       id: "blush", titulo: "Pousa o blush e deixa a borda desaparecer",
       foto: {
-        src: "imagens/revista/demonstracao-blush-creme.jpg", src480: "imagens/revista/demonstracao-blush-creme-480.jpg",
-        largura: 1080, altura: 720, alt: "Uma ponta de dedo pousa blush terracota na face, abaixo do reflexo de luz",
+        src: "imagens/revista/demonstracao-blush-creme-luz-natural.jpg", src480: "imagens/revista/demonstracao-blush-creme-luz-natural-480.jpg",
+        largura: 1080, altura: 720, alt: "Uma mulher pousa blush rosa-pêssego com o dedo no alto da face, junto a uma janela",
         legenda: "Pousa a cor abaixo do ponto de luz e esbate-a com um dedo limpo.",
         direitos: {
-          tipo: "demonstracao-ia", autor: "Mundo Dela", fonte: "https://mundodela.pt/imagens/revista/demonstracao-blush-creme.jpg",
+          tipo: "demonstracao-ia", autor: "Mundo Dela", fonte: "https://mundodela.pt/imagens/revista/demonstracao-blush-creme-luz-natural.jpg",
           licenca: "Original gerado por IA", urlLicenca: "https://openai.com/policies/eu-terms-of-use/",
-          estado: "verificada", verificadaEm: "2026-12-07", alteracoes: "Redimensionamento e conversão para JPEG."
+          estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Redimensionamento e conversão para JPEG."
         }
       },
       html: `<p>Com o rosto em repouso, toca na parte mais saliente da maçã e sobe um dedo em direção à têmpora. Pousa aí um pouco de blush em creme. Com um dedo limpo, bate suavemente à volta da cor. É mais fácil controlar a altura do blush desta maneira do que desenhar uma faixa desde a bochecha até ao cabelo.</p>

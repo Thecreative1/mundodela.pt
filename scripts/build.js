@@ -858,16 +858,17 @@ for (const [slug, rubrica] of rubricasAtivas) {
   write(rel + "index.html", page({
     path: rel, page: "hub", navCurrent: "revista/", noindex: artigos.length < MIN_ITENS_INDEX,
     title: rubrica.nome + " | " + CONFIG.SITE_NAME, description: rubrica.descricao,
-    extraHead: cssRevista("../../"), ogImage: CONFIG.SITE_URL + artigos[0].capa.src,
+    extraHead: cssRevista("../../") + `  <link rel="stylesheet" href="../../${versao("rubricas.css")}" />\n`,
+    ogImage: CONFIG.SITE_URL + artigos[0].capa.src,
     main: `<div class="rv-index">
 <header class="rv-mast"><div class="container">
   ${migalhas([["Início", "../../"], ["Revista", "../"], [rubrica.nome]])}
   <div class="rv-mast-grid"><h1 class="rv-mast-title">${esc(rubrica.nome)}</h1>
     <p class="rv-mast-lead">${esc(rubrica.descricao)}</p></div>
 </div></header>
-<div class="container m-hub">
-${artigos.map((a) => `<article class="rv-story rv-story--solo">
-  <div class="rv-story-media">${fotoCapa(a, "../../", { sizes: "(max-width: 899px) 100vw, 680px", eager: a === artigos[0] })}</div>
+<div class="container rv-rubrica-lista">
+${artigos.map((a) => `<article class="rv-story">
+  <div class="rv-story-media">${fotoCapa(a, "../../", { sizes: "(min-width: 760px) min(46vw, 600px), calc(100vw - 32px)", eager: a === artigos[0] })}</div>
   <div class="rv-story-body"><p class="rv-kicker">${esc(TEMAS[temaDe(a)].nome)}</p>
     <h2 class="rv-story-title"><a href="../${a.slug}/">${esc(a.h1)}</a></h2>
     <p class="rv-dek">${esc(a.lead)}</p><p class="rv-by">Por ${esc(autoraDe(a).nome)}${SEP}${esc(a.leitura)} de leitura</p>

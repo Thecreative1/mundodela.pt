@@ -1,0 +1,18 @@
+.rv-rubrica-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  column-gap: clamp(24px, 4vw, 56px);
+  row-gap: clamp(48px, 7vw, 88px);
+  padding-block: clamp(24px, 4vw, 56px) clamp(56px, 8vw, 104px);
+}
+
+.rv-rubrica-lista .rv-story-media { aspect-ratio: 3 / 2; }
+.rv-rubrica-lista .rv-story-body { padding-top: clamp(18px, 2.5vw, 28px); }
+.rv-rubrica-lista .rv-story-title {
+  font-size: clamp(1.75rem, 3.2vw, 2.8rem);
+  line-height: 1.1;
+}
+.rv-rubrica-lista .rv-dek {
+  margin-top: 12px;
+  font-size: clamp(1rem, 1.5vw, 1.22rem);
+}

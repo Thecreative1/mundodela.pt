@@ -819,21 +819,21 @@ module.exports = [
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
-    slug: "revlon-colorstay-gel-envy-top-coat",
-    asin: "B00KOQNVM4",
-    nome: "Revlon ColorStay Gel Envy Top Coat",
+    slug: "essence-extreme-gel-top-coat",
+    asin: "B0D6NF2TZD",
+    nome: "Essence extreme GEL Top Coat",
     categoria: "vernizes",
-    papel: "Brilho com óleos que cuidam",
-    porque: "Vai por cima da cor Gel Envy para dar brilho e duração, sem base nem lâmpada. Leva óleo de amêndoa, jojoba e manteiga de karité.",
+    papel: "Para quem não tem tempo de esperar",
+    porque: "O brilho de gel no fim da manicure, com secagem rápida e sem lâmpada UV, segundo a essence. É o frasco mais pequeno desta lista.",
     factos: [
-      ["Volume", "11,7 ml"],
-      ["Sistema", "cor Gel Envy e este top coat, sem base"],
+      ["Volume", "8 ml"],
       ["Lâmpada", "não precisa"],
-      ["Com", "óleo de amêndoa, óleo de jojoba e manteiga de karité, segundo a Revlon"]
+      ["Secagem", "rápida, segundo a essence"],
+      ["Acabamento", "tipo salão, segundo a marca"]
     ],
-    compraSe: "queres um top coat de efeito gel para a cor Gel Envy, com brilho e uma aplicação generosa.",
-    evitaSe: "procuras o sistema mais vendido ou mais fácil de encontrar em loja: aí, [[essie-gel-couture-top-coat|Essie]] ou [[rimmel-super-gel-top-coat|Rimmel]].",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    compraSe: "queres um top coat de efeito gel que seque depressa, sem lâmpada.",
+    evitaSe: "queres um sistema com cor e top coat da mesma linha: aí, a [[essie-gel-couture-top-coat|Essie Gel Couture]] ou a [[sally-hansen-miracle-gel-top-coat|Sally Hansen Miracle Gel]].",
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
     slug: "loreal-revitalift-laser-retinol-puro",

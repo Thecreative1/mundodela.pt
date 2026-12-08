@@ -94,8 +94,8 @@ module.exports = {
     {
       id: "unhas-efeito-gel",
       titulo: "Unhas com efeito gel, sem lâmpada",
-      texto: "Brilho e duração de gel com vernizes que secam ao ar e saem com removedor normal.",
-      produtos: ["sally-hansen-miracle-gel-top-coat", "rimmel-super-gel-top-coat", "opi-infinite-shine-base-top-coat", "revlon-colorstay-gel-envy-top-coat"]
+      texto: "Brilho de gel com vernizes que secam ao ar, sem lâmpada.",
+      produtos: ["sally-hansen-miracle-gel-top-coat", "rimmel-super-gel-top-coat", "opi-infinite-shine-base-top-coat", "essence-extreme-gel-top-coat"]
     }
   ]
 };

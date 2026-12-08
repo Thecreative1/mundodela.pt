@@ -1,0 +1,22 @@
+# Como trabalhar no Mundo Dela
+
+Site estático (mundodela.pt) para mulheres: revista de beleza, loja com links de afiliado da Amazon.es e diretório de cabeleireiros. Este ficheiro é só o ponto de partida; as regras estão nos documentos abaixo.
+
+## Ler antes de começar
+
+- [README.md](README.md): como o projeto funciona, comandos, como publicar e armadilhas.
+- [CLAUDE.md](CLAUDE.md): decisões do proprietário, regras e estado. O que está a negrito com data não se desfaz sem lhe perguntar.
+- [EDITORIAL.md](EDITORIAL.md): obrigatório antes de escrever ou rever qualquer texto.
+- [PRODUCT.md](PRODUCT.md): público, tom e identidade visual.
+- [RADAR.md](RADAR.md): como se mede a procura antes de um guia novo.
+- [ESTILO-DAS-ESTRELAS.md](ESTILO-DAS-ESTRELAS.md): regras da rubrica com o mesmo nome.
+
+## Regras que não se dispensam
+
+- Português europeu, por tu.
+- Publicar é fazer push para `main` e só acontece com autorização explícita do proprietário. Até lá, as alterações ficam preparadas localmente.
+- Os dados vivem em `scripts/data/`; muda-se a fonte e corre-se o build (`node scripts/build.js`), nunca o HTML em `site/` à mão. Antes de terminar: `node scripts/validar-dados.js` e `npm test` sem erros.
+- Os ficheiros misturam CRLF e LF: não converter fins de linha (mudam o `?v=` de todas as páginas).
+- Só factos publicados pelas marcas; nada de "testámos", preços, estrelas ou superlativos sem fonte.
+- O repositório é público. Segredos, números de comissão, dados das contas e documentos de negócio não entram no Git: ficam em `radar/` e `trabalho/`, que o `.gitignore` deixa de fora.
+- Nunca tocar no repositório do OndeCortar nem ligar os dois sites.

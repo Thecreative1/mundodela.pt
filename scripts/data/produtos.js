@@ -14,6 +14,30 @@
 // forma de uso e avisos publicados pela marca.
 module.exports = [
   {
+    slug: "opi-funny-bunny-nail-lacquer",
+    asin: "B004CA8TXE",
+    nome: "OPI Nail Lacquer Funny Bunny",
+    categoria: "vernizes-classicos",
+    papel: "Para o branco leitoso com alguma transparência",
+    porque: "Este branco suave deixa alguma transparência, segundo a OPI. Experimenta camadas finas para construir a cor. É a versão clássica do tom usado na manicura que inspirou o tutorial.",
+    compraSe: "queres construir um branco leitoso com verniz que seca ao ar.",
+    evitaSe: "preferes que o próprio verniz já tenha um reflexo perolado.",
+    factos: [["Tom", "Funny Bunny"], ["Formato", "Nail Lacquer"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.opi.com/products/nail-lacquer-funny-bunny"}
+  },
+  {
+    slug: "opi-kyoto-pearl-nail-lacquer",
+    asin: "B004NMTO8K",
+    nome: "OPI Nail Lacquer Kyoto Pearl",
+    categoria: "vernizes-classicos",
+    papel: "Para obter o reflexo perolado num só verniz",
+    porque: "O Kyoto Pearl é um branco perolado. Podes usá-lo como cor principal. Experimenta primeiro numa unha e vê o reflexo de lado antes de decidir se queres outra camada.",
+    compraSe: "queres um branco perolado sem acrescentar pó cromado.",
+    evitaSe: "preferes o aspeto translúcido e uniforme de um branco leitoso sem pérola.",
+    factos: [["Tom", "Kyoto Pearl"], ["Formato", "Nail Lacquer"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.opi.com/products/nail-colors/nail-lacquer-kyoto-pearl"}
+  },
+  {
     slug: "cecotec-bamba-ionicare-5200-aura",
     asin: "B07ZRR8LJF",
     nome: "Cecotec Bamba IoniCare 5200 Aura",

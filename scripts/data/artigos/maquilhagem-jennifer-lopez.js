@@ -27,7 +27,7 @@ module.exports = {
       estado: "verificada", verificadaEm: "2026-12-07", alteracoes: "Redimensionamento e compressão JPEG."
     }
   },
-  relacionados: ["base-de-maquilhagem", "blush", "spray-fixador-de-maquilhagem"],
+  relacionados: ["base-de-maquilhagem", "blush", "unhas-peroladas-hailey-bieber"],
   seccoes: [
     {
       id: "o-visual", titulo: "O que dá luz à maquilhagem de Jennifer Lopez",

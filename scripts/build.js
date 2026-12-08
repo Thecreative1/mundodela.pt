@@ -39,6 +39,13 @@ const ARTIGOS = fs.readdirSync(path.join(__dirname, "data", "artigos"))
 // Categorias da loja. `tema` (data/categorias.js) agrupa a loja quando houver mais de um.
 // `plural` é como o fim de cada guia fala da categoria ("Queres ver só os secadores, lado a lado?").
 const CATEGORIAS = {
+  "vernizes-classicos": {
+    tema: "unhas",
+    titulo: "Vernizes clássicos para unhas",
+    plural: "os vernizes clássicos",
+    lead: "Brancos leitosos e perolados para uma manicura que seca ao ar.",
+    guia: "unhas-peroladas-hailey-bieber"
+  },
   iluminadores: {
     tema: "maquilhagem",
     titulo: "Iluminadores de rosto",
@@ -550,6 +557,7 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
+  "imagens/revista/hailey-bieber-met-gala-2026.jpg": "50% 12%",
   "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",
   "imagens/revista/mascara-tecido-rosto.jpg": "24% 50%",
   "imagens/revista/creme-rosto-fundo-claro.jpg": "42% 40%",

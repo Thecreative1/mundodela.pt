@@ -24,6 +24,10 @@
  *   node scripts/titulos-amazon.js --detalhes …       junta as características da ficha (os pontos da página)
  *   node scripts/titulos-amazon.js --resposta <json>  não pede à API: lê uma resposta guardada (para testar)
  *   node scripts/titulos-amazon.js --guardar <json>   guarda também a resposta da API (fora do git)
+ *   node scripts/titulos-amazon.js --alertas <md>     escreve no ficheiro só os produtos a rever (vazio = tudo bem):
+ *                                                    fora da Amazon (ou da loja oficial, onde o guia o aceita),
+ *                                                    sem stock, com 3 unidades ou menos, ou que a API não devolveu.
+ *                                                    O workflow "Verificação semanal do catálogo" abre um aviso com ele.
  */
 const fs = require("fs");
 const CONFIG = require("../site.config.js");
@@ -36,6 +40,7 @@ const RESPOSTA = opcao("--resposta");
 const GUARDAR = opcao("--guardar");
 const PESQUISA = opcao("--pesquisa");
 const DETALHES = bandeira("--detalhes");
+const ALERTAS = opcao("--alertas");
 const pedidos = args.join(" ").split(/[\s,]+/).filter(Boolean);
 
 const MARKETPLACE = "www.amazon.es";
@@ -98,7 +103,9 @@ async function chamar(token, url, body) {
 
 // Pede um lote; se a API recusar os recursos das ofertas ou das características, segue sem eles.
 const TECNICOS = ["itemInfo.productInfo", "itemInfo.technicalInfo", "browseNodeInfo.websiteSalesRank", "browseNodeInfo.browseNodes.salesRank"]; // com --detalhes: medidas, peso e dados técnicos
-let recursos = [...BASE, ...OFERTAS, ...(DETALHES ? [FEATURES, ...TECNICOS] : [])];
+// Com --alertas pede só o ranking de vendas (sem as características, que enchiam o resumo).
+const RANKING = DETALHES || Boolean(ALERTAS);
+let recursos = [...BASE, ...OFERTAS, ...(DETALHES ? [FEATURES, ...TECNICOS] : RANKING ? TECNICOS.filter((r) => r.startsWith("browseNodeInfo")) : [])];
 async function pedirLote(token, url, corpo) {
   for (;;) {
     try {
@@ -189,10 +196,10 @@ async function mainPesquisa(termos) {
   const todos = {};
   respostas.forEach((json, i) => {
     const { itens, erros } = ler([json]);
-    linhas.push("", `### «${termos[i] || "?"}»`, "", `| ASIN | Título | Marca | Vendido por | Disponibilidade |${DETALHES ? " Vendas (lugar) |" : ""}`, `|---|---|---|---|---|${DETALHES ? "---|" : ""}`);
+    linhas.push("", `### «${termos[i] || "?"}»`, "", `| ASIN | Título | Marca | Vendido por | Disponibilidade |${RANKING ? " Vendas (lugar) |" : ""}`, `|---|---|---|---|---|${RANKING ? "---|" : ""}`);
     for (const [a, it] of Object.entries(itens)) {
       todos[a] = it;
-      linhas.push(`| ${a}${noCatalogo.has(a) ? " (no catálogo)" : ""} | ${celula(it.titulo)} | ${celula(it.marca)} | ${celula(it.vendedor)} | ${celula(it.disponibilidade)} |${DETALHES ? ` ${celula(it.vendas)} |` : ""}`);
+      linhas.push(`| ${a}${noCatalogo.has(a) ? " (no catálogo)" : ""} | ${celula(it.titulo)} | ${celula(it.marca)} | ${celula(it.vendedor)} | ${celula(it.disponibilidade)} |${RANKING ? ` ${celula(it.vendas)} |` : ""}`);
     }
     if (!Object.keys(itens).length) linhas.push("| — | sem resultados | | | |");
     if (erros.length) linhas.push("", ...erros.map((e) => `- ${e}`));
@@ -218,18 +225,67 @@ async function main() {
   const linhas = [
     `## Títulos da Amazon.es (Creators API), ${new Date().toISOString().slice(0, 10)}`, "",
     `${Object.keys(itens).length} de ${asins.length} produtos devolvidos pela API.`, "",
-    `| Produto (catálogo) | ASIN | Título na Amazon.es | Marca | Vendido por | Disponibilidade |${DETALHES ? " Vendas (lugar) |" : ""}`,
-    `|---|---|---|---|---|---|${DETALHES ? "---|" : ""}`
+    `| Produto (catálogo) | ASIN | Título na Amazon.es | Marca | Vendido por | Disponibilidade |${RANKING ? " Vendas (lugar) |" : ""}`,
+    `|---|---|---|---|---|---|${RANKING ? "---|" : ""}`
   ];
   for (const asin of asins) {
     const p = porAsin.get(asin);
     const i = itens[asin] || {};
-    linhas.push(`| ${celula(p ? `${p.nome} (${p.slug})` : "fora do catálogo")} | ${asin} | ${celula(i.titulo || (itens[asin] ? "" : "não devolvido"))} | ${celula(i.marca)} | ${celula(i.vendedor)} | ${celula(i.disponibilidade)} |${DETALHES ? ` ${celula(i.vendas)} |` : ""}`);
+    linhas.push(`| ${celula(p ? `${p.nome} (${p.slug})` : "fora do catálogo")} | ${asin} | ${celula(i.titulo || (itens[asin] ? "" : "não devolvido"))} | ${celula(i.marca)} | ${celula(i.vendedor)} | ${celula(i.disponibilidade)} |${RANKING ? ` ${celula(i.vendas)} |` : ""}`);
   }
   const semResposta = asins.filter((a) => !itens[a]);
   if (semResposta.length) linhas.push("", `Sem resposta (ASIN inválido, sem stock ou fora do marketplace): ${semResposta.join(", ")}`);
   if (erros.length) linhas.push("", "Erros da API:", ...erros.map((e) => `- ${e}`));
   publicar(linhas, Object.fromEntries(asins.filter((a) => itens[a]).map((a) => [a, itens[a]])));
+  if (ALERTAS) alertar(asins, itens, porAsin);
+}
+
+// Guias que aceitam a loja oficial da marca (lojasOficiais: true no artigo), além da própria Amazon.
+function slugsLojaOficial() {
+  const dir = __dirname + "/data/artigos";
+  const slugs = new Set();
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".js"))) {
+    const a = require(`${dir}/${f}`);
+    if (a.lojasOficiais) for (const s of a.escolhas || []) slugs.add(s);
+  }
+  return slugs;
+}
+
+// Escreve em ALERTAS os produtos a rever, um por linha (ficheiro vazio quando está tudo bem).
+// Os que vendem pouco (mais de 100.º na categoria) vão para o resumo do job, sem abrir aviso.
+function alertar(asins, itens, porAsin) {
+  const oficiais = slugsLojaOficial();
+  const so = (v) => String(v || "").toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "");
+  const problemas = [];
+  const fracos = [];
+  for (const asin of asins) {
+    const p = porAsin.get(asin);
+    const nome = p ? `${p.nome} (\`${p.slug}\`, ${asin})` : asin;
+    const i = itens[asin];
+    if (!i) { problemas.push(`- **${nome}**: a API não devolveu o produto (o ASIN pode ter mudado ou saído da Amazon.es).`); continue; }
+    const motivos = [];
+    const daAmazon = /^amazon$/i.test(i.vendedor.trim());
+    const daMarca = p && oficiais.has(p.slug) && i.marca && so(i.vendedor).includes(so(i.marca));
+    if (!i.vendedor) motivos.push("sem vendedor na oferta em destaque");
+    else if (!daAmazon && !daMarca) motivos.push(`vendido por ${i.vendedor}`);
+    const unidades = /s[óo]lo queda\(n\) (\d+)/i.exec(i.disponibilidade);
+    if (!i.disponibilidade) motivos.push("a API não indica o stock");
+    else if (unidades && +unidades[1] <= 3) motivos.push(`só ${unidades[1]} em stock`);
+    else if (!/stock/i.test(i.disponibilidade) || /agotado|no disponible/i.test(i.disponibilidade)) motivos.push(`disponibilidade: ${i.disponibilidade.replace(/\.+$/, "")}`);
+    if (motivos.length) problemas.push(`- **${nome}**: ${motivos.join("; ")}.`);
+    const lugar = /^(\d+)\.º em/.exec(i.vendas || "");
+    if (lugar && +lugar[1] > 100) fracos.push(`- ${nome}: ${i.vendas}`);
+  }
+  const data = new Date().toISOString().slice(0, 10);
+  const corpo = problemas.length
+    ? [`Verificação de ${data} pela Creators API: ${problemas.length} produto(s) a rever.`, "", ...problemas, "",
+       "Para cada um: procurar uma ficha do mesmo produto vendida pela Amazon (`gh workflow run titulos-amazon.yml -f pesquisa=\"…\" -f detalhes=true`) e trocar o ASIN, ou escolher outro produto para o mesmo papel no guia."].join("\n") + "\n"
+    : "";
+  fs.writeFileSync(ALERTAS, corpo);
+  const resumo = ["", "## Verificação", "", problemas.length ? `${problemas.length} produto(s) a rever:` : "Nenhum produto a rever.", ...problemas,
+    ...(fracos.length ? ["", "Vendem pouco (mais de 100.º na categoria; não abre aviso):", ...fracos] : [])].join("\n") + "\n";
+  console.log(resumo);
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, resumo);
 }
 
 main().catch((e) => {

@@ -1,0 +1,42 @@
+name: Verificação semanal do catálogo
+
+# Todas as segundas-feiras, confirma pela Creators API (scripts/titulos-amazon.js --alertas) que cada produto do
+# catálogo continua vendido pela Amazon (ou pela loja oficial, nos guias que a aceitam) e com stock.
+# Se houver produtos a rever, abre um aviso (issue) "Catálogo: produtos a rever" ou junta um comentário ao que já
+# está aberto; quando está tudo em ordem, fecha-o. Só lê: não muda dados nem o site.
+# O GitHub desliga os horários de um repositório público ao fim de 60 dias sem commits: aí, correr à mão.
+#   gh workflow run verificacao-catalogo.yml
+
+on:
+  schedule:
+    - cron: "17 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Confirmar os produtos pela Creators API
+        env:
+          AMAZON_CREATORS_ID: ${{ secrets.AMAZON_CREATORS_ID }}
+          AMAZON_CREATORS_SECRET: ${{ secrets.AMAZON_CREATORS_SECRET }}
+        run: node scripts/titulos-amazon.js --alertas alertas.md
+      - name: Abrir, atualizar ou fechar o aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="Catálogo: produtos a rever"
+          n=$(gh issue list --state open --limit 100 --json number,title -q ".[] | select(.title == \"$titulo\") | .number" | head -1)
+          if [ -s alertas.md ]; then
+            if [ -n "$n" ]; then gh issue comment "$n" --body-file alertas.md; else gh issue create --title "$titulo" --body-file alertas.md; fi
+          elif [ -n "$n" ]; then
+            gh issue close "$n" --comment "Verificação de $(date +%F): todos os produtos vendidos pela Amazon (ou pela loja oficial) e com stock."
+          fi

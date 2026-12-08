@@ -145,7 +145,7 @@ module.exports = {
 <li><strong>madeixas finas e uma passagem lenta</strong>, em vez de várias rápidas;</li>
 <li><strong>dias de folga</strong> sempre que puderes.</li>
 </ul>
-<p>Os sensores da [[remington-s8593-ecra-digital|Remington S8593]] e da [[ghd-gold|ghd Gold]] servem, segundo as marcas, para evitar picos de calor. Ajudam, mas não fazem o trabalho por ti. Se o cabelo começar a partir ou a ficar áspero, fala com o teu cabeleireiro.</p>`
+<p>Os sensores da [[remington-s8593-ecra-digital|Remington S8593]] e da [[ghd-gold|ghd Gold]] servem, segundo as marcas, para regular a temperatura. Ajudam, mas não fazem o trabalho por ti. Se o cabelo começar a partir ou a ficar áspero, fala com o teu cabeleireiro.</p>`
     },
     {
       id: "vapor",

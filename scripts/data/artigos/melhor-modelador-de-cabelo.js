@@ -101,7 +101,7 @@ module.exports = {
       { se: { quero: "praia", cabelo: "fino" }, produto: "cecotec-ritualcare-2000-summer-waves",
         porque: "Não faz caracóis, faz ondas: fecha-se sobre a madeixa como uma prancha e deixa ondas largas e descontraídas, depressa e sem técnica. A temperatura é regulável: em cabelo fino ou pintado, começa baixo." },
       { se: { quero: "praia" }, produto: "cecotec-ritualcare-2000-summer-waves",
-        porque: "Fecha-se sobre a madeixa como uma prancha e deixa ondas largas e descontraídas, sem técnica. Um ondulador é a forma mais rápida de tratar muito cabelo, e este desliga sozinho ao fim de 30 minutos." }
+        porque: "Fecha-se sobre a madeixa como uma prancha e deixa ondas largas e descontraídas, sem técnica. Um ondulador apanha muito cabelo de cada vez, e este desliga sozinho ao fim de 30 minutos." }
     ]
   },
   // Lado a lado (03/12): "Escolhes a temperatura" sai da ficha; nas outras colunas, um ponto é o nosso "Compra este
@@ -171,7 +171,7 @@ module.exports = {
 <h3>Fino</h3>
 <p>Temperaturas baixas e madeixas pequenas; um pouco de laca no fim ajuda os caracóis a durar.</p>
 <h3>Comprido</h3>
-<p>25 mm para caracóis que durem, 32 mm ou ondulador para ondas soltas. O ondulador é a forma mais rápida de tratar muito cabelo.</p>`
+<p>25 mm para caracóis que durem, 32 mm ou ondulador para ondas soltas. O ondulador apanha muito cabelo de cada vez.</p>`
     }
   ],
   faq: [

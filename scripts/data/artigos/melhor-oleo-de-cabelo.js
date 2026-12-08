@@ -83,7 +83,7 @@ module.exports = {
       { se: { quero: "brilho" }, produto: "wella-oil-reflections",
         porque: "Um óleo de marca de cabeleireiro focado no brilho, com óleo de camélia e extrato de chá branco." },
       { se: {}, produto: "loreal-elvive-oleo-extraordinario",
-        porque: "É o óleo de cabelo com mais compras nas pesquisas da Amazon.es: simples, leve e fácil de encontrar, para brilho e frizz no dia a dia." }
+        porque: "Um clássico leve e fácil de encontrar quando acabar: umas gotas no cabelo húmido ou seco, para brilho e frizz no dia a dia." }
     ]
   },
   // Lado a lado (02/12): só se marca o que a marca indica ou o que diz o nosso "Compra este se" de cada óleo.

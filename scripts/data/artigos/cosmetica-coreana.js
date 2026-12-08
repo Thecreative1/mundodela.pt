@@ -64,7 +64,7 @@ module.exports = {
 <ol class="m-steps">
 <li><strong>À noite, limpeza dupla.</strong> Primeiro um óleo, como o [[anua-heartleaf-oleo-limpeza|Anua Heartleaf]], na pele seca, para desfazer a maquilhagem e o protetor. Depois o teu gel de limpeza habitual, para tirar o resto.</li>
 <li><strong>Hidratação em camadas.</strong> Uma essência leve, como a [[cosrx-snail-96-essence|COSRX Snail 96]], e só depois o sérum, se usares um.</li>
-<li><strong>Um sérum, não três.</strong> Escolhe-o pela preocupação principal: pele baça e poros ([[anua-niacinamida-10-txa-4|Anua Niacinamide]]) ou vermelhidão ([[anua-acido-azelaico-10|Anua Azelaico]]). Juntar vários ativos de uma vez é a forma mais rápida de irritar a pele.</li>
+<li><strong>Um sérum, não três.</strong> Escolhe-o pela preocupação principal: pele baça e poros ([[anua-niacinamida-10-txa-4|Anua Niacinamide]]) ou vermelhidão ([[anua-acido-azelaico-10|Anua Azelaico]]). Juntar vários ativos de uma vez aumenta o risco de irritar a pele.</li>
 <li><strong>Creme.</strong> Um creme leve, como o [[cosrx-snail-92-creme|COSRX Snail 92]], serve de manhã e à noite.</li>
 <li><strong>De manhã, protetor solar.</strong> É o último passo e o único que não se salta: o [[cosrx-protetor-solar-ultraleve-spf50|COSRX Ultra-Light]] se queres invisível, o [[dalba-waterfull-tone-up-spf50|d'Alba Waterfull]] se queres um pouco de luz.</li>
 </ol>
@@ -79,7 +79,7 @@ module.exports = {
 <h3>Pele seca</h3>
 <p>Aqui as camadas fazem sentido: essência, depois creme. Se o [[cosrx-snail-92-creme|Snail 92]] te souber a pouco, é sinal de que a tua pele pede um creme mais rico, e não de que precisas de mais passos.</p>
 <h3>Pele madura</h3>
-<p>A rotina coreana não tem nada de especial para a pele madura além do que já funciona em qualquer idade: hidratação constante e protetor solar todos os dias. Se procuras um ativo para as rugas, o mais estudado é o retinol, e temos um <a href="../melhor-retinol/">guia para começares sem irritar a pele</a>.</p>`
+<p>A rotina coreana não tem nada de especial para a pele madura além do que já funciona em qualquer idade: hidratação constante e protetor solar todos os dias. Se procuras um ativo para as rugas, um dos mais estudados é o retinol, e temos um <a href="../melhor-retinol/">guia para começares sem irritar a pele</a>.</p>`
     },
     {
       id: "rosacea",

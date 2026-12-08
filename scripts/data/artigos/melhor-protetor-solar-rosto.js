@@ -51,7 +51,7 @@ module.exports = {
       titulo: "Protetor solar no rosto: só no verão?",
       html: `
 <p>Não. A radiação UVA, a que mais tem a ver com o envelhecimento da pele e com as manchas, chega com o céu nublado, no inverno e através dos vidros. É por isso que se aconselha protetor no rosto todos os dias, de manhã, e não só na praia.</p>
-<p>Se usas <a href="../melhor-retinol/">retinol</a> ou ácidos, o protetor de dia deixa de ser opcional: as próprias marcas o pedem.</p>`
+<p>Se usas <a href="../melhor-retinol/">retinol</a> ou ácidos, o protetor de dia deixa de ser opcional: várias marcas de retinol pedem-no nas indicações de uso.</p>`
     },
     {
       id: "rotulos",

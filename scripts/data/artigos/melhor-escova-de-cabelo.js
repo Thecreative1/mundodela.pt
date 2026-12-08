@@ -114,7 +114,7 @@ module.exports = {
       html: `
 <ul>
 <li><strong>Desembaraçadora</strong> (a da [[tangle-teezer-ultimate-detangler|Tangle Teezer]], por exemplo): cerdas flexíveis, de plástico, que passam pelos nós com menos puxões. Serve com o cabelo seco ou molhado.</li>
-<li><strong>Esqueleto</strong>: palhetas espaçadas e base aberta. Desembaraça sem apertar o cabelo, por isso é a mais usada em ondas e caracóis.</li>
+<li><strong>Esqueleto</strong>: palhetas espaçadas e base aberta. Desembaraça sem apertar o cabelo, por isso serve bem em ondas e caracóis.</li>
 <li><strong>Javali</strong> (ou javali e nylon): as cerdas naturais alisam a superfície do cabelo e dão-lhe brilho. Funciona melhor em cabelo liso ou ondulado.</li>
 <li><strong>Raquete</strong>: base larga e plana. Para desembaraçar cabelo comprido e para alisar no fim da secagem, com o secador.</li>
 <li><strong>Redonda</strong> (térmica): tubo de metal ou cerâmica que aquece com o ar do secador. É a escova do brushing: volume na raiz e pontas viradas.</li>

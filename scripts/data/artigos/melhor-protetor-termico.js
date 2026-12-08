@@ -137,7 +137,7 @@ module.exports = {
       id: "formatos",
       titulo: "Spray, creme ou óleo?",
       html: `
-<p>O <strong>spray</strong> é o mais fácil de espalhar e o mais leve, e é o formato dos três desta lista. Os <strong>cremes</strong> e <strong>leave-in</strong> condicionam mais e servem melhor cabelos grossos ou secos. Alguns <strong>óleos</strong> também dizem proteger do calor: confirma no rótulo, porque nem todos o fazem.</p>`
+<p>O <strong>spray</strong> espalha-se com facilidade e costuma ser o formato mais leve; é o dos três desta lista. Os <strong>cremes</strong> e <strong>leave-in</strong> costumam condicionar mais e podem servir melhor cabelos grossos ou secos. Alguns <strong>óleos</strong> também dizem proteger do calor: confirma no rótulo, porque nem todos o fazem.</p>`
     }
   ],
   faq: [

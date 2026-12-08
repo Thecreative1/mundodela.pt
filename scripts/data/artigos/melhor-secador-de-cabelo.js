@@ -133,7 +133,7 @@ module.exports = {
 <h3>Iónico: o que faz e o que não faz</h3>
 <p>Quase todos os secadores atuais dizem ser "iónicos". As marcas afirmam que os iões negativos reduzem o frizz e dão brilho. Encara-o como um extra que hoje vem quase sempre incluído, não como a razão para escolheres um modelo: a potência, os ajustes e os acessórios pesam mais no dia a dia.</p>
 <h3>Temperaturas e o botão de ar frio</h3>
-<p>Procura pelo menos <strong>duas velocidades e três temperaturas</strong>. O botão de ar frio serve para acabar: um jato frio no fim ajuda o penteado a fixar. Os sete secadores desta lista têm ar frio.</p>
+<p>Procura pelo menos <strong>duas velocidades e três temperaturas</strong>. O botão de ar frio serve para acabar: um jato frio no fim ajuda o penteado a fixar. Os seis secadores de casa desta lista têm ar frio.</p>
 <h3>Motor AC, DC ou sem escovas</h3>
 <ul>
 <li><strong>AC</strong>: o motor dos secadores "de cabeleireiro". Potente, mas o secador fica maior. É o caso do [[remington-proluxe|Remington PROluxe]].</li>
@@ -160,7 +160,7 @@ module.exports = {
       id: "tipo-dyson",
       titulo: "Secador \"tipo Dyson\": o que estás a comprar",
       html: `
-<p>O Dyson Supersonic tornou conhecidos os secadores de <strong>alta velocidade</strong>: motor pequeno e sem escovas, a rodar muito depressa, que empurra muito ar com menos calor. Hoje há várias marcas com a mesma ideia a preços bem mais baixos, como o [[cecotec-drynova-3in1|Cecotec DryNova]] desta lista.</p>
+<p>Quando se fala num secador «tipo Dyson», fala-se de um secador de <strong>alta velocidade</strong>, como o Dyson Supersonic: motor pequeno e sem escovas, a rodar muito depressa, que empurra muito ar com menos calor. Hoje há várias marcas com a mesma ideia a preços bem mais baixos, como o [[cecotec-drynova-3in1|Cecotec DryNova]] desta lista.</p>
 <p>O que ganhas: um secador mais leve e compacto, normalmente mais silencioso. O que não deves esperar: que seja igual a um Dyson. A comparação é pela tecnologia, não pelo resultado.</p>`
     },
     {

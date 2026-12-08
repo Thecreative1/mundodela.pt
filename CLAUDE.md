@@ -39,7 +39,7 @@ Pedido do utilizador (05/12): "quero qualidade, não quantidade", e rever os gui
 |---|---|---|
 | Sérum de vitamina C | revisto 05/12 (ee55f0f) | Garnier: os 3,5% são o total dos três ativos (não só a niacinamida); fora "pegajosa" (Babaria), "fácil de levar" (CeraVe), "borbulhas antigas" e "todas as marcas pedem…"; as gotas passaram a ser as indicadas por cada marca |
 | Alternativas ao Airwrap | revisto 05/12 (cf51b23) | "Mais potência… como a Revlon" (a Revlon tem 1100 W, a menos potente da lista); Smooth Finish "demora mais" com 1200 W (contradizia a Revlon recomendada para cabelo comprido); Revlon "tornou o brushing em casa conhecido" (sem fonte) |
-| Secador, óleo, pranchas, protetor térmico, modelador, máscara, escova, verniz gel, retinol, protetor solar de rosto, cosmética coreana, creme hidratante, creme de olhos, prendas de Natal | **por rever** | Primeiro os que têm impressões no Search Console (secador 47, óleo 22), depois os outros |
+| Os outros 24 guias e a rubrica Estilo das Estrelas | revistos 08/12 | Cabelo: ghd Gold "sem botões" (fora, também nas prendas); S8593 "um sensor mantém o calor" → "regula a temperatura"; frases de "a forma mais rápida" e "fórmulas pensadas para um problema" sem fonte. Pele: retinol "todas as marcas o pedem" (a Olay não o diz) → L’Oréal, The Ordinary e CeraVe; protetor solar "as próprias marcas" → "várias marcas de retinol"; "o mais estudado é o retinol" → "um dos mais estudados" (coreana, hidratante); Revitalift Filler "Para depois dos 50" (a ficha não fala de idade) → "Antirrugas, já com proteção". Prendas: "o mais comprado nas pesquisas da Amazon.es" fora; "as prendas que mais se usam" sem fonte. Maquilhagem: frases de método nos cartões ("referência aprovada neste guia", "referência apresentada", "que escolheste"). Champô, máscara de pestanas, água micelar, creme de corpo, penteado, creme de olhos e spray fixador: sem erros de facto |
 
 **Erros típicos a procurar** (todos apanhados nesta ronda): exemplos que contradizem a regra que ilustram (potência, tamanho); percentagens lidas mal na página da Amazon; benefícios que soam bem mas não estão na ficha (textura, portabilidade, causas das manchas); generalizações "todas as marcas…" sem as ter lido todas; superlativos históricos ("tornou conhecido", "o original").
 
@@ -329,7 +329,7 @@ Braga e Viseu tiveram, respetivamente, 119 e 129 impressões no retrato inicial 
 
 ## Por fazer (o site está no ar desde 01/12)
 
-- **Revisão um a um dos guias** (05/12): 2 de 16 feitos; estado na secção «🔎 Revisão um a um».
+- ~~Revisão um a um dos guias~~ (feita a 08/12: todos os guias; estado na secção «🔎 Revisão um a um»). Fica por confirmar o nome do sérum La Roche-Posay.
 - **"de 2026" nos títulos dos 16 guias:** decidir com o utilizador antes de 01/01/2027 (passar a 2027 depois de rever as escolhas, ou tirar o ano). Mexe no `<title>`: explicar o risco antes.
 - **Build a 25/12** para tirar a campanha de Natal da loja e a capa de prendas da revista (o site é estático).
 - **Sérum de vitamina C:** confirmar o nome exato do La Roche-Posay (ASIN B07PM79MSC; o título da Amazon não o diz, deve ser o Pure Vitamin C10); teste e "lado a lado".

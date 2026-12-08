@@ -59,7 +59,7 @@ module.exports = {
       titulo: "Como acertar numa prenda de beleza",
       html: `
 <ul>
-<li><strong>Olha para o que ela já usa.</strong> O secador que faz barulho há anos, a prancha que já não aquece por igual, o óleo que acaba e não volta a comprar: substituir uma coisa do dia a dia por uma melhor é das prendas que mais se usam.</li>
+<li><strong>Olha para o que ela já usa.</strong> O secador que faz barulho há anos, a prancha que já não aquece por igual, o óleo que acaba e não volta a comprar: substituir uma coisa do dia a dia por uma melhor é uma prenda que se usa todos os dias.</li>
 <li><strong>Repara no cabelo dela.</strong> Liso, ondulado ou com caracóis, fino ou grosso: muda tudo. Um secador para secar liso com escova não é a prenda certa para quem seca os caracóis com difusor.</li>
 <li><strong>Aparelho ou mimo?</strong> Um aparelho de marca dura anos e nota-se todos os dias. Um óleo, uma máscara ou um verniz de salão é mais pequeno, mas é aquele mimo que muita gente não compra para si.</li>
 <li><strong>Na dúvida, evita adivinhar gostos.</strong> Cores de verniz e perfumes são muito pessoais. Uma escova desembaraçadora ou um óleo leve servem a quase toda a gente.</li>
@@ -69,14 +69,14 @@ module.exports = {
       id: "para-o-cabelo",
       titulo: "Para quem cuida do cabelo todos os dias",
       html: `
-<p>Os aparelhos são as prendas que mais se usam, desde que sirvam o cabelo dela:</p>
+<p>Um aparelho usa-se quase todos os dias, desde que sirva o cabelo dela:</p>
 <ul>
 <li><strong>Seca liso com escova redonda</strong>: o [[ghd-helios|ghd Helios]], um secador de marca profissional pensado para acabamento liso. Vê os outros no <a href="../melhor-secador-de-cabelo/">guia dos secadores</a>.</li>
 <li><strong>Fala do Dyson Airwrap</strong>: o [[shark-flexstyle|Shark FlexStyle]] seca e modela num só aparelho. As outras opções estão nas <a href="../alternativas-dyson-airwrap/">alternativas ao Airwrap</a>.</li>
-<li><strong>Alisa com prancha</strong>: a [[ghd-gold|ghd Gold]] trabalha a uma temperatura fixa, sem botões para acertar. Mais escolhas no <a href="../melhor-prancha-de-cabelo/">guia das pranchas</a>.</li>
+<li><strong>Alisa com prancha</strong>: a [[ghd-gold|ghd Gold]] trabalha a uma temperatura fixa, sem temperaturas para escolher. Mais escolhas no <a href="../melhor-prancha-de-cabelo/">guia das pranchas</a>.</li>
 <li><strong>Quer caracóis e nunca se entendeu com o modelador</strong>: o [[babyliss-curl-secret-lite|BaByliss Curl Secret Lite]] enrola a madeixa sozinho. Vê os outros tipos no <a href="../melhor-modelador-de-cabelo/">guia dos modeladores</a>.</li>
 </ul>
-<p>Se ela usa calor quase todos os dias, junta um protetor térmico: é o passo que falta a muita gente (vê o <a href="../melhor-protetor-termico/">guia do protetor térmico</a>).</p>`
+<p>Se ela usa calor quase todos os dias, junta um protetor térmico: é o passo que muitas vezes fica esquecido (vê o <a href="../melhor-protetor-termico/">guia do protetor térmico</a>).</p>`
     },
     {
       id: "mimos",
@@ -98,7 +98,7 @@ module.exports = {
 <li><strong>[[tangle-teezer-ultimate-detangler|Tangle Teezer Ultimate Detangler]]</strong>: a escova desembaraçadora que serve com o cabelo seco ou molhado.</li>
 <li><strong><a href="../melhor-escova-de-cabelo/#olivia-garden-fingerbrush-care-iconic">Olivia Garden Fingerbrush</a></strong>: javali e nylon, para dar brilho ao cabelo liso. Vê todas no <a href="../melhor-escova-de-cabelo/">guia das escovas</a>.</li>
 <li><strong><a href="../verniz-gel-em-casa/#essie-gel-couture-top-coat">Essie Gel Couture top coat</a></strong>: efeito gel sem lâmpada, em dois passos.</li>
-<li><strong><a href="../melhor-oleo-de-cabelo/#loreal-elvive-oleo-extraordinario">Óleo Extraordinário da Elvive</a></strong>: o óleo de cabelo mais comprado nas pesquisas da Amazon.es a 30 de novembro, para todos os dias.</li>
+<li><strong><a href="../melhor-oleo-de-cabelo/#loreal-elvive-oleo-extraordinario">Óleo Extraordinário da Elvive</a></strong>: um óleo para todos os dias, para o brilho e o frizz.</li>
 </ul>`
     },
     {

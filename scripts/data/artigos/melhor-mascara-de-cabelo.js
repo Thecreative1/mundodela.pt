@@ -98,7 +98,7 @@ module.exports = {
 <li><strong>Tira o excesso de água</strong> com a toalha: com o cabelo encharcado, a máscara escorre.</li>
 <li>Aplica <strong>de meios a pontas</strong>, longe da raiz, sobretudo se o teu cabelo fica oleoso depressa.</li>
 <li>Penteia com um pente de dentes largos para espalhar por igual.</li>
-<li>Deixa atuar o tempo que o rótulo indica (nestas, entre 2 e 5 minutos) e <strong>enxagua bem</strong>.</li>
+<li>Deixa atuar o tempo que o rótulo indica (na Metal Detox, 2 a 5 minutos; na Kérastase, 3 a 5) e <strong>enxagua bem</strong>.</li>
 </ol>
 <p>Deixar mais tempo do que o indicado não faz a máscara resultar mais. Na maioria dos cabelos, uma a duas vezes por semana chega; no lugar do amaciador, não por cima dele, a não ser que o rótulo diga o contrário.</p>`
     },
@@ -130,7 +130,7 @@ module.exports = {
       id: "supermercado-profissional",
       titulo: "Máscara de supermercado ou profissional?",
       html: `
-<p>Muita gente procura máscaras do Continente, do Mercadona ou do Lidl, e faz sentido para começar. As marcas "profissionais" (L'Oréal Professionnel, Wella, Kérastase) costumam ser mais concentradas e mais específicas para cada problema. Se o teu cabelo é saudável e só está um pouco seco, uma máscara de supermercado chega; se é pintado, muito seco ou parte, vale a pena uma mais específica.</p>`
+<p>Muita gente procura máscaras do Continente, do Mercadona ou do Lidl, e faz sentido para começar. As marcas "profissionais" (L'Oréal Professionnel, Wella, Kérastase) costumam ter fórmulas pensadas para um problema em concreto. Se o teu cabelo é saudável e só está um pouco seco, uma máscara de supermercado chega; se é pintado, muito seco ou parte, vale a pena uma mais específica.</p>`
     }
   ],
   faq: [

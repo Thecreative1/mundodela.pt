@@ -58,7 +58,7 @@ module.exports = {
 <li><strong>Vai devagar</strong>: duas noites na primeira semana, depois noite sim, noite não, e só depois todas as noites, se a pele aguentar (é o que indica a L'Oréal no [[loreal-revitalift-laser-retinol-puro|Revitalift]]).</li>
 <li>Aplica <strong>à noite</strong>, no rosto limpo e seco, em pouca quantidade, longe do contorno dos olhos e dos cantos do nariz e da boca.</li>
 <li>Por cima, um <strong>creme hidratante</strong> simples.</li>
-<li><strong>De manhã, protetor solar</strong>, todos os dias, mesmo no inverno. Todas as marcas desta lista o pedem (vê <a href="../melhor-protetor-solar-rosto/">que protetor solar de rosto escolher</a>).</li>
+<li><strong>De manhã, protetor solar</strong>, todos os dias, mesmo no inverno. A L’Oréal, a The Ordinary e a CeraVe pedem-no nas indicações destes produtos (vê <a href="../melhor-protetor-solar-rosto/">que protetor solar de rosto escolher</a>).</li>
 </ol>
 <p>No início é comum a pele ficar um pouco seca, vermelha ou a descamar. Se a irritação for forte, não passar em poucos dias ou a pele arder, para e fala com um dermatologista.</p>`
     },

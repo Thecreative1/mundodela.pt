@@ -1532,7 +1532,7 @@ module.exports = [
     categoria: "mascaras-de-pestanas",
     papel: "Para chegar às pestanas curtas",
     porque: "A ponta estreita da escova ajuda-te a trabalhar o canto interno do olho. A Maybelline combina essa forma cónica com uma haste flexível, para poderes acompanhar a linha das pestanas até ao canto exterior.",
-    factos: [["Escova","cónica e flexível"],["Tom","preto"],["Acabamento","comprimento e volume"]],
+    factos: [["Escova","cónica e flexível"],["Tom","preto"],["Efeito","comprimento e volume"]],
     compraSe: "costumas deixar por pintar as pestanas mais pequenas junto ao nariz.",
     evitaSe: "preferes uma escova densa para depositar bastante produto de uma vez.",
     fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.maybelline.es/todos-los-productos/maquillaje-de-ojos/mascara-de-pestanas/lash-sensational-sky-high-washable-mascara-makeup"}
@@ -1879,7 +1879,7 @@ module.exports = [
     nome: "Essence Baby Got Blush em Stick",
     categoria: "blushes",
     papel: "Para a maquilhagem que levas contigo",
-    porque: "Este Baby Got Blush é a versão em stick. Faz sentido se procuras algo que possas usar com a ponta dos dedos e guardar no nécessaire. Para teres mais controlo, apanha um pouco de cor com o dedo e pousa-a sobre a face. Assim consegues ver o efeito antes de acrescentar outra camada, especialmente se já há base por baixo. Confirma o tom escolhido na ficha da loja.",
+    porque: "Este Baby Got Blush é a versão em stick. Faz sentido se procuras algo que possas usar com a ponta dos dedos e guardar no nécessaire. Para teres mais controlo, apanha um pouco de cor com o dedo e pousa-a sobre a face. Assim consegues ver o efeito antes de acrescentar outra camada, especialmente se já há base por baixo.",
     compraSe: "preferes o formato em stick e queres poder esbater a cor sem pincel.",
     evitaSe: "habitualmente aplicas blush sobre uma camada de pó e gostas de trabalhar só com produtos em pó.",
     factos: [["Formato","stick"],["Quantidade","5,5 g"]],

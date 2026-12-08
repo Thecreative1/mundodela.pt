@@ -49,7 +49,7 @@ module.exports = {
         }
       },
       html: `<p>Olha de frente com o rosto relaxado. Pousa um pouco de cor no alto da maçã do rosto, abaixo da metade exterior do olho. A partir daí, esbate com pequenas batidas em direção à têmpora. Usa a parte limpa da esponja na borda para que a cor acabe aos poucos. Afasta-te do espelho antes de decidires se queres uma segunda camada.</p>
-<p>O [[essence-baby-got-blush-stick|Essence Baby Got Blush em stick]] serve para começar com pouco produto. A referência abre no tom 030 Rosé All Day. Apanha a cor com o dedo ou com a esponja para evitar arrastar a base ao passar o stick diretamente na pele.</p>`,
+<p>O [[essence-baby-got-blush-stick|Essence Baby Got Blush em stick]] serve para começar com pouco produto. Na Amazon.es, o link abre no tom 030 Rosé All Day. Apanha a cor com o dedo ou com a esponja para evitar arrastar a base ao passar o stick diretamente na pele.</p>`,
       produto: "essence-baby-got-blush-stick"
     },
     {

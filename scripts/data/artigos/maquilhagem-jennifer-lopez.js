@@ -60,7 +60,7 @@ module.exports = {
       id: "luz", titulo: "Escolhe o ponto que queres iluminar",
       html: `<p>Volta à janela e vira a cabeça devagar. Se o alto da face já devolver um reflexo suave, fica por aqui. Para o acentuar, toca com o dedo num iluminador que já tenhas e pousa-o na parte mais alta do osso, acima do blush. Um toque costuma chegar para veres se te agrada. De frente, a cor e a luz devem fundir-se. De lado, o reflexo torna-se mais visível.</p>
 <p>Um iluminador muito claro pode deixar uma marca acinzentada quando sais da luz direta. Experimenta um reflexo mais próximo da tua pele, como champanhe, dourado ou bronze, e olha outra vez de frente. Se a faixa ficar demasiado nítida, pressiona a zona com a parte limpa da esponja. Esfregar tende a levantar também a cor que está por baixo.</p>
-<p>Se te falta esse toque de luz, o [[loreal-lumi-glotion-medium|Lumi Glotion da L’Oréal Paris]] é a nossa escolha líquida. A referência abre no tom Medium. Experimenta primeiro sobre a base que costumas usar, porque é a combinação das duas cores que vais ver ao espelho.</p>`,
+<p>Se te falta esse toque de luz, o [[loreal-lumi-glotion-medium|Lumi Glotion da L’Oréal Paris]] é a nossa escolha líquida. Na Amazon.es, o link abre no tom Medium. Experimenta primeiro sobre a base que costumas usar, porque é a combinação das duas cores que vais ver ao espelho.</p>`,
       produto: "loreal-lumi-glotion-medium"
     },
     {

@@ -13,7 +13,8 @@ for (const s of a.seccoes) console.log(`\n## ${s.titulo}\n${t(s.html)}`);
 console.log("\n## Perguntas frequentes");
 for (const [q, r] of a.faq) console.log(`- ${q} → ${t(r)}`);
 console.log("\n## Escolhas (cartões e fichas)");
-for (const s of a.escolhas) {
+// Guias editoriais (Estilo das Estrelas) não têm escolhas: os produtos vêm das secções.
+for (const s of a.escolhas || [...new Set(a.seccoes.map((x) => x.produto).filter(Boolean))]) {
   const p = P.find((x) => x.slug === s);
   console.log(`\n### ${p.nome} (${s}, ${p.asin})\nPAPEL: ${p.papel}\nPORQUE: ${t(p.porque)}\nCOMPRA SE: ${t(p.compraSe)}\nEVITA SE: ${t(p.evitaSe)}`);
   for (const [k, v] of p.factos) console.log(`  · ${k}: ${v}`);

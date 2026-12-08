@@ -66,7 +66,7 @@ module.exports = {
     {
       id: "alternativa", titulo: "Se preferires secar e pentear com uma só mão",
       html: `<p>Se te atrapalhas a segurar o secador e a escova ao mesmo tempo, uma escova secadora é uma alternativa. Começa com o cabelo ligeiramente húmido e trabalha em pequenas secções. Nas madeixas da frente, roda só o suficiente para curvar a ponta. Se enrolares toda a madeixa, o resultado aproxima-se de uma onda.</p>
-<p>A [[babyliss-smooth-finish-1200|BaByliss Smooth Finish 1200]] é uma das escolhas da loja para quem prefere essa abordagem. Usa a escova secadora ou o conjunto que já tens, conforme te der mais jeito. Vê as <a href="../../loja/escovas/">escovas da loja</a> se preferires continuar com o teu secador.</p>`,
+<p>A [[babyliss-smooth-finish-1200|BaByliss Smooth Finish 1200]] é uma das escolhas da loja para quem prefere essa abordagem. Se já tens uma escova secadora, ou preferes o secador com a escova redonda, usa o que te der mais jeito. Vê as <a href="../../loja/escovas/">escovas da loja</a> se preferires continuar com o teu secador.</p>`,
       produto: "babyliss-smooth-finish-1200"
     }
   ],

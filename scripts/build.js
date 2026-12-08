@@ -894,7 +894,7 @@ for (const [slug, rubrica] of rubricasAtivas) {
 </div></header>
 <div class="container rv-rubrica-lista">
 ${artigos.map((a) => `<article class="rv-story">
-  <div class="rv-story-media">${fotoCapa(a, "../../", { sizes: "(min-width: 760px) min(46vw, 600px), calc(100vw - 32px)", eager: a === artigos[0] })}</div>
+  <div class="rv-story-media">${fotoCapa(a, "../../", { sizes: "(min-width: 1200px) 420px, (min-width: 800px) 48vw, calc(100vw - 32px)", eager: a === artigos[0] })}</div>
   <div class="rv-story-body"><p class="rv-kicker">${esc(TEMAS[temaDe(a)].nome)}</p>
     <h2 class="rv-story-title"><a href="../${a.slug}/">${esc(a.h1)}</a></h2>
     <p class="rv-dek">${esc(a.lead)}</p><p class="rv-by">Por ${esc(autoraDe(a).nome)}${SEP}${esc(a.leitura)} de leitura</p>

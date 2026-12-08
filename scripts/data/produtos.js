@@ -401,22 +401,22 @@ module.exports = [
   },
   {
     slug: "babyliss-air-wand",
-    asin: "B0D9YGG9QY",
-    nome: "BaByliss Air Wand",
+    asin: "B0GMQLJ2K9",
+    nome: "BaByliss Air Wand (edição rosa com difusor)",
     categoria: "escovas-secadoras",
     papel: "Do banho ao liso, de uma vez",
-    porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Leve na mão.",
+    porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Leve na mão, e esta edição traz um difusor e uma bolsa.",
     factos: [
-      ["Potência", "1600 W"],
       ["Ar", "até 123 km/h, segundo a BaByliss"],
-      ["Ajustes", "4 temperaturas e 3 fluxos de ar"],
       ["Iões", "sistema iónico duplo"],
       ["Modo Ultra Care", "alterna ar quente e frio para regular a temperatura"],
+      ["Extras", "difusor cerâmico e bolsa"],
+      ["Modelo", "AS6556E"],
       ["Peso", "442 g"]
     ],
     compraSe: "queres sair do banho e secar e alisar de uma vez, com um aparelho leve e sem uma caixa de cabeças.",
     evitaSe: "queres caracóis automáticos como no Airwrap: esta não promete enrolar o cabelo sozinha.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
     slug: "babyliss-smooth-finish-1200",

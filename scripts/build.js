@@ -582,7 +582,9 @@ const FOCO_CAPA = {
   "imagens/revista/olheira-luz-quente.jpg": "40% 50%",
   "imagens/revista/tratamento-lavatorio-salao.jpg": "42% 50%",
   "imagens/revista/secador-escova-redonda.jpg": "64% 50%",
-  "imagens/revista/cabelo-ondulado-praia.jpg": "34% 50%"
+  "imagens/revista/cabelo-ondulado-praia.jpg": "34% 50%",
+  "imagens/revista/aplicar-gloss-labios.jpg": "30% 50%",
+  "imagens/revista/aplicar-mascara-pestanas.jpg": "38% 50%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).

@@ -89,6 +89,7 @@ out.join('
 ')
 ```
 
+- **Revisão de todas as capas (08/12, pedido do utilizador):** 29 fotos cortadas no site; as horizontais chegam a ser cortadas em retrato (0,73 na revista) e em quadrado (miniaturas no telemóvel). Vistas as 26 horizontais nos cortes 0,73 e 1:1 (folha de contacto no browser). Corrigidas: gloss (`30% 50%`, o aplicador saía do corte) e máscara de pestanas (`38% 50%`, o pincel ficava cortado). Aceites como estão: prancha (perde a cara, mas o assunto é a prancha), bruma (perde o frasco no corte 0,73, mas a mulher fica), pincéis (um pincel cortado a meio). O hero da homepage e as fotos das secções não são cortados.
 - **Erro a não repetir:** ver só a página onde se trabalhou. Uma capa vive em 6 a 8 sítios, com proporções diferentes.
 
 ## 🧪 Teste e "lado a lado" nos guias (02/12–03/12)

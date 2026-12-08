@@ -39,6 +39,13 @@ const ARTIGOS = fs.readdirSync(path.join(__dirname, "data", "artigos"))
 // Categorias da loja. `tema` (data/categorias.js) agrupa a loja quando houver mais de um.
 // `plural` é como o fim de cada guia fala da categoria ("Queres ver só os secadores, lado a lado?").
 const CATEGORIAS = {
+  "batons-e-lapis-de-labios": {
+    tema: "maquilhagem",
+    titulo: "Batons e lápis de lábios",
+    plural: "os batons e lápis de lábios",
+    lead: "Escolhe a cor do contorno e do batom para um nude que combine com o teu tom de lábios.",
+    guia: "labios-nude-kim-kardashian"
+  },
   "vernizes-classicos": {
     tema: "unhas",
     titulo: "Vernizes clássicos para unhas",
@@ -557,6 +564,7 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
+  "imagens/revista/kim-kardashian-met-gala-2019.jpg": "50% 42%",
   "imagens/revista/jennifer-aniston-estreia-2009.jpg": "50% 24%",
   "imagens/revista/hailey-bieber-met-gala-2026.jpg": "38% 6%",
   "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",

@@ -14,6 +14,30 @@
 // forma de uso e avisos publicados pela marca.
 module.exports = [
   {
+    slug: "rimmel-lasting-finish-cappuccino",
+    asin: "B08CFSS35N",
+    nome: "Rimmel Lasting Finish Lápis de Lábios 705 Cappuccino",
+    categoria: "batons-e-lapis-de-labios",
+    papel: "Para dar profundidade aos cantos",
+    porque: "Quando queres um contorno castanho visível, aplica o Cappuccino em traços curtos e esbate a linha para dentro. Se a cor se destacar muito dos teus lábios, usa-a só nos cantos e leva o batom até perto do traço.",
+    compraSe: "gostas de um contorno castanho esbatido e queres conjugá-lo com batom nude.",
+    evitaSe: "preferes um lápis rosado ou queres um traço que se confunda com uma cor de lábios muito clara.",
+    factos: [["Tom", "705 Cappuccino"], ["Formato", "Lápis de lábios"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.rimmellondon.com/en-au/lips/lip-pencils/lasting-finish-lip-liner?shade=705-cappuccino"}
+  },
+  {
+    slug: "revlon-super-lustrous-blushing-nude",
+    asin: "B07XLMVNXJ",
+    nome: "Revlon Super Lustrous 637 Blushing Nude",
+    categoria: "batons-e-lapis-de-labios",
+    papel: "Para preencher com uma camada de cor cremosa",
+    porque: "O Blushing Nude é uma opção em barra cremosa para aplicar no centro e levar aos poucos na direção do contorno. Compara a cor junto a uma janela e experimenta a primeira camada antes de acrescentares gloss.",
+    compraSe: "preferes um batom em barra para construir a cor em camadas.",
+    evitaSe: "procuras um acabamento totalmente mate ou um nude mais claro do que esta referência.",
+    factos: [["Tom", "637 Blushing Nude"], ["Formato", "Barra cremosa"]],
+    fonte: {data: "2026-12-08", vendedor: "Amazon", marca: "https://www.revlon.com/products/super-lustrous-lipstick-with-moisturizing-formula"}
+  },
+  {
     slug: "opi-funny-bunny-nail-lacquer",
     asin: "B004CA8TXE",
     nome: "OPI Nail Lacquer Funny Bunny",

@@ -769,7 +769,7 @@ module.exports = [
   },
   {
     slug: "sally-hansen-miracle-gel-top-coat",
-    asin: "B01ALSSV2E",
+    asin: "B0716Y3Z8D",
     nome: "Sally Hansen Miracle Gel Top Coat",
     categoria: "vernizes",
     papel: "O clássico do efeito gel",
@@ -783,7 +783,7 @@ module.exports = [
     ],
     compraSe: "queres um sistema de efeito gel conhecido, que se tira com o removedor que já tens em casa.",
     evitaSe: "contas com os 14 dias: a duração depende muito das tuas mãos e do que fazes com elas.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título lido pela Creators API)" }
   },
   {
     slug: "opi-infinite-shine-base-top-coat",
@@ -1073,7 +1073,7 @@ module.exports = [
   },
   {
     slug: "la-roche-posay-anthelios-uvmune-400-fluido",
-    asin: "B09SLF5ZH8",
+    asin: "B0CX245CRL",
     nome: "La Roche-Posay Anthelios UVMune 400 Fluido Invisível SPF 50+",
     categoria: "protetores-solares",
     papel: "Para a praia e o desporto",
@@ -1087,7 +1087,7 @@ module.exports = [
     ],
     compraSe: "precisas de um protetor de rosto para a praia, a piscina, a neve ou o desporto, que aguente o suor sem escorrer para os olhos.",
     evitaSe: "procuras um creme que também hidrate a pele seca no dia a dia: é um fluido de proteção, não um hidratante.",
-    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título lido pela Creators API)" }
   },
   {
     slug: "isdin-fusion-water-magic-color-spf50",

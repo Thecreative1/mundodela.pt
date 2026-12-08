@@ -1136,11 +1136,19 @@ const guiaDestaque = ARTIGOS.find((a) => a.destaque) || ARTIGOS[0];
 const nomesCidades = Object.keys(cidadesComPagina);
 const REGIOES_ATALHO = DIR.REGIOES_MAPA.filter((r) => nomesCidades.some((n) => DIR.regiaoMapa(n) === r));
 const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
-// Pesquisa: cidades primeiro (ganham às fichas no "começa por"), depois os salões com perfil.
+// Pesquisa (08/12, pedido do utilizador: "faz a pesquisa de produtos na homepage"): cidades, salões, guias da
+// revista, categorias da loja e produtos. Cada opção é [tipo, nome, linha de baixo, url, palavras extra]; o produto
+// leva ao cartão dele no guia (o link da Amazon, o "Compra / Evita" e a frase de afiliado estão lá).
 const opcoesPesquisa = [
-  ...nomesCidades.map((n) => `<option value="${esc(n)}" data-url="${urlCidade(n)}"></option>`),
-  ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => `<option value="${esc(c.nome + " · " + c.city)}" data-url="${DIR.urlPerfil(c)}"></option>`)
-].join("");
+  ...nomesCidades.map((n) => ["cidade", n, "Cidade", urlCidade(n), ""]),
+  ...ARTIGOS.map((a) => ["guia", a.migalha || a.h1, `Guia · ${TEMAS[a.tema || "cabelo"].nome}`, `revista/${a.slug}/`, `${a.h1} ${a.eyebrow || ""} ${a.description || ""}`]),
+  ...Object.entries(CATEGORIAS).filter(([c]) => PRODUTOS.some((p) => p.categoria === c))
+    .map(([c, cat]) => ["categoria", cat.titulo, "Loja", `loja/${c}/`, cat.vitrine || ""]),
+  ...PRODUTOS.map((p) => [p, guiaDaCategoria(p.categoria)]).filter(([, g]) => g)
+    .map(([p, g]) => ["produto", p.nome, `Produto · ${CATEGORIAS[p.categoria].titulo}`, `revista/${g.slug}/#${p.slug}`, p.papel || ""]),
+  ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => ["salao", c.nome, `Salão · ${c.city}`, DIR.urlPerfil(c), c.city])
+];
+const ICONE_LUPA = '<svg class="m-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 16l4.5 4.5"/></svg>';
 // "Perto de mim": a localização fica no browser; só se compara com o centro de cada cidade.
 const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c: DIR.CIDADES[n].centro }));
 // Foto do hero: opção B escolhida pelo utilizador a 29/11 entre 3 do Unsplash. Licença confirmada na página da
@@ -1159,7 +1167,6 @@ const textoPilarRevista = porTema(ARTIGOS).length > 1
 // que a revista não é só cabelo), depois os mais recentes que faltarem.
 const semDestaque = ARTIGOS.filter((a) => a !== guiaDestaque);
 const ultimosGuias = [...new Set([...porTema(semDestaque).map(([, xs]) => xs[0]).reverse(), ...semDestaque])].slice(0, 3);
-const ICONE_PIN = '<svg class="m-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
 const ICONE_ALVO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';
 
 write("index.html", page({
@@ -1175,11 +1182,10 @@ write("index.html", page({
       <h1 id="m-hero-title">Descobre, inspira-te e <em>cuida de ti</em></h1>
       <p class="m-home-lead">Cabeleireiros confirmados um a um, guias práticos e produtos escolhidos a dedo para ti. Nenhuma marca ou salão paga para aparecer aqui.</p>
       <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
-        <label class="sr-only" for="m-q">Procura por cidade ou nome do salão</label>
-        <span class="m-search-icon">${ICONE_PIN}</span>
-        <input id="m-q" name="q" type="search" placeholder="Cidade ou salão" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="m-q-sug" />
+        <label class="sr-only" for="m-q">Procura uma cidade, um salão, um produto ou um guia</label>
+        <span class="m-search-icon">${ICONE_LUPA}</span>
+        <input id="m-q" name="q" type="search" placeholder="Cidade, salão, produto ou guia" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="m-q-sug" />
         <button class="m-search-btn" type="submit">Procurar</button>
-        <datalist id="m-q-lista">${opcoesPesquisa}</datalist>
         <ul class="m-suggest" id="m-q-sug" role="listbox" aria-label="Sugestões" hidden></ul>
       </form>
       <p class="m-search-msg" role="status" aria-live="polite" data-m-search-msg></p>
@@ -1246,22 +1252,25 @@ ${ultimosGuias.map((a) => `    <article class="m-story">
   if (!form || !msg) return;
   var input = form.querySelector("input");
   function norm(s) { return String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/\\s+/g, " ").trim(); }
-  var opcoes = Array.prototype.map.call(form.querySelectorAll("datalist option"), function (o) {
-    var partes = o.value.split(" \u00b7 ");
-    return { v: norm(o.value), n: norm(partes[0]), nome: partes[0], cidade: partes[1] || "", url: o.getAttribute("data-url") };
+  var opcoes = ${JSON.stringify(opcoesPesquisa).replace(/</g, "\\u003c")}.map(function (o) {
+    return { tipo: o[0], nome: o[1], sub: o[2], url: o[3], n: norm(o[1]), v: norm(o[1] + " " + o[2] + " " + o[4]) };
   });
-  // Sugestões próprias (02/12): o <datalist> nativo abria com as 124 opções ao clicar em "Procurar" sem nada
-  // escrito. Agora só aparecem depois de escrever, no máximo 7: cidades, depois salões que começam pelo que se
-  // escreveu, depois os que o contêm (no nome ou na cidade).
+  // Sugestões próprias (02/12; com guias, loja e produtos desde 08/12): só depois de escrever, no máximo 8.
+  // Primeiro o que começa pelo que se escreveu, depois o que tem todas as palavras no nome, depois no resto
+  // (tema, categoria, cidade); em cada nível, cidades, guias, categorias da loja, produtos e salões, por esta ordem.
+  var ORDEM = { cidade: 0, guia: 1, categoria: 2, produto: 3, salao: 4 };
   var lista = document.getElementById("m-q-sug"), vistas = [], ativa = -1;
   function sugestoes(q) {
     if (!q) return [];
-    var a = [], b = [], c = [];
+    var palavras = q.split(" "), achados = [];
     opcoes.forEach(function (o) {
-      if (o.n.indexOf(q) === 0) (o.cidade ? b : a).push(o);
-      else if (o.v.indexOf(q) !== -1) c.push(o);
+      var nivel = o.n.indexOf(q) === 0 ? 0
+        : palavras.every(function (p) { return o.n.indexOf(p) !== -1; }) ? 1
+        : palavras.every(function (p) { return o.v.indexOf(p) !== -1; }) ? 2 : -1;
+      if (nivel >= 0) achados.push([nivel, ORDEM[o.tipo], o]);
     });
-    return a.concat(b, c).slice(0, 7);
+    achados.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+    return achados.slice(0, 8).map(function (x) { return x[2]; });
   }
   function fecha() { lista.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); ativa = -1; }
   function marca(i) {
@@ -1277,7 +1286,7 @@ ${ultimosGuias.map((a) => `    <article class="m-story">
       var li = document.createElement("li");
       li.id = "m-sug-" + i; li.setAttribute("role", "option"); li.setAttribute("aria-selected", "false");
       var nome = document.createElement("span"); nome.className = "m-suggest-nome"; nome.textContent = o.nome; li.appendChild(nome);
-      var tipo = document.createElement("span"); tipo.className = "m-suggest-tipo"; tipo.textContent = o.cidade ? "Salão \u00b7 " + o.cidade : "Cidade"; li.appendChild(tipo);
+      var tipo = document.createElement("span"); tipo.className = "m-suggest-tipo"; tipo.textContent = o.sub; li.appendChild(tipo);
       li.addEventListener("mousedown", function (e) { e.preventDefault(); location.href = o.url; });
       lista.appendChild(li);
     });
@@ -1294,13 +1303,8 @@ ${ultimosGuias.map((a) => `    <article class="m-story">
     else if (e.key === "Enter" && ativa >= 0) { e.preventDefault(); location.href = vistas[ativa].url; }
   });
   function procura(q) {
-    var testes = [
-      function (o) { return o.v === q; },
-      function (o) { return o.v.indexOf(q) === 0; },
-      function (o) { return o.v.indexOf(q) !== -1; }
-    ];
-    for (var t = 0; t < testes.length; t++) for (var i = 0; i < opcoes.length; i++) if (testes[t](opcoes[i])) return opcoes[i];
-    return null;
+    for (var i = 0; i < opcoes.length; i++) if (opcoes[i].n === q) return opcoes[i];
+    return sugestoes(q)[0] || null;
   }
   function aviso(texto, nome, url) {
     msg.textContent = texto;
@@ -1309,10 +1313,10 @@ ${ultimosGuias.map((a) => `    <article class="m-story">
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var q = norm(input.value);
-    if (!q) { msg.textContent = "Escreve o nome de uma cidade ou de um salão."; input.focus(); return; }
+    if (!q) { msg.textContent = "Escreve uma cidade, um salão, um produto ou um guia."; input.focus(); return; }
     var hit = procura(q);
     if (hit) { location.href = hit.url; return; }
-    aviso("Ainda não temos \\u201c" + input.value.trim() + "\\u201d. Vê ", "todas as cidades onde já estamos", form.getAttribute("action"));
+    aviso("Ainda não temos \\u201c" + input.value.trim() + "\\u201d. Experimenta outra palavra ou vê ", "todos os guias da revista", "revista/");
   });
 
   var perto = document.querySelector("[data-m-perto]");

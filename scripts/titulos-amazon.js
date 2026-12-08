@@ -97,7 +97,7 @@ async function chamar(token, url, body) {
 }
 
 // Pede um lote; se a API recusar os recursos das ofertas ou das características, segue sem eles.
-const TECNICOS = ["itemInfo.productInfo", "itemInfo.technicalInfo"]; // com --detalhes: medidas, peso e dados técnicos
+const TECNICOS = ["itemInfo.productInfo", "itemInfo.technicalInfo", "browseNodeInfo.websiteSalesRank", "browseNodeInfo.browseNodes.salesRank"]; // com --detalhes: medidas, peso e dados técnicos
 let recursos = [...BASE, ...OFERTAS, ...(DETALHES ? [FEATURES, ...TECNICOS] : [])];
 async function pedirLote(token, url, corpo) {
   for (;;) {
@@ -147,7 +147,7 @@ function ler(respostas) {
         vendedor: String(pick(pick(listing, "merchantInfo", "MerchantInfo"), "name", "Name") || ""),
         disponibilidade: String(pick(pick(listing, "availability", "Availability"), "message", "Message", "type", "Type") || ""),
         caracteristicas: (pick(pick(info, "features", "Features"), "displayValues", "DisplayValues") || []).map(String),
-        tecnicos: [pick(info, "productInfo", "ProductInfo"), pick(info, "technicalInfo", "TechnicalInfo")].filter(Boolean).map((o) => JSON.stringify(o))
+        tecnicos: [pick(info, "productInfo", "ProductInfo"), pick(info, "technicalInfo", "TechnicalInfo"), pick(item, "browseNodeInfo", "BrowseNodeInfo")].filter(Boolean).map((o) => JSON.stringify(o))
       };
     }
     for (const e of pick(json, "errors", "Errors") || []) erros.push(`${pick(e, "code", "Code") || "?"}: ${pick(e, "message", "Message") || ""}`);

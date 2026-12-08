@@ -4,7 +4,7 @@
  *
  * Porquê: as ferramentas de browser do Claude deixaram de abrir a Amazon.es ("not allowed due to safety
  * restrictions"), e o nome de um produto só se confirma no título da página. A API devolve o título, a marca,
- * quem vende e a disponibilidade de cada ASIN.
+ * quem vende (a oferta em destaque) e a disponibilidade de cada ASIN, e as características da ficha.
  *
  * Só lê e escreve um relatório: não muda dados nem o site. Não pede preços (o site não os mostra) nem fotos.
  * O relatório vai para a consola e, no GitHub Actions, para o resumo do job (workflow "Títulos da Amazon").
@@ -12,12 +12,16 @@
  *
  * Credenciais: as mesmas do fotos-amazon.js (AMAZON_CREATORS_ID, AMAZON_CREATORS_SECRET; nunca em ficheiros).
  * Como só existem nos segredos do GitHub, corre-se pelo workflow:
- *   gh workflow run titulos-amazon.yml                      todos os produtos
- *   gh workflow run titulos-amazon.yml -f asins=B07PM79MSC  só estes (separados por vírgula ou espaço)
+ *   gh workflow run titulos-amazon.yml                                todos os produtos
+ *   gh workflow run titulos-amazon.yml -f asins=B07PM79MSC            só estes (vírgula ou espaço)
+ *   gh workflow run titulos-amazon.yml -f pesquisa="cosrx sun; anua"  procura candidatos
+ *   … -f detalhes=true                                                junta as características da ficha
  *
  * Uso local (com as variáveis de ambiente):
  *   node scripts/titulos-amazon.js                    todos os produtos de scripts/data/produtos.js
  *   node scripts/titulos-amazon.js B07PM79MSC …       só estes ASINs (ou slugs do catálogo)
+ *   node scripts/titulos-amazon.js --pesquisa "a; b"  procura na Amazon.es (Beleza), 10 resultados por pesquisa
+ *   node scripts/titulos-amazon.js --detalhes …       junta as características da ficha (os pontos da página)
  *   node scripts/titulos-amazon.js --resposta <json>  não pede à API: lê uma resposta guardada (para testar)
  *   node scripts/titulos-amazon.js --guardar <json>   guarda também a resposta da API (fora do git)
  */
@@ -27,16 +31,21 @@ const PRODUTOS = require("./data/produtos.js");
 
 const args = process.argv.slice(2);
 const opcao = (nome) => { const i = args.indexOf(nome); return i >= 0 ? args.splice(i, 2)[1] || "" : ""; };
+const bandeira = (nome) => { const i = args.indexOf(nome); return i >= 0 ? (args.splice(i, 1), true) : false; };
 const RESPOSTA = opcao("--resposta");
 const GUARDAR = opcao("--guardar");
+const PESQUISA = opcao("--pesquisa");
+const DETALHES = bandeira("--detalhes");
 const pedidos = args.join(" ").split(/[\s,]+/).filter(Boolean);
 
 const MARKETPLACE = "www.amazon.es";
 const TOKEN_URLS = [...new Set([process.env.AMAZON_CREATORS_TOKEN_URL, "https://api.amazon.co.uk/auth/o2/token", "https://api.amazon.com/auth/o2/token", "https://api.amazon.co.jp/auth/o2/token"].filter(Boolean))];
-const API_URL = "https://creatorsapi.amazon/catalog/v1/getItems";
+const GET_URL = "https://creatorsapi.amazon/catalog/v1/getItems";
+const SEARCH_URL = "https://creatorsapi.amazon/catalog/v1/searchItems";
 // Nomes como na Creators API (lowerCamelCase, como "images.primary.medium" no fotos-amazon.js).
-const RESOURCES = ["itemInfo.title", "itemInfo.byLineInfo", "offersV2.listings.merchantInfo", "offersV2.listings.availability"];
-const SO_TITULO = ["itemInfo.title", "itemInfo.byLineInfo"];
+const BASE = ["itemInfo.title", "itemInfo.byLineInfo"];
+const OFERTAS = ["offersV2.listings.merchantInfo", "offersV2.listings.availability"];
+const FEATURES = "itemInfo.features";
 const BATCH = 10;
 const DELAY_MS = 1200;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -48,6 +57,7 @@ const pick = (o, ...keys) => {
   return undefined;
 };
 const texto = (o) => String(pick(o, "displayValue", "DisplayValue") ?? (typeof o === "string" ? o : "")).trim();
+const resultado = (json) => pick(json, "itemsResult", "ItemsResult", "searchResult", "SearchResult");
 
 const limpar = (v) => String(v || "").trim().replace(/^["']+|["']+$/g, "").trim();
 async function getToken() {
@@ -69,10 +79,9 @@ async function getToken() {
   throw new Error(`token recusado (${ultimo})`);
 }
 
-async function getItems(token, asins, resources) {
-  const body = { itemIds: asins, itemIdType: "ASIN", marketplace: MARKETPLACE, partnerTag: CONFIG.AMAZON_TAG, resources };
+async function chamar(token, url, body) {
   for (let tentativa = 1; tentativa <= 4; tentativa++) {
-    const res = await fetch(API_URL, {
+    const res = await fetch(url, {
       method: "POST",
       headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": MARKETPLACE },
       body: JSON.stringify(body)
@@ -81,28 +90,42 @@ async function getItems(token, asins, resources) {
     if (res.status === 429 && tentativa < 4) { await sleep(DELAY_MS * tentativa * 3); continue; }
     let json = null;
     try { json = JSON.parse(t); } catch (e) { /* não é JSON */ }
-    if (!res.ok && !(json && pick(json, "itemsResult", "ItemsResult"))) throw new Error(`GetItems ${res.status}: ${t.slice(0, 300)}`);
+    if (!res.ok && !(json && resultado(json))) throw new Error(`${url.split("/").pop()} ${res.status}: ${t.slice(0, 300)}`);
     return json || {};
   }
-  throw new Error("GetItems: limite de pedidos (429) depois de 4 tentativas.");
+  throw new Error("Creators API: limite de pedidos (429) depois de 4 tentativas.");
+}
+
+// Pede um lote; se a API recusar os recursos das ofertas ou das características, segue sem eles.
+let recursos = [...BASE, ...OFERTAS, ...(DETALHES ? [FEATURES] : [])];
+async function pedirLote(token, url, corpo) {
+  for (;;) {
+    try {
+      return await chamar(token, url, { ...corpo, marketplace: MARKETPLACE, partnerTag: CONFIG.AMAZON_TAG, resources: recursos });
+    } catch (e) {
+      if (recursos.length === BASE.length || !/resource|offers|features/i.test(e.message)) throw e;
+      console.log(`Aviso: a API recusou recursos (${e.message.slice(0, 160)}); segue só com título e marca.`);
+      recursos = [...BASE];
+    }
+  }
 }
 
 async function pedir(asins) {
   const token = await getToken();
   const respostas = [];
-  let resources = RESOURCES;
   for (let i = 0; i < asins.length; i += BATCH) {
     if (i) await sleep(DELAY_MS);
-    const lote = asins.slice(i, i + BATCH);
-    try {
-      respostas.push(await getItems(token, lote, resources));
-    } catch (e) {
-      // Se a API recusar os recursos das ofertas, segue só com o título e a marca.
-      if (resources === SO_TITULO || !/resource|offers/i.test(e.message)) throw e;
-      console.log(`Aviso: a API recusou os recursos das ofertas (${e.message.slice(0, 120)}); segue só com título e marca.`);
-      resources = SO_TITULO;
-      respostas.push(await getItems(token, lote, resources));
-    }
+    respostas.push(await pedirLote(token, GET_URL, { itemIds: asins.slice(i, i + BATCH), itemIdType: "ASIN" }));
+  }
+  return respostas;
+}
+
+async function procurar(termos) {
+  const token = await getToken();
+  const respostas = [];
+  for (const [i, keywords] of termos.entries()) {
+    if (i) await sleep(DELAY_MS);
+    respostas.push(await pedirLote(token, SEARCH_URL, { keywords, searchIndex: "Beauty", itemCount: 10 }));
   }
   return respostas;
 }
@@ -111,7 +134,7 @@ function ler(respostas) {
   const itens = {};
   const erros = [];
   for (const json of respostas) {
-    for (const item of pick(pick(json, "itemsResult", "ItemsResult"), "items", "Items") || []) {
+    for (const item of pick(resultado(json), "items", "Items") || []) {
       const asin = String(pick(item, "asin", "ASIN") || "").toUpperCase();
       const info = pick(item, "itemInfo", "ItemInfo");
       const byLine = pick(info, "byLineInfo", "ByLineInfo");
@@ -120,7 +143,8 @@ function ler(respostas) {
         titulo: texto(pick(info, "title", "Title")),
         marca: texto(pick(byLine, "brand", "Brand")) || texto(pick(byLine, "manufacturer", "Manufacturer")),
         vendedor: String(pick(pick(listing, "merchantInfo", "MerchantInfo"), "name", "Name") || ""),
-        disponibilidade: String(pick(pick(listing, "availability", "Availability"), "message", "Message", "type", "Type") || "")
+        disponibilidade: String(pick(pick(listing, "availability", "Availability"), "message", "Message", "type", "Type") || ""),
+        caracteristicas: (pick(pick(info, "features", "Features"), "displayValues", "DisplayValues") || []).map(String)
       };
     }
     for (const e of pick(json, "errors", "Errors") || []) erros.push(`${pick(e, "code", "Code") || "?"}: ${pick(e, "message", "Message") || ""}`);
@@ -130,8 +154,42 @@ function ler(respostas) {
 
 const celula = (v) => String(v || "—").replace(/\|/g, "\\|").replace(/\s+/g, " ");
 
+function publicar(linhas, itens) {
+  if (DETALHES) {
+    linhas.push("", "### Características da ficha");
+    for (const [a, it] of Object.entries(itens)) {
+      if (it.caracteristicas.length) linhas.push("", `**${a}**: ${it.titulo.slice(0, 90)}`, ...it.caracteristicas.map((c) => `- ${c.replace(/\s+/g, " ")}`));
+    }
+  }
+  const out = linhas.join("\n") + "\n";
+  console.log(out);
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, out);
+}
+
+const lerRespostas = () => [JSON.parse(fs.readFileSync(RESPOSTA, "utf8"))].flat();
+
+async function mainPesquisa(termos) {
+  const respostas = RESPOSTA ? lerRespostas() : await procurar(termos);
+  if (GUARDAR) fs.writeFileSync(GUARDAR, JSON.stringify(respostas, null, 2) + "\n");
+  const noCatalogo = new Set(PRODUTOS.map((p) => p.asin));
+  const linhas = [`## Pesquisa na Amazon.es (Creators API), ${new Date().toISOString().slice(0, 10)}`];
+  const todos = {};
+  respostas.forEach((json, i) => {
+    const { itens, erros } = ler([json]);
+    linhas.push("", `### «${termos[i] || "?"}»`, "", "| ASIN | Título | Marca | Vendido por | Disponibilidade |", "|---|---|---|---|---|");
+    for (const [a, it] of Object.entries(itens)) {
+      todos[a] = it;
+      linhas.push(`| ${a}${noCatalogo.has(a) ? " (no catálogo)" : ""} | ${celula(it.titulo)} | ${celula(it.marca)} | ${celula(it.vendedor)} | ${celula(it.disponibilidade)} |`);
+    }
+    if (!Object.keys(itens).length) linhas.push("| — | sem resultados | | | |");
+    if (erros.length) linhas.push("", ...erros.map((e) => `- ${e}`));
+  });
+  publicar(linhas, todos);
+}
+
 async function main() {
   if (!CONFIG.AMAZON_TAG) throw new Error("AMAZON_TAG vazio em site.config.js.");
+  if (PESQUISA) return mainPesquisa(PESQUISA.split(";").map((t) => t.trim()).filter(Boolean));
   const porAsin = new Map(PRODUTOS.map((p) => [p.asin, p]));
   const porSlug = new Map(PRODUTOS.map((p) => [p.slug, p]));
   const asins = pedidos.length
@@ -140,7 +198,7 @@ async function main() {
   const invalidos = asins.filter((a) => !/^[A-Z0-9]{10}$/.test(a));
   if (invalidos.length) throw new Error(`não são ASINs nem slugs do catálogo: ${invalidos.join(", ")}`);
 
-  const respostas = RESPOSTA ? [JSON.parse(fs.readFileSync(RESPOSTA, "utf8"))].flat() : await pedir(asins);
+  const respostas = RESPOSTA ? lerRespostas() : await pedir(asins);
   if (GUARDAR) fs.writeFileSync(GUARDAR, JSON.stringify(respostas, null, 2) + "\n");
   const { itens, erros } = ler(respostas);
 
@@ -158,10 +216,7 @@ async function main() {
   const semResposta = asins.filter((a) => !itens[a]);
   if (semResposta.length) linhas.push("", `Sem resposta (ASIN inválido, sem stock ou fora do marketplace): ${semResposta.join(", ")}`);
   if (erros.length) linhas.push("", "Erros da API:", ...erros.map((e) => `- ${e}`));
-
-  const out = linhas.join("\n") + "\n";
-  console.log(out);
-  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, out);
+  publicar(linhas, Object.fromEntries(asins.filter((a) => itens[a]).map((a) => [a, itens[a]])));
 }
 
 main().catch((e) => {

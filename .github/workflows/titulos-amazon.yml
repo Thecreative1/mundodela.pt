@@ -13,6 +13,14 @@ on:
         description: "ASINs ou slugs do catálogo, separados por vírgula (vazio = todos)"
         required: false
         default: ""
+      pesquisa:
+        description: "Pesquisas na Amazon.es (Beleza), separadas por ponto e vírgula (em vez de asins)"
+        required: false
+        default: ""
+      detalhes:
+        description: "Juntar as características da ficha"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -30,4 +38,9 @@ jobs:
           AMAZON_CREATORS_ID: ${{ secrets.AMAZON_CREATORS_ID }}
           AMAZON_CREATORS_SECRET: ${{ secrets.AMAZON_CREATORS_SECRET }}
           ASINS: ${{ inputs.asins }}
-        run: node scripts/titulos-amazon.js $ASINS
+          PESQUISA: ${{ inputs.pesquisa }}
+          DETALHES: ${{ inputs.detalhes }}
+        run: |
+          extra=()
+          [ "$DETALHES" = "true" ] && extra+=(--detalhes)
+          if [ -n "$PESQUISA" ]; then node scripts/titulos-amazon.js --pesquisa "$PESQUISA" "${extra[@]}"; else node scripts/titulos-amazon.js $ASINS "${extra[@]}"; fi

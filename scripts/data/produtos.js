@@ -287,7 +287,7 @@ module.exports = [
       ["Extras", "cabo giratório e estojo resistente ao calor"]
     ],
     compraSe: "queres uma prancha para o dia a dia em que escolhes a temperatura certa no ecrã, e as placas estreitas também te deixam fazer ondas.",
-    evitaSe: "tens cabelo muito comprido e grosso: as placas estreitas apanham menos cabelo de cada vez do que as largas da [[remington-shine-therapy-s8550|Shine Therapy]].",
+    evitaSe: "tens cabelo muito comprido e grosso: as placas estreitas apanham menos cabelo de cada vez do que as largas da [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]].",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -346,23 +346,22 @@ module.exports = [
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
-    slug: "remington-shine-therapy-s8550",
-    asin: "B07N7T9HXF",
-    nome: "Remington Shine Therapy (S8550)",
+    slug: "remington-pro-ceramic-extra-s5525",
+    asin: "B00MCSW8X0",
+    nome: "Remington Pro-Ceramic Extra (S5525)",
     categoria: "pranchas",
     papel: "Para cabelo comprido, mais depressa",
     porque: "Placas largas que apanham mais cabelo de cada vez: em cabelo comprido, alisas em menos passagens e acabas mais cedo. Tem ecrã para escolher a temperatura.",
     factos: [
-      ["Temperatura", "10 níveis, de 150 a 235 °C, com ecrã digital e função Boost"],
+      ["Temperatura", "10 níveis, de 150 a 230 °C, com ecrã digital e função Boost"],
       ["Aquecimento", "15 segundos, segundo a Remington"],
-      ["Placas", "largas e flutuantes, 110 × 50 mm; cerâmica com óleo de argão, segundo a marca"],
-      ["Peso", "472 g, segundo a ficha técnica"],
-      ["Segurança", "desliga sozinha após 60 minutos; bloqueio dos botões"],
-      ["Viagem", "tensão universal e cabo rotativo"]
+      ["Placas", "largas e flutuantes, 110 × 45 mm; revestimento Ultra Ceramic, segundo a marca"],
+      ["Segurança", "desliga sozinha após 60 minutos; bloqueio da temperatura"],
+      ["Viagem", "tensão universal, cabo giratório, fecho das placas e bolsa resistente ao calor"]
     ],
     compraSe: "tens cabelo comprido ou com muito volume e queres alisar em menos passagens.",
     evitaSe: "tens cabelo curto ou queres fazer ondas e caracóis: as placas largas são menos práticas para isso do que as estreitas.",
-    fonte: { data: "2026-11-29", vendedor: "Amazon" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
     slug: "cecotec-ceramiccare-14in1-airglisse",

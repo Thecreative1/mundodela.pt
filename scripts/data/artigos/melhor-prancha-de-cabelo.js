@@ -30,14 +30,14 @@ module.exports = {
     "ghd-gold",
     "remington-ceramic-slim",
     "babyliss-st393e",
-    "remington-shine-therapy-s8550"
+    "remington-pro-ceramic-extra-s5525"
   ],
   respostaRapida: [
     ["Queres uma para todos os dias, com a temperatura à vista", "remington-s8593-ecra-digital"],
     ["Queres ligar e alisar, sem escolher temperaturas", "ghd-gold"],
     ["É a tua primeira prancha, ou vai contigo na mala", "remington-ceramic-slim"],
     ["O teu cabelo é grosso ou tem muito frizz", "babyliss-st393e"],
-    ["Tens cabelo comprido e as manhãs são curtas", "remington-shine-therapy-s8550"]
+    ["Tens cabelo comprido e as manhãs são curtas", "remington-pro-ceramic-extra-s5525"]
   ],
   // Teste de 2 perguntas (03/12, pedido do utilizador, como nos guias do óleo e do secador). Cada resposta sai do
   // que o guia já diz: "Compra este se" / "Evita este se", factos da ficha e as secções ("Vale a pena uma ghd?":
@@ -69,22 +69,22 @@ module.exports = {
         porque: "É a única das cinco sem temperaturas para escolher: liga e trabalha sempre a 185 °C. Se o teu cabelo só alisa com as temperaturas mais altas, a [[babyliss-st393e|BaByliss ST393E]] chega aos 235 °C, mas aí escolhes o nível." },
       { se: { quero: "simples" }, produto: "ghd-gold",
         porque: "Nada de temperaturas para escolher: liga e, ao fim de 30 segundos segundo a ghd, está pronta a 185 °C. Desliga sozinha ao fim de 30 minutos sem uso. É de gama alta: se só a usas de vez em quando, as Remington fazem o essencial." },
-      // Ondas: placas estreitas ou com contornos (S8593, ghd Gold); a Shine Therapy, de placas largas, não.
+      // Ondas: placas estreitas ou com contornos (S8593, ghd Gold); a Pro-Ceramic Extra, de placas largas, não.
       { se: { quero: "ondas", cabelo: "fino" }, produto: "remington-s8593-ecra-digital",
         porque: "Placas estreitas, que rodam com facilidade e dão para fazer ondas, e a temperatura à vista no ecrã, a partir de 160 °C. Em cabelo fino, começa no nível mais baixo e só sobes se não resultar." },
       { se: { quero: "ondas" }, produto: "ghd-gold",
         porque: "Placas com contornos, pensadas para alisar mas também para ondas e caracóis, sempre a 185 °C. É de gama alta: se não a vais usar muitas vezes, a [[remington-s8593-ecra-digital|Remington S8593]], de placas estreitas, também faz ondas." },
       // Leve, para começar ou viajar: a Ceramic Slim; com muito cabelo, o aviso do "Evita este se" dela.
       { se: { quero: "viagem", cabelo: "comprido" }, produto: "remington-ceramic-slim",
-        porque: "Pesa 272 g, segundo a ficha, tem tensão universal e as placas fecham para ir na mala. Para alisar muito cabelo todos os dias, as placas finas pedem mais passagens: a [[remington-shine-therapy-s8550|Shine Therapy]], de placas largas, também tem tensão universal." },
+        porque: "Pesa 272 g, segundo a ficha, tem tensão universal e as placas fecham para ir na mala. Para alisar muito cabelo todos os dias, as placas finas pedem mais passagens: a [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]], de placas largas, também tem tensão universal." },
       { se: { quero: "viagem", cabelo: "grosso" }, produto: "remington-ceramic-slim",
         porque: "Pesa 272 g, segundo a ficha, tem tensão universal e as placas fecham para ir na mala. Se alisas cabelo grosso todos os dias, as placas finas pedem mais passagens; em casa, a [[babyliss-st393e|BaByliss ST393E]] é a pensada para isso." },
       { se: { quero: "viagem" }, produto: "remington-ceramic-slim",
         porque: "Leve (272 g, segundo a ficha) e simples, é uma boa primeira prancha. As placas fecham para ir na mala, traz capa resistente ao calor e tem tensão universal para usares em qualquer país." },
-      // Dia a dia: grosso → BaByliss; comprido → Shine Therapy; o resto → S8593.
+      // Dia a dia: grosso → BaByliss; comprido → Pro-Ceramic Extra; o resto → S8593.
       { se: { cabelo: "grosso" }, produto: "babyliss-st393e",
         porque: "Para o cabelo que resiste à prancha: chega aos 235 °C e tem função iónica contra o frizz, segundo a BaByliss. Traz um tapete para a pousares ainda quente." },
-      { se: { cabelo: "comprido" }, produto: "remington-shine-therapy-s8550",
+      { se: { cabelo: "comprido" }, produto: "remington-pro-ceramic-extra-s5525",
         porque: "Placas largas que apanham mais cabelo de cada vez: em cabelo comprido, alisas em menos passagens. Tem ecrã com 10 níveis de temperatura e desliga sozinha ao fim de 60 minutos." },
       { se: {}, produto: "remington-s8593-ecra-digital",
         porque: "Escolhes a temperatura no ecrã, de 160 a 230 °C, e um sensor regula a temperatura, segundo a Remington. As placas estreitas também te deixam fazer ondas." }
@@ -102,7 +102,7 @@ module.exports = {
       "ghd-gold": ["ondas", "viagem"],
       "remington-ceramic-slim": ["temperatura", "viagem"],
       "babyliss-st393e": ["temperatura", "grosso"],
-      "remington-shine-therapy-s8550": ["temperatura", "comprido", "viagem"]
+      "remington-pro-ceramic-extra-s5525": ["temperatura", "comprido", "viagem"]
     },
     medida: { chave: "Peso", chaves: ["Peso", "Peso e voltagem"], unidade: "g", curto: true, fonte: "Peso da página de cada prancha na Amazon.es" },
     nota: "Escolher a temperatura e a tensão universal vêm da ficha de cada prancha; nas outras colunas, um ponto quer dizer que é para isso que a escolhemos. A ghd Gold trabalha sempre a 185 °C."
@@ -114,16 +114,16 @@ module.exports = {
       html: `
 <p>Antes da marca, olha para o teu cabelo. São três perguntas: quanto calor aguenta, quanto cabelo tens e o que queres fazer com ele além de alisar.</p>
 <h3>Temperatura: quanto menos, melhor</h3>
-<p>Cabelo fino, pintado ou com madeixas alisa com pouco calor; cabelo grosso ou com muito frizz pede as temperaturas mais altas. Por isso vale a pena poderes escolher, e veres no ecrã em que nível estás. A [[remington-shine-therapy-s8550|Shine Therapy]] tem dez níveis, a [[remington-ceramic-slim|Ceramic Slim]] oito e a [[remington-s8593-ecra-digital|Remington S8593]] cinco. A exceção é a [[ghd-gold|ghd Gold]]: trabalha sempre a 185 °C, segundo a ficha, e não há nada para regular.</p>
+<p>Cabelo fino, pintado ou com madeixas alisa com pouco calor; cabelo grosso ou com muito frizz pede as temperaturas mais altas. Por isso vale a pena poderes escolher, e veres no ecrã em que nível estás. A [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]] tem dez níveis, a [[remington-ceramic-slim|Ceramic Slim]] oito e a [[remington-s8593-ecra-digital|Remington S8593]] cinco. A exceção é a [[ghd-gold|ghd Gold]]: trabalha sempre a 185 °C, segundo a ficha, e não há nada para regular.</p>
 <h3>Placas: o revestimento conta menos do que parece</h3>
-<p>Cerâmica, turmalina, titânio, queratina, óleo de argão: as cinco desta lista têm placas de cerâmica, cada uma com o seu acrescento. As marcas dizem que estes revestimentos espalham o calor por igual e ajudam a placa a deslizar. No dia a dia, pesa mais a temperatura que escolhes e quantas vezes passas a prancha na mesma madeixa.</p>
+<p>Cerâmica, turmalina, titânio, queratina: as cinco desta lista têm placas de cerâmica, cada uma com o seu acrescento. As marcas dizem que estes revestimentos espalham o calor por igual e ajudam a placa a deslizar. No dia a dia, pesa mais a temperatura que escolhes e quantas vezes passas a prancha na mesma madeixa.</p>
 <h3>Largura: estreitas para ondas, largas para cabelo comprido</h3>
 <ul>
 <li><strong>Estreitas</strong> (como na [[remington-s8593-ecra-digital|Remington S8593]] e na [[remington-ceramic-slim|Ceramic Slim]]): chegam perto da raiz, rodam com facilidade e dão para fazer ondas.</li>
-<li><strong>Largas</strong> (como na [[remington-shine-therapy-s8550|Shine Therapy]]): apanham mais cabelo de cada vez. Em cabelo comprido, são menos passagens e menos tempo ao espelho.</li>
+<li><strong>Largas</strong> (como na [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]]): apanham mais cabelo de cada vez. Em cabelo comprido, são menos passagens e menos tempo ao espelho.</li>
 </ul>
 <h3>Os pormenores que fazem diferença</h3>
-<p>Um <strong>desligar automático</strong> tira-te a dúvida de ter deixado a prancha ligada ao sair de casa: a ghd Gold desliga ao fim de 30 minutos sem uso, a Ceramic Slim e a Shine Therapy ao fim de 60. O <strong>cabo giratório</strong> evita que o fio se enrole enquanto alisas. E, se viajas para fora da Europa, procura <strong>tensão universal</strong>: têm-na a ghd Gold, a Ceramic Slim e a Shine Therapy.</p>`
+<p>Um <strong>desligar automático</strong> tira-te a dúvida de ter deixado a prancha ligada ao sair de casa: a ghd Gold desliga ao fim de 30 minutos sem uso, a Ceramic Slim e a Pro-Ceramic Extra ao fim de 60. O <strong>cabo giratório</strong> evita que o fio se enrole enquanto alisas. E, se viajas para fora da Europa, procura <strong>tensão universal</strong>: têm-na a ghd Gold, a Ceramic Slim e a Pro-Ceramic Extra.</p>`
     },
     {
       id: "vale-a-pena-ghd",

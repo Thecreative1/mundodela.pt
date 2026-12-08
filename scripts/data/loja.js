@@ -71,7 +71,7 @@ module.exports = {
       id: "salao-em-casa",
       titulo: "Cabelo de salão em casa",
       texto: "Secar, alisar e dar forma como no cabeleireiro: o aparelho certo para o teu cabelo e o protetor térmico antes de qualquer calor.",
-      produtos: ["remington-proluxe", "babyliss-smooth-finish-1200", "remington-shine-therapy-s8550", "ghd-bodyguard"]
+      produtos: ["remington-proluxe", "babyliss-smooth-finish-1200", "remington-pro-ceramic-extra-s5525", "ghd-bodyguard"]
     },
     {
       id: "cabelo-seco",

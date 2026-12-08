@@ -16,15 +16,15 @@ module.exports = {
   modificado: "2026-12-08",
   leitura: "4 min",
   capa: {
-    src: "imagens/revista/kim-kardashian-met-gala-2019.jpg",
-    largura: 600, altura: 768,
-    alt: "Kim Kardashian na Met Gala de 2019, com cabelo ondulado, olhos esfumados e batom nude",
-    legenda: "Kim Kardashian na Met Gala de 2019.",
+    src: "imagens/revista/kim-kardashian-tribeca-2009.jpg",
+    largura: 1000, altura: 1178,
+    alt: "Kim Kardashian em grande plano, com olhos esfumados e lábios nude com brilho no centro",
+    legenda: "Kim Kardashian no Festival de Cinema de Tribeca, em 2009.",
     direitos: {
-      tipo: "fotografia", autor: "Cosmopolitan UK",
-      fonte: "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_at_the_Met_Gala_in_2019_(cropped).png",
+      tipo: "fotografia", autor: "David Shankbone",
+      fonte: "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_at_the_2009_Tribeca_Film_Festival_2_crop.jpg",
       licenca: "CC BY 3.0", urlLicenca: "https://creativecommons.org/licenses/by/3.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Fotograma de vídeo já recortado na fonte, redimensionado e convertido para JPEG."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte existente na fonte, redimensionamento e compressão JPEG."
     }
   },
   relacionados: ["gloss-de-labios", "maquilhagem-jennifer-lopez", "blush"],

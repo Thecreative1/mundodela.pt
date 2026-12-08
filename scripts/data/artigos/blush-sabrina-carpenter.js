@@ -16,15 +16,15 @@ module.exports = {
   modificado: "2026-12-08",
   leitura: "4 min",
   capa: {
-    src: "imagens/revista/sabrina-carpenter-londres-2025.jpg",
-    largura: 578, altura: 771,
-    alt: "Sabrina Carpenter em palco na O2 Arena de Londres, com blush rosado nas maçãs do rosto",
+    src: "imagens/revista/sabrina-carpenter-londres-2025-microfone.jpg",
+    largura: 1000, altura: 1333,
+    alt: "Sabrina Carpenter a sorrir ao microfone na O2 Arena de Londres, com blush rosado nas maçãs do rosto",
     legenda: "Sabrina Carpenter em concerto na O2 Arena de Londres, em março de 2025.",
     direitos: {
       tipo: "fotografia", autor: "Raph_PH",
-      fonte: "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_102_(portrait).jpg",
+      fonte: "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_061_(cropped).jpg",
       licenca: "CC BY 2.0", urlLicenca: "https://creativecommons.org/licenses/by/2.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte existente na fonte, compressão JPEG e versão reduzida para telemóvel."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte da parte de baixo, redimensionamento, compressão JPEG e versão reduzida para telemóvel."
     }
   },
   relacionados: ["blush", "maquilhagem-jennifer-lopez", "labios-nude-kim-kardashian"],

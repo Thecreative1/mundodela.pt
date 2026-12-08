@@ -571,9 +571,9 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
-  "imagens/revista/sabrina-carpenter-londres-2025.jpg": "50% 20%",
+  "imagens/revista/sabrina-carpenter-londres-2025-microfone.jpg": "45% 28%",
   "imagens/revista/adele-glasgow-2016.jpg": "50% 12%",
-  "imagens/revista/kim-kardashian-met-gala-2019.jpg": "50% 42%",
+  "imagens/revista/kim-kardashian-tribeca-2009.jpg": "50% 55%",
   "imagens/revista/jennifer-aniston-estreia-2009.jpg": "50% 24%",
   "imagens/revista/hailey-bieber-met-gala-2026.jpg": "38% 6%",
   "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",

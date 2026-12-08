@@ -82,9 +82,9 @@ module.exports = {
       { se: { quero: "volume", cabelo: "curto" }, produto: "babyliss-smooth-finish-1200",
         porque: "Para cabelo curto, escovas pequenas: esta traz de 20 e de 25 mm, além de uma térmica de 38 mm para dar volume, e 3 níveis de calor. A escova oval da [[revlon-salon-one-step|Revlon]] é grande para cabelo curto." },
       { se: { quero: "volume", cabelo: "medio" }, produto: "revlon-salon-one-step",
-        porque: "A escova oval que desembaraça, seca e dá volume ao mesmo tempo, com um pente para separares as madeixas. Se preferes um aparelho mais leve, a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] pesa 426 g, contra os 730 g desta, e traz quatro escovas de tamanhos diferentes." },
+        porque: "A escova oval que seca e dá volume num só passo, num brushing liso. Se preferes um aparelho leve, a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] pesa 426 g e traz quatro escovas de tamanhos diferentes." },
       { se: { quero: "volume" }, produto: "revlon-salon-one-step",
-        porque: "Cabelo comprido e grosso pede uma escova grande, como esta oval: desembaraça, seca e dá volume ao mesmo tempo, num brushing liso. Traz um pente para separares as madeixas." }
+        porque: "Cabelo comprido e grosso pede uma escova grande, como esta oval: seca e dá volume num só passo, num brushing liso. Esta edição traz uma bolsa para a guardares." }
     ]
   },
   // Lado a lado (03/12): "Caracóis automáticos" e "Também é secador" saem da ficha; nas outras colunas, um ponto é o
@@ -126,7 +126,7 @@ module.exports = {
 <h3>Cabeças e acessórios</h3>
 <p>Mais cabeças dão mais opções, mas também mais coisas para guardar. Pensa no que vais usar de facto: para a maioria, um cilindro de caracóis, uma escova redonda e uma de alisar chegam.</p>
 <h3>Peso</h3>
-<p>Vais segurar o aparelho com o braço levantado. As escovas desta lista pesam entre 426 g ([[babyliss-smooth-finish-1200|BaByliss Smooth Finish]]) e 730 g ([[revlon-salon-one-step|Revlon One-Step]]).</p>
+<p>Vais segurar o aparelho com o braço levantado. A [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] pesa 426 g e a [[babyliss-air-wand|BaByliss Air Wand]] 442 g; a [[shark-flexstyle|Shark FlexStyle]] chega aos 700 g.</p>
 <h3>Para o teu tipo de cabelo</h3>
 <ul>
 <li><strong>Fino ou curto</strong>: escovas mais pequenas e temperaturas baixas. A Smooth Finish traz escovas de 20 e 25 mm.</li>

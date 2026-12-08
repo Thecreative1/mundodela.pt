@@ -439,22 +439,20 @@ module.exports = [
   },
   {
     slug: "revlon-salon-one-step",
-    asin: "B0D98PWHXN",
-    nome: "Revlon Salon One-Step (com pente seccionador)",
+    asin: "B08C8HKBN1",
+    nome: "Revlon Salon One-Step Edição Titânio",
     categoria: "escovas-secadoras",
     papel: "Volume de brushing, em casa",
-    porque: "Uma escova oval que desembaraça, seca e dá volume ao mesmo tempo, para um brushing liso em casa. Traz um pente para separares as madeixas.",
+    porque: "Uma escova oval que seca e dá volume num só passo, para um brushing liso em casa. Esta edição tem revestimento de titânio e traz uma bolsa para a guardares.",
     factos: [
-      ["Potência", "1100 W"],
-      ["Escova", "oval, com revestimento cerâmico"],
-      ["Ajustes", "3 posições de calor e 2 velocidades"],
-      ["Iões", "tecnologia iónica com turmalina, segundo a Revlon"],
-      ["Extras", "pente seccionador"],
-      ["Peso", "730 g"]
+      ["Escova", "oval, com revestimento de titânio"],
+      ["Iões", "tecnologia iónica, para menos frizz e mais brilho, segundo a Revlon"],
+      ["Extras", "bolsa e adaptador de ficha UK/UE"],
+      ["Modelo", "RVDR5279UKE"]
     ],
     compraSe: "tens cabelo médio a comprido e queres um brushing com volume em casa, com um só formato de escova.",
     evitaSe: "tens cabelo curto (a escova oval é grande para isso) ou queres caracóis: é para liso com volume.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
     slug: "loreal-elvive-oleo-extraordinario",
@@ -581,6 +579,7 @@ module.exports = [
     papel: "Simples, para pontas secas",
     porque: "Uma máscara com queratina para cabelo seco e pontas maltratadas, de uma marca que encontras em qualquer supermercado. Para uma ou duas vezes por semana.",
     factos: [
+      ["Embalagem", "3 frascos de 300 ml"],
       ["Com", "queratina, segundo a Pantene"],
       ["Para", "cabelo seco, com quebra ou pontas danificadas"],
       ["Textura", "cremosa"],
@@ -593,13 +592,13 @@ module.exports = [
   {
     slug: "ziaja-mascara-cabelo-proteinas-leite",
     asin: "B019OO1R0Y",
-    nome: "Ziaja Máscara de Cabelo com proteínas de leite",
+    nome: "Ziaja Máscara de Cabelo com leite de cabra",
     categoria: "mascaras-de-cabelo",
     papel: "Para cabelo baço e seco",
-    porque: "Com queratina e proteínas de leite, para o cabelo seco e sem brilho. Uma boa forma de começar a usar máscara sem gastar muito.",
+    porque: "Com queratina e leite de cabra, para o cabelo seco e sem brilho. Uma boa forma de começar a usar máscara sem gastar muito.",
     factos: [
       ["Volume", "200 ml"],
-      ["Com", "queratina e proteínas de leite, segundo a Ziaja"],
+      ["Com", "queratina e leite de cabra, segundo a Ziaja"],
       ["Para", "cabelo baço e seco"]
     ],
     compraSe: "queres experimentar máscaras sem gastar muito e o teu cabelo está sobretudo seco e sem brilho.",
@@ -789,13 +788,13 @@ module.exports = [
   {
     slug: "opi-infinite-shine-base-top-coat",
     asin: "B0CRFV87H5",
-    nome: "OPI Infinite Shine Base Coat e Top Coat",
+    nome: "OPI Infinite Shine Top Coat",
     categoria: "vernizes",
     papel: "Manicure de salão, em casa",
-    porque: "O efeito gel da OPI, a marca dos salões: base, cor e top coat. Um passo a mais do que os outros, para quem gosta de uma manicure mais cuidada.",
+    porque: "O top coat do efeito gel da OPI, a marca dos salões. O sistema tem três passos (base, cor e top coat): um passo a mais do que os outros, para quem gosta de uma manicure mais cuidada.",
     factos: [
       ["Volume", "15 ml"],
-      ["Sistema", "3 passos: Infinite Shine Base Coat, duas camadas de cor e Infinite Shine Top Coat"],
+      ["Sistema", "3 passos: Infinite Shine Base Coat (vende-se à parte), duas camadas de cor e este top coat"],
       ["Lâmpada", "não precisa"],
       ["Duração", "a OPI diz que dura até 11 dias"]
     ],
@@ -1203,22 +1202,23 @@ module.exports = [
     fonte: { data: "2026-12-02", vendedor: "COSRX Official, enviado pela Amazon" }
   },
   {
-    slug: "cosrx-protetor-solar-ultraleve-spf50",
-    asin: "B0CYS776TR",
-    nome: "COSRX Ultra-Light Invisible Sunscreen SPF 50",
+    slug: "skin1004-hyalu-cica-sun-serum-spf50",
+    asin: "B0F18RTV5B",
+    nome: "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF 50",
     categoria: "cosmetica-coreana",
-    papel: "O protetor que não deixa branco",
-    porque: "Um protetor solar leve, que a COSRX garante não deixar a pele esbranquiçada, com aloé e hamamélis. Fecha a rotina da manhã, por cima do creme.",
+    papel: "O protetor leve, em sérum",
+    porque: "Um protetor solar com textura de sérum, ultraleve e sem sensação pegajosa, com centella asiática e ácido hialurónico. A SKIN1004 diz que não deixa marcas brancas. Fecha a rotina da manhã, por cima do creme.",
     factos: [
-      ["Proteção", "SPF 50, PA++++"],
-      ["Acabamento", "sem efeito branco, segundo a marca"],
-      ["Ingredientes", "água de hamamélis e de folha de aloé"],
-      ["Pele", "todos os tipos, segundo a marca"],
-      ["Reaplicar", "com frequência, sobretudo depois de suar, nadar ou secar com a toalha (indicação da marca)"]
+      ["Proteção", "SPF 50"],
+      ["Textura", "sérum ultraleve, não pegajoso, segundo a marca"],
+      ["Acabamento", "luminoso, sem marcas brancas, segundo a marca"],
+      ["Ingredientes", "extrato de centella asiática e ácido hialurónico, entre outros"],
+      ["Uso", "diário"],
+      ["Volume", "50 ml"]
     ],
     compraSe: "queres um protetor de rosto leve para todos os dias, que não deixe a pele esbranquiçada.",
     evitaSe: "vais para a praia ou fazer desporto: aí, um protetor resistente à água e ao suor, como o [[la-roche-posay-anthelios-uvmune-400-fluido|La Roche-Posay UVMune 400]].",
-    fonte: { data: "2026-12-02", vendedor: "COSRX Official, enviado pela Amazon" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
     slug: "dalba-waterfull-tone-up-spf50",
@@ -1960,13 +1960,13 @@ module.exports = [
   {
     slug: "isdin-coverage-spf50-base",
     asin: "B0G1L3JV1Q",
-    nome: "ISDIN Coverage SPF 50 Base de Maquilhagem",
+    nome: "ISDIN Coverage SPF 50+ Base de Maquilhagem",
     categoria: "bases-de-maquilhagem",
     papel: "Para quem quer uma base com proteção indicada no rótulo",
     porque: "A ISDIN apresenta Coverage como maquilhagem com proteção solar e acabamento natural. O fator indicado corresponde à aplicação segundo as instruções da marca. Se costumas usar apenas uma camada fina de base, mantém o protetor solar que já usas na tua rotina. Na ficha da Amazon, confirma o tom selecionado antes de encomendar. A cor junto ao pescoço continua a ser tão importante como o acabamento.",
     compraSe: "procuras uma base da ISDIN com proteção solar indicada e confirmaste o tom.",
     evitaSe: "costumas usar apenas alguns pontos de base e queres que essa quantidade faça todo o papel da proteção solar.",
-    factos: [["Volume","30 ml"],["Acabamento","natural, segundo a ISDIN"]],
+    factos: [["Peso","30 g"],["Proteção","SPF 50+"],["Tom","2.0 Beige"],["Acabamento","natural, segundo a ISDIN"]],
     fonte: {"data":"2026-12-07","vendedor":"Amazon","marca":"https://www.isdin.com/es/p/coverage-spf-50-30-sand/4916"}
   },
   {

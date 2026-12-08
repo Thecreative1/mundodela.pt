@@ -212,7 +212,7 @@ const CATEGORIAS = {
     titulo: "Cosmética coreana",
     vitrine: "O Ritual de Beleza Coreano", // nome editorial na boutique (h1, mosaico, "Mais na boutique"); o <title> fica com o título
     plural: "os produtos de cosmética coreana",
-    lead: "Sete produtos coreanos das lojas oficiais das marcas, para uma rotina simples: limpeza, hidratação, sérums e protetor solar.",
+    lead: "Sete produtos coreanos, das lojas oficiais das marcas ou da própria Amazon, para uma rotina simples: limpeza, hidratação, sérums e protetor solar.",
     guia: "cosmetica-coreana"
   },
   "cremes-hidratantes": {
@@ -348,7 +348,7 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
   "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "ghd", "Redken", "BaByliss", "Shark",
   "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
-  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden",
+  "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "SKIN1004", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden",
   "Catrice", "Essence", "NYX Professional Makeup", "Urban Decay", "Revolution Beauty", "KIKO Milano", "Wet n Wild", "e.l.f."].sort((a, b) => b.length - a.length);
 function marcaDe(p) {
   const m = MARCAS.find((x) => p.nome.startsWith(x + " "));
@@ -662,7 +662,7 @@ ${testeHtml(a)}
 
   <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
-    <p>${a.lojasOficiais ? `Todos estão à venda na Amazon.es, vendidos pela loja oficial de cada marca e enviados pela Amazon (confirmado a ${dataPt(a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
+    <p>${a.lojasOficiais ? `Todos estão à venda na Amazon.es, vendidos pela loja oficial de cada marca, com envio da Amazon, ou pela própria Amazon (confirmado a ${dataPt(a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
     <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1, ctx: ctxGuia })).join("\n")}</div>
   </section>
 

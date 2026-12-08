@@ -86,7 +86,7 @@ module.exports = {
 <ul>
 <li><strong>[[kerastase-elixir-ultime-huile-originale|Kérastase Elixir Ultime]]</strong>: óleo de gama alta, que se usa antes do secador e no fim, para brilho.</li>
 <li><strong>[[moroccanoil-treatment-light|Moroccanoil Treatment Light]]</strong>: a versão leve do óleo da Moroccanoil, para cabelo fino ou claro. Vê os outros no <a href="../melhor-oleo-de-cabelo/">guia dos óleos de cabelo</a>.</li>
-<li><strong>[[opi-infinite-shine-base-top-coat|OPI Infinite Shine]]</strong>: base e top coat de uma marca de salão, para quem pinta as unhas em casa e quer que a cor dure mais. Junta uma cor de que tenhas a certeza que ela gosta, ou deixa a cor para ela escolher. Mais no <a href="../verniz-gel-em-casa/">guia do verniz gel em casa</a>.</li>
+<li><strong>[[opi-infinite-shine-base-top-coat|OPI Infinite Shine]]</strong>: o top coat de uma marca de salão, para quem pinta as unhas em casa e quer que a cor dure mais. Junta-lhe a base Infinite Shine e uma cor de que tenhas a certeza que ela gosta, ou deixa a cor para ela escolher. Mais no <a href="../verniz-gel-em-casa/">guia do verniz gel em casa</a>.</li>
 </ul>`
     },
     {

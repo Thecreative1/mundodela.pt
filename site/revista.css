@@ -93,6 +93,7 @@ main .rv-themes a {
   font-family: var(--rv-serif); font-size: 1.18rem; color: var(--rv-ink); text-decoration: none; white-space: nowrap;
 }
 .rv-themes-n { font-family: var(--rv-sans); font-size: 0.72rem; font-weight: 700; color: var(--rv-rose); transform: translateY(-0.55em); }
+main .rv-themes a.rv-themes-rubrica { margin-left: auto; padding-left: clamp(18px, 2.4vw, 32px); border-left: 1px solid var(--rv-line); font-style: italic; color: var(--rv-rose); }
 main .rv-themes a:hover { color: var(--rv-rose); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 
 /* Capa: a fotografia grande e o título ao lado; por baixo, os acabados de publicar em colunas com régua. */
@@ -206,9 +207,10 @@ main a.rv-team-name:hover { color: var(--rv-rose); text-decoration: underline; t
   .rv-mast-grid { padding: 32px 0 26px; }
   .rv-mast-kicker { margin-bottom: 14px; }
   .rv-mast-lead { font-size: 1rem; }
-  /* Temas: uma fila que desliza, sem barra. */
-  .rv-themes { overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding-right: 16px; }
-  .rv-themes::-webkit-scrollbar { display: none; }
+  /* Temas: partem em linhas para que todos fiquem à vista (a rubrica no fim já não fica escondida). */
+  .rv-themes { flex-wrap: wrap; gap: 0 22px; padding: 4px 0; }
+  main .rv-themes a { min-height: 44px; padding: 11px 0 9px; font-size: 1.08rem; }
+  main .rv-themes a.rv-themes-rubrica { flex-basis: 100%; margin-left: 0; padding-left: 0; border-left: 0; border-top: 1px solid var(--rv-line); }
   .rv-cover { padding-top: 0; }
   .rv-story--lead .rv-story-media, .rv-story--feature .rv-story-media, .rv-story--solo .rv-story-media { margin-left: -16px; margin-right: -16px; }
   .rv-story--feature .rv-story-media { margin-bottom: 20px; }

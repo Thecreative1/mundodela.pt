@@ -557,7 +557,7 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
-  "imagens/revista/hailey-bieber-met-gala-2026.jpg": "50% 12%",
+  "imagens/revista/hailey-bieber-met-gala-2026.jpg": "38% 12%",
   "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",
   "imagens/revista/mascara-tecido-rosto.jpg": "24% 50%",
   "imagens/revista/creme-rosto-fundo-claro.jpg": "42% 40%",
@@ -904,7 +904,7 @@ write("revista/index.html", page({
       <p class="rv-mast-meta">${nGuias(ARTIGOS.length)}${SEP}atualizada a ${dataPt(revistaAtualizada)}</p>
     </div>
   </div>${temasRevista.length > 1 ? `
-  <nav class="rv-themes" aria-label="Temas da revista">${temasRevista.map(([t, xs]) => `<a href="#tema-${t}">${esc(TEMAS[t].nome)}<span class="rv-themes-n">${xs.length}<span class="sr-only"> ${xs.length === 1 ? "guia" : "guias"}</span></span></a>`).join("")}${rubricasAtivas.map(([slug, r]) => `<a href="${slug}/">${esc(r.nome)}</a>`).join("")}</nav>` : ""}
+  <nav class="rv-themes" aria-label="Temas da revista">${temasRevista.map(([t, xs]) => `<a href="#tema-${t}">${esc(TEMAS[t].nome)}<span class="rv-themes-n">${xs.length}<span class="sr-only"> ${xs.length === 1 ? "guia" : "guias"}</span></span></a>`).join("")}${rubricasAtivas.map(([slug, r]) => `<a class="rv-themes-rubrica" href="${slug}/">${esc(r.nome)}<span aria-hidden="true"> →</span></a>`).join("")}</nav>` : ""}
 </div>
 </header>
 

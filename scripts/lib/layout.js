@@ -42,7 +42,7 @@ function header(root, current) {
 
 function footer(root) {
   const links = FOOTER_LINKS.map((l) => `<a href="${root}${l.path}">${esc(l.label)}</a>`).join("");
-  return `<footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="${root}imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos para o teu cabelo, as tuas unhas e a tua pele, escolhidos a dedo.</p></div><div class="footer-links">${links}</div></div></footer>`;
+  return `<footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="${root}imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links">${links}</div></div></footer>`;
 }
 
 /**

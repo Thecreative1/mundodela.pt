@@ -69,6 +69,28 @@ Tudo o que se escreve para a revista, a loja e os cartões de produto segue **`E
 - **Relatórios de ferramentas externas (smoke tests, crawlers):** confirmar cada ponto no site publicado com `curl` antes de mexer. A 03/12 um smoke test viu números de 01/12 (cópia antiga): ver «🧪 Teste e "lado a lado" nos guias».
 - **Já decidido nesta ronda (não voltar atrás):** aviso de afiliado discreto e no fim da loja (a frase obrigatória continua nas páginas com links `amazon.es/dp`); pesquisa da homepage com sugestões próprias em vez do `datalist`; fotos de produto maiores e botão "Ver preço na Amazon.es" contido; textos dos cartões para a leitora (ver "Regras herdadas").
 
+## 🖼️ Fotos cortadas (08/12, obrigatório antes de publicar uma capa)
+
+O utilizador (08/12), com a captura da homepage em que a capa das unhas peroladas mostrava só o vestido da Hailey Bieber: "como é possível estar assim! a foto está cortada!". **Causa:** `FOCO_CAPA` só era usado em `fotoCapa()` (revista e guia); a homepage, a `loja/`, as páginas das autoras e os cartões da revista desenhavam a mesma capa sem foco, cortada ao centro. Uma foto vertical (1000×1470) cortada a 3:2 fica sem cabeça.
+
+- **Corrigido a 08/12:** `focoCapa(src)` no build, usado em todas as `<img>` de capas; a Hailey passou de `38% 12%` para `38% 6%` (com 12%, o carrapito ficava cortado no 16:9 da abertura no telemóvel). O build falha se uma capa com largura/altura < 1,3 não tiver entrada em `FOCO_CAPA`.
+- **Antes de publicar uma capa nova (ou ao mudar uma):** olhar para a foto inteira e decidir onde está o assunto; pôr o foco em `FOCO_CAPA`; depois ver **cada página onde ela aparece**: homepage, `revista/`, a rubrica (ex.: `revista/estilo-das-estrelas/`), o próprio guia, a página da autora, a `loja/` e os guias que a mostram no "Continua a ler". Não chega ver o guia.
+- **Verificação no browser do Claude** (lista as capas verticais cortadas e o foco aplicado; um `pos=50% 50%` numa foto vertical é erro). Depois, **olhar** as capturas: com as imagens `lazy`, esperar que carreguem antes da captura (uma captura com o espaço vazio não prova nada).
+
+```js
+const pages=['/','/revista/','/loja/','/autoras/<slug>/','/revista/<guia>/'], out=[];
+for (const w of [375,1440]) for (const p of pages){const f=document.createElement('iframe');f.style.cssText=`position:fixed;left:-6000px;width:${w}px;height:900px`;f.src=p+'?r='+Date.now();document.body.appendChild(f);await new Promise(r=>f.onload=r);
+  f.contentDocument.querySelectorAll('img').forEach(i=>i.loading='eager');await new Promise(r=>setTimeout(r,800));
+  for(const i of f.contentDocument.querySelectorAll('img')){const cs=f.contentWindow.getComputedStyle(i);if(cs.objectFit!=='cover'||!i.clientWidth)continue;
+    const nat=i.getAttribute('width')/i.getAttribute('height'), ren=i.clientWidth/i.clientHeight;
+    if(nat<1.3&&ren>nat*1.2) out.push(`${w} ${p} ${i.getAttribute('src').split('/').pop()} ren=${ren.toFixed(2)} pos=${cs.objectPosition}`);}
+  f.remove();}
+out.join('
+')
+```
+
+- **Erro a não repetir:** ver só a página onde se trabalhou. Uma capa vive em 6 a 8 sítios, com proporções diferentes.
+
 ## 🧪 Teste e "lado a lado" nos guias (02/12–03/12)
 
 Pedido do utilizador, guia a guia ("agora faz o mesmo no guia X"); cada guia foi publicado só depois do "Sim, publica" dele. São duas peças opcionais de cada artigo, `quiz` e `comparar` em `scripts/data/artigos/<slug>.js`, desenhadas por `testeHtml` e `ladoALadoHtml` em `scripts/build.js`; o JS do teste está em `site/guia.js` e só entra no `<head>` dos guias com teste. URLs, títulos, descrições, canonical e JSON-LD não mudam: é mudança de apresentação (build com `MANTER_DATAS=1`).

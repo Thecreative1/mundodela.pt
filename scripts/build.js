@@ -557,7 +557,7 @@ ${rs.map((r) => `      <article class="rv-story rv-story--more">
 // Ponto de interesse das capas quando são cortadas (retrato no índice, 4:3 na abertura do guia). Por omissão,
 // o centro; só as fotos com o assunto longe do centro precisam de entrada (vistas a 03/12).
 const FOCO_CAPA = {
-  "imagens/revista/hailey-bieber-met-gala-2026.jpg": "38% 12%",
+  "imagens/revista/hailey-bieber-met-gala-2026.jpg": "38% 6%",
   "imagens/revista/jennifer-lopez-toronto.jpg": "43% 29%",
   "imagens/revista/mascara-tecido-rosto.jpg": "24% 50%",
   "imagens/revista/creme-rosto-fundo-claro.jpg": "42% 40%",
@@ -566,12 +566,15 @@ const FOCO_CAPA = {
   "imagens/revista/secador-escova-redonda.jpg": "64% 50%",
   "imagens/revista/cabelo-ondulado-praia.jpg": "34% 50%"
 };
+// Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
+// foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).
+const focoCapa = (src) => (FOCO_CAPA[src] ? ` style="object-position: ${FOCO_CAPA[src]}"` : "");
 // Capa de um guia com a versão de 480 px (srcset). o: { sizes, alt (texto alternativo da capa), eager (acima da dobra) }.
 const fotoCapa = (a, root, o = {}) => {
   const c = a.capa;
   const c480 = c.src.replace(/\.jpg$/, "-480.jpg");
   const srcset = fs.existsSync(path.join(SITE, c480)) ? ` srcset="${root}${c480} 480w, ${root}${c.src} ${c.largura}w" sizes="${o.sizes || "100vw"}"` : "";
-  const foco = FOCO_CAPA[c.src] ? ` style="object-position: ${FOCO_CAPA[c.src]}"` : "";
+  const foco = focoCapa(c.src);
   return `<img src="${root}${srcset ? c480 : c.src}"${srcset} width="${c.largura}" height="${c.altura}" alt="${o.alt ? esc(c.alt) : ""}"${o.eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"${foco} />`;
 };
 const migalhas = (crumbs) => `<nav class="m-crumbs" aria-label="Caminho">${crumbs.map(([l, h], i) => (i === crumbs.length - 1
@@ -762,6 +765,9 @@ function cabeleireirosHtml(a) {
   </aside>
 `;
 }
+// Capas verticais ou quase quadradas são cortadas em todo o lado (3:2 na homepage, 16:9 na loja, 4:3 no guia):
+// sem foco em FOCO_CAPA, o corte ao centro tira a cara. Ver as páginas depois de pôr o foco (README, «Fotos cortadas»).
+for (const a of ARTIGOS) if (a.capa && a.capa.largura / a.capa.altura < 1.3 && !FOCO_CAPA[a.capa.src]) throw new Error(`${a.slug}: a capa ${a.capa.src} é vertical (${a.capa.largura}×${a.capa.altura}) e não tem foco em FOCO_CAPA (build.js)`);
 for (const a of ARTIGOS) write(`revista/${a.slug}/index.html`, renderArtigo(a));
 
 // ── Revista: índice ─────────────────────────────────────────
@@ -770,7 +776,7 @@ const revistaIndexavel = ARTIGOS.length >= MIN_ITENS_INDEX;
 const temasRevista = porTema(ARTIGOS);
 const revistaSoCabelo = temasRevista.length <= 1;
 const cartaoArtigo = (a, h) => `    <article class="m-card m-card--article">
-      ${a.capa ? `<img src="../${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="../${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ../${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 110px, (max-width: 860px) 100vw, 380px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async" />` : ""}
+      ${a.capa ? `<img src="../${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="../${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ../${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 110px, (max-width: 860px) 100vw, 380px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async"${focoCapa(a.capa.src)} />` : ""}
       <span class="m-tag">${esc(a.eyebrow)}</span>
       <${h}><a href="${a.slug}/">${esc(a.h1)}</a></${h}>
       <p>${esc(a.description)}</p>
@@ -1006,7 +1012,7 @@ const fotoCategoria = (cat) => { const g = guiaDaCategoria(cat); return g && !g.
 const tileCategoria = (cat, info) => {
   const capa = fotoCategoria(cat);
   const n = PRODUTOS.filter((p) => p.categoria === cat).length;
-  return `<a class="m-tile" href="${cat}/">${capa ? `<img src="../${miniatura(capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async" />` : ""}<span class="m-tile-name">${esc(info.vitrine || info.titulo)}</span><span class="m-tile-n">${n} ${n === 1 ? "produto" : "produtos"}</span></a>`;
+  return `<a class="m-tile" href="${cat}/">${capa ? `<img src="../${miniatura(capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async"${focoCapa(capa.src)} />` : ""}<span class="m-tile-name">${esc(info.vitrine || info.titulo)}</span><span class="m-tile-n">${n} ${n === 1 ? "produto" : "produtos"}</span></a>`;
 };
 const datasMaisComprados = produtosDe(LOJA.maisComprados).map((p) => p.fonte.data).sort();
 const periodoPt = (a, b) => {
@@ -1062,7 +1068,7 @@ write("loja/index.html", page({
         <a class="m-home-chip" href="#colecoes">Coleções</a>
       </nav>
     </div>
-    ${capaHero.length ? `<div class="m-shop-mosaic" aria-hidden="true">${capaHero.map((c) => `<img src="../${miniatura(c.src)}" width="480" height="270" alt="" decoding="async" />`).join("")}</div>` : ""}
+    ${capaHero.length ? `<div class="m-shop-mosaic" aria-hidden="true">${capaHero.map((c) => `<img src="../${miniatura(c.src)}" width="480" height="270" alt="" decoding="async"${focoCapa(c.src)} />`).join("")}</div>` : ""}
   </div>
 </header>
 <div class="container m-shop">
@@ -1078,7 +1084,7 @@ ${secaoLoja("categorias", "Por categoria", "A Nossa Seleção", "Cada categoria 
 ${LOJA.colecoes.map((c) => secaoLoja(c.id, "Coleção", c.titulo, esc(c.texto), filaProdutos(produtosDe(c.produtos)))).join("\n")}
 ${secaoLoja("guias", "Revista", "Antes de escolher, lê o guia", "Cada guia explica o que muda entre os produtos e qual serve para ti.", `    <div class="m-cards">
 ${guiasLoja.map((a) => `      <article class="m-card m-card--article">
-        ${a.capa ? `<img src="../${miniatura(a.capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async" />` : ""}
+        ${a.capa ? `<img src="../${miniatura(a.capa.src)}" width="480" height="270" alt="" loading="lazy" decoding="async"${focoCapa(a.capa.src)} />` : ""}
         <span class="m-tag">${esc(a.eyebrow)}</span>
         <h3><a href="../revista/${a.slug}/">${esc(a.h1)}</a></h3>
       </article>`).join("\n")}
@@ -1205,7 +1211,7 @@ ${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-lat
     </div>
     <div class="m-stories">
 ${ultimosGuias.map((a) => `    <article class="m-story">
-      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 104px, 400px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async" />` : ""}
+      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 104px, 400px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async"${focoCapa(a.capa.src)} />` : ""}
       <span class="m-tag">${esc(a.eyebrow)}</span>
       <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
       <p>${esc(a.description)}</p>

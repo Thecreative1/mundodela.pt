@@ -83,8 +83,8 @@ Com `MANTER_DATAS=1`, as datas do sitemap não mudam (o Google não deve ver "at
 2. Escolhe 4 a 7 produtos **em stock e vendidos e enviados pela Amazon** (não por vendedores terceiros). Acrescenta-os a `produtos.js`, só com factos da marca.
 3. Cria a categoria da loja em `CATEGORIAS` (`scripts/build.js`). Se a marca for nova, acrescenta-a a `MARCAS`.
 4. Cria `scripts/data/artigos/<slug>.js`. Usa como modelo um guia do mesmo tema (`melhor-serum-vitamina-c.js` é o mais recente). A autora sai do tema.
-5. Capa: uma foto do Unsplash com licença gratuita, nunca repetida noutro guia, cortada a 16:9 (1200 px e uma versão de `-480.jpg`), com o crédito.
-6. Corre `npm test` e vê a página a 375 px e a 1440 px.
+5. Capa: uma foto do Unsplash com licença gratuita, nunca repetida noutro guia, cortada a 16:9 (1200 px e uma versão de `-480.jpg`), com o crédito. Se a foto for vertical ou tiver a cara longe do centro, acrescenta o foco em `FOCO_CAPA` (ver «Fotos cortadas» nas armadilhas).
+6. Corre `npm test` e vê a página a 375 px e a 1440 px. Vê também **todos os sítios onde a capa aparece**, não só o guia: homepage ("Últimos guias da revista"), `revista/`, a rubrica, a página da autora, a `loja/` e o "Continua a ler" de outros guias.
 
 ### Acrescentar o teste e a tabela "lado a lado" a um guia
 Está passo a passo no `CLAUDE.md`, na secção «🧪 Teste e "lado a lado" nos guias». Começa por correr `node scripts/ver-teste.js <slug>`.
@@ -111,6 +111,11 @@ Estão todas no `CLAUDE.md` e no `EDITORIAL.md`; estas são as que mais custam q
 - **O build às vezes falha** com "UNKNOWN: unknown error, open lastmod.json". É um bloqueio do Windows; repete o build.
 - **O servidor local guarda o HTML em cache:** acrescenta `?r=1`, `?r=2`… ao endereço.
 - **Para ver o que mudou de facto:** `git status` às vezes marca como mudados ficheiros iguais ao commit. Compara com `git show HEAD:<ficheiro> | cmp - <ficheiro>`.
+- **Fotos cortadas (08/12: a capa da Hailey Bieber na homepage só mostrava o vestido, sem cabeça).** A mesma capa é cortada com proporções diferentes em cada sítio (3:2 na homepage, quadrada no telemóvel, 16:9 na abertura do guia e na página da autora, 4:3 noutros), sempre com `object-fit: cover`. Sem indicação, o corte é ao centro, e numa foto vertical de uma pessoa o centro é a cintura. Regras:
+  - O ponto de interesse de cada capa está em `FOCO_CAPA` (`scripts/build.js`), em `"x% y%"` (`object-position`). Toda a `<img>` de uma capa leva `focoCapa(src)`; quem acrescentar um sítio novo com capas tem de o usar.
+  - O build **falha** se uma capa vertical ou quase quadrada (largura/altura < 1,3) não tiver foco. Fotos de paisagem com o assunto longe do centro também precisam de foco, mas o build não as apanha: vê-as.
+  - Escolhe o `y` a pensar no corte mais apertado (16:9): o cimo da cabeça e o penteado têm de caber (na Hailey, `12%` cortava o carrapito; ficou `6%`).
+  - Confirma no browser, com as fotos carregadas (as imagens são `loading="lazy"`: espera ou faz scroll até elas), a 375 px e a 1440 px, em cada página onde a capa aparece. O código desta verificação está no `CLAUDE.md`, em «Fotos cortadas».
 - **A campanha de Natal da loja** só sai no build seguinte ao dia 24/12, porque o site é estático.
 
 ## Estado atual

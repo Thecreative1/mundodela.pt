@@ -1132,7 +1132,12 @@ const cidadesComPagina = paginasDir.cabeleireiro;
 const noDiretorio = Object.values(cidadesComPagina).flat();
 
 // ── Homepage (direção aprovada a 29/11: hero ameixa com pesquisa, cidades, três pilares) ──
-const guiaDestaque = ARTIGOS.find((a) => a.destaque) || ARTIGOS[0];
+// 09/12 (pedido do utilizador: "faz a homepage para o Natal"): na janela das prendas (LOJA.prendas, 1 a 24/12), o
+// destaque do hero é o guia das prendas e entra uma fila de prendas com foto; fora dela, volta tudo ao que era.
+// O site é estático: a fila só sai com um build depois de 24/12.
+const guiaNatal = prendasAtivas ? ARTIGOS.find((a) => a.slug === LOJA.prendas.guia) : null;
+const guiaDestaque = guiaNatal || ARTIGOS.find((a) => a.destaque) || ARTIGOS[0];
+const prendasHome = prendasAtivas ? produtosDe(LOJA.prendas.produtos).slice(0, 4) : [];
 const nomesCidades = Object.keys(cidadesComPagina);
 const REGIOES_ATALHO = DIR.REGIOES_MAPA.filter((r) => nomesCidades.some((n) => DIR.regiaoMapa(n) === r));
 const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
@@ -1201,9 +1206,9 @@ write("index.html", page({
       </figure>
       ${guiaDestaque ? `<a class="m-home-feature" href="revista/${guiaDestaque.slug}/">
         <span class="m-home-feature-body">
-          <span class="m-home-feature-tag">Guia em destaque</span>
+          <span class="m-home-feature-tag">${guiaNatal ? "Guia de Natal" : "Guia em destaque"}</span>
           <strong>${esc(guiaDestaque.h1)}</strong>
-          <span>${guiaDestaque.escolhas.length} escolhas, com o que cada uma faz bem e onde fica aquém.</span>
+          <span>${guiaNatal ? `${guiaDestaque.escolhas.length} ideias de prendas, com o que cada uma faz bem e onde fica aquém.` : `${guiaDestaque.escolhas.length} escolhas, com o que cada uma faz bem e onde fica aquém.`}</span>
         </span>
       </a>` : ""}
     </div>
@@ -1230,7 +1235,21 @@ write("index.html", page({
       <a class="btn btn-secondary" href="loja/">${prendasAtivas ? "Ver a loja e as prendas" : "Ver a loja"}</a>
     </article>
   </div>
-${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-latest-title">
+${prendasHome.length ? `  <section class="m-home-latest m-home-gifts" id="prendas" data-oc-secao="prendas" aria-labelledby="m-gifts-title">
+    <div class="m-home-latest-head">
+      <div>
+        <p class="m-shop-eyebrow">Natal</p>
+        <h2 id="m-gifts-title">${esc(LOJA.prendas.titulo)}</h2>
+      </div>
+      <a class="m-card-link" href="loja/#prendas">Ver todas na loja →</a>
+    </div>
+    <p class="m-shop-lead">${esc(LOJA.prendas.texto)}</p>
+    <div class="m-shop-row m-bq-row">
+    ${prendasHome.map((p) => cartaoBoutique(p, "h3", { root: "", assinatura: true })).join("\n    ")}
+    </div>
+    <p class="m-disclosure">${AVISO_AFILIADO} <a href="revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal</a></p>
+  </section>
+` : ""}${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-latest-title">
     <div class="m-home-latest-head">
       <h2 id="m-latest-title">Últimos guias da revista</h2>
       <a class="m-card-link" href="revista/">Ver todos →</a>

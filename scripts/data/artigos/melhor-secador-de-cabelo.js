@@ -14,8 +14,8 @@ module.exports = {
   relacionados: ["melhor-protetor-termico", "melhor-escova-de-cabelo", "alternativas-dyson-airwrap"],
   tema: "cabelo",
   destaque: true, // o guia em destaque na homepage
-  titulo: "Os 7 melhores secadores de cabelo de 2026: qual escolher",
-  description: "Os 7 melhores secadores de cabelo à venda na Amazon.es, do mais simples ao de viagem: para que cabelo serve cada um, o que não faz e como escolher (watts, iões, difusor).",
+  titulo: "Os 7 melhores secadores de cabelo de 2026: leves, potentes e com difusor",
+  description: "Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.",
   h1: "Os 7 melhores secadores de cabelo: qual é o certo para ti?",
   migalha: "Secador de cabelo",
   botaoHome: "Ler o guia: os 7 melhores secadores",
@@ -140,14 +140,19 @@ module.exports = {
 <li><strong>DC</strong>: mais compacto e comum nos secadores de casa, como o [[cecotec-bamba-ionicare-5200-aura|Cecotec IoniCare 5200]].</li>
 <li><strong>Sem escovas (brushless)</strong>: o motor dos secadores de alta velocidade. Pequeno, rápido e normalmente mais silencioso. É o do DryNova.</li>
 </ul>
-<h3>Secador leve e potente: compara o peso e os ajustes</h3>
+<p>Mede também a distância da tomada ao espelho. Para secares a nuca e mudares de lado à vontade, o cabo precisa de chegar com alguma folga.</p>`
+    },
+    {
+      // 09/12: secção própria (era um h3 de "Como escolher"); no Search Console, ~110 impressões de "secador leve e potente" e afins.
+      id: "leve-e-potente",
+      titulo: "Secador leve e potente: compara o peso e os ajustes",
+      html: `
 <p>Se a meio da secagem já mudas o secador de mão, começa pelo peso. Vê se a ficha inclui o cabo e os acessórios, sobretudo se costumas secar com difusor. Se puderes experimentar o aparelho numa loja, pega nele como quando secas a nuca. Aí percebes se a pega te assenta bem e se chegas aos botões sem trocar de mão.</p>
 <ul>
 <li><strong>Para usar em casa com acessórios:</strong> o [[cecotec-drynova-3in1|Cecotec DryNova 3in1 Berry]] tem <strong>430 g e 1600 W</strong> segundo a Cecotec. Traz difusor, concentrador e um acessório para dar volume à raiz.</li>
 <li><strong>Para guardar numa mala pequena:</strong> o [[remington-secador-viagem-d1500|Remington D1500]] tem <strong>2000 W</strong> e pega dobrável. Tem duas posições que combinam temperatura e velocidade. Vale a pena ter isso em conta se gostas de ajustar as duas separadamente.</li>
 <li><strong>Para ajustar o calor e a velocidade separadamente:</strong> o [[remington-ionic-dry-2200|Remington Ionic Dry D3198]] tem <strong>2200 W</strong>, três temperaturas e duas velocidades. Se a leveza decidir a compra, confirma o peso na ficha da loja.</li>
-</ul>
-<p>Mede também a distância da tomada ao espelho. Para secares a nuca e mudares de lado à vontade, o cabo precisa de chegar com alguma folga.</p>`
+</ul>`
     },
     {
       id: "difusor-caracois",
@@ -165,7 +170,7 @@ module.exports = {
     },
     {
       id: "profissional",
-      titulo: "Secador profissional em casa: vale a pena?",
+      titulo: "Secador profissional ou de salão: vale a pena em casa?",
       html: `
 <p>"Profissional" não é uma categoria oficial: cada marca usa a palavra como quer. Na prática, quer dizer motor AC, mais potência e mais acessórios, como no [[remington-proluxe|Remington PROluxe]], ou ajustes mais finos e um fluxo de ar mais concentrado, como no [[ghd-helios|ghd Helios]]. Vale a pena se tens muito cabelo e o secas quase todos os dias. Se tens cabelo curto, é tamanho e peso de que não precisas.</p>`
     },
@@ -207,6 +212,8 @@ module.exports = {
     ["Qual é o secador de cabelo mais vendido?", "Nas pesquisas de secadores da Amazon.es, os dois com mais compras no último mês eram, a 29 de novembro de 2026, o [[remington-ionic-dry-2200|Remington Ionic Dry 2200]] e o [[cecotec-bamba-ionicare-5200-aura|Cecotec IoniCare 5200]], ambos com mais de 3 mil compras."],
     ["Qual é o melhor secador de cabelo qualidade-preço?", "Depende do teu cabelo, mas para o dia a dia o [[cecotec-bamba-ionicare-5200-aura|Cecotec IoniCare 5200]] e o [[remington-ionic-dry-2200|Remington Ionic Dry 2200]] fazem o essencial: boa potência, ar frio e difusor na caixa, sem extras que não vais usar."],
     ["Para que serve o botão de ar frio?", "Para acabar o penteado: um jato de ar frio no fim ajuda a fixar a forma que deste ao cabelo com o calor."],
-    ["Como se limpa o filtro do secador?", "Com o secador desligado e frio, tira a grelha de trás (nos modelos em que sai) e limpa o pó e os cabelos. Um filtro sujo faz o secador aquecer mais e secar pior."]
+    ["Como se limpa o filtro do secador?", "Com o secador desligado e frio, tira a grelha de trás (nos modelos em que sai) e limpa o pó e os cabelos. Um filtro sujo faz o secador aquecer mais e secar pior."],
+    ["Qual é o secador mais potente?", "Dos sete deste guia, o [[remington-proluxe|Remington PROluxe]], com 2400 W. Mais watts não quer dizer secar melhor: os secadores de alta velocidade, como o [[cecotec-drynova-3in1|DryNova]] (1600 W), apostam num ar mais rápido em vez de mais quente."],
+    ["Que secador escolher para cabelo fino?", "Um que te deixe baixar a temperatura. O [[remington-ionic-dry-2200|Remington Ionic Dry 2200]] tem três temperaturas e duas velocidades, ajustadas em separado: começa pela temperatura mais baixa que te dá o acabamento que procuras."]
   ]
 };

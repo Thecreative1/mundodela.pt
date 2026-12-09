@@ -1168,10 +1168,13 @@ const sabTardeHome = noDiretorio.filter(DIR.abreSabadoTarde).length;
 const textoPilarRevista = porTema(ARTIGOS).length > 1
   ? `${ARTIGOS.length} guias de ${listaPt(temasHome)}, do secador ao protetor solar: o que muda entre os produtos, qual serve para ti e como tirar partido dele, com as dúvidas mais comuns respondidas.`
   : "Secadores, pranchas, escovas secadoras e tratamentos: o que muda entre eles e qual serve para o teu cabelo.";
-// "Últimos guias": 3, sem repetir o guia em destaque do hero. Primeiro o mais recente de cada tema (para se ver
-// que a revista não é só cabelo), depois os mais recentes que faltarem.
-const semDestaque = ARTIGOS.filter((a) => a !== guiaDestaque);
-const ultimosGuias = [...new Set([...porTema(semDestaque).map(([, xs]) => xs[0]).reverse(), ...semDestaque])].slice(0, 3);
+// "Os guias mais lidos" (09/12, pedido do utilizador; antes "Últimos guias"): 3, sem repetir o guia em destaque do
+// hero, logo a seguir ao hero. Ordem pelas visitas no GoatCounter de 30/11 a 09/12 (Airwrap 11, secador 9, óleo 4,
+// escova 2): os guias trazem todos os cliques para a Amazon, e quem passa pela homepage vai para os que já vendem.
+// Rever com os números (ex.: na leitura de 21/12).
+const MAIS_LIDOS = ["alternativas-dyson-airwrap", "melhor-secador-de-cabelo", "melhor-oleo-de-cabelo", "melhor-escova-de-cabelo"];
+const maisLidos = MAIS_LIDOS.map((slug) => ARTIGOS.find((a) => a.slug === slug) || (() => { throw new Error(`MAIS_LIDOS: guia "${slug}" não existe`); })())
+  .filter((a) => a !== guiaDestaque).slice(0, 3);
 const ICONE_ALVO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';
 
 write("index.html", page({
@@ -1215,7 +1218,21 @@ write("index.html", page({
   </div>
 </section>
 <div class="container m-home-body">
-  <div class="m-pillars">
+${maisLidos.length ? `  <section class="m-home-latest" aria-labelledby="m-latest-title" style="margin: 0 0 clamp(48px, 6vw, 80px)">
+    <div class="m-home-latest-head">
+      <h2 id="m-latest-title">Os guias mais lidos</h2>
+      <a class="m-card-link" href="revista/">Ver todos →</a>
+    </div>
+    <div class="m-stories">
+${maisLidos.map((a) => `    <article class="m-story">
+      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 104px, 400px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async"${focoCapa(a.capa.src)} />` : ""}
+      <span class="m-tag">${esc(a.eyebrow)}</span>
+      <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
+      <p>${esc(a.description)}</p>
+    </article>`).join("\n")}
+    </div>
+  </section>
+` : ""}  <div class="m-pillars">
     <article class="m-pillar">
       <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">01</span><span class="m-tag">Diretório</span></p>
       <h2>Cabeleireiros perto de ti</h2>
@@ -1249,20 +1266,7 @@ ${prendasHome.length ? `  <section class="m-home-latest m-home-gifts" id="prenda
     </div>
     <p class="m-disclosure">${AVISO_AFILIADO} <a href="revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal</a></p>
   </section>
-` : ""}${ultimosGuias.length ? `  <section class="m-home-latest" aria-labelledby="m-latest-title">
-    <div class="m-home-latest-head">
-      <h2 id="m-latest-title">Últimos guias da revista</h2>
-      <a class="m-card-link" href="revista/">Ver todos →</a>
-    </div>
-    <div class="m-stories">
-${ultimosGuias.map((a) => `    <article class="m-story">
-      ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 104px, 400px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async"${focoCapa(a.capa.src)} />` : ""}
-      <span class="m-tag">${esc(a.eyebrow)}</span>
-      <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
-      <p>${esc(a.description)}</p>
-    </article>`).join("\n")}
-    </div>
-  </section>` : ""}
+` : ""}
 </div>
 <script>
 (function () {

@@ -390,7 +390,7 @@ main .rv-toc a:hover, main .rv-toc a.is-active { color: var(--rv-ink); }
 
 /* Lado a lado: tabela de réguas; botões retangulares. */
 .rv-grid .m-compare-wrap { margin-top: 22px; position: relative; } /* o texto sr-only das colunas fica dentro do scroll da tabela */
-.rv-grid .m-compare tbody th a { font-weight: 500; }
+.rv-grid .m-compare tbody th a { font-weight: 500; min-height: 24px; align-items: center; } /* alvo de toque de 24 px (09/12) */
 .rv-grid .m-dot { box-shadow: none; width: 12px; height: 12px; }
 .rv-grid .m-compare a.m-compare-link { border-radius: 2px; border-color: var(--rv-line); }
 .rv-grid .m-compare a.m-compare-link:hover { background: var(--rv-rose); border-color: var(--rv-rose); color: var(--rv-cream); }

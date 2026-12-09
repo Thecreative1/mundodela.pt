@@ -642,7 +642,12 @@ function renderArtigo(a) {
   </div>
 </header>
 <div class="container">
-<div class="m-article rv-grid">${editorial ? (selecao.length ? `<p class="m-disclosure">${AVISO_AFILIADO} <a href="#lista-de-compras">Ver os produtos deste visual</a></p>` : "") : `
+<div class="m-article rv-grid">${editorial ? "" : `
+  <section class="m-quick" aria-labelledby="resposta-rapida">
+    <h2 id="resposta-rapida">Resposta rápida</h2>
+    <ul class="m-quick-list">${a.respostaRapida.map(([quando, slug]) => `<li><a href="#${slug}"><span class="m-quick-if">${esc(quando)}</span><span class="m-quick-pick">${esc(produto(slug).nome)}</span></a></li>`).join("")}</ul>
+  </section>
+`}${editorial ? (selecao.length ? `<p class="m-disclosure">${AVISO_AFILIADO} <a href="#lista-de-compras">Ver os produtos deste visual</a></p>` : "") : `
   <p class="m-disclosure">${AVISO_AFILIADO} Escolhidos a dedo entre os mais vendidos, com os dados de cada marca. <a href="#como-escolhemos">Como escolhemos</a></p>
 `}
   <nav class="rv-toc" aria-label="Neste guia">
@@ -652,11 +657,6 @@ function renderArtigo(a) {
     </details>
   </nav>
   <script>(function (d) { if (d && window.matchMedia && matchMedia("(min-width: 1100px)").matches) d.open = true; })(document.querySelector(".rv-toc-box"));</script>${editorial ? "" : `
-
-  <section class="m-quick" aria-labelledby="resposta-rapida">
-    <h2 id="resposta-rapida">Resposta rápida</h2>
-    <ul class="m-quick-list">${a.respostaRapida.map(([quando, slug]) => `<li><a href="#${slug}"><span class="m-quick-if">${esc(quando)}</span><span class="m-quick-pick">${esc(produto(slug).nome)}</span></a></li>`).join("")}</ul>
-  </section>
 
 ${testeHtml(a)}
 

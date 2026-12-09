@@ -11,13 +11,13 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-secador-de-cabelo", "melhor-modelador-de-cabelo", "melhor-protetor-termico"],
   tema: "cabelo",
-  titulo: "Alternativas ao Dyson Airwrap: as 5 melhores escovas secadoras e modeladores de 2026",
-  description: "As 5 melhores alternativas ao Dyson Airwrap à venda na Amazon.es: modeladores com caracóis automáticos e escovas secadoras, para que cabelo serve cada uma e o que não faz.",
+  titulo: "Alternativas ao Dyson Airwrap: 5 modeladores e escovas tipo Dyson de 2026",
+  description: "Modeladores e escovas tipo Dyson: 5 alternativas ao Airwrap na Amazon.es, do Shark FlexStyle à Cecotec com caracóis automáticos, e para que cabelo serve cada uma.",
   h1: "Alternativas ao Dyson Airwrap: qual escolher?",
   migalha: "Alternativas ao Airwrap",
   botaoHome: "Ler o guia: alternativas ao Airwrap",
   eyebrow: "Guia de compra · Aparelhos",
-  lead: "O Airwrap tornou conhecida a ideia de secar e modelar com ar, mas não é a única forma de lá chegar. Escolhemos a dedo cinco alternativas, das que fazem caracóis sozinhas às escovas secadoras simples, com o que cada uma faz bem e onde fica aquém.",
+  lead: "O Airwrap seca e modela o cabelo com ar, mas não é a única forma de lá chegar. Escolhemos a dedo cinco alternativas, das que fazem caracóis sozinhas às escovas secadoras simples, com o que cada uma faz bem e onde fica aquém.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   leitura: "8 min",
@@ -160,6 +160,8 @@ module.exports = {
     ["Uma escova secadora estraga o cabelo?", "Como qualquer aparelho de calor, pode estragar se usares muito calor todos os dias. Usa protetor térmico, temperatura média e acaba com ar frio."],
     ["Escova secadora ou secador?", "O secador seca mais depressa o cabelo todo; a escova secadora seca e dá forma ao mesmo tempo, o que poupa um passo se gostas de brushing. Há quem use os dois: secador até quase seco, escova no fim."],
     ["Posso usar uma escova secadora no cabelo molhado?", "Algumas, como a [[babyliss-air-wand|BaByliss Air Wand]], são pensadas para começar no molhado. A maioria funciona melhor com o cabelo húmido, depois da toalha. Confirma no manual da tua."],
-    ["Qual é a escova secadora mais vendida?", "Nas pesquisas da Amazon.es a 30 de novembro de 2026, as alternativas ao Airwrap com mais compras no último mês eram a [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] e a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish 1200]], ambas com mais de mil compras."]
+    ["Qual é a escova secadora mais vendida?", "Nas pesquisas da Amazon.es a 30 de novembro de 2026, as alternativas ao Airwrap com mais compras no último mês eram a [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] e a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish 1200]], ambas com mais de mil compras."],
+    ["Existe uma imitação do Dyson Airwrap?", "Nesta lista não há imitações: há aparelhos de outras marcas com a mesma ideia. A [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] e o [[shark-flexstyle|Shark FlexStyle]] trazem cilindros que, segundo as marcas, enrolam o cabelo com o efeito Coanda, como o Airwrap. A comparação é pela ideia, não pelo resultado: não esperes resultados iguais só porque a tecnologia tem o mesmo nome."],
+    ["Qual é o melhor secador tipo Dyson?", "Se queres um só aparelho que seque como um secador e modele como o Airwrap, o [[shark-flexstyle|Shark FlexStyle]]: passa de secador a modelador, com dois cilindros de caracóis automáticos (Coanda), uma escova redonda e um concentrador. Se procuras só um secador, o nosso guia dos secadores tem sete escolhas, uma para cada situação."]
   ]
 };

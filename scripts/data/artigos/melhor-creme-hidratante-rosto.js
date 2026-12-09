@@ -10,8 +10,8 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-protetor-solar-rosto", "cosmetica-coreana", "melhor-retinol"],
   tema: "pele",
-  titulo: "Creme hidratante de rosto: como escolher e os 6 melhores de 2026",
-  description: "Pele oleosa, mista, seca ou depois dos 50: como escolher o creme hidratante de rosto, de dia ou de noite, com ou sem SPF, e 6 cremes vendidos pela Amazon.es.",
+  titulo: "Os 6 melhores cremes hidratantes de rosto de 2026: como escolher",
+  description: "Os 6 melhores cremes hidratantes para o rosto na Amazon.es, para pele oleosa, mista, seca ou depois dos 50: de dia ou de noite, com ou sem SPF, e como escolher.",
   h1: "Que creme hidratante de rosto escolher?",
   migalha: "Creme hidratante de rosto",
   botaoHome: "Ler o guia: creme hidratante de rosto",

@@ -31,6 +31,13 @@ Há um sinal inicial de procura. Os três guias de cabelo da tabela concentraram
 
 **Secador, revisão factual de 07/12 preparada localmente.** A secção sobre leveza fica no guia existente enquanto falta a leitura da consulta específica. A [ficha da Cecotec](https://cecoshowcase-prod.s3.eu-west-1.amazonaws.com/document/f9e5ee69_Cecotec_HairDryers_2026_EN.pdf#page=38) distingue 430 g na Berry de 440 g na Mint. A variante já ligada no catálogo é a Berry. A [ficha do Remington D3198](https://uk.remington-europe.com/ionic-dry-hair-dryer-d3198-uk) confirma 2200 W e os ajustes, sem indicar os 580 g antes citados. A [ficha do D1500](https://pt.remington-europe.com/produtos/d1500-secador-compacto-on-the-go-2000) confirma 2000 W, formato dobrável e duas posições combinadas. A secção usa os três produtos existentes.
 
+## 📱 Guias no telemóvel primeiro (09/12)
+
+Search Console, 28 dias até 07/12: 22 cliques, 2,54 mil impressões; telemóvel 16 cliques / 1 771 impressões (posição 10,6), computador 6 / 761 (29,1). Os cliques vieram todos dos guias (Airwrap 8, secador 5, óleo 4); as 10 páginas de cidade tiveram ~1 030 impressões e 0 cliques (Viseu 9,5, Setúbal 8,4, Évora 8,2); a homepage teve 6 impressões. Consultas com clique: "melhor secador de cabelo deco" e "melhores pranchas de cabelo deco". Por isso, **decisão do utilizador (09/12): no design, os guias no telemóvel vêm antes da homepage.**
+
+- **Feito a 09/12 (commit 12cc52b):** nos guias de compra a "Resposta rápida" passou para o início do corpo (foto → Resposta rápida → aviso de afiliado → "Neste guia"); no telemóvel subiu ~200 px. Links da tabela "lado a lado" com 24 px de altura. Só apresentação (`MANTER_DATAS=1`).
+- **Em aberto:** títulos das páginas de cidade (0 cliques na 1.ª página; mexe no `<title>`, esperar pela leitura de 14/12); modelador na posição 9,3 sem cliques (ler as consultas); homepage (Natal no destaque, produtos) depois dos guias; frase "O Airwrap tornou conhecida a ideia…" na entrada do guia do Airwrap (superlativo histórico sem fonte, por decidir).
+
 ## 🔎 Revisão um a um (desde 05/12)
 
 Pedido do utilizador (05/12): "quero qualidade, não quantidade", e rever os guias "um a um". Para cada guia: `node scripts/ver-guia.js <slug>` imprime a entrada, as secções, a FAQ, os cartões (papel, porque, compra/evita, factos) e o teste em texto simples. Lê-se frase a frase contra a ficha e corrigem-se **só** erros de facto, contradições e afirmações sem fonte (a regra "artigo que já traz cliques não se mexe" deixa corrigir erros). Depois, build normal (o texto mudou), `npm test`, commit, push e confirmar no ar.

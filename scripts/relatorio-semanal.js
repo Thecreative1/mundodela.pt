@@ -116,7 +116,8 @@ async function goatcounter(periodo) {
     hits.push(...(r.hits || []));
     if (!r.more || !(r.hits || []).length) break;
   }
-  return { visitantes: total.total, eventos: total.total_events, hits: hits.map((x) => ({ path: x.path, event: !!x.event, count: x.count })) };
+  // O GoatCounter guarda os caminhos das páginas sem a barra final ("/revista/x"): junta-se, como no Search Console.
+  return { visitantes: total.total, eventos: total.total_events, hits: hits.map((x) => ({ path: x.event || /\/$|\.[a-z0-9]+$/i.test(x.path) ? x.path : x.path + "/", event: !!x.event, count: x.count })) };
 }
 
 // ── dados inventados (--teste) ──

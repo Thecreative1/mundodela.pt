@@ -29,7 +29,8 @@ const temaDe = (x) => {
 const porTema = (itens) => Object.keys(TEMAS).map((t) => [t, itens.filter((x) => temaDe(x) === t)]).filter(([, xs]) => xs.length);
 
 const SITE = path.join(__dirname, "..", "site");
-const TODAY = new Date().toISOString().slice(0, 10);
+// HOJE=AAAA-MM-DD simula outro dia (ex.: o build de 25/12, no workflow build-agendado.yml).
+const TODAY = /^\d{4}-\d{2}-\d{2}$/.test(process.env.HOJE || "") ? process.env.HOJE : new Date().toISOString().slice(0, 10);
 // Um índice (hub) só vai para o Google com pelo menos isto de itens; antes disso fica noindex,follow.
 const MIN_ITENS_INDEX = 3;
 

@@ -1,0 +1,82 @@
+# Build agendado (10/12): o site é estático, por isso o que depende da data (campanha de Natal da loja,
+# "Guia de Natal" no destaque da homepage, prendas na revista; janelas em scripts/data/loja.js) só muda
+# quando alguém faz um build. Este workflow faz esse build sozinho a 25/12.
+#
+# Corre várias vezes a 25 e 26/12 porque o GitHub atrasa ou salta execuções agendadas (04/12). A primeira
+# que encontra mudanças faz o commit e lança a publicação; as seguintes não encontram nada e não fazem nada.
+# O lastmod só muda nas páginas cujo conteúdo muda (homepage, loja/ e revista/ na simulação de 10/12).
+#
+# Um push feito com o GITHUB_TOKEN não lança outros workflows: por isso a publicação e o IndexNow são
+# lançados à mão no fim (workflow_dispatch é a exceção que o GITHUB_TOKEN pode lançar).
+#
+# Testar sem publicar: Actions → "Build agendado" → Run workflow, com "simular" = 2026-12-25. Faz o build
+# como se fosse esse dia e mostra no resumo as páginas que mudariam, sem commit.
+name: Build agendado
+
+on:
+  schedule:
+    - cron: "7 0,4,8,12,16,20 25,26 12 *"
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Data AAAA-MM-DD para simular (sem commit). Vazio = build real de hoje."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: build-agendado
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Build
+        env:
+          HOJE: ${{ inputs.simular }}
+        run: node scripts/build.js
+      - name: Validar dados e verificar o site
+        run: node scripts/validar-dados.js && node scripts/check.js
+      - name: Páginas que mudaram
+        id: mudancas
+        run: |
+          git status --porcelain > "$RUNNER_TEMP/mudou.txt"
+          n=$(wc -l < "$RUNNER_TEMP/mudou.txt")
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Build ${HOJE:-de hoje}"
+            echo
+            echo "Ficheiros alterados: $n"
+            echo
+            echo '```'
+            head -50 "$RUNNER_TEMP/mudou.txt"
+            echo '```'
+            echo
+            echo "Datas novas no lastmod:"
+            echo '```'
+            git diff -U0 scripts/data/lastmod.json | grep -B2 '^+.*"date"' | grep -o '"[^"]*index.html"\|"date": "[^"]*"' | paste - - || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+        env:
+          HOJE: ${{ inputs.simular }}
+      - name: Commit, push e publicar
+        if: inputs.simular == '' && steps.mudancas.outputs.n != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Build agendado de $(date -u +%d/%m): fim das janelas de data (campanha de Natal)"
+          git push origin HEAD:main
+          gh workflow run publicar.yml --ref main
+          gh workflow run indexnow.yml --ref main
+          echo "Publicação e IndexNow lançados." >> "$GITHUB_STEP_SUMMARY"

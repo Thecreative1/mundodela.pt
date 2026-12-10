@@ -9,8 +9,10 @@ const CONFIG = require("../../site.config.js");
 // guardar cada ficheiro 10 minutos; sem versão, quem já tinha o site aberto via o HTML novo com o CSS antigo
 // (02/12: a foto do resultado do teste aparecia enorme). O build tira o ?v= antes de calcular o lastmod.
 const versoes = {};
+// Fins de linha normalizados (10/12): o build de 25/12 corre no GitHub (Linux, LF) e o commerce.css está em CRLF
+// no Windows; sem isto o ?v= mudava em todas as páginas consoante a máquina.
 const versao = (file) => {
-  if (!versoes[file]) versoes[file] = crypto.createHash("sha1").update(fs.readFileSync(path.join(__dirname, "..", "..", "site", file))).digest("hex").slice(0, 8);
+  if (!versoes[file]) versoes[file] = crypto.createHash("sha1").update(fs.readFileSync(path.join(__dirname, "..", "..", "site", file), "utf8").replace(/\r\n/g, "\n")).digest("hex").slice(0, 8);
   return `${file}?v=${versoes[file]}`;
 };
 

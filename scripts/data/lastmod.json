@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "fee3d5af8b5af22f8ac0d6f3aeac55a643e97250",
+    "hash": "5e31a02a16dc0f0300e04438e2a4b067b100d93c",
     "date": "2026-12-09"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -348,31 +348,31 @@
     "date": "2026-12-07"
   },
   "cabeleireiros/lisboa/index.html": {
-    "hash": "474c997fd27ad83a7eb44844b27bbff02cbd744e",
+    "hash": "f0251e36b9972c704437ddc78c3125f0d8d53427",
     "date": "2026-12-05"
   },
   "cabeleireiros/porto/index.html": {
-    "hash": "1ec34ab0cb520d4225894c47ecad5f02045c4976",
+    "hash": "1e42453bff1f8f179b35dcb3d2af7b020f000b3b",
     "date": "2026-12-05"
   },
   "cabeleireiros/braga/index.html": {
-    "hash": "efcff6d38e2ffdd429e7cf590004f81f5562c369",
+    "hash": "e67a8b7943f0b7209263c5604c2e2d961d1ca54c",
     "date": "2026-12-07"
   },
   "cabeleireiros/coimbra/index.html": {
-    "hash": "09006fead42041a2071c87215da2d10aead0c457",
+    "hash": "21030e049b5d459e88588b2d68977a2143a663b8",
     "date": "2026-12-05"
   },
   "cabeleireiros/aveiro/index.html": {
-    "hash": "27a0a6c0392d1f5ff6ee14b6f3f0c63a5f71df72",
+    "hash": "ec2fc0ed12145e97776fec661a66d23c31bd2be7",
     "date": "2026-12-05"
   },
   "cabeleireiros/setubal/index.html": {
-    "hash": "8d040c3fce600202bdc3063b65aaef8320deb513",
+    "hash": "089c12c1bc1a2b8793fc71cdafd6b33fe0b9457c",
     "date": "2026-12-05"
   },
   "cabeleireiros/viseu/index.html": {
-    "hash": "9af6af80624ad0c2ca62d281258c24f585db6e1d",
+    "hash": "13e06f0c17f2a7ef914ed8e331caa334b42ba085",
     "date": "2026-12-07"
   },
   "cabeleireiros/index.html": {
@@ -388,8 +388,8 @@
     "date": "2026-12-08"
   },
   "revista/index.html": {
-    "hash": "b5c37a27332bb430653273b66d1293d385cbdd92",
-    "date": "2026-12-08"
+    "hash": "303d57e20d9c51c83757fa2a6558108c9846f59a",
+    "date": "2026-12-10"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
     "hash": "28b496db312fc6cab1be972bdbd40bbc088f2473",
@@ -436,7 +436,7 @@
     "date": "2026-12-01"
   },
   "cabeleireiros/faro/index.html": {
-    "hash": "602b13e3546d5445e8eeac54e4b7e5d5f2df73d3",
+    "hash": "6ed1d31d2d525900992017df83859311bb11808b",
     "date": "2026-12-05"
   },
   "cabeleireiros/hair-studio-elisabete-e-maria-jose/index.html": {
@@ -476,11 +476,11 @@
     "date": "2026-12-01"
   },
   "cabeleireiros/leiria/index.html": {
-    "hash": "fe7b4797c6ed009b0b311dd3731b61a188e4df07",
+    "hash": "9a2fa6ad637718a74abce4448462073e1fea0133",
     "date": "2026-12-05"
   },
   "cabeleireiros/evora/index.html": {
-    "hash": "6f53c705ef3555dd7defd78b53c6ba191aa5946a",
+    "hash": "64bf8ed9e9b240419b42557b1c68eec124fe48d5",
     "date": "2026-12-05"
   },
   "cabeleireiros/espaco-ellegance/index.html": {
@@ -564,24 +564,24 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "c26cbe8ff238dee2b6c6b1a6afb6a66b71898843",
-    "date": "2026-12-08"
+    "hash": "3b8e8b633c4cc4750560a7cca3429ecc9cbd3284",
+    "date": "2026-12-10"
   },
   "revista/prendas-de-natal-para-mulher/index.html": {
     "hash": "beba1f1230fea8e12fe0cd0f1e9ee90203a67a21",
     "date": "2026-12-08"
   },
   "autoras/index.html": {
-    "hash": "05972827e7d15693f72c6a287aea18ed2dec3c2f",
-    "date": "2026-12-08"
+    "hash": "8863d7ae0938680ca90e3df0593963a7cbaa2ff8",
+    "date": "2026-12-09"
   },
   "autoras/helena-valmont/index.html": {
     "hash": "9437fd9c07c4396823a341c610bb7487878d9f94",
     "date": "2026-12-09"
   },
   "autoras/sofia-almeida/index.html": {
-    "hash": "dc5eb27c35e15aa3d4d6fb97c0d62c2a03bbec04",
-    "date": "2026-12-09"
+    "hash": "6abdb2edf4b56893997847c53d1e3f1822e061ed",
+    "date": "2026-12-10"
   },
   "revista/cosmetica-coreana/index.html": {
     "hash": "c5cc40891bddc7db067560b68e644f38a9d55553",
@@ -784,51 +784,51 @@
     "date": "2026-12-05"
   },
   "cabeleireiros/viana-do-castelo/index.html": {
-    "hash": "bb95815e80073c2543f617ad07237a9097ecd33b",
+    "hash": "6227b47ab64f2d06b2f6b7027b4abf511a1414c7",
     "date": "2026-12-05"
   },
   "cabeleireiros/vila-real/index.html": {
-    "hash": "2dd01ccba0ab55631b2ec27f85129bb85cd07fad",
+    "hash": "7224ea084f5128261aa22c9efe8aa30b9274904b",
     "date": "2026-12-05"
   },
   "cabeleireiros/braganca/index.html": {
-    "hash": "a4b93e78927c47f5358bdc54672ee7258f1cbcc9",
+    "hash": "b65ac56e277ccf9541e957c6eb486a30690a6ae9",
     "date": "2026-12-05"
   },
   "cabeleireiros/guarda/index.html": {
-    "hash": "1e44a0c92bb1b670e6b8149fbb2bb42d8dbc74b8",
+    "hash": "3ff82d40383fc31e18af5084620fe2f4123e1b86",
     "date": "2026-12-05"
   },
   "cabeleireiros/castelo-branco/index.html": {
-    "hash": "8b66fb715ca329fd5e4b163794d7123301db3ec1",
+    "hash": "2f11b2ace025140db38167407344323030519369",
     "date": "2026-12-05"
   },
   "cabeleireiros/santarem/index.html": {
-    "hash": "145b81f7ddba0ba1ea48dece6670296506db90ab",
+    "hash": "32c752d408011c871386e22d9a42727936b33062",
     "date": "2026-12-05"
   },
   "cabeleireiros/portalegre/index.html": {
-    "hash": "10890159156954a85314d3d146dde342d7162e84",
+    "hash": "f9d232de2678b946a10c241604ccd0f62397a7fd",
     "date": "2026-12-05"
   },
   "cabeleireiros/beja/index.html": {
-    "hash": "c8c1896e46f359d59bcc552a9220c57a51f8b13c",
+    "hash": "1f71a51468927e7fe884e7298eb694bbdb669215",
     "date": "2026-12-05"
   },
   "cabeleireiros/funchal/index.html": {
-    "hash": "bff573898906f811530eb5503c4cc2d9745dde1c",
+    "hash": "bbd41a1b981ecc9df29d37f4685e6907be5e1ab5",
     "date": "2026-12-05"
   },
   "cabeleireiros/ponta-delgada/index.html": {
-    "hash": "d154ab55cf22a7075a3f2325b6669683467f5461",
+    "hash": "3611a48745a7c119bb2ad52cd26263d60cfd7665",
     "date": "2026-12-05"
   },
   "cabeleireiros/angra-do-heroismo/index.html": {
-    "hash": "455feba3b9b78ed92477c1d4ef38485e03d692fc",
+    "hash": "06912be910d16054c8a62b8f837794f4cd1f68dd",
     "date": "2026-12-05"
   },
   "cabeleireiros/horta/index.html": {
-    "hash": "e36facc625f307652d0998b511b96ee356710f46",
+    "hash": "8cf18f5aa0b163017d3e2d8f0e941902f920935a",
     "date": "2026-12-05"
   },
   "cabeleireiros/lucia-fagundes-studio-de-beleza-albufeira/index.html": {
@@ -1032,51 +1032,51 @@
     "date": "2026-12-05"
   },
   "cabeleireiros/guimaraes/index.html": {
-    "hash": "54b283f7bc21beb054086cf773c70ea17837b06d",
+    "hash": "2d7b86c49262a45cac4976d4dc51f2de685adc08",
     "date": "2026-12-05"
   },
   "cabeleireiros/vila-nova-de-famalicao/index.html": {
-    "hash": "f1fd01c83c784b0a44c5d0270163af83c1a95b6d",
+    "hash": "be02d7b25f225e33f17fb86e5e444201abc722d3",
     "date": "2026-12-05"
   },
   "cabeleireiros/barcelos/index.html": {
-    "hash": "3b66691659be4fd33910c4bc9a5a911a5a9ca0f1",
+    "hash": "9bcf8c840dd29fae4c682e3a670442005bdff2b8",
     "date": "2026-12-05"
   },
   "cabeleireiros/caldas-da-rainha/index.html": {
-    "hash": "8d04810f54aa105556cec9fdeac3fee4bfe07f7d",
+    "hash": "3651603f6af02fb5aaa98951f0c56cad520326cc",
     "date": "2026-12-05"
   },
   "cabeleireiros/figueira-da-foz/index.html": {
-    "hash": "b5dac9277ca2f386f37b2d1e033f9953fe8ec9d1",
+    "hash": "16b91d434ac29e12974cf9020a6e7be7cd0083d0",
     "date": "2026-12-05"
   },
   "cabeleireiros/portimao/index.html": {
-    "hash": "b5d9527a6976089c0858d01021a196ab0ad7a3a5",
+    "hash": "5ecf5581a3b7bc2e71dec3f27d977469f547e83c",
     "date": "2026-12-05"
   },
   "cabeleireiros/loule/index.html": {
-    "hash": "e46add168c80573a026b86263d3b8957f250632e",
+    "hash": "ee28ec91f97e6d74b9a8260d3890a8d5a9c5f1eb",
     "date": "2026-12-05"
   },
   "cabeleireiros/albufeira/index.html": {
-    "hash": "753d7a2db72d8dce334fe24206ab947cf3de7b9a",
+    "hash": "cf977c0764c70638002957f721cc9c2c29681b66",
     "date": "2026-12-05"
   },
   "cabeleireiros/camara-de-lobos/index.html": {
-    "hash": "de3528f22d30387c2b1dbb778c28bfcb205139f0",
+    "hash": "0e2312360e63323628b30a1ccad42dec8e8cc65f",
     "date": "2026-12-05"
   },
   "cabeleireiros/machico/index.html": {
-    "hash": "6b312e4704b5b5cfc236cd815837198229879e08",
+    "hash": "18f5fc407afab012a6f60fc4aad1933f7348e70f",
     "date": "2026-12-05"
   },
   "cabeleireiros/lagos/index.html": {
-    "hash": "c4fac09e9a9423ead6bf17ad742cea5a3b2d2359",
+    "hash": "ed53b7243efe20e92b262ad5eb1a9f2a13978a5d",
     "date": "2026-12-05"
   },
   "cabeleireiros/tavira/index.html": {
-    "hash": "de94a070594424389c1a30cca1f360ccb248072d",
+    "hash": "50e1e98dc34848cfd552b205e1124802bdcc83a9",
     "date": "2026-12-05"
   },
   "cabeleireiros/ines-oliveira-hair-and-beauty-ponte-de-sor/index.html": {
@@ -1280,67 +1280,67 @@
     "date": "2026-12-05"
   },
   "cabeleireiros/abrantes/index.html": {
-    "hash": "05487b69991b91b854dacaf83a430cdbfbd18f08",
+    "hash": "8cee5d1b3ce6bf10997fdfa3fd8110774495cbe4",
     "date": "2026-12-05"
   },
   "cabeleireiros/ponte-de-sor/index.html": {
-    "hash": "e9028374dfd336ff34c6a81b1090fd2e9c88da2c",
+    "hash": "e582994cf6bfc10857741689f482df26649ba668",
     "date": "2026-12-05"
   },
   "cabeleireiros/elvas/index.html": {
-    "hash": "06b193538c35857ecf0eda2441c36a169c6bb3f4",
+    "hash": "c769aa2163e2b6c401e3ef487f7fe0f69055e038",
     "date": "2026-12-05"
   },
   "cabeleireiros/estremoz/index.html": {
-    "hash": "6f9cefeacba6b366e8193b429733d24bf359c1c6",
+    "hash": "2ac6fec34c273536dee5752a795a06ce1e468c0f",
     "date": "2026-12-05"
   },
   "cabeleireiros/moura/index.html": {
-    "hash": "19d3ea1971584b5faf5c9bb71d4076c4a9c24c81",
+    "hash": "b75fde93543f135242865f94e9e102030fab7ce3",
     "date": "2026-12-05"
   },
   "cabeleireiros/serpa/index.html": {
-    "hash": "19f7b0077ef2f576d44c2da404f0519187e9a585",
+    "hash": "8caf33c07b962ee6abb01a146e80469ccf2003d0",
     "date": "2026-12-05"
   },
   "cabeleireiros/macedo-de-cavaleiros/index.html": {
-    "hash": "33d0ed31e099612c158f3eb1558839d0c7b69281",
+    "hash": "aa06fb1ea4cc7bc3f5ccddfe6fb3a8affa18b791",
     "date": "2026-12-05"
   },
   "cabeleireiros/mirandela/index.html": {
-    "hash": "61aa88fac320e1800880a64c60f949923ad7fd45",
+    "hash": "afcb7fe38e19563c098fe97b18222cda4ac8034d",
     "date": "2026-12-05"
   },
   "cabeleireiros/valpacos/index.html": {
-    "hash": "f6e87da42d1f8650ee3cf8fe16b08927507d349d",
+    "hash": "e71ea6f4a2dc19922b83c2961591ec29a8a59a21",
     "date": "2026-12-05"
   },
   "cabeleireiros/vila-pouca-de-aguiar/index.html": {
-    "hash": "db3bc137a4b5e993b3ffefff1644b91596827dc2",
+    "hash": "ecd5dbdcb395a1818c4a850282bfec13cb28cf8a",
     "date": "2026-12-05"
   },
   "cabeleireiros/lamego/index.html": {
-    "hash": "0e76216689b9d14a0beacf4f40b15084549a8c90",
+    "hash": "543518b6a81b734b5f1cd8a831b3a55e5e098a1c",
     "date": "2026-12-05"
   },
   "cabeleireiros/seia/index.html": {
-    "hash": "db70c3616609b2f24a6a69b77cffbbcaa421f2d4",
+    "hash": "ae30c48b53d9c5815c61234f6dbf0cf77e38ae00",
     "date": "2026-12-05"
   },
   "cabeleireiros/gouveia/index.html": {
-    "hash": "327862730103daf831b46ab0d34fb482ee6cffbc",
+    "hash": "aa9672bb32fb5b4f1184d387128b00499b753656",
     "date": "2026-12-05"
   },
   "cabeleireiros/fundao/index.html": {
-    "hash": "3fe3a6ee753b363b4ee9aee5118b893fe09d40af",
+    "hash": "ef7cbcb581b845883d6dee6da17b6f51f82e9944",
     "date": "2026-12-05"
   },
   "cabeleireiros/ribeira-brava/index.html": {
-    "hash": "3c9d8a37c75dd81554fad84703e09c231d9f2069",
+    "hash": "4c69ff9eea4fff72dd8b489a1fab18c495abb158",
     "date": "2026-12-05"
   },
   "cabeleireiros/santa-cruz/index.html": {
-    "hash": "eb0206202461b81027eadcd26e5d5913aefe6b2c",
+    "hash": "9641d9532937e8db63939160003a93cde8b2612c",
     "date": "2026-12-05"
   },
   "revista/agua-micelar/index.html": {
@@ -1392,8 +1392,8 @@
     "date": "2026-12-08"
   },
   "revista/unhas-peroladas-hailey-bieber/index.html": {
-    "hash": "836ee770a197a40a31229ca4e17135a551828e99",
-    "date": "2026-12-08"
+    "hash": "02f7da802d50148ad749303ffee003d2337fa785",
+    "date": "2026-12-10"
   },
   "revista/corte-rachel-jennifer-aniston/index.html": {
     "hash": "a358c9dcc4dce303895429fb7493b52839546100",
@@ -1418,5 +1418,9 @@
   "revista/blush-sabrina-carpenter/index.html": {
     "hash": "de0fa656dfde93c81d05e447c6f742e4a7a2642a",
     "date": "2026-12-08"
+  },
+  "revista/olaplex-como-usar/index.html": {
+    "hash": "fa62d592407f03aebee695c2bbffccef5a385948",
+    "date": "2026-12-10"
   }
 }

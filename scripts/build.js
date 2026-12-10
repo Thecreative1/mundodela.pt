@@ -172,6 +172,13 @@ const CATEGORIAS = {
     lead: "Cinco máscaras de cabelo escolhidas a dedo: para cabelo pintado, seco, que parte ou muito seco.",
     guia: "melhor-mascara-de-cabelo"
   },
+  "tratamentos-reparadores": {
+    tema: "cabelo",
+    titulo: "Tratamentos reparadores",
+    plural: "os produtos Olaplex",
+    lead: "A rotina Olaplex número a número: o tratamento antes do champô, o champô, o condicionador, o creme contra o frizz e o sérum.",
+    guia: "olaplex-como-usar"
+  },
   modeladores: {
     tema: "cabelo",
     titulo: "Modeladores de caracóis e ondas",
@@ -584,7 +591,8 @@ const FOCO_CAPA = {
   "imagens/revista/secador-escova-redonda.jpg": "64% 50%",
   "imagens/revista/cabelo-ondulado-praia.jpg": "34% 50%",
   "imagens/revista/aplicar-gloss-labios.jpg": "30% 50%",
-  "imagens/revista/aplicar-mascara-pestanas.jpg": "38% 50%"
+  "imagens/revista/aplicar-mascara-pestanas.jpg": "38% 50%",
+  "imagens/revista/cabelo-molhado-olhos-fechados.jpg": "53% 38%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).

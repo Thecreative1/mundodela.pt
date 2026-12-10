@@ -2052,5 +2052,92 @@ module.exports = [
     evitaSe: "os teus lábios reagem com facilidade ou queres um gloss com o gesto mais simples possível.",
     factos: [["Volume","4,2 ml"],["Indicação da marca","efeito visual de volume"]],
     fonte: {"data":"2026-12-07","vendedor":"Amazon","marca":"https://www.essence.eu/en-qa/c/152025/lips-make-up/lip-gloss"}
+  },
+  // Guia Olaplex (09/12, aprovado pelo utilizador: "Sim, avança"). Factos do título de cada página na Amazon.es
+  // (Creators API, 09/12) e do site da Olaplex: https://olaplex.com/blogs/news/no3-vs-no3plus e
+  // https://olaplex.com/blogs/news/how-to-olaplex-no-4-no-5 (lidos a 09/12). Todos vendidos e enviados pela Amazon.
+  {
+    slug: "olaplex-n3plus",
+    asin: "B0GHSXYY3Z",
+    nome: "Olaplex Nº 3PLUS",
+    categoria: "tratamentos-reparadores",
+    papel: "O tratamento de 3 minutos antes do champô",
+    porque: "É o antigo Nº 3, renovado: aplicas no cabelo molhado antes de lavar, esperas 3 minutos e enxaguas. Segundo a Olaplex, serve todos os tipos de cabelo e repara os danos da coloração, da descoloração e do calor.",
+    compraSe: "pintas, descoloras ou usas calor muitas vezes e queres o passo de reparação da Olaplex, com 3 minutos antes do duche, uma vez a cada uma a três lavagens.",
+    evitaSe: "procuras um tratamento que fique no cabelo: este enxagua-se antes do champô.",
+    factos: [
+      ["Volume", "100 ml"],
+      ["Como se usa", "no cabelo molhado, antes do champô, 3 minutos, e enxaguar (segundo a Olaplex)"],
+      ["Quando", "a cada 1 a 3 lavagens, ou todos os dias se quiseres, segundo o título da página"],
+      ["O que a marca diz", "cabelo 3 vezes mais forte e 3 vezes mais macio em 3 minutos"],
+      ["Fórmula", "sem proteínas, segura para cabelo pintado, segundo o título da página"]
+    ],
+    fonte: { data: "2026-12-09", vendedor: "Amazon", marca: "https://olaplex.com/blogs/news/no3-vs-no3plus" }
+  },
+  {
+    slug: "olaplex-n4-champo",
+    asin: "B07D37PQGL",
+    nome: "Olaplex Nº 4 Champô",
+    categoria: "tratamentos-reparadores",
+    papel: "O champô de todos os dias",
+    porque: "O passo diário da rotina, com ou sem o 3PLUS. A Olaplex diz que lava sem secar o cabelo e indica-o para cabelo médio a grosso; não tem sulfatos e é seguro para cabelo pintado.",
+    compraSe: "queres um champô sem sulfatos para cabelo pintado, médio a grosso, para usar sempre que lavas.",
+    evitaSe: "tens cabelo fino: para isso a Olaplex indica o Nº 4FINE, mais leve.",
+    factos: [
+      ["Volume", "250 ml"],
+      ["Para", "cabelo médio a grosso (segundo a Olaplex)"],
+      ["Fórmula", "sem sulfatos (SLS e SLES) nem parabenos, vegan e segura para cabelo pintado, segundo a Olaplex"]
+    ],
+    fonte: { data: "2026-12-09", vendedor: "Amazon", marca: "https://olaplex.com/blogs/news/how-to-olaplex-no-4-no-5" }
+  },
+  {
+    slug: "olaplex-n5-condicionador",
+    asin: "B07D37SBHF",
+    nome: "Olaplex Nº 5 Condicionador",
+    categoria: "tratamentos-reparadores",
+    papel: "O condicionador que fecha a lavagem",
+    porque: "Depois do champô, aplicas nos meios e nas pontas, deixas 1 a 3 minutos e enxaguas. A Olaplex diz que reduz a quebra e deixa o cabelo mais suave, com mais brilho e mais fácil de pentear.",
+    compraSe: "já usas o [[olaplex-n4-champo|Nº 4]] ou queres um condicionador sem sulfatos e seguro para cabelo pintado, médio a grosso.",
+    evitaSe: "tens cabelo fino: a Olaplex indica o Nº 5FINE, que não pesa. Nos dias de máscara, a máscara entra no lugar do condicionador.",
+    factos: [
+      ["Volume", "250 ml"],
+      ["Para", "cabelo médio a grosso, segundo o título da página"],
+      ["Como se usa", "nos meios e nas pontas, 1 a 3 minutos, e enxaguar (segundo a Olaplex)"],
+      ["Fórmula", "sem sulfatos (SLS e SLES) nem parabenos, vegan e segura para cabelo pintado, segundo a Olaplex"]
+    ],
+    fonte: { data: "2026-12-09", vendedor: "Amazon", marca: "https://olaplex.com/blogs/news/how-to-olaplex-no-4-no-5" }
+  },
+  {
+    slug: "olaplex-n6-bond-smoother",
+    asin: "B09WX6PPK5",
+    nome: "Olaplex Nº 6 Bond Smoother",
+    categoria: "tratamentos-reparadores",
+    papel: "Contra o frizz, sem enxaguar",
+    porque: "Um creme que fica no cabelo depois de lavar. Segundo a Olaplex, controla o frizz e a humidade até 72 horas e protege do calor até 232 °C, por isso entra antes do secador ou da prancha.",
+    compraSe: "o teu maior problema é o frizz, sobretudo com humidade, e secas ou alisas o cabelo com calor.",
+    evitaSe: "o teu cabelo é fino e pesa com facilidade: começa com muito pouco, ou prefere o sérum [[olaplex-n9-bond-protector|Nº 9]], que a Olaplex descreve como leve.",
+    factos: [
+      ["Volume", "100 ml"],
+      ["Tipo", "creme sem enxaguar"],
+      ["O que a marca diz", "controlo do frizz e da humidade até 72 horas"],
+      ["Proteção do calor", "até 232 °C (450 °F), segundo o título da página"]
+    ],
+    fonte: { data: "2026-12-09", vendedor: "Amazon" }
+  },
+  {
+    slug: "olaplex-n9-bond-protector",
+    asin: "B09XBZMG71",
+    nome: "Olaplex Nº 9 Sérum",
+    categoria: "tratamentos-reparadores",
+    papel: "Sérum leve que protege do calor",
+    porque: "Para quem quer proteger o cabelo do calor sem a textura de um creme. Segundo a Olaplex, suaviza e nutre sem pesar e reduz os nós e a eletricidade estática.",
+    compraSe: "o teu cabelo se embaraça ou fica com eletricidade estática e queres proteção do calor num produto leve.",
+    evitaSe: "o frizz é o que mais te incomoda: para isso a Olaplex tem o [[olaplex-n6-bond-smoother|Nº 6]].",
+    factos: [
+      ["Volume", "90 ml"],
+      ["O que a marca diz", "protege do calor, suaviza e nutre sem pesar, reduz os nós e a eletricidade estática"],
+      ["Fórmula", "sem sulfatos nem parabenos, segundo o título da página"]
+    ],
+    fonte: { data: "2026-12-09", vendedor: "Amazon" }
   }
 ];

@@ -349,7 +349,7 @@ Braga e Viseu tiveram, respetivamente, 119 e 129 impressões no retrato inicial 
 - **"de 2026" nos títulos dos 16 guias:** decidir com o utilizador antes de 01/01/2027 (passar a 2027 depois de rever as escolhas, ou tirar o ano). Mexe no `<title>`: explicar o risco antes.
 - **Build a 25/12** para tirar a campanha de Natal da loja e a capa de prendas da revista (o site é estático).
 - **Sérum de vitamina C:** teste e "lado a lado". (O La Roche-Posay, B07PM79MSC, é o Pure Vitamin C12: título confirmado pela Creators API a 08/12, vendido pela Amazon e em stock.)
-- ~~Search Console: pedidos de indexação~~ (10/12, todos "Indexing requested": Olaplex, creme hidratante, `contacto/` e `sobre/`; a vitamina C já estava indexada). **Depois de publicar, mandar uma mensagem de teste pelo `contacto/`** e confirmar que chega ao Gmail.
+- ~~Search Console: pedidos de indexação~~ (10/12, todos "Indexing requested": Olaplex, creme hidratante, `contacto/` e `sobre/`; a vitamina C já estava indexada). Formulário testado pelo utilizador a 10/12: a mensagem chegou ao Gmail.
 
 - ~~Tracking ID próprio na Amazon~~ (`mundodela-21`, 01/12). ~~Site próprio no GoatCounter~~ (`mundodela`, 01/12).
 - Domínio `mundodela.pt`: está na conta do utilizador no dominios.pt (o painel DNS abre com a sessão dele). O contacto faz-se pelo formulário desde 10/12; a caixa `contacto@mundodela.pt` é opcional (`EMAIL_ATIVO: true` se for criada).

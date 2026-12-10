@@ -85,7 +85,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 ## Agenda de medição
 
-- **12/12:** piloto de Albufeira aos 7 dias (cliques por 100 visitas nos 4 perfis; método no `DIARIO.md`, «Piloto de marcação»). Repetir a **04/01/2027**.
+- **Piloto de Albufeira:** a revisão de 12/12 ficou **sem amostra** (0 visitas aos 4 perfis de 01 a 10/12; `DIARIO.md`, «Registo desde 10/12»). Próxima leitura a **04/01/2027** (secção do relatório semanal; método no `DIARIO.md`, «Piloto de marcação»).
 - **14/12:** leitura do Search Console com janelas completas equivalentes. Decidir os **títulos das páginas de cidade** (0 cliques na 1.ª página) e ler as consultas do modelador (posição 9,3 sem cliques), de Viseu e Braga.
 - **21/12:** ler os 4 guias revistos a 09/12 contra a base: Airwrap CTR 2,2% e posição 8,2; secador 494 impressões, 5 cliques, posição 18,3; óleo CTR 3,4% e 17,2; creme hidratante CTR 1% e 26,9. Rever a lista "Os guias mais lidos".
 - **25–26/12:** confirmar que o build agendado fez o commit e que a homepage já não mostra o "Guia de Natal".

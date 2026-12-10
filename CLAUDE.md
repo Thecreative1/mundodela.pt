@@ -352,7 +352,7 @@ Braga e Viseu tiveram, respetivamente, 119 e 129 impressões no retrato inicial 
 - ~~Search Console: pedidos de indexação~~ (10/12, todos "Indexing requested": Olaplex, creme hidratante, `contacto/` e `sobre/`; a vitamina C já estava indexada). Formulário testado pelo utilizador a 10/12: a mensagem chegou ao Gmail.
 
 - ~~Tracking ID próprio na Amazon~~ (`mundodela-21`, 01/12). ~~Site próprio no GoatCounter~~ (`mundodela`, 01/12).
-- Domínio `mundodela.pt`: está na conta do utilizador no dominios.pt (o painel DNS abre com a sessão dele). O contacto faz-se pelo formulário desde 10/12; a caixa `contacto@mundodela.pt` é opcional (`EMAIL_ATIVO: true` se for criada).
+- Domínio `mundodela.pt`: está na conta do utilizador no dominios.pt (o painel DNS abre com a sessão dele). **Decisão do utilizador (10/12): fica só o formulário.** A caixa `contacto@mundodela.pt` fica para quando começarmos a falar com salões ou marcas (reencaminhamento por MX + SMTP para responder; `EMAIL_ATIVO: true`). Nunca um alias em `ondecortar.pt`: mostrava a ligação entre os dois sites.
 - Logótipo próprio (o de 29/11 é provisório).
 - Identidade visual (`mulher.css` é um rascunho de 27/11).
 - `scripts/check.js` tem de passar (links internos, frase de afiliado da Amazon, nenhuma menção ao OndeCortar nos ficheiros publicados).

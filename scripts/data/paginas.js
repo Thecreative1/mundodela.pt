@@ -63,7 +63,7 @@ module.exports = [
 <li>cdnjs / Cloudflare (biblioteca do mapa, Leaflet), nas páginas com mapa;</li>
 <li>Esri ArcGIS (imagens do mapa), nas páginas com mapa;</li>
 <li>Amazon (fotografias dos produtos, servidas pelos servidores da Amazon), nas páginas da revista e da loja;</li>
-<li>GoatCounter (medição de audiência, descrita acima)${FORM ? ";</li>\r\n<li>Formspree (envio das mensagens do formulário de contacto), só quando envias uma mensagem; o Formspree guarda a mensagem e reencaminha-a para o responsável.</li>" : ".</li>"}
+<li>GoatCounter (medição de audiência, descrita acima)${FORM ? ";</li>\n<li>Formspree (envio das mensagens do formulário de contacto), só quando envias uma mensagem; o Formspree guarda a mensagem e reencaminha-a para o responsável.</li>" : ".</li>"}
 </ul>
 <p>Os links para outros sites (por exemplo, o Google Maps, o Instagram, o Facebook, a Amazon.es ou a DECO PROteste) só enviam dados a esses serviços quando são abertos. A partir daí aplica-se a política de privacidade de cada um.</p>`],
       ["Links de afiliado", `<p>Algumas páginas têm links de afiliado para a Amazon.es. Como Afiliado da Amazon, o Mundo Dela obtém rendimentos com as compras elegíveis feitas através desses links, sem custo adicional para quem compra. Ao abrir um desses links, a Amazon pode usar cookies próprios para atribuir a compra, de acordo com a política de privacidade da Amazon.</p>`],

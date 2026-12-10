@@ -424,3 +424,4 @@ npm test
 ## Registo desde 10/12
 
 - **10/12:** `CLAUDE.md` dividido em regras e estado (`CLAUDE.md`) e histórico (este ficheiro), a pedido do utilizador (o `CLAUDE.md` tinha 98 KB e é lido em cada sessão).
+- **10/12: relatório semanal pelas APIs** (pedido do utilizador). `scripts/relatorio-semanal.js` junta o Search Console (totais, dispositivo, páginas, consultas, guias revistos a 09/12 contra a base, cidades e perfis) e o GoatCounter (páginas, cliques para a Amazon por origem, outros cliques, piloto de Albufeira por 100 visitas), semana contra semana anterior. Corre localmente e não no GitHub Actions porque o repositório é público e os resumos dos jobs também seriam. O envio do formulário de contacto não é medido no GoatCounter (o botão não é um link). API do GoatCounter lida a 10/12: `Authorization: Bearer`, `/api/v0/stats/total` e `/stats/hits` (paginação por `exclude_paths`), 4 pedidos por segundo.

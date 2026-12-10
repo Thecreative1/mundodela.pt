@@ -95,7 +95,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - Sérum de vitamina C: teste e "lado a lado" (baixa prioridade; ver «Decisões em vigor»).
 - Pesquisa de temas para janeiro (saldos, cabelo seco, couro cabeludo e caspa), com números mostrados ao utilizador.
-- Relatório semanal automático do Search Console e do GoatCounter pelas APIs (proposto a 10/12; o utilizador põe as chaves nos segredos).
+- **Relatório semanal** (`scripts/relatorio-semanal.js`, feito a 10/12): falta o utilizador criar as duas chaves (conta de serviço da Google Cloud com a Search Console API, adicionada como utilizador restrito da propriedade; chave da API do GoatCounter) e pô-las em `trabalho/credenciais/`. Depois: primeiro relatório real e agendar para as segundas.
 - Logótipo e identidade visual definitivos (os de 27–29/11 são provisórios).
 - Revisão de design de 03/12, pontos em aberto: filtros nas páginas de cidade; limpeza do `commerce.css` (muda o `?v=` de todas as páginas).
 - Diretório: candidatos por confirmar (Coimbra e Braga, Jean Louis David) e mais páginas de resultados do Instagram (`DIARIO.md`).
@@ -117,6 +117,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `scripts/lib/` | `layout.js` (cabeçalho, rodapé, `versao()`), `diretorio.js`, `contacto.js`, `amazon.js`, `imagens-editoriais.js` |
 | `scripts/check.js`, `scripts/validar-dados.js` | `npm test`; `npm run publicar` = portão antes de publicar |
 | `scripts/ver-guia.js`, `scripts/ver-teste.js` | Um guia em texto simples para rever frase a frase; o que o teste responde a cada combinação |
+| `scripts/relatorio-semanal.js` | Relatório semanal (Search Console + GoatCounter pelas APIs): corre **só localmente** (repositório público), chaves em `trabalho/credenciais/`, saída em `radar/relatorios/<fim>.md`. `--fim AAAA-MM-DD`, `--dias N`, `--teste` (dados inventados) |
 | `scripts/titulos-amazon.js`, `scripts/fotos-amazon.js`, `scripts/indexnow.js` | Creators API (títulos e stock; fotos na publicação) e IndexNow |
 
 ## Testar localmente

@@ -10,7 +10,7 @@ Site para mulheres, em português europeu, com três partes:
 
 > **Antes de mexer em qualquer coisa, lê três ficheiros:**
 > 1. **este README**: como o projeto funciona e as tarefas do dia a dia;
-> 2. **[`CLAUDE.md`](CLAUDE.md)**: o histórico, as decisões do dono do projeto e o estado atual (o que está feito e o que falta);
+> 2. **[`CLAUDE.md`](CLAUDE.md)**: as regras, as decisões em vigor do dono do projeto, o estado atual e a agenda (o histórico, com os números de cada decisão, está no [`DIARIO.md`](DIARIO.md));
 > 3. **[`EDITORIAL.md`](EDITORIAL.md)**: como se escreve (tom, rigor, expressões proibidas e o controlo de qualidade antes de publicar).
 >
 > O [`PRODUCT.md`](PRODUCT.md) descreve o público e a identidade visual.
@@ -46,7 +46,7 @@ scripts/data/   →   node scripts/build.js   →   site/   →   GitHub Pages (
 | `scripts/data/cabeleireiros.js` | Fichas dos salões (morada, telefone, horário, coordenadas) |
 | `scripts/data/categorias.js` | Tipos de espaço do diretório e temas da revista |
 | `scripts/data/loja.js` | Montra da loja: campanhas, coleções, prendas |
-| `scripts/data/autoras.js` | As três autoras (pseudónimos editoriais; ver `CLAUDE.md`) |
+| `scripts/data/autoras.js` | As autoras (pseudónimos editoriais; ver `CLAUDE.md`) |
 | `scripts/data/lastmod.json` | Hash e data de cada página: o `lastmod` do sitemap só muda quando o conteúdo muda |
 | `scripts/build.js` | Gera o site inteiro (revista, loja, homepage, sitemaps, `llms.txt`); as categorias da loja estão aqui, em `CATEGORIAS` |
 | `scripts/lib/` | Peças do build: `layout.js` (cabeçalho, rodapé), `diretorio.js` (cidades, perfis), `amazon.js` |
@@ -87,7 +87,7 @@ Com `MANTER_DATAS=1`, as datas do sitemap não mudam (o Google não deve ver "at
 6. Corre `npm test` e vê a página a 375 px e a 1440 px. Vê também **todos os sítios onde a capa aparece**, não só o guia: homepage ("Últimos guias da revista"), `revista/`, a rubrica, a página da autora, a `loja/` e o "Continua a ler" de outros guias.
 
 ### Acrescentar o teste e a tabela "lado a lado" a um guia
-Está passo a passo no `CLAUDE.md`, na secção «🧪 Teste e "lado a lado" nos guias». Começa por correr `node scripts/ver-teste.js <slug>`.
+Está passo a passo no `DIARIO.md`, na secção «🧪 Teste e "lado a lado" nos guias». Começa por correr `node scripts/ver-teste.js <slug>`.
 
 ### Acrescentar um cabeleireiro
 Edita `scripts/data/cabeleireiros.js` e corre `node scripts/validar-dados.js`. Cada ficha tem de ser confirmada numa fonte pública (Google Maps, Instagram ou o site do salão). Uma cidade só tem página com 3 ou mais fichas.
@@ -115,9 +115,9 @@ Estão todas no `CLAUDE.md` e no `EDITORIAL.md`; estas são as que mais custam q
   - O ponto de interesse de cada capa está em `FOCO_CAPA` (`scripts/build.js`), em `"x% y%"` (`object-position`). Toda a `<img>` de uma capa leva `focoCapa(src)`; quem acrescentar um sítio novo com capas tem de o usar.
   - O build **falha** se uma capa vertical ou quase quadrada (largura/altura < 1,3) não tiver foco. Fotos de paisagem com o assunto longe do centro também precisam de foco, mas o build não as apanha: vê-as.
   - Escolhe o `y` a pensar no corte mais apertado (16:9): o cimo da cabeça e o penteado têm de caber (na Hailey, `12%` cortava o carrapito; ficou `6%`).
-  - Confirma no browser, com as fotos carregadas (as imagens são `loading="lazy"`: espera ou faz scroll até elas), a 375 px e a 1440 px, em cada página onde a capa aparece. O código desta verificação está no `CLAUDE.md`, em «Fotos cortadas».
-- **A campanha de Natal da loja** só sai no build seguinte ao dia 24/12, porque o site é estático.
+  - Confirma no browser, com as fotos carregadas (as imagens são `loading="lazy"`: espera ou faz scroll até elas), a 375 px e a 1440 px, em cada página onde a capa aparece. O código desta verificação está no `DIARIO.md`, em «Fotos cortadas».
+- **A campanha de Natal da loja** só sai no build seguinte ao dia 24/12, porque o site é estático: o workflow `build-agendado.yml` faz esse build sozinho a 25/12.
 
 ## Estado atual
 
-Os números (guias, produtos, cidades), o que está a meio e o que falta estão no `CLAUDE.md`, nas secções «Por fazer» e «🔎 Revisão um a um».
+Os números (guias, produtos, cidades), o que está a meio e o que falta estão no `CLAUDE.md`, nas secções «Estado», «Agenda de medição» e «Por fazer».

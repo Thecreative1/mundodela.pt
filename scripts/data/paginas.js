@@ -1,5 +1,8 @@
 // Páginas institucionais (Sobre, Privacidade).
 const { EMAIL, EMAIL_ATIVO } = require("../../site.config.js");
+const CONTACTO = require("../lib/contacto.js");
+const FORM = CONTACTO.FORM;
+// Formulário (10/12): pela página contacto/, enviado pelo Formspree. Com ele, a Privacidade descreve os dados do formulário.
 // Sem caixa criada (EMAIL_ATIVO false), o endereço não aparece; a Privacidade remete para o responsável.
 // Privacidade: texto neutro (legal). Tem de descrever SÓ o que o site faz hoje: ao abrir o diretório
 // (formulário, mapa, fichas) ou ao mudar de serviços, atualizar aqui e a data `atualizado`.
@@ -8,7 +11,7 @@ module.exports = [
     path: "sobre/",
     page: "page",
     titulo: "Sobre o Mundo Dela",
-    description: EMAIL_ATIVO
+    description: CONTACTO.ATIVO
       ? "Quem faz o Mundo Dela, como escolhemos os temas e os produtos, como o site se financia e como nos contactas."
       : "Quem faz o Mundo Dela, como escolhemos os temas e os produtos e como o site se financia.",
     eyebrow: "Sobre o projeto",
@@ -31,7 +34,7 @@ module.exports = [
 <p><a href="../autoras/amalia-belmonte/">Amália Belmonte</a> assina <a href="../revista/estilo-das-estrelas/">Estilo das Estrelas</a>, sobre a maquilhagem, os penteados e a roupa que apetece experimentar depois de os ver numa celebridade.</p>
 <p>As assinaturas da revista correspondem a pseudónimos editoriais do Mundo Dela. Todos os conteúdos são publicados sob a responsabilidade editorial da marca.</p>`, "redacao"],
       ["Links de afiliado", `<p>Os links para a Amazon.es são links de afiliado. Como Afiliado da Amazon, recebemos por compras qualificadas, sem custo extra para ti. É isto que financia o site. Os links abrem na Amazon.es, onde vês o preço e a disponibilidade do momento.</p>`],
-      ...(EMAIL_ATIVO ? [["Contacto", `<p>Para correções, sugestões ou pedidos de remoção: <a href="mailto:${EMAIL}">${EMAIL}</a>. Mais detalhes na <a href="../privacidade/">política de privacidade</a>.</p>`]] : [])
+      ...(CONTACTO.ATIVO ? [["Contacto", `<p>Para correções, sugestões ou pedidos de remoção, ${CONTACTO.escreveNos("../")}. Mais detalhes na <a href="../privacidade/">política de privacidade</a>.</p>`, "contacto"]] : [])
     ]
   },
   {
@@ -42,11 +45,12 @@ module.exports = [
     eyebrow: "Privacidade",
     h1: "Privacidade",
     lead: "Esta página explica quem trata os dados no Mundo Dela (mundodela.pt), que serviços externos o site usa e como pedir o acesso, a correção ou a remoção de dados.",
-    atualizado: "2026-12-02",
+    atualizado: FORM ? "2026-12-10" : "2026-12-02",
     seccoes: [
       ["Quem é o responsável", `<p>O Mundo Dela (mundodela.pt) é um projeto independente de Flávio Martins, que é o responsável pelo tratamento dos dados descritos nesta página. O site é desenvolvido pelo Estúdio Flávio Martins.</p>${EMAIL_ATIVO ? `
-<p>Contacto para qualquer assunto de privacidade: <a href="mailto:${EMAIL}">${EMAIL}</a>.</p>` : ""}`],
-      ["Que dados o site recolhe", `<p>O site não tem contas, nem formulários, nem comentários. Não são pedidos o nome nem o email de quem o visita.</p>
+<p>Contacto para qualquer assunto de privacidade: <a href="mailto:${EMAIL}">${EMAIL}</a>.</p>` : FORM ? `
+<p>Contacto para qualquer assunto de privacidade: o <a href="${CONTACTO.urlContacto("../", "privacidade")}">formulário de contacto</a>.</p>` : ""}`],
+      ["Que dados o site recolhe", `${FORM ? `<p>O site não tem contas nem comentários. O único sítio onde são pedidos dados é o <a href="../contacto/">formulário de contacto</a>: o email (obrigatório, para te respondermos), o nome (opcional), o assunto e a mensagem. Estes dados servem só para responder ao pedido. O fundamento é o teu pedido (artigo 6.º, n.º 1, alínea b), do RGPD) e, nos pedidos de remoção ou de exercício de direitos, a obrigação legal de responder (alínea c)).</p>` : `<p>O site não tem contas, nem formulários, nem comentários. Não são pedidos o nome nem o email de quem o visita.</p>`}
 <p>Se usares o botão «Perto de mim» na página inicial, o browser pede-te autorização para saber onde estás. A localização é usada só no teu dispositivo, para escolher a cidade mais perto, e não é enviada ao Mundo Dela nem a mais ninguém.</p>`],
       ["Dados dos cabeleireiros no diretório", `<p>Cada ficha mostra informação profissional do salão: nome comercial, morada, localização no mapa, telefone, horário e links para o site e as redes sociais. Quando o salão é de um empresário em nome individual, alguns destes dados (como o telefone ou o nome comercial) podem ser dados pessoais.</p>
 <p>Esta informação vem de fontes públicas: o OpenStreetMap (© contribuidores do OpenStreetMap, licença ODbL), as fichas públicas dos salões no Google Maps, usadas para confirmar que o salão existe e que a morada e o horário estão certos, e o site e as redes sociais do próprio salão. A data da última confirmação aparece em cada ficha.</p>
@@ -59,13 +63,13 @@ module.exports = [
 <li>cdnjs / Cloudflare (biblioteca do mapa, Leaflet), nas páginas com mapa;</li>
 <li>Esri ArcGIS (imagens do mapa), nas páginas com mapa;</li>
 <li>Amazon (fotografias dos produtos, servidas pelos servidores da Amazon), nas páginas da revista e da loja;</li>
-<li>GoatCounter (medição de audiência, descrita acima).</li>
+<li>GoatCounter (medição de audiência, descrita acima)${FORM ? ";</li>\r\n<li>Formspree (envio das mensagens do formulário de contacto), só quando envias uma mensagem; o Formspree guarda a mensagem e reencaminha-a para o responsável.</li>" : ".</li>"}
 </ul>
 <p>Os links para outros sites (por exemplo, o Google Maps, o Instagram, o Facebook, a Amazon.es ou a DECO PROteste) só enviam dados a esses serviços quando são abertos. A partir daí aplica-se a política de privacidade de cada um.</p>`],
       ["Links de afiliado", `<p>Algumas páginas têm links de afiliado para a Amazon.es. Como Afiliado da Amazon, o Mundo Dela obtém rendimentos com as compras elegíveis feitas através desses links, sem custo adicional para quem compra. Ao abrir um desses links, a Amazon pode usar cookies próprios para atribuir a compra, de acordo com a política de privacidade da Amazon.</p>`],
-      ["Transferências para fora da União Europeia", `<p>O GitHub, a Cloudflare, a Esri e a Amazon estão sediados nos Estados Unidos. Os dados técnicos dos pedidos podem, por isso, ser tratados fora da União Europeia, com as garantias que o serviço indica, como o Quadro de Privacidade de Dados UE-EUA ou cláusulas contratuais-tipo.</p>`],
-      ["Durante quanto tempo", `<p>As fichas do diretório mantêm-se enquanto o salão estiver ativo, ou até ser pedida a remoção. As estatísticas do GoatCounter são agregadas. Os emails recebidos são guardados enquanto forem precisos para tratar o pedido e, no máximo, 12 meses depois do último contacto.</p>`],
-      ["Direitos e reclamações", `<p>É possível pedir o acesso aos dados, a sua correção ou apagamento, a limitação do tratamento e a portabilidade, ou opor-se ao tratamento, ${EMAIL_ATIVO ? `escrevendo para <a href="mailto:${EMAIL}">${EMAIL}</a>` : "junto do responsável indicado acima"}. A resposta é dada no prazo máximo de um mês.</p>
+      ["Transferências para fora da União Europeia", `<p>O GitHub, a Cloudflare, a Esri${FORM ? ", a Amazon e o Formspree" : " e a Amazon"} estão sediados nos Estados Unidos. Os dados técnicos dos pedidos podem, por isso, ser tratados fora da União Europeia, com as garantias que o serviço indica, como o Quadro de Privacidade de Dados UE-EUA ou cláusulas contratuais-tipo.</p>`],
+      ["Durante quanto tempo", `<p>As fichas do diretório mantêm-se enquanto o salão estiver ativo, ou até ser pedida a remoção. As estatísticas do GoatCounter são agregadas. ${FORM ? "As mensagens recebidas pelo formulário são guardadas" : "Os emails recebidos são guardados"} enquanto forem precisos para tratar o pedido e, no máximo, 12 meses depois do último contacto.</p>`],
+      ["Direitos e reclamações", `<p>É possível pedir o acesso aos dados, a sua correção ou apagamento, a limitação do tratamento e a portabilidade, ou opor-se ao tratamento, ${EMAIL_ATIVO ? `escrevendo para <a href="mailto:${EMAIL}">${EMAIL}</a>` : FORM ? `pelo <a href="${CONTACTO.urlContacto("../", "privacidade")}">formulário de contacto</a>` : "junto do responsável indicado acima"}. A resposta é dada no prazo máximo de um mês.</p>
 <p>Quem considerar que os seus dados não foram tratados corretamente pode apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD).</p>`]
     ]
   }

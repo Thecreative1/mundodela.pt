@@ -6,6 +6,9 @@ module.exports = {
   // check.js --publicar falha até passar a true.
   EMAIL: "contacto@mundodela.pt",
   EMAIL_ATIVO: false,
+  // Formulário de contacto (página contacto/), 10/12: ID do formulário do Mundo Dela no Formspree (o fim do
+  // endpoint https://formspree.io/f/<ID>). Vazio = sem formulário. Nunca usar o ID de um formulário de outro site.
+  FORMSPREE_ID: "meakeywl",
   // Site próprio no GoatCounter (o utilizador cria). Vazio = medição desligada.
   // NUNCA usar "ondecortar": é o site dos homens e misturava os números.
   GOATCOUNTER_CODE: "mundodela",

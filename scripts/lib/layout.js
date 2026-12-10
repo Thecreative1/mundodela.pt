@@ -30,7 +30,9 @@ const FOOTER_LINKS = [
   { label: "A redação", path: "autoras/" },
   { label: "Sobre", path: "sobre/" },
   { label: "Perguntas frequentes", path: "perguntas-frequentes/" },
-  { label: "Privacidade", path: "privacidade/" }
+  { label: "Privacidade", path: "privacidade/" },
+  // Contacto (10/12): só com o formulário do Formspree ligado (FORMSPREE_ID em site.config.js).
+  ...(require("./contacto.js").FORM ? [{ label: "Contacto", path: "contacto/" }] : [])
 ];
 
 function header(root, current) {

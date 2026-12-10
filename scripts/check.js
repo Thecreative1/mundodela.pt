@@ -43,7 +43,9 @@ else {
 }
 if (!CONFIG.AMAZON_TAG) blocking("AMAZON_TAG vazio em site.config.js — criar tracking ID próprio na Amazon (os links saem sem tag)");
 if (CONFIG.AMAZON_TAG === "ondecortar27-21") errors.push("AMAZON_TAG é o tracking ID dos homens");
-if (!CONFIG.EMAIL_ATIVO) blocking(`email ${CONFIG.EMAIL} ainda não existe (EMAIL_ATIVO false em site.config.js) — criar a caixa e testar antes de publicar`);
+// Forma de contacto (10/12): basta o formulário do Formspree (FORMSPREE_ID) ou a caixa de email (EMAIL_ATIVO).
+if (!CONFIG.EMAIL_ATIVO && !CONFIG.FORMSPREE_ID) blocking(`sem forma de contacto: nem formulário (FORMSPREE_ID) nem email ${CONFIG.EMAIL} (EMAIL_ATIVO) em site.config.js`);
+if (CONFIG.FORMSPREE_ID && !/^[a-z0-9]{8}$/i.test(CONFIG.FORMSPREE_ID)) errors.push(`FORMSPREE_ID "${CONFIG.FORMSPREE_ID}" não parece um ID do Formspree (8 letras e números)`);
 // Sem caixa, o endereço não pode aparecer no site (01/12: estava em 129 ficheiros e os emails voltavam para trás).
 if (!CONFIG.EMAIL_ATIVO) {
   for (const f of files.filter((f) => /\.(html|txt|xml|json)$/.test(f))) {

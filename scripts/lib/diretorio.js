@@ -3,6 +3,7 @@
 // Hoje só há cabeleireiros (cabeleireiros/…). Tipos em scripts/data/categorias.js; fichas em scripts/data/cabeleireiros.js.
 // cidades/{cidade}/ fica livre para um dia juntar todos os tipos de uma cidade.
 const H = require("./horario-utils.js");
+const CONTACTO = require("./contacto.js");
 const { DIRETORIO } = require("../data/categorias.js");
 
 // cp = prefixos de código postal aceites; raioKm = distância máxima ao centro (validador);
@@ -226,7 +227,6 @@ function perfil(c, comPerfil, CONFIG) {
     ...links.map((l) => `<div><dt>${esc(l.label)}</dt><dd><a href="${esc(l.href)}" rel="nofollow noopener" target="_blank" data-oc-click="${l.tipo}">${esc(l.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))} ↗</a></dd></div>`)
   ].join("");
 
-  const assunto = encodeURIComponent(`Ficha: ${c.nome} (${c.city})`);
   const acoes = `<section class="m-pagehead-actions" aria-labelledby="pronto">
       <h2 id="pronto">Pronta para marcar?</h2>${piloto && sem ? '\n      <p data-ready-hours hidden></p>' : ""}
       <div class="m-ready-actions">
@@ -274,9 +274,9 @@ function perfil(c, comPerfil, CONFIG) {
     <p>Se as pontas ficam secas entre lavagens, vê <a class="m-card-link" href="${root}revista/melhor-mascara-de-cabelo/" data-oc-click="guia-mascara-de-cabelo">como escolher uma máscara para o teu cabelo</a>.</p>
   </aside>` : ""}
 
-  ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
+  ${CONTACTO.ATIVO ? `<aside class="m-owner">
     <h2>Trabalhas neste ${esc(cat.casa)}?</h2>
-    <p>Corrige ou completa esta ficha (horário, Instagram, marcação online): escreve-nos para <a href="mailto:${CONFIG.EMAIL}?subject=${assunto}">${CONFIG.EMAIL}</a>. É grátis.</p>
+    <p>Corrige ou completa esta ficha (horário, Instagram, marcação online): ${CONTACTO.escreveNos(root, "ficha", `Ficha: ${c.nome} (${c.city})`)}. É grátis.</p>
   </aside>` : ""}
 
   ${vizinhos.length ? `<section class="m-section" aria-labelledby="perto">
@@ -379,9 +379,9 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
     <p>Os guias da revista ajudam-te a escolher o que usar em casa, do secador ao óleo.</p>
     <div class="m-also-links">${guias.map((g) => `<a href="${root}${g.url}">${esc(g.nome)}</a>`).join("")}</div>
   </nav>` : ""}
-  ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
+  ${CONTACTO.ATIVO ? `<aside class="m-owner">
     <h2>Falta o teu ${esc(cat.casa)}?</h2>
-    <p>Estamos a juntar os ${esc(cat.procuraPlural)} ${esc(cid.em)} um a um. Se o teu ainda não está, escreve-nos para <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`Novo ${cat.casa} em ${nome}`)}">${CONFIG.EMAIL}</a> com o nome e a morada. É grátis.</p>
+    <p>Estamos a juntar os ${esc(cat.procuraPlural)} ${esc(cid.em)} um a um. Se o teu ainda não está, ${CONTACTO.escreveNos(root, "salao", `Novo ${cat.casa} em ${nome}`)} com o nome e a morada. É grátis.</p>
   </aside>` : ""}
   <p class="m-source">Fichas confirmadas até ${dataPt(ultima)}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>`;
@@ -476,9 +476,9 @@ function hub(porCidade, todos, catKey, CONFIG) {
   ${catKey === "cabeleireiro" ? exploradorCabeleireiros(todos) : mapa(todos, root, cat.nome)}
   <h2 class="m-explore-cities">Cidades por região</h2>
   ${catKey === "cabeleireiro" ? cidadesPorRegiao : `<div class="m-cards">${nomes.map(cartaoCidade).join("")}</div>`}
-  ${CONFIG.EMAIL_ATIVO ? `<aside class="m-owner">
+  ${CONTACTO.ATIVO ? `<aside class="m-owner">
     <h2>A tua cidade ainda não está?</h2>
-    <p>Vamos acrescentar cidades aos poucos, sempre com os ${esc(cat.curto)} confirmados. Diz-nos onde queres que comecemos: <a href="mailto:${CONFIG.EMAIL}?subject=${encodeURIComponent(`${cat.nome} na minha cidade`)}">${CONFIG.EMAIL}</a>.</p>
+    <p>Vamos acrescentar cidades aos poucos, sempre com os ${esc(cat.curto)} confirmados. Diz-nos onde queres que comecemos: ${CONTACTO.escreveNos(root, "cidade", `${cat.nome} na minha cidade`)}.</p>
   </aside>` : ""}
 </div>`;
   return {

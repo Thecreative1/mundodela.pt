@@ -8,6 +8,7 @@ const { page, esc, cabeca, versao, CONFIG } = require("./lib/layout.js");
 const PRODUTOS = require("./data/produtos.js");
 const LOJA = require("./data/loja.js"); // página principal da loja: hero, mais comprados, prendas, coleções
 const DIR = require("./lib/diretorio.js");
+const CONTACTO = require("./lib/contacto.js");
 // Fichas do diretório (hoje só cabeleireiros; o tipo de cada uma vem de `categorias`, ver data/categorias.js).
 const FICHAS = require("./data/cabeleireiros.js").filter((c) => c.mostrar_no_mapa !== false && c.status === "confirmado");
 const { TEMAS } = require("./data/categorias.js");
@@ -1400,6 +1401,73 @@ ${p.seccoes.map(([t, html, id]) => `  <section class="m-section"${id ? ` id="${i
   }));
 }
 
+// ── Contacto (10/12): formulário enviado pelo Formspree (FORMSPREE_ID em site.config.js) ──
+// Os links do site trazem ?tema= (escolhe o assunto) e ?sobre= (referência, ex.: a ficha). Sem JS, o formulário é
+// um POST normal ao Formspree; com JS, envia sem sair da página e, se o Formspree pedir verificação, faz o POST normal.
+if (CONTACTO.FORM) {
+  write("contacto/index.html", page({
+    path: "contacto/",
+    page: "page",
+    title: "Contacto | " + CONFIG.SITE_NAME,
+    description: "Escreve ao Mundo Dela: correções e pedidos de remoção de fichas, salões e cidades para o diretório, sugestões para a revista e a loja e assuntos de privacidade.",
+    main: `${cabeca({
+    largura: "texto",
+    crumbs: [["Início", "../"], ["Contacto"]],
+    eyebrow: "Contacto",
+    h1: "Escreve-nos",
+    lead: "Para corrigir ou retirar uma ficha, juntar um salão, pedir uma cidade ou dizer-nos o que achas da revista e da loja. Respondemos para o email que indicares."
+  })}
+<div class="container m-article-wrap">
+<article class="m-article m-prose">
+<form class="m-form" action="${CONTACTO.ENDPOINT}" method="POST" data-contacto>
+  <p class="m-form-field"><label for="c-email">O teu email <span>(obrigatório)</span></label>
+    <input id="c-email" name="email" type="email" required autocomplete="email" maxlength="200" /></p>
+  <p class="m-form-field"><label for="c-nome">O teu nome <span>(opcional)</span></label>
+    <input id="c-nome" name="nome" type="text" autocomplete="name" maxlength="120" /></p>
+  <p class="m-form-field"><label for="c-tema">Assunto</label>
+    <select id="c-tema" name="assunto">${CONTACTO.TEMAS.map(([v, t]) => `<option value="${esc(t)}" data-tema="${v}">${esc(t)}</option>`).join("")}</select></p>
+  <p class="m-form-field" data-sobre-campo hidden><label for="c-sobre">Sobre</label>
+    <input id="c-sobre" name="sobre" type="text" maxlength="200" readonly /></p>
+  <p class="m-form-field"><label for="c-msg">Mensagem</label>
+    <textarea id="c-msg" name="mensagem" rows="7" required maxlength="5000"></textarea></p>
+  <p class="m-form-hp" aria-hidden="true"><label for="c-gotcha">Não preenchas este campo</label><input id="c-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>
+  <input type="hidden" name="_subject" value="Mundo Dela: mensagem do site" data-subject />
+  <p class="m-form-note">A mensagem é enviada pelo Formspree e usada só para te respondermos. Sabe mais na <a href="../privacidade/">política de privacidade</a>.</p>
+  <p><button class="btn btn-primary" type="submit" data-oc-click="contacto-enviar">Enviar mensagem</button></p>
+  <p class="m-form-status" role="status" aria-live="polite" data-estado hidden></p>
+</form>
+</article>
+</div>
+<script>
+(function () {
+  var f = document.querySelector("[data-contacto]"); if (!f) return;
+  var q = new URLSearchParams(location.search), tema = q.get("tema"), sobre = q.get("sobre");
+  var sel = f.querySelector("#c-tema"), assunto = f.querySelector("[data-subject]"), estado = f.querySelector("[data-estado]");
+  function atualizar() { assunto.value = "Mundo Dela: " + sel.value + (sobre ? " (" + sobre.slice(0, 120) + ")" : ""); }
+  function preencher() {
+    if (tema) for (var i = 0; i < sel.options.length; i++) if (sel.options[i].getAttribute("data-tema") === tema) sel.selectedIndex = i;
+    if (sobre) { f.querySelector("[data-sobre-campo]").hidden = false; f.querySelector("#c-sobre").value = sobre.slice(0, 200); }
+    atualizar();
+  }
+  sel.addEventListener("change", atualizar); preencher();
+  var normal = false;
+  f.addEventListener("submit", function (e) {
+    if (normal || !window.fetch) return;
+    e.preventDefault();
+    var b = f.querySelector("button[type=submit]"); b.disabled = true;
+    estado.hidden = false; estado.textContent = "A enviar…";
+    fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+      .then(function (r) {
+        if (r.ok) { f.reset(); preencher(); estado.textContent = "Mensagem enviada. Respondemos para o email que indicaste."; b.disabled = false; return; }
+        normal = true; f.submit();
+      })
+      .catch(function () { estado.textContent = "Não deu para enviar. Verifica a ligação e tenta outra vez."; b.disabled = false; });
+  });
+})();
+</script>`
+  }));
+}
+
 // ── Perguntas frequentes (01/12; dados em data/faq.js) ──────
 const FAQ = require("./data/faq.js");
 const faqTodas = FAQ.grupos.flatMap((g) => g.perguntas);
@@ -1407,7 +1475,7 @@ write("perguntas-frequentes/index.html", page({
   path: "perguntas-frequentes/",
   page: "page",
   title: "Perguntas frequentes | " + CONFIG.SITE_NAME,
-  description: CONFIG.EMAIL_ATIVO
+  description: CONTACTO.ATIVO
     ? "Como confirmamos os salões, como juntas ou corriges o teu, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns."
     : "Como confirmamos os salões, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns.",
   main: `${cabeca({
@@ -1415,7 +1483,7 @@ write("perguntas-frequentes/index.html", page({
     crumbs: [["Início", "../"], ["Perguntas frequentes"]],
     eyebrow: "Ajuda",
     h1: "Perguntas frequentes",
-    lead: "O que mais nos perguntam sobre os cabeleireiros, os guias e a loja." + (CONFIG.EMAIL_ATIVO ? " Não encontras a tua? Escreve-nos." : ""),
+    lead: "O que mais nos perguntam sobre os cabeleireiros, os guias e a loja." + (CONTACTO.ATIVO ? (CONTACTO.FORM ? " Não encontras a tua? <a href=\"../contacto/\">Escreve-nos</a>." : " Não encontras a tua? Escreve-nos.") : ""),
     meta: `Última atualização: <time datetime="${FAQ.atualizado}">${dataPt(FAQ.atualizado)}</time>`
   })}
 <div class="container m-article-wrap">
@@ -1536,7 +1604,7 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 - [A redação](${CONFIG.SITE_URL}autoras/): ${listaPt(AUTORAS.map((u) => u.nome + ", " + u.papel.toLowerCase()))}
 - [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
 - [Privacidade](${CONFIG.SITE_URL}privacidade/)
-${CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
+${CONTACTO.FORM ? `- [Contacto](${CONFIG.SITE_URL}contacto/): formulário para correções, pedidos de remoção e sugestões\n` : CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
 const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
 const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
 // MANTER_DATAS=1 (02/12): para mudanças só de apresentação (CSS, template, marcação) que mudam o HTML de muitas

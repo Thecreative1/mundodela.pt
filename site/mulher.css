@@ -1017,3 +1017,16 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
   .m-shop-row.m-bq-row { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 52px 28px; overflow: visible; scroll-snap-type: none; }
 }
 @media (prefers-reduced-motion: reduce) { .m-bq:hover .m-foto img, .m-bq-buy:hover .m-bq-arrow { transform: none; } }
+
+/* Formulário de contacto (10/12, página contacto/) */
+.m-form { display: grid; gap: 4px; max-width: 560px; }
+.m-form-field { display: grid; gap: 6px; margin: 0 0 14px; }
+.m-form-field label { font-weight: 700; color: var(--ink-strong); }
+.m-form-field label span { font-weight: 400; color: var(--text-main); }
+.m-form input, .m-form select, .m-form textarea { width: 100%; min-height: 44px; padding: 10px 12px; font: inherit; color: var(--ink-strong); background: #fff; border: 1px solid var(--border-strong); border-radius: var(--radius-md); }
+.m-form textarea { resize: vertical; }
+.m-form input[readonly] { background: var(--rose-soft); }
+.m-form input:focus-visible, .m-form select:focus-visible, .m-form textarea:focus-visible { outline: 2px solid var(--green-primary); outline-offset: 2px; }
+.m-form-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.m-form-note { font-size: 0.92rem; color: var(--text-main); }
+.m-form-status { font-weight: 700; color: var(--ink-strong); }

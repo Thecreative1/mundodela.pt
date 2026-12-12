@@ -42,7 +42,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 287 salões em 50 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 342 salões em 53 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 14 salões
@@ -53,14 +53,14 @@
 - [Cabeleireiros em Leiria](https://mundodela.pt/cabeleireiros/leiria/): 4 salões
 - [Cabeleireiros em Faro](https://mundodela.pt/cabeleireiros/faro/): 4 salões
 - [Cabeleireiros em Évora](https://mundodela.pt/cabeleireiros/evora/): 14 salões
-- [Cabeleireiros em Viana do Castelo](https://mundodela.pt/cabeleireiros/viana-do-castelo/): 4 salões
-- [Cabeleireiros em Vila Real](https://mundodela.pt/cabeleireiros/vila-real/): 4 salões
+- [Cabeleireiros em Viana do Castelo](https://mundodela.pt/cabeleireiros/viana-do-castelo/): 9 salões
+- [Cabeleireiros em Vila Real](https://mundodela.pt/cabeleireiros/vila-real/): 11 salões
 - [Cabeleireiros em Bragança](https://mundodela.pt/cabeleireiros/braganca/): 4 salões
-- [Cabeleireiros na Guarda](https://mundodela.pt/cabeleireiros/guarda/): 4 salões
-- [Cabeleireiros em Castelo Branco](https://mundodela.pt/cabeleireiros/castelo-branco/): 4 salões
+- [Cabeleireiros na Guarda](https://mundodela.pt/cabeleireiros/guarda/): 10 salões
+- [Cabeleireiros em Castelo Branco](https://mundodela.pt/cabeleireiros/castelo-branco/): 12 salões
 - [Cabeleireiros em Santarém](https://mundodela.pt/cabeleireiros/santarem/): 3 salões
-- [Cabeleireiros em Portalegre](https://mundodela.pt/cabeleireiros/portalegre/): 4 salões
-- [Cabeleireiros em Beja](https://mundodela.pt/cabeleireiros/beja/): 4 salões
+- [Cabeleireiros em Portalegre](https://mundodela.pt/cabeleireiros/portalegre/): 7 salões
+- [Cabeleireiros em Beja](https://mundodela.pt/cabeleireiros/beja/): 9 salões
 - [Cabeleireiros no Funchal](https://mundodela.pt/cabeleireiros/funchal/): 4 salões
 - [Cabeleireiros em Ponta Delgada](https://mundodela.pt/cabeleireiros/ponta-delgada/): 9 salões
 - [Cabeleireiros em Angra do Heroísmo](https://mundodela.pt/cabeleireiros/angra-do-heroismo/): 3 salões
@@ -70,6 +70,9 @@
 - [Cabeleireiros em Barcelos](https://mundodela.pt/cabeleireiros/barcelos/): 3 salões
 - [Cabeleireiros nas Caldas da Rainha](https://mundodela.pt/cabeleireiros/caldas-da-rainha/): 4 salões
 - [Cabeleireiros na Figueira da Foz](https://mundodela.pt/cabeleireiros/figueira-da-foz/): 3 salões
+- [Cabeleireiros na Covilhã](https://mundodela.pt/cabeleireiros/covilha/): 8 salões
+- [Cabeleireiros em Tomar](https://mundodela.pt/cabeleireiros/tomar/): 5 salões
+- [Cabeleireiros em Chaves](https://mundodela.pt/cabeleireiros/chaves/): 5 salões
 - [Cabeleireiros em Portimão](https://mundodela.pt/cabeleireiros/portimao/): 6 salões
 - [Cabeleireiros em Loulé](https://mundodela.pt/cabeleireiros/loule/): 4 salões
 - [Cabeleireiros em Albufeira](https://mundodela.pt/cabeleireiros/albufeira/): 4 salões
@@ -79,7 +82,7 @@
 - [Cabeleireiros em Tavira](https://mundodela.pt/cabeleireiros/tavira/): 6 salões
 - [Cabeleireiros em Abrantes](https://mundodela.pt/cabeleireiros/abrantes/): 3 salões
 - [Cabeleireiros em Ponte de Sor](https://mundodela.pt/cabeleireiros/ponte-de-sor/): 3 salões
-- [Cabeleireiros em Elvas](https://mundodela.pt/cabeleireiros/elvas/): 3 salões
+- [Cabeleireiros em Elvas](https://mundodela.pt/cabeleireiros/elvas/): 6 salões
 - [Cabeleireiros em Estremoz](https://mundodela.pt/cabeleireiros/estremoz/): 3 salões
 - [Cabeleireiros em Moura](https://mundodela.pt/cabeleireiros/moura/): 3 salões
 - [Cabeleireiros em Serpa](https://mundodela.pt/cabeleireiros/serpa/): 3 salões

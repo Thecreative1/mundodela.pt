@@ -42,17 +42,17 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 261 salões em 50 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 287 salões em 50 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 14 salões
 - [Cabeleireiros em Coimbra](https://mundodela.pt/cabeleireiros/coimbra/): 19 salões
 - [Cabeleireiros em Aveiro](https://mundodela.pt/cabeleireiros/aveiro/): 10 salões
-- [Cabeleireiros em Setúbal](https://mundodela.pt/cabeleireiros/setubal/): 10 salões
+- [Cabeleireiros em Setúbal](https://mundodela.pt/cabeleireiros/setubal/): 23 salões
 - [Cabeleireiros em Viseu](https://mundodela.pt/cabeleireiros/viseu/): 18 salões
 - [Cabeleireiros em Leiria](https://mundodela.pt/cabeleireiros/leiria/): 4 salões
 - [Cabeleireiros em Faro](https://mundodela.pt/cabeleireiros/faro/): 4 salões
-- [Cabeleireiros em Évora](https://mundodela.pt/cabeleireiros/evora/): 5 salões
+- [Cabeleireiros em Évora](https://mundodela.pt/cabeleireiros/evora/): 14 salões
 - [Cabeleireiros em Viana do Castelo](https://mundodela.pt/cabeleireiros/viana-do-castelo/): 4 salões
 - [Cabeleireiros em Vila Real](https://mundodela.pt/cabeleireiros/vila-real/): 4 salões
 - [Cabeleireiros em Bragança](https://mundodela.pt/cabeleireiros/braganca/): 4 salões
@@ -62,7 +62,7 @@
 - [Cabeleireiros em Portalegre](https://mundodela.pt/cabeleireiros/portalegre/): 4 salões
 - [Cabeleireiros em Beja](https://mundodela.pt/cabeleireiros/beja/): 4 salões
 - [Cabeleireiros no Funchal](https://mundodela.pt/cabeleireiros/funchal/): 4 salões
-- [Cabeleireiros em Ponta Delgada](https://mundodela.pt/cabeleireiros/ponta-delgada/): 5 salões
+- [Cabeleireiros em Ponta Delgada](https://mundodela.pt/cabeleireiros/ponta-delgada/): 9 salões
 - [Cabeleireiros em Angra do Heroísmo](https://mundodela.pt/cabeleireiros/angra-do-heroismo/): 3 salões
 - [Cabeleireiros na Horta](https://mundodela.pt/cabeleireiros/horta/): 3 salões
 - [Cabeleireiros em Guimarães](https://mundodela.pt/cabeleireiros/guimaraes/): 3 salões

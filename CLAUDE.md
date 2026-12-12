@@ -47,7 +47,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Revista:** licença clara (Unsplash, ou Commons só CC BY/CC0; CC BY-SA e domínio público só com decisão do utilizador), vista antes de usar, nunca repetida entre artigos, 1000 px de largura no original. Nada de fotos de pessoas geradas por IA. A foto do hero da homepage (ALMA) não se reutiliza.
 - **Capas (08/12, obrigatório):** cada capa vive em 6 a 8 sítios com cortes diferentes (homepage, `revista/`, rubrica, o guia, página da autora, `loja/`, "Continua a ler"). Pôr o foco em `FOCO_CAPA` no build (o build falha sem ele numa capa vertical) e **ver cada página onde aparece**, a 375 e a 1440 px, com as imagens carregadas. Código da verificação: `DIARIO.md`, «Fotos cortadas».
 
-**Dados do diretório:** só salões para mulheres ou unissexo (nada de barbearias). Código postal é a fonte de verdade; nada de fichas inventadas; página de cidade só com **≥ 3 fichas confirmadas**. Fichas sem Google Maps só com perfil ativo e morada com CP (`sem_maps`, `confirmada_em`). **"Cabeleireira" nas cidades do Norte** (27/11, `regiao: "Norte"`). Método completo: `DIARIO.md`.
+**Dados do diretório:** só salões para mulheres ou unissexo (nada de barbearias). Código postal é a fonte de verdade; nada de fichas inventadas; página de cidade só com **≥ 3 fichas confirmadas**. Fichas sem Google Maps só com perfil ativo e morada com CP (`sem_maps`, `confirmada_em`). **"Cabeleireira" nas cidades do Norte** (27/11, `regiao: "Norte"`). **Salão novo: Google Maps e pelo menos uma segunda fonte que não seja rede social** (12/12: site do salão, marca, centro comercial, lista telefónica, OpenStreetMap). Método completo: `DIARIO.md`.
 
 ## Notas técnicas (armadilhas)
 
@@ -64,7 +64,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Revista:** 33 artigos (cabelo 13, maquilhagem 10, pele 8, unhas 2), incluindo a rubrica Estilo das Estrelas e o guia de prendas de Natal. Todos revistos um a um (05–08/12; o Olaplex a 10/12). Teste e "lado a lado" em 9 guias (os de cabelo e o verniz gel).
 - **Loja:** 135 produtos em 29 categorias. `loja/` é indexável; as categorias são noindex. Cada produto aparece uma só vez na montra (o build falha se não).
-- **Diretório:** 261 salões em 50 cidades. Piloto de marcação nos 4 perfis de Albufeira (05/12).
+- **Diretório:** 287 salões em 50 cidades, 250 com horário (12/12). Piloto de marcação nos 4 perfis de Albufeira (05/12).
 - **Contas:** domínio `mundodela.pt` no dominios.pt (TXT da Search Console e CNAME do Bing: **não apagar**); Search Console (propriedade de domínio); Bing Webmaster; IndexNow (chave em `site/6b788ee2….txt`, não apagar); GoatCounter `mundodela`; Amazon `mundodela-21` e Creators API (segredos no repositório); **Formspree `meakeywl`** (contacto, 50 envios/mês no plano grátis).
 - **Contacto:** **só o formulário `contacto/` (decisão do utilizador, 10/12)**, testado nesse dia. A caixa `contacto@mundodela.pt` fica para quando falarmos com salões ou marcas (MX + SMTP; `EMAIL_ATIVO: true`).
 - **Natal:** de 01 a 24/12 a homepage tem o "Guia de Natal" no destaque e uma fila de prendas, e a loja tem a campanha; sai sozinho a 25/12 (`build-agendado.yml`).
@@ -86,7 +86,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 ## Agenda de medição
 
 - **Piloto de Albufeira:** a revisão de 12/12 ficou **sem amostra** (0 visitas aos 4 perfis de 01 a 10/12; `DIARIO.md`, «Registo desde 10/12»). Próxima leitura a **04/01/2027** (secção do relatório semanal; método no `DIARIO.md`, «Piloto de marcação»).
-- **14/12:** leitura do Search Console com janelas completas equivalentes. Decidir os **títulos das páginas de cidade** (0 cliques na 1.ª página) e ler as consultas do modelador (posição 9,3 sem cliques), de Viseu e Braga.
+- **14/12:** leitura do Search Console com janelas completas equivalentes. **Títulos das páginas de cidade: ficam como estão** (12/12: o utilizador preferiu juntar salões e horários; todas as cidades têm agora pelo menos um horário). Ler as consultas do modelador (posição 9,3 sem cliques), de Viseu e Braga.
 - **21/12:** ler os 4 guias revistos a 09/12 contra a base: Airwrap CTR 2,2% e posição 8,2; secador 494 impressões, 5 cliques, posição 18,3; óleo CTR 3,4% e 17,2; creme hidratante CTR 1% e 26,9. Rever a lista "Os guias mais lidos".
 - **25–26/12:** confirmar que o build agendado fez o commit e que a homepage já não mostra o "Guia de Natal".
 - **Antes de 01/01/2027:** decidir o **"de 2026" nos títulos dos guias** (proposta: "2027" só nos guias com escolhas revistas, tirar o ano nos outros; mexe no `<title>`, fazer nos primeiros dias de janeiro).
@@ -98,7 +98,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Relatório semanal** (`scripts/relatorio-semanal.js`, feito a 10/12): falta o utilizador criar as duas chaves (conta de serviço da Google Cloud com a Search Console API, adicionada como utilizador restrito da propriedade; chave da API do GoatCounter) e pô-las em `trabalho/credenciais/`. Depois: primeiro relatório real e agendar para as segundas.
 - Logótipo e identidade visual definitivos (os de 27–29/11 são provisórios).
 - Revisão de design de 03/12, pontos em aberto: filtros nas páginas de cidade; limpeza do `commerce.css` (muda o `?v=` de todas as páginas).
-- Diretório: candidatos por confirmar (Coimbra e Braga, Jean Louis David) e mais páginas de resultados do Instagram (`DIARIO.md`).
+- Diretório: 111 candidatos de Ponta Delgada, Setúbal e Évora sem segunda fonte (`trabalho/cruzados2-1212.json`); outros por confirmar (Coimbra e Braga, Jean Louis David) e mais páginas de resultados do Instagram (`DIARIO.md`).
 - Depois do Natal: rever o guia de prendas para o Natal seguinte (o título não tem ano).
 
 ## Estrutura

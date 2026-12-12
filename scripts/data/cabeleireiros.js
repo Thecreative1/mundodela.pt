@@ -1098,7 +1098,7 @@ module.exports = [
     "zone": null,
     "morada": "Rua da Boavista 541, 4050-104 Porto",
     "codigo_postal": "4050-104",
-    "telefone": null,
+    "telefone": "+351 223 290 781",
     "website": null,
     "instagram": null,
     "facebook": null,
@@ -2389,7 +2389,11 @@ module.exports = [
       37.0268893,
       -7.9358441
     ],
-    "horario": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "sem_maps": true,
     "confirmada_em": "Instagram",
     "fontes": [
@@ -2449,7 +2453,11 @@ module.exports = [
       37.0265305,
       -7.9269952
     ],
-    "horario": null,
+    "horario": "Seg-Ter 9h-19h; Qua 9h-13h; Qui-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "sem_maps": true,
     "confirmada_em": "Facebook",
     "fontes": [
@@ -2555,7 +2563,7 @@ module.exports = [
     "zone": null,
     "morada": "Rua de Timor 27, 7005-161 Évora",
     "codigo_postal": "7005-161",
-    "telefone": null,
+    "telefone": "+351 967 461 252",
     "website": null,
     "instagram": null,
     "facebook": null,
@@ -2584,7 +2592,7 @@ module.exports = [
     "zone": null,
     "morada": "Avenida de Lisboa 5, 7000-531 Évora",
     "codigo_postal": "7000-531",
-    "telefone": null,
+    "telefone": "+351 266 746 294",
     "website": null,
     "instagram": null,
     "facebook": null,
@@ -2992,7 +3000,11 @@ module.exports = [
       40.2072272,
       -8.4294635
     ],
-    "horario": null,
+    "horario": "Seg-Sex 9h-20h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "sem_maps": true,
     "confirmada_em": "Instagram",
     "fontes": [
@@ -3334,8 +3346,11 @@ module.exports = [
       41.6940398,
       -8.8294569
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-19h; Qua-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Maria+do+C%C3%A9u+Cabeleireiros+-+mariadoc%C3%A9ucabeleireiros/data=!4m7!3m6!1s0xd25b62ea0fe4685:0x71c7f4c921aef63d!8m2!3d41.6940517!4d-8.82946!16s%2Fg%2F11b75pwmn5!19sChIJhUb-oC62JQ0RPfauIcn0x3E?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/10052445958"
@@ -3351,7 +3366,7 @@ module.exports = [
     "zone": null,
     "morada": "R. da Lencastre 57, 4900-349 Viana do Castelo",
     "codigo_postal": "4900-349",
-    "telefone": null,
+    "telefone": "+351 926 712 049",
     "website": null,
     "instagram": null,
     "facebook": null,
@@ -3386,8 +3401,11 @@ module.exports = [
       -7.7506472
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Amabila+Cabeleireiro/data=!4m7!3m6!1s0xd3b4b028331ecbd:0x70c8e01f3f9a012a!8m2!3d41.2999199!4d-7.7507471!16s%2Fg%2F11ggshs70_!19sChIJvewxgwJLOw0RKgGaPx_gyHA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/158742046"
@@ -3411,8 +3429,11 @@ module.exports = [
       41.2976658,
       -7.7445111
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 8h30-19h; Sáb 8h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Carla+Cabeleireiros/data=!4m7!3m6!1s0xd3b4b7ae8f0ce77:0x951763a2345e1725!8m2!3d41.2977584!4d-7.7445035!16s%2Fg%2F11gnq40z9g!19sChIJd87w6HpLOw0RJRdeNKJjF5U?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/12426267597"
@@ -3437,8 +3458,11 @@ module.exports = [
       -7.7463007
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Roma/data=!4m7!3m6!1s0xd3b4b7315b46d8d:0xf9f8f623cb2b31be!8m2!3d41.2958241!4d-7.7459313!16s%2Fg%2F11gk41ssz4!19sChIJjW20FXNLOw0RvjEryyP2-Pk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/75956938"
@@ -3462,8 +3486,11 @@ module.exports = [
       41.2978472,
       -7.7443781
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 8h30-19h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Carvalho+cabeleireiro/data=!4m7!3m6!1s0xd3b4f2562cc457f:0x7a6ca397c6da072f!8m2!3d41.2978744!4d-7.7444429!16s%2Fg%2F11pty68yq9!19sChIJf0XMYiVPOw0RLwfaxpejbHo?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/12426267581"
@@ -3488,8 +3515,11 @@ module.exports = [
       -6.7583104
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Mariana+Cabeleireiros/data=!4m7!3m6!1s0xd3a49fa2719d4ab:0x987029c2a1ec50df!8m2!3d41.805449!4d-6.7583385!16s%2Fg%2F11g8yhws4_!19sChIJq9QZJ_pJOg0R31DsocIpcJg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/171775160"
@@ -3514,8 +3544,11 @@ module.exports = [
       -6.7589083
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-17h; Ter-Sex 8h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Backstage+by+Gabriel+Oliveira/data=!4m7!3m6!1s0xd3a494b4d1c003d:0xd68e4081487500f9!8m2!3d41.8049115!4d-6.7590129!16s%2Fg%2F11ll86kx6y!19sChIJPQAcTUtJOg0R-QB1SIFAjtY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/462820248"
@@ -3540,8 +3573,11 @@ module.exports = [
       -6.7572063
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-12h e 14h-18h30; Sáb 8h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sal%C3%A3o+Onda+Jovem/data=!4m7!3m6!1s0xd3a4934e6a5c49d:0x5f0bfa28e8976dc6!8m2!3d41.8070816!4d-6.7571996!16s%2Fg%2F11gpj9vkpf!19sChIJncSl5jRJOg0Rxm2X6Cj6C18?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/23329083"
@@ -3566,8 +3602,11 @@ module.exports = [
       -6.7597383
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 10h-20h; Ter-Sex 9h-20h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Camarim+-+Est%C3%A9tica+e+Cabelo/data=!4m7!3m6!1s0xd3a49fa265907a3:0x1df13a94b7b3d309!8m2!3d41.8062156!4d-6.7601273!16s%2Fg%2F11f5dhs6z6!19sChIJowdZJvpJOg0RCdOzt5Q68R0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/39990701"
@@ -3592,8 +3631,11 @@ module.exports = [
       -7.2663602
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 8h30-13h e 14h30-19h; Ter-Sex 9h-13h e 14h30-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ros%C3%A1rio+e+Z%C3%A9+Manuel+Cabeleireiros/data=!4m7!3m6!1s0xd3ce560f0d55777:0x296509a42865afb7!8m2!3d40.5376503!4d-7.2661856!16s%2Fg%2F11fqcwnfhp!19sChIJd1fV8GDlPA0Rt69lKKQJZSk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/130541646"
@@ -3618,8 +3660,11 @@ module.exports = [
       -7.2500623
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 8h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Charme+Cabeleireiros+e+Est%C3%A9tica/data=!4m7!3m6!1s0xd3cfac76b90f86b:0x626bf8b295017330!8m2!3d40.5480375!4d-7.2508125!16s%2Fg%2F11ggpgjs5k!19sChIJa_iQa8f6PA0RMHMBlbL4a2I?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/122261603"
@@ -3644,8 +3689,11 @@ module.exports = [
       -7.2632495
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Ter 8h30-18h; Qui-Sex 8h30-18h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/New+Look+Cabeleireiros+-+Maria+da+Luz/data=!4m7!3m6!1s0xd3cfad3000349dd:0x1fa83189f55603b6!8m2!3d40.5356878!4d-7.2628507!16s%2Fg%2F11bxdtwdkp!19sChIJ3UkDANP6PA0RtgNW9YkxqB8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/179425136"
@@ -3670,8 +3718,11 @@ module.exports = [
       -7.2628084
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Camila+Pissarra+Cabeleireira/data=!4m7!3m6!1s0xd3ce508d33e1a57:0x75fa65299cabe983!8m2!3d40.5406564!4d-7.2626817!16s%2Fg%2F11vh_x78nv!19sChIJVxo-0wjlPA0Rg-mrnCll-nU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/119240154"
@@ -3695,8 +3746,11 @@ module.exports = [
       39.8222087,
       -7.4926366
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 8h-20h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Gisela+Cabeleireiros/data=!4m7!3m6!1s0xd3d5c27e46bbf4d:0xd1c89a5eedc7c725!8m2!3d39.822226!4d-7.4926521!16s%2Fg%2F11c6z3l6c5!19sChIJTb9r5CdcPQ0RJcfH7V6ayNE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/5354613752"
@@ -3721,8 +3775,11 @@ module.exports = [
       -7.5035528
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/FR+Cabeleireiros/data=!4m7!3m6!1s0xd3d5ea1d1367c61:0xb8ce64fd21ff2a9!8m2!3d39.8176581!4d-7.5034052!16s%2Fg%2F11ddx7htnk!19sChIJYXw20aFePQ0RqfIf0k_mjAs?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/32687831"
@@ -3747,8 +3804,11 @@ module.exports = [
       -7.4817714
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Essencia+Feminina+-+Instituto+de+Beleza/data=!4m7!3m6!1s0xd3d5dd2ad11f9ed:0xd17c638af9dfa034!8m2!3d39.8302957!4d-7.4818946!16s%2Fg%2F11h9xcfr0z!19sChIJ7fkRrdJdPQ0RNKDf-YpjfNE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1167725025"
@@ -3773,8 +3833,11 @@ module.exports = [
       -7.4854382
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h30-18h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Studio+Tayane+Ramos/data=!4m7!3m6!1s0xd22674a5a74b8cd:0x7a286e69c32a526!8m2!3d39.8171595!4d-7.4855931!16s%2Fg%2F11q2vsmfw8!19sChIJzbh0WkpnIg0RJqUynOaGogc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/38863959"
@@ -3799,8 +3862,11 @@ module.exports = [
       -8.6866901
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter 9h-19h; Qua 9h-18h; Qui-Sex 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Dora+Cabeleireiros/data=!4m7!3m6!1s0xd18efcbe00570ad:0x7ed27f28f80f5165!8m2!3d39.2302424!4d-8.6866814!16s%2Fg%2F11h04p2b9d!19sChIJrXAF4MvvGA0RZVEP-Ch_0n4?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/541308545"
@@ -3825,8 +3891,11 @@ module.exports = [
       -8.6861206
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-19h; Qua-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Espa%C3%A7o+Clara+Rodrigues/data=!4m7!3m6!1s0xd18edd9326f12bd:0x555c1ffe5de38ebb!8m2!3d39.2495194!4d-8.6860149!16s%2Fg%2F11gfmlpcs4!19sChIJvRJvMtntGA0Ru47jXf4fXFU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/171797353"
@@ -3851,8 +3920,11 @@ module.exports = [
       -8.6834371
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-19h; Qua-Sex 9h-19h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/S%C3%ADlvia+Cardoso+Cabeleireiros/data=!4m7!3m6!1s0xd18ee6cbf7f666f:0xcf76cd5de1c8272e!8m2!3d39.2311805!4d-8.6834528!16s%2Fg%2F12q4sv6r4!19sChIJb2Z_v2zuGA0RLifI4V3Nds8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/117394873"
@@ -3877,8 +3949,11 @@ module.exports = [
       -7.4287227
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 10h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Rute/data=!4m7!3m6!1s0xd17bd0010e26763:0x7be41c8a6bc8738f!8m2!3d39.2775182!4d-7.4288979!16s%2Fg%2F11wvn3sh19!19sChIJY2fiEAC9Fw0Rj3PIa4oc5Hs?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/159252265"
@@ -3903,8 +3978,11 @@ module.exports = [
       -7.4293531
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Jo%C3%A3o+C%C3%A2ndido/data=!4m7!3m6!1s0xd17bdd48102d00b:0xefa97ba6e542433c!8m2!3d39.2893956!4d-7.4293875!16s%2Fg%2F11gslvb_r_!19sChIJC9ACgdS9Fw0RPENC5aZ7qe8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/33070248"
@@ -3929,8 +4007,11 @@ module.exports = [
       -7.4308913
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-20h; Sáb 9h-14h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Alice,+Cabeleireiros/data=!4m7!3m6!1s0xd17bdfff7c91c09:0xc75c79aee9adbe6f!8m2!3d39.2980438!4d-7.4307989!16s%2Fg%2F11qnd29d5t!19sChIJCRzJ9_-9Fw0Rb76t6a55XMc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/229333522"
@@ -3955,8 +4036,11 @@ module.exports = [
       -7.4310324
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Eduarda+%26+Sandra,+Lda./data=!4m7!3m6!1s0xd17bd844cc6f5e1:0x66754a597a727a59!8m2!3d39.2984628!4d-7.4309318!16s%2Fg%2F1hc2bzvlj!19sChIJ4fXGTIS9Fw0RWXpyellKdWY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/229333522"
@@ -3981,8 +4065,11 @@ module.exports = [
       -7.8588013
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 8h-18h; Sáb 8h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Valente+Cabeleireiros/data=!4m7!3m6!1s0xd1a7551ef412f15:0xf36a8945d6f726de!8m2!3d38.0054612!4d-7.8589974!16s%2Fg%2F11h4fzy611!19sChIJFS9B71F1Gg0R3ib31kWJavM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/907190266"
@@ -4006,8 +4093,11 @@ module.exports = [
       38.0128407,
       -7.8656267
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Isabel+Cabeleireiros+-+Beja/data=!4m7!3m6!1s0xd1a74873ee64bf9:0xa8e21737a71b0c95!8m2!3d38.0128323!4d-7.8656219!16s%2Fg%2F11gdq9_5_b!19sChIJ-UvmPod0Gg0RlQwbpzcX4qg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/3993342667"
@@ -4032,8 +4122,11 @@ module.exports = [
       -7.8656304
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 11h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/OLISSIPPO+Cabeleireiro+%26+Est%C3%A9tica/data=!4m7!3m6!1s0xd1a753aa2b2c3eb:0x4742d8574c614cc4!8m2!3d38.0119297!4d-7.8656014!16s%2Fg%2F11jb77nbs5!19sChIJ68Oyojp1Gg0RxExhTFfYQkc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/50521710"
@@ -4049,7 +4142,7 @@ module.exports = [
     "zone": null,
     "morada": "R. de Alcobaca 3, 7800-291 Beja",
     "codigo_postal": "7800-291",
-    "telefone": null,
+    "telefone": "+351 962 832 093",
     "website": null,
     "instagram": null,
     "facebook": null,
@@ -4084,8 +4177,11 @@ module.exports = [
       -16.9108324
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Hair+%26+Beauty/data=!4m7!3m6!1s0xc60619160ad8401:0x587ab0a6e62db2e0!8m2!3d32.6489136!4d-16.9108246!16s%2Fg%2F11f6x_nc15!19sChIJAYStYJFhYAwR4LIt5qawelg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/111496471"
@@ -4110,8 +4206,11 @@ module.exports = [
       -16.9096375
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/The+Vanity+Beauty+Studio/data=!4m7!3m6!1s0xc6061e71c4bfdb1:0x59f2e997f59d373d!8m2!3d32.6531531!4d-16.9095768!16s%2Fg%2F11thkz572x!19sChIJsf1LHOdhYAwRPTed9Zfp8lk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/204126693"
@@ -4136,8 +4235,11 @@ module.exports = [
       -16.9066654
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-14h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Helena+Pinheiro/data=!4m7!3m6!1s0xc606008d5c3125f:0x84ee10fce7cd6bd8!8m2!3d32.6500257!4d-16.9066881!16s%2Fg%2F11g729l2c9!19sChIJXxLD1QhgYAwR2GvN5_wQ7oQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/316966266"
@@ -4162,8 +4264,11 @@ module.exports = [
       -16.9074323
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Hair+%26+Makeup+by+Liva+Bambale/data=!4m7!3m6!1s0xc60618d729e74ab:0x7d90ab4a17e83175!8m2!3d32.6524551!4d-16.907381!16s%2Fg%2F11m59s5p8x!19sChIJq3Seco1hYAwRdTHoF0qrkH0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/204126595"
@@ -4188,8 +4293,11 @@ module.exports = [
       -25.6650278
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 10h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Sandra+Almeida+Sal%C3%A3o+de+Beleza/data=!4m7!3m6!1s0xb432bca9bd84be1:0x2ab156b99535ebb0!8m2!3d37.7487269!4d-25.6652694!16s%2Fg%2F11smmff9n7!19sChIJ4UvYm8orQwsRsOs1lblWsSo?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/54911671"
@@ -4214,8 +4322,11 @@ module.exports = [
       -25.6689949
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-19h30; Ter-Sex 8h30-19h30; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Infante+Real+%E2%80%94+Cabeleireiro+e+Centro+de+Est%C3%A9tica/data=!4m7!3m6!1s0xb432ab60973eb07:0x992460604c6a7e04!8m2!3d37.7396055!4d-25.6693553!16s%2Fg%2F11fylsjt90!19sChIJB-tzCbYqQwsRBH5qTGBgJJk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/130085850"
@@ -4240,8 +4351,11 @@ module.exports = [
       -25.6655702
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h30-18h30; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/CABELEIREIRO+5AV+HAIR+STUDIO+CARLA+VIEIRA+PONTA+DELGADA/data=!4m7!3m6!1s0xb432bdef8597307:0xb14aef03fe84d5ed!8m2!3d37.7414306!4d-25.6655751!16s%2Fg%2F11gydly33r!19sChIJB3NZ-N4rQwsR7dWE_gPvSrE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/41121150"
@@ -4266,8 +4380,11 @@ module.exports = [
       -27.2181823
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-18h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+em+Angra+do+Hero%C3%ADsmo+AngraStudio/data=!4m7!3m6!1s0xb467f1d81c5101b:0xf5d46fcbf5ee0bff!8m2!3d38.6541768!4d-27.2182009!16s%2Fg%2F11ddt43khx!19sChIJGxDFgR1_RgsR_wvu9ctv1PU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/169318931"
@@ -4292,8 +4409,11 @@ module.exports = [
       -27.2193421
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Angellus+Cabeleireiro+Hair+Designer/data=!4m7!3m6!1s0xb467fc7a91482f1:0x1dcc3efb7b87f4c7!8m2!3d38.6548049!4d-27.2193935!16s%2Fg%2F11j0bskxh0!19sChIJ8YIUqcd_RgsRx_SHe_s-zB0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/169009842"
@@ -4318,8 +4438,11 @@ module.exports = [
       -27.2203869
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 13h30-19h; Ter-Sex 10h-19h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Martin+Cabeleireiros/data=!4m7!3m6!1s0xb467ffc152faecd:0x3ead41dca5b6fa7f!8m2!3d38.6542872!4d-27.2204659!16s%2Fg%2F11r7dz5txv!19sChIJza4vFfx_RgsRf_q2pdxBrT4?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/169005573"
@@ -4344,8 +4467,11 @@ module.exports = [
       -28.6259995
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 8h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Lu%C3%ADs+Rocha+Cabeleireiro/data=!4m7!3m6!1s0xb478b27b428b6bb:0x741da4e512fb4bf6!8m2!3d38.5408757!4d-28.6259873!16s%2Fg%2F1hc64rb5n!19sChIJu7YotCeLRwsR9kv7EuWkHXQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/278001559"
@@ -4370,8 +4496,11 @@ module.exports = [
       -28.6346304
     ],
     "coordenadas_aproximadas": true,
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cintia+Trocades+Cabeleireiro/data=!4m7!3m6!1s0xb478ae42ff7813b:0x13cd95e1d04fbb07!8m2!3d38.5251192!4d-28.6346603!16s%2Fg%2F11gbn8102_!19sChIJO4H3L-SKRwsRB7tP0OGVzRM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/308398232"
@@ -4528,8 +4657,11 @@ module.exports = [
       37.1335203,
       -8.5422184
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Studio+One+1/data=!4m7!3m6!1s0xd1b2902da235c6b:0xba12778a206dfe6f!8m2!3d37.1338432!4d-8.5423306!16s%2Fg%2F11gw25jrt8!19sChIJa1wj2gIpGw0Rb_5tIIp3Ero?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/218213969"
@@ -4553,8 +4685,11 @@ module.exports = [
       37.1312954,
       -8.5423146
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h-12h e 14h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Toque+Brasileiro+%7C+Studio+de+Beleza/data=!4m7!3m6!1s0xd1b2956726cd28d:0xf249b3e1308c202c!8m2!3d37.1312334!4d-8.5421108!16s%2Fg%2F11l6zqzqb8!19sChIJjdJsclYpGw0RLCCMMOGzSfI?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/218212168"
@@ -4578,8 +4713,11 @@ module.exports = [
       37.1216796,
       -8.5436866
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 10h-18h; Sáb 10h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Imperato+Hair+Studio/data=!4m7!3m6!1s0x4bcab7f410f39779:0xf3fdae4bed252938!8m2!3d37.1218936!4d-8.5437584!16s%2Fg%2F11txh8nk9x!19sChIJeZfzEPS3yksROCkl7Uuu_fM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1011656347"
@@ -4603,8 +4741,11 @@ module.exports = [
       37.1428308,
       -8.5499083
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 10h-19h; Sáb 10h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/hairPro+Portim%C3%A3o/data=!4m7!3m6!1s0xd1b29205c51ca05:0xa5097295a2c40638!8m2!3d37.142928!4d-8.5499247!16s%2Fg%2F11l6l1nnsh!19sChIJBcpRXCApGw0ROAbEopVyCaU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/99620281"
@@ -4628,8 +4769,11 @@ module.exports = [
       37.1260701,
       -8.5383119
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-18h; Ter-Sex 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Portim%C3%A3o+-+Victor+Picardo+Hairstyling+Group/data=!4m7!3m6!1s0xd1b288d31b3cf5f:0x9ab58b51713659a1!8m2!3d37.125637!4d-8.5381517!16s%2Fg%2F11csrvn7vj!19sChIJX8-zMY0oGw0RoVk2cVGLtZo?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/98742587"
@@ -4653,8 +4797,11 @@ module.exports = [
       37.1405922,
       -8.5385504
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 10h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Art+Salon+Cabelo+%26+Corpo/data=!4m7!3m6!1s0xd1b29537a85d005:0x778ecb536fce8012!8m2!3d37.1406414!4d-8.5385552!16s%2Fg%2F11qn0_xkw6!19sChIJBdCFelMpGw0REoDOb1PLjnc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/36989314"
@@ -4678,8 +4825,11 @@ module.exports = [
       37.1393898,
       -8.0198627
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Leila+Moreno+HairStylist/data=!4m7!3m6!1s0xd1ab116c7c6b3f1:0x8ea9fc97145990c1!8m2!3d37.1394383!4d-8.0199907!16s%2Fg%2F11lfznbv_0!19sChIJ8bPGxxaxGg0RwZBZFJf8qY4?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/93089460"
@@ -4703,8 +4853,11 @@ module.exports = [
       37.1407274,
       -8.0293899
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro%2FHairdresser+-+Andr%C3%A9+Philippe+HairConcept/data=!4m7!3m6!1s0xd1ab13b3a18e239:0x1292a63cda775e8b!8m2!3d37.1407253!4d-8.0295064!16s%2Fg%2F11q4dlrmt8!19sChIJOeIYOjuxGg0Ri1532jymkhI?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/92382037"
@@ -4728,8 +4881,11 @@ module.exports = [
       37.1374939,
       -8.0173003
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-18h; Ter 9h-13h; Qua-Sex 9h-18h; Sáb 7h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/HairLab+by+Lu%C3%ADsa+Rosa/data=!4m7!3m6!1s0xd1ab18392fbedb3:0x48b38ee38c377385!8m2!3d37.1374853!4d-8.0173056!16s%2Fg%2F11j7hmmmmv!19sChIJs-37koOxGg0RhXM3jOOOs0g?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/130855295"
@@ -4753,8 +4909,11 @@ module.exports = [
       37.1326966,
       -8.0079943
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 8h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Loul%C3%A9+%7C+Bia+Cavaco+%7C+Hair+Studio/data=!4m7!3m6!1s0xd1ab145ba1c1715:0x64d9c3330d9d21bb!8m2!3d37.1325997!4d-8.0078586!16s%2Fg%2F11yb68jxqm!19sChIJFRccukWxGg0RuyGdDTPD2WQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/93117264"
@@ -4778,8 +4937,11 @@ module.exports = [
       37.1007178,
       -8.6761287
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Lima+hair+studio/data=!4m7!3m6!1s0xd1b3035c3a51aad:0x496783eb7e4084a9!8m2!3d37.1007464!4d-8.6763801!16s%2Fg%2F1tjtkk0n!19sChIJrRqlwzUwGw0RqYRAfuuDZ0k?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/121769565"
@@ -4803,8 +4965,11 @@ module.exports = [
       37.1020802,
       -8.6734826
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Lagos+-+Victor+Picardo+Hairstyling+Group/data=!4m7!3m6!1s0xd1b31ce78a84de3:0xa7c991e31c285efd!8m2!3d37.102084!4d-8.6735607!16s%2Fg%2F1tmgdpxz!19sChIJ402oeM4xGw0R_V4oHOORyac?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/11297707925"
@@ -4828,8 +4993,11 @@ module.exports = [
       37.105874,
       -8.6745291
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/L%C3%ADdia+Cabeleireiro/data=!4m7!3m6!1s0xd1b3116a349b777:0x5935e5296292c2e7!8m2!3d37.1059288!4d-8.6743114!16s%2Fg%2F11fr6wrzhz!19sChIJd7dJoxYxGw0R58KSYinlNVk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/19235676"
@@ -4853,8 +5021,11 @@ module.exports = [
       37.1032017,
       -8.6735501
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Kelly+Hair+and+Beauty/data=!4m7!3m6!1s0xd23a335017c1231:0x4319b7dd0387636b!8m2!3d37.1032439!4d-8.6734596!16s%2Fg%2F1q67rmygq!19sChIJMRJ8ATWjIw0Ra2OHA923GUM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1499733986"
@@ -4903,8 +5074,11 @@ module.exports = [
       37.1298457,
       -7.6514113
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Adriana+Revez+Hairstylist/data=!4m7!3m6!1s0xd10038a253d8379:0x33ec7cd397372233!8m2!3d37.1297145!4d-7.6510388!16s%2Fg%2F11q2j8nx__!19sChIJeYM9JYoDEA0RMyI3l9N87DM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/173162978"
@@ -4928,8 +5102,11 @@ module.exports = [
       37.131876,
       -7.6478703
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Beauty+Brasil+Cabeleireiros+%2F+Sil+Gomes/data=!4m7!3m6!1s0xd1003c1aeaf8553:0x38ec99d0ae664b72!8m2!3d37.1319765!4d-7.6479454!16s%2Fg%2F11nns1vgsk!19sChIJU4WvrsEDEA0RcktmrtCZ7Dg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/171958166"
@@ -4953,8 +5130,11 @@ module.exports = [
       37.1280587,
       -7.6439379
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/T%C3%A2nia+Nascimento+Hair+Concept/data=!4m7!3m6!1s0xd100373b78f29cd:0xfbdb630bb01c8271!8m2!3d37.1279958!4d-7.6439102!16s%2Fg%2F11s8968qs8!19sChIJzSmPt3MDEA0RcYIcsAtj2_s?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/31798626"
@@ -4978,8 +5158,11 @@ module.exports = [
       37.123462,
       -7.6516195
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Rui+Barros+Cabeleireiros/data=!4m7!3m6!1s0xd1003beb9bf8a8d:0x4fd3fa5338429cf!8m2!3d37.123566!4d-7.651515!16s%2Fg%2F11h3thkg22!19sChIJjYq_ub4DEA0RzymEM6U__QQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/660832041"
@@ -5003,8 +5186,11 @@ module.exports = [
       37.1219581,
       -7.6536881
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Hair+and+beauty+at+Cara/data=!4m7!3m6!1s0xd10031eec1da20d:0x5f7bb4370555f4b6!8m2!3d37.1220305!4d-7.6537599!16s%2Fg%2F11r_xvjwm8!19sChIJDaId7B4DEA0RtvRVBTe0e18?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/171894060"
@@ -5028,8 +5214,11 @@ module.exports = [
       37.1322346,
       -7.644381
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Viviane+cabeleireiros+e+est%C3%A9tica/data=!4m7!3m6!1s0xd10037c6a8b70b1:0x9c8137a4a13d1e15!8m2!3d37.1321501!4d-7.6445664!16s%2Fg%2F11h2cb2htb!19sChIJsXCLanwDEA0RFR49oaQ3gZw?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/923142824"
@@ -5053,8 +5242,11 @@ module.exports = [
       32.6489694,
       -16.9767844
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-17h; Ter-Sex 10h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Elizabeth+Hair+Madeira/data=!4m7!3m6!1s0x6496efc28bfd9897:0x16060c17ce76d0aa!8m2!3d32.6489724!4d-16.9766786!16s%2Fg%2F11ysnmgxtw!19sChIJl5j9i8LvlmQRqtB2zhcMBhY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/77145994"
@@ -5078,8 +5270,11 @@ module.exports = [
       32.6588829,
       -16.9676631
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/NS+Cabeleireiro+Profissional/data=!4m7!3m6!1s0xc605f833992eff7:0xa85c7db983f56f96!8m2!3d32.6590049!4d-16.9677694!16s%2Fg%2F11srmptqz6!19sChIJ9--SOYNfYAwRlm_1g7l9XKg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/216692843"
@@ -5103,8 +5298,11 @@ module.exports = [
       32.6487571,
       -16.9766668
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Lucr%C3%A9cia+Abreu+Cabeleireiro+-+C%C3%A2mara+de+Lobos/data=!4m7!3m6!1s0xc605fe6eaf075f9:0xbf758216de767c19!8m2!3d32.6487087!4d-16.9766637!16s%2Fg%2F11h493tj66!19sChIJ-XXw6uZfYAwRGXx23haCdb8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/27353715"
@@ -5128,8 +5326,11 @@ module.exports = [
       32.7245455,
       -16.7701207
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/FS+Beauty+-+Machico/data=!4m7!3m6!1s0xc60635082727c95:0x33dacc619c783eb2!8m2!3d32.7245448!4d-16.7700498!16s%2Fg%2F11mtjmmtsv!19sChIJlXxyglBjYAwRsj54nGHM2jM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/384920665"
@@ -5153,8 +5354,11 @@ module.exports = [
       32.7200483,
       -16.7698041
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h30-18h; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Alive+Hair+Studio/data=!4m7!3m6!1s0xc6063cd06412e2b:0xb43f248cfad9d1e!8m2!3d32.7200666!4d-16.7697715!16s%2Fg%2F11j4tynwtk!19sChIJKy5BBs1jYAwRHp2tz0jyQws?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/26437006"
@@ -5178,8 +5382,11 @@ module.exports = [
       32.7183194,
       -16.7670828
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Chic+Hair+%26+Beauty+Salon/data=!4m7!3m6!1s0xc6063d3bb510565:0x16a5bcc4e2881582!8m2!3d32.7183503!4d-16.767032!16s%2Fg%2F11j4t3rmxj!19sChIJZQVRu9NjYAwRghWI4sS8pRY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/26140786"
@@ -5203,8 +5410,11 @@ module.exports = [
       32.7247626,
       -16.7699384
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Carla+Correia+True+Beauty+Cabeleireiro+e+Est%C3%A9tica/data=!4m7!3m6!1s0xc6063259a632fef:0x8782b49b50598cb6!8m2!3d32.7248602!4d-16.7699375!16s%2Fg%2F11jbnv25qx!19sChIJ7y9jmiVjYAwRtoxZUJu0goc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/168383666"
@@ -5228,8 +5438,11 @@ module.exports = [
       37.7511244,
       -25.6573671
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Catarina+Medeiros+Cabeleireiro+Lda/data=!4m7!3m6!1s0xb5cd5e39bf4aa11:0x655e415fab1fbabd!8m2!3d37.7512355!4d-25.6574211!16s%2Fg%2F11ynwhjnrf!19sChIJEar0m-PVXAsRvbofq19BXmU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/541885042"
@@ -5253,8 +5466,11 @@ module.exports = [
       37.738284,
       -25.6756881
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h30-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sal%C3%A3o+Artemisa/data=!4m7!3m6!1s0xb432b33c0df651b:0x66e88c022dbbbbd8!8m2!3d37.7382768!4d-25.675716!16s%2Fg%2F11h1yh3gmc!19sChIJG2XfwDMrQwsR2Lu7LQKM6GY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/173062336"
@@ -5278,8 +5494,11 @@ module.exports = [
       41.4443001,
       -8.2976577
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-13h e 14h30-19h30; Sáb 8h30-13h e 14h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Alcino+Cortez+Cabeleireiros/data=!4m7!3m6!1s0xd24efe6299b321d:0x4c3fcea7dd272dbb!8m2!3d41.4442513!4d-8.2980326!16s%2Fg%2F11c5hvyd25!19sChIJHTKbKebvJA0Ruy0n3afOP0w?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/521369415"
@@ -5303,8 +5522,11 @@ module.exports = [
       41.4440095,
       -8.2980096
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 10h-19h; Qua 10h-19h; Qui-Sex 10h-19h30; Sáb 8h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Nuance+Cabeleireiros/data=!4m7!3m6!1s0xd24efe62efdff61:0x78673709743e3a44!8m2!3d41.4439446!4d-8.2980279!16s%2Fg%2F11gfn6374w!19sChIJYf_9LubvJA0RRDo-dAk3Z3g?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1110251954"
@@ -5328,8 +5550,11 @@ module.exports = [
       41.443067,
       -8.2986963
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h30-13h e 14h30-19h; Sáb 8h30-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Jorge+Silva+Hair+Concept/data=!4m7!3m6!1s0xd24efe7c583e4ab:0xeb6742fa9885640c!8m2!3d41.443191!4d-8.298774!16s%2Fg%2F11hcjtfffg!19sChIJq-SDxefvJA0RDGSFmPpCZ-s?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/157520966"
@@ -5353,8 +5578,11 @@ module.exports = [
       41.4104421,
       -8.5180567
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireira+Cristina+Carvalho/data=!4m7!3m6!1s0xd2459f841b38915:0xc3eb2c9423c9977c!8m2!3d41.4102939!4d-8.5178811!16s%2Fg%2F11n9b6p0g0!19sChIJFYmzQfhZJA0RfJfJI5Qs68M?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/122193151"
@@ -5378,8 +5606,11 @@ module.exports = [
       41.4078633,
       -8.5223565
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Inspires+-+Hair%26Beauty+Salon+Cabeleireiro/data=!4m7!3m6!1s0xd24595f8795c1c1:0x9e4d2986ebc3edf6!8m2!3d41.4078925!4d-8.5222561!16s%2Fg%2F11fmwsst21!19sChIJwcGVh19ZJA0R9u3D64YpTZ4?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1447217517"
@@ -5403,8 +5634,11 @@ module.exports = [
       41.4076868,
       -8.5212902
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 8h30-17h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Matriz+Cabeleireiros+%26+Est%C3%A9tica/data=!4m7!3m6!1s0xd2458565be1842d:0x2a07c25e731f2df2!8m2!3d41.4077245!4d-8.5213605!16s%2Fg%2F11g8vxswn7!19sChIJLYThW1ZYJA0R8i0fc17CByo?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/1445800392"
@@ -5428,8 +5662,11 @@ module.exports = [
       41.5341191,
       -8.6161634
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Qua 9h-20h; Sex 9h-20h; Sáb 8h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/TERESA+COSTA+-+CENTRO+DE+DERMOEST%C3%89TICA+%26+CABELEIREIRO/data=!4m7!3m6!1s0xd245234d2c90fab:0x582b335157e3bf2c!8m2!3d41.5340127!4d-8.6160953!16s%2Fg%2F1tfmpnw8!19sChIJqw_J0jRSJA0RLL_jV1EzK1g?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/183838657"
@@ -5453,8 +5690,11 @@ module.exports = [
       41.5345423,
       -8.6208233
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Qui 9h-19h; Sex 9h-20h; Sáb 8h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Marlene+Miranda+Cabeleireiros/data=!4m7!3m6!1s0xd245365fbb954b3:0x9318b00bf5bd832e!8m2!3d41.5345131!4d-8.6208655!16s%2Fg%2F11j8hjwynx!19sChIJs1S5-2VTJA0RLoO99QuwGJM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/110577132"
@@ -5478,8 +5718,11 @@ module.exports = [
       41.5343386,
       -8.6232321
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Hollywood/data=!4m7!3m6!1s0xd2452365b9c69cf:0xf9b0bc0ec8adc6da!8m2!3d41.5345114!4d-8.6233401!16s%2Fg%2F11csb07llc!19sChIJz2mcWzZSJA0R2satyA68sPk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/110888078"
@@ -5503,8 +5746,11 @@ module.exports = [
       39.4133716,
       -9.1368563
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Saramago+Cabeleireiros/data=!4m7!3m6!1s0xd18b3adaebdad51:0xc4ea24806d6ce18d!8m2!3d39.4133261!4d-9.1368905!16s%2Fg%2F11c5s37hnq!19sChIJUa29rq2zGA0RjeFsbYAk6sQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/4217395397"
@@ -5528,8 +5774,11 @@ module.exports = [
       39.4086602,
       -9.1376281
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Qua 9h30-18h; Qui 9h-18h; Sex 9h30-18h; Sáb 9h-14h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Pretty+Hair+and+Beauty+by+Alda+%26comp.+-+Caldas+da+Rainha/data=!4m7!3m6!1s0xd18b3af0a1bcb5d:0x3d59b1c018d5ae8f!8m2!3d39.4086293!4d-9.1377332!16s%2Fg%2F11f5bt8hsv!19sChIJXcsbCq-zGA0Rj67VGMCxWT0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/703848350"
@@ -5553,8 +5802,11 @@ module.exports = [
       39.4066097,
       -9.1391622
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 10h-19h; Sáb 7h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/PINKROOM+by+Dora+-+Cabeleireiro+Caldas+da+Rainha/data=!4m7!3m6!1s0xd18b309d78e8ae3:0xfbb42585b27b68ba!8m2!3d39.4067874!4d-9.1391925!16s%2Fg%2F11h7_q3kv6!19sChIJ44qO1wmzGA0Rumh7soUltPs?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/683095098"
@@ -5578,8 +5830,11 @@ module.exports = [
       39.4124096,
       -9.1373099
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-13h e 14h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Luis+Sousa+Hair+Style/data=!4m7!3m6!1s0xd18b3adb53d05f1:0x871f651165d9d983!8m2!3d39.4124976!4d-9.1371734!16s%2Fg%2F11c58l2jm3!19sChIJ8QU9ta2zGA0Rg9nZZRFlH4c?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/276820510"
@@ -5603,8 +5858,11 @@ module.exports = [
       40.1502347,
       -8.8612177
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sal%C3%A3o+Chap%C3%A9u/data=!4m7!3m6!1s0xd223794542af6b5:0xa486cc36b4dd06a6!8m2!3d40.1500692!4d-8.8613358!16s%2Fg%2F11ckqn4zd1!19sChIJtfYqVJQ3Ig0RpgbdtDbMhqQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/176885692"
@@ -5628,8 +5886,11 @@ module.exports = [
       40.1493511,
       -8.8502929
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sal%C3%A3o+Brasil+-+Figueira+da+Foz/data=!4m7!3m6!1s0xd2237e9288129b1:0x561c83d144ef6d51!8m2!3d40.1493495!4d-8.8501486!16s%2Fg%2F11f2dr9q1t!19sChIJsSmBKOk3Ig0RUW3vRNGDHFY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/176881352"
@@ -5653,8 +5914,11 @@ module.exports = [
       40.1509974,
       -8.850266
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-20h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Gi+Gir%C3%ADssimas/data=!4m7!3m6!1s0xd2237ee6af54935:0x51ea7261a5c9c572!8m2!3d40.1509967!4d-8.8501919!16s%2Fg%2F11q46np5rp!19sChIJNUn1au43Ig0RcsXJpWFy6lE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/176881352"
@@ -5678,8 +5942,11 @@ module.exports = [
       39.2569256,
       -8.0129823
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/In%C3%AAs+Oliveira+-+Hair+and+Beauty/data=!4m7!3m6!1s0xd183b2bb019798b:0xa12d3ca716cc8144!8m2!3d39.2569734!4d-8.0129931!16s%2Fg%2F11x5yqzmb7!19sChIJi3kZsCs7GA0RRIHMFqc8LaE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/140015790"
@@ -5703,8 +5970,11 @@ module.exports = [
       39.2479834,
       -8.0121561
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-20h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Senhorita+Cabeleireiro+%26+Est%C3%A9tica/data=!4m7!3m6!1s0xd183b5a0270131b:0xb9a6f8b5d7393fad!8m2!3d39.2479322!4d-8.0121568!16s%2Fg%2F11kh_vdvd0!19sChIJGxNwAlo7GA0RrT8517X4prk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/154732769"
@@ -5728,8 +5998,11 @@ module.exports = [
       39.248221,
       -8.0077662
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 10h-20h; Sáb 10h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ju+Cabeleireiros+Sal%C3%A3o+de+Belezaa/data=!4m7!3m6!1s0xd183a540e34464d:0x21cf5c41e1a4ec23!8m2!3d39.2481762!4d-8.0077568!16s%2Fg%2F11c6tzkrgy!19sChIJTUY0DlQ6GA0RI-yk4UFczyE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/150388632"
@@ -5753,8 +6026,11 @@ module.exports = [
       38.8766485,
       -7.1595698
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 10h-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Beauty+for+you/data=!4m7!3m6!1s0xd171d2dbab5e5c1:0x772a21d09eebf8b!8m2!3d38.8766208!4d-7.1596492!16s%2Fg%2F11j25dk4kj!19sChIJweW1ui0dFw0Ri7_uCR2icgc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/27772752"
@@ -5778,8 +6054,11 @@ module.exports = [
       38.8782014,
       -7.1629716
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 10h-19h; Sáb 10h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Abel+Cabeleireiros/data=!4m7!3m6!1s0xd171c694d42f549:0xadbf51b33a5019da!8m2!3d38.8782073!4d-7.1629327!16s%2Fg%2F11c2rcy_w7!19sChIJSfVCTWkcFw0R2hlQOrNRv60?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/114285019"
@@ -5803,8 +6082,11 @@ module.exports = [
       38.8695643,
       -7.1622291
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/In%C3%AAs+Canh%C3%A3o+Hair+%26+Beauty/data=!4m7!3m6!1s0xd171d9c479de569:0xac5facb1fbb3b2a2!8m2!3d38.8696448!4d-7.1617218!16s%2Fg%2F11zy1r9592!19sChIJaeWdR5wdFw0RorKz-7GsX6w?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/101941683"
@@ -5820,7 +6102,7 @@ module.exports = [
     "zone": null,
     "morada": "Av. 25 de Abril 5, 7100-105 Estremoz",
     "codigo_postal": "7100-105",
-    "telefone": null,
+    "telefone": "+351 968 092 417",
     "website": null,
     "instagram": null,
     "facebook": null,
@@ -5853,8 +6135,11 @@ module.exports = [
       38.8429266,
       -7.5888465
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Oficina+da+Beleza+-+Estremoz/data=!4m7!3m6!1s0xd176f114b287a1f:0x17d2ded419018d3d!8m2!3d38.8429737!4d-7.5888735!16s%2Fg%2F11h4cvn98z!19sChIJH3ooSxFvFw0RPY0BGdTe0hc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/645463345"
@@ -5878,8 +6163,11 @@ module.exports = [
       38.8400345,
       -7.582404
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 15h-19h; Ter-Dom 8h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/ZITA+-+Cabeleireiro/data=!4m7!3m6!1s0xd176f3b93dae569:0xe0bcc79f0f89443d!8m2!3d38.8397935!4d-7.5826582!16s%2Fg%2F11cltby5wy!19sChIJaeXakztvFw0RPUSJD5_HvOA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/239161428"
@@ -5928,8 +6216,11 @@ module.exports = [
       38.1414103,
       -7.4503515
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 10h-19h; Sáb 10h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sandy+salon+-+cabeleireira/data=!4m7!3m6!1s0xd10bf40ff5c925b:0x4d19303d3060444a!8m2!3d38.1414896!4d-7.4503937!16s%2Fg%2F11j000645t!19sChIJW5Jc_0C_EA0RSkRgMD0wGU0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/7112817385"
@@ -5953,8 +6244,11 @@ module.exports = [
       38.1397632,
       -7.445911
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-13h e 15h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/ROMERO+CABELEIREIROS/data=!4m7!3m6!1s0xd10bf007565041d:0x3f84b721390b1030!8m2!3d38.139882!4d-7.4459527!16s%2Fg%2F11ld87vr8l!19sChIJHQRldQC_EA0RMBALOSG3hD8?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/110575291"
@@ -6003,8 +6297,11 @@ module.exports = [
       37.9407928,
       -7.5995797
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 8h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/SC+Concept/data=!4m7!3m6!1s0xd1091962885145b:0xedba65da93b0b849!8m2!3d37.9407632!4d-7.5994049!16s%2Fg%2F11lyk4zv5h!19sChIJWxSFKJaREA0RSbiwk9pluu0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/96056502"
@@ -6028,8 +6325,11 @@ module.exports = [
       37.9436871,
       -7.5990108
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 15h-19h; Ter-Sex 9h30-19h; Sáb 9h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/K%C3%A1tia+cabeleireiro/data=!4m7!3m6!1s0xd109062968b1131:0x1d3b030074a59149!8m2!3d37.9437167!4d-7.5989996!16s%2Fg%2F11fym9sf66!19sChIJMRGLlmKQEA0RSZGldAADOx0?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/75447354"
@@ -6053,8 +6353,11 @@ module.exports = [
       41.5384607,
       -6.9635229
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 8h30-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/LM+Cabeleireira+Macedo+de+Cavaleiros/data=!4m7!3m6!1s0xd3ba5fc4f34ec55:0x664ee9ad1ad0abb9!8m2!3d41.5384265!4d-6.9635697!16s%2Fg%2F11zyznpydb!19sChIJVew0T_ylOw0RuavQGq3pTmY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/136276821"
@@ -6078,8 +6381,11 @@ module.exports = [
       41.5350134,
       -6.9634394
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Qua 9h-12h30 e 14h30-19h; Qui 9h-19h; Sex 9h-12h30 e 14h30-19h; Sáb 8h30-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/In%C3%A1cia+Mendes+Cabeleireiros/data=!4m7!3m6!1s0xd3ba57602b0fb81:0xc215bafd727ba6c2!8m2!3d41.5357756!4d-6.9637733!16s%2Fg%2F1tfr1qrh!19sChIJgfuwAnalOw0RwqZ7cv26FcI?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/184402641"
@@ -6103,8 +6409,11 @@ module.exports = [
       41.538956,
       -6.9656289
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Carmen+Dalila+Cabeleireiro/data=!4m7!3m6!1s0xd3ba53e194c46b5:0x3048cc2479579b75!8m2!3d41.5391195!4d-6.9655407!16s%2Fg%2F11hy9jpwyb!19sChIJtUZMGT6lOw0RdZtXeSTMSDA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/123336897"
@@ -6128,8 +6437,11 @@ module.exports = [
       41.4835119,
       -7.1786786
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Ter 9h-18h30; Qui-Sex 9h-18h30; Sáb 9h-17h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Bebiano+Cabeleireiros/data=!4m7!3m6!1s0xd3b09e35e146f67:0x71027bf4b560bb35!8m2!3d41.4838263!4d-7.1787423!16s%2Fg%2F11sfrxb1b5!19sChIJZ28UXuMJOw0RNbtgtfR7AnE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/126637523"
@@ -6178,8 +6490,11 @@ module.exports = [
       41.4888009,
       -7.1826798
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 8h-18h; Ter-Qua 9h-18h; Qui 8h-18h; Sex 9h-18h; Sáb 7h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Pablo+Cabeleireiro+e+Est%C3%A9tica/data=!4m7!3m6!1s0xd3b0ed249ba0975:0x146a4c093b2e70a2!8m2!3d41.4888976!4d-7.1827665!16s%2Fg%2F11g88b19yd!19sChIJdQm6SdIOOw0RonAuOwlMahQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/10501900"
@@ -6203,8 +6518,11 @@ module.exports = [
       41.4835038,
       -7.1787595
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 8h30-19h; Qua-Sáb 8h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Tina+Cabeleireiros-+Leontina+Mesquita/data=!4m7!3m6!1s0xd3b0f51e4eb7f93:0x1537bb538225b192!8m2!3d41.4833913!4d-7.1787617!16s%2Fg%2F11fn1mfx1f!19sChIJk3_r5FEPOw0RkrElglO7NxU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/126637523"
@@ -6228,8 +6546,11 @@ module.exports = [
       41.6106163,
       -7.3123144
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h; Sáb 8h30-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Rodrigues+Cabeleireiros/data=!4m7!3m6!1s0xd3b1c7ee14b62f3:0x18f51de8af4d66db!8m2!3d41.6106414!4d-7.3122139!16s%2Fg%2F11gfkl_qbs!19sChIJ82JL4X4cOw0R22ZNr-gd9Rg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/100155306"
@@ -6253,8 +6574,11 @@ module.exports = [
       41.6058054,
       -7.3123888
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Luifer/data=!4m7!3m6!1s0xd3b1b80e29921f3:0x15fc11266aeaa7ea!8m2!3d41.6058238!4d-7.3123641!16s%2Fg%2F11dxnv4844!19sChIJ8yGZ4oAbOw0R6qfqaiYR_BU?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/109468377"
@@ -6278,8 +6602,11 @@ module.exports = [
       41.6085638,
       -7.308837
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-18h; Ter 9h30-18h; Qua 9h-17h30; Qui 9h30-18h; Sex 9h-17h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/EntreFios+cabeleireira+Unissexo/data=!4m7!3m6!1s0xd3b1d056fe1b075:0x7030bb45f3a546fc!8m2!3d41.6082461!4d-7.3085946!16s%2Fg%2F11nqpdk01s!19sChIJdbDhbwUdOw0R_Eal80W7MHA?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/184576221"
@@ -6328,8 +6655,11 @@ module.exports = [
       41.5002735,
       -7.6434845
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Carolina+Reis/data=!4m7!3m6!1s0xd3b3195c411ce59:0xf9b1b8c9d39c3355!8m2!3d41.5005189!4d-7.6434098!16s%2Fg%2F11npqnxqd6!19sChIJWc4RxJUxOw0RVTOc08m4sfk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/437801334"
@@ -6353,8 +6683,11 @@ module.exports = [
       41.49827,
       -7.6420189
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Glow+by+Kat/data=!4m7!3m6!1s0xd3b3157f5eae8bd:0xb980fb06cc1460f5!8m2!3d41.4981848!4d-7.6420594!16s%2Fg%2F11zb7fy7m1!19sChIJvejq9VcxOw0R9WAUzAb7gLk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/157382137"
@@ -6378,8 +6711,11 @@ module.exports = [
       41.0970945,
       -7.8099854
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Salao+Jovem/data=!4m7!3m6!1s0xd24ac9e52ebc8c3:0x9af3264c3176b15e!8m2!3d41.0970405!4d-7.8100777!16s%2Fg%2F11dxm6jlpb!19sChIJw8jrUp6sJA0RXrF2MUwm85o?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/85784532"
@@ -6403,8 +6739,11 @@ module.exports = [
       41.0948432,
       -7.8047976
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Sofia+Cabeleireiro/data=!4m7!3m6!1s0xd24abd95d7f5993:0x795a85fa507117e2!8m2!3d41.0948948!4d-7.8046869!16s%2Fg%2F11hdk_lk02!19sChIJk1l_XdmrJA0R4hdxUPqFWnk?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/46620917"
@@ -6428,8 +6767,11 @@ module.exports = [
       41.0972836,
       -7.8101801
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Marta+Gomes+Cabeleireiros/data=!4m7!3m6!1s0xd24ade26b4a44d1:0xb82ad1c5d45127c9!8m2!3d41.0972332!4d-7.8102663!16s%2Fg%2F11qn81l61v!19sChIJ0URKa-KtJA0RySdR1MXRKrg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/85784532"
@@ -6453,8 +6795,11 @@ module.exports = [
       39.4618491,
       -8.2007551
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 10h30-21h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Philipe+HairStudio/data=!4m7!3m6!1s0xd186c14c004bf3f:0x34f6c99fa5c455b3!8m2!3d39.461829!4d-8.2006708!16s%2Fg%2F11_t6q8ph!19sChIJP78EwBRsGA0Rs1XEpZ_J9jQ?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/159812700"
@@ -6478,8 +6823,11 @@ module.exports = [
       39.4665007,
       -8.2090596
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Ana+Cabeleireiro/data=!4m7!3m6!1s0xd186c3d413d2db9:0x636cc5f2429eef79!8m2!3d39.466352!4d-8.2090623!16s%2Fg%2F11gfdqd_hm!19sChIJuS09QT1sGA0Ree-eQvLFbGM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/373786243"
@@ -6503,8 +6851,11 @@ module.exports = [
       39.4618318,
       -8.1986817
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 10h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Satihe+Cabeleireiros/data=!4m7!3m6!1s0xd186c6b56561ca5:0x534dbb987e70d391!8m2!3d39.4618555!4d-8.1986944!16s%2Fg%2F11f38d732z!19sChIJpRxWVmtsGA0RkdNwfpi7TVM?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/102592358"
@@ -6528,8 +6879,11 @@ module.exports = [
       40.4132023,
       -7.7090992
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Felipe+Santos/data=!4m7!3m6!1s0xd3cd5d1f9449fb3:0xa0eba301891e623d!8m2!3d40.4133325!4d-7.7090964!16s%2Fg%2F11cn8rv97h!19sChIJs59E-dHVPA0RPWIeiQGj66A?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/199214316"
@@ -6578,8 +6932,11 @@ module.exports = [
       40.4201998,
       -7.7129906
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/La+Bella+-+Cabeleireira+e+Est%C3%A9tica/data=!4m7!3m6!1s0xd3cd54060861885:0x479a449e6ad8093f!8m2!3d40.4201839!4d-7.7129534!16s%2Fg%2F11h0bk911p!19sChIJhRiGYEDVPA0RPwnYap5Emkc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/7346886123"
@@ -6628,8 +6985,11 @@ module.exports = [
       40.493719,
       -7.5930464
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Ter 14h30-18h30; Qua-Sáb 9h30-12h30 e 14h30-18h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Victor+Cabeleireiros/data=!4m7!3m6!1s0xd3cda690f3f5b8b:0x484bc77a9a06bde0!8m2!3d40.4937143!4d-7.5930241!16s%2Fg%2F11d_w86rcz!19sChIJi1s_D2naPA0R4L0GmnrHS0g?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: salão https://www.openstreetmap.org/node/13841840429"
@@ -6653,8 +7013,11 @@ module.exports = [
       40.496755,
       -7.5907488
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sex 9h-18h30; Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/CLARA+SOUSA+-+Cabeleireiros/data=!4m7!3m6!1s0xd3cda686b9ad371:0x876040ffd828e461!8m2!3d40.4967489!4d-7.5907435!16s%2Fg%2F1v96n2n4!19sChIJcdOaa2jaPA0RYeQo2P9AYIc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/255472369"
@@ -6678,8 +7041,11 @@ module.exports = [
       40.14096,
       -7.4974959
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/JQ+Brazilian+Beauty/data=!4m7!3m6!1s0xd3d3f90be75aef3:0x362c29edb377e48c!8m2!3d40.1409088!4d-7.4974177!16s%2Fg%2F11vj5mvcmq!19sChIJ8651vpA_PQ0RjOR3s-0pLDY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/75249368"
@@ -6728,8 +7094,11 @@ module.exports = [
       40.1351904,
       -7.4984679
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Qua 8h30-19h; Sex 8h30-19h; Sáb 8h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Novomilenio+cabeleireiros+by+Cid%C3%A1lia+Antunes/data=!4m7!3m6!1s0xd3d3f1bc304f511:0xc769bc4072614feb!8m2!3d40.1352727!4d-7.498366!16s%2Fg%2F11h11c8wvk!19sChIJEfUEwxs_PQ0R609hckC8acc?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/216240793"
@@ -6753,8 +7122,11 @@ module.exports = [
       40.1425452,
       -7.5014363
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 9h-19h; Qua-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Sal%C3%A3o+D%C3%A1lia+-+Cabeleireiros/data=!4m7!3m6!1s0xd3d3f81a067cdd9:0x323db4bf7d4eb8a0!8m2!3d40.1422063!4d-7.5008583!16s%2Fg%2F11g2nhjv_b!19sChIJ2c1noIE_PQ0RoLhOfb-0PTI?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/179610807"
@@ -6778,8 +7150,11 @@ module.exports = [
       32.6769174,
       -17.0610259
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiros+Ely+Cabeleireiros+Ribeira+Brava/data=!4m7!3m6!1s0xc60593cc2d3f82d:0x46b63c442e854165!8m2!3d32.6768652!4d-17.0609176!16s%2Fg%2F11fd8gckyl!19sChIJLfjTwjxZYAwRZUGFLkQ8tkY?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/235117630"
@@ -6803,8 +7178,11 @@ module.exports = [
       32.675727,
       -17.0620445
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/DUNIA+GLAM+CABELEIREIRO/data=!4m7!3m6!1s0xc60597f2c283b7d:0x61650f3bd5b63b68!8m2!3d32.6757927!4d-17.0621397!16s%2Fg%2F11kb_fvhdh!19sChIJfTsoLH9ZYAwRaDu21TsPZWE?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/279536021"
@@ -6828,8 +7206,11 @@ module.exports = [
       32.6746815,
       -17.0634731
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg 8h-19h; Qua-Sáb 8h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Element%27s+Nubelia+Hair+Stylist/data=!4m7!3m6!1s0xc6059a484488505:0x49334dc098ac09a5!8m2!3d32.6746077!4d-17.0635178!16s%2Fg%2F11gg_vdl5l!19sChIJBYVIhKRZYAwRpQmsmMBNM0k?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/577558450"
@@ -6878,8 +7259,11 @@ module.exports = [
       32.6884082,
       -16.7895341
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Ter-Sáb 9h-13h e 15h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Salão de cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Cabeleireiro+Solimar+Unisexo/data=!4m7!3m6!1s0xc60630b2aff2797:0xb876ecf0f84dbd4f!8m2!3d32.6884878!4d-16.7895312!16s%2Fg%2F11ll11j363!19sChIJlyf_KgtjYAwRT71N-PDsdrg?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/558590019"
@@ -6903,8 +7287,11 @@ module.exports = [
       32.6888999,
       -16.7931309
     ],
-    "horario": null,
-    "horario_fonte": null,
+    "horario": "Seg-Sex 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
     "fontes": [
       "Google Maps (Cabeleireiro; morada confirmada a 2026-12-05): https://www.google.com/maps/place/Nazar%C3%A9+Jesus+Cabeleireiro/data=!4m7!3m6!1s0xc6063deec7aae61:0x5a4caf22c87a66ae!8m2!3d32.6890574!4d-16.7930464!16s%2Fg%2F11sxy6gsts!19sChIJYa567N5jYAwRrmZ6yCKvTFo?authuser=0&hl=pt-PT&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
       "OpenStreetMap: localização aproximada na rua https://www.openstreetmap.org/way/361068184"
@@ -6973,6 +7360,735 @@ module.exports = [
       "Ficha pública (código postal, telefone e referência às avaliações do Google): https://esteticaperto.com/unhas-de-gel/viseu/marias-studio-viseu/"
     ],
     "ultima_validacao": "2026-12-07",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Marco Medeiros Cabeleireiros",
+    "slug": "marco-medeiros-cabeleireiros-ponta-delgada",
+    "city": "Ponta Delgada",
+    "zone": null,
+    "morada": "Rua de Lisboa 28, 9500-216 Ponta Delgada",
+    "codigo_postal": "9500-216",
+    "telefone": "+351 910 885 288",
+    "website": null,
+    "instagram": "https://www.instagram.com/marcomedeiroscabeleireiros",
+    "facebook": null,
+    "coords": [
+      37.7385617,
+      -25.6773429
+    ],
+    "horario": "Seg-Sex 10h-19h; Sáb 10h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Cylex (morada e horário), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Salão Visage",
+    "slug": "salao-visage-ponta-delgada",
+    "city": "Ponta Delgada",
+    "zone": null,
+    "morada": "Rua João Francisco Cabral 63, r/c, 9500-208 Ponta Delgada",
+    "codigo_postal": "9500-208",
+    "telefone": "+351 918 812 999",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/visageacores",
+    "coords": [
+      37.738306,
+      -25.675774
+    ],
+    "horario": "Ter-Sex 9h30-13h e 14h-19h; Sáb 9h-14h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Cylex (morada), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Crinela",
+    "slug": "crinela-ponta-delgada",
+    "city": "Ponta Delgada",
+    "zone": null,
+    "morada": "Rua Dr. Aristides da Mota 23, 9500-040 Ponta Delgada",
+    "codigo_postal": "9500-040",
+    "telefone": "+351 296 284 255",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      37.7431833,
+      -25.6699415
+    ],
+    "horario": "Seg-Sex 9h-14h e 15h-19h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/11970102247",
+      "Opendi (telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "L.M. Cabeleireiros",
+    "slug": "l-m-cabeleireiros-ponta-delgada",
+    "city": "Ponta Delgada",
+    "zone": null,
+    "morada": "Avenida Fernão Jorge 30, 9500-787 Ponta Delgada",
+    "codigo_postal": "9500-787",
+    "telefone": "+351 296 282 161",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/lmcabeleiros",
+    "coords": [
+      37.7437708,
+      -25.6835615
+    ],
+    "horario": "Seg-Ter 9h30-19h; Qui-Sex 9h30-19h; Sáb 9h-13h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Montepio (morada e telefone), consultado a 2026-12-12",
+      "Casamentos.pt (morada), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Romana Hair",
+    "slug": "romana-hair-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Álvaro Perdigão 3B, 2900-163 Setúbal",
+    "codigo_postal": "2900-163",
+    "telefone": "+351 265 228 288",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5338754,
+      -8.8971908
+    ],
+    "horario": "Seg-Ter 9h-19h; Qua 9h-13h; Qui-Sex 9h-19h; Sáb 9h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Opendi (telefone), consultado a 2026-12-12",
+      "codigopostal.ciberforma.pt (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Local Charme",
+    "slug": "local-charme-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Independência das Colónias 5, 2900-407 Setúbal",
+    "codigo_postal": "2900-407",
+    "telefone": "+351 265 236 186",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Local-Charme-Cabeleireiro-e-est%C3%A9tica-LDA-482813328497068/",
+    "coords": [
+      38.5317009,
+      -8.8896295
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/13078333523",
+      "L'Oréal Professionnel (morada), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Instituto Beleza Dias",
+    "slug": "instituto-beleza-dias-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Olavo Bilac 15, 2900-518 Setúbal",
+    "codigo_postal": "2900-518",
+    "telefone": "+351 265 227 028",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5316348,
+      -8.8863567
+    ],
+    "horario": "Ter-Sex 9h30-19h; Sáb 9h-14h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/11257988519"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "CARIB29 by Inês Cristóvão",
+    "slug": "carib29-by-ines-cristovao-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Bento Gonçalves 29, loja D, 2910-681 Setúbal",
+    "codigo_postal": "2910-681",
+    "telefone": "+351 917 056 785",
+    "website": "https://carib29.com/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.527726,
+      -8.88337
+    ],
+    "horario": "Ter-Sáb 10h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "carib29.com (morada, telefone e horário), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "AfroBella",
+    "slug": "afrobella-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Antão Girão 68, 2900-228 Setúbal",
+    "codigo_postal": "2900-228",
+    "telefone": "+351 934 079 055",
+    "website": "http://afrobella.pt/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5247388,
+      -8.8888298
+    ],
+    "horario": "Seg-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "afrobella.pt (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Ana e Diogo Cabeleireiro Unissexo",
+    "slug": "ana-e-diogo-cabeleireiro-unissexo-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Praceta Fernando Alcobia 26, 2900-406 Setúbal",
+    "codigo_postal": "2900-406",
+    "telefone": "+351 265 228 069",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5311283,
+      -8.8891823
+    ],
+    "horario": "Seg-Dom 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Opendi (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Perfil Cabeleireiro",
+    "slug": "perfil-cabeleireiro-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Centro Comercial São Julião, Avenida 22 de Dezembro, lojas 22 e 23, 2900-669 Setúbal",
+    "codigo_postal": "2900-669",
+    "telefone": "+351 265 230 959",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.526918,
+      -8.893288
+    ],
+    "horario": "Seg 10h-13h30 e 15h30-19h30; Qua-Sáb 10h-13h30 e 15h30-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Opendi (telefone), consultado a 2026-12-12",
+      "codigopostal.ciberforma.pt (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Diamond Studio",
+    "slug": "diamond-studio-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua São João de Deus 77, loja D, 2910-059 Setúbal",
+    "codigo_postal": "2910-059",
+    "telefone": null,
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5279906,
+      -8.8735863
+    ],
+    "horario": "Ter-Sáb 9h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/11043663552"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Tutti Belli by Vera Ramalho",
+    "slug": "tutti-belli-by-vera-ramalho-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Manuel Maria Portela 5, 2900-479 Setúbal",
+    "codigo_postal": "2900-479",
+    "telefone": "+351 934 090 798",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5256553,
+      -8.8870436
+    ],
+    "horario": "Ter-Sex 10h-19h; Sáb 10h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/4622741607 (morada e telefone)"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "JS Studio",
+    "slug": "js-studio-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Avenida Luísa Todi 10, 2910-694 Setúbal",
+    "codigo_postal": "2910-694",
+    "telefone": "+351 936 466 759",
+    "website": null,
+    "instagram": "https://www.instagram.com/js_studio_setubal",
+    "facebook": null,
+    "coords": [
+      38.5225471,
+      -8.885382
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 9h-15h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap (nome e local), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Stefany Carol Beauty",
+    "slug": "stefany-carol-beauty-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Estrada de Santo Ovídio 172, 2910-190 Setúbal",
+    "codigo_postal": "2910-190",
+    "telefone": "+351 932 769 804",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5224482,
+      -8.8151298
+    ],
+    "horario": "Seg-Sex 10h-19h; Sáb 10h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/13978415905"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Alma Studio",
+    "slug": "alma-studio-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Acácio Barradas 8, 8-A a 8-C, 2900-197 Setúbal",
+    "codigo_postal": "2900-197",
+    "telefone": "+351 964 126 275",
+    "website": "https://almastudiosetubal.com/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.525688,
+      -8.8965062
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "almastudiosetubal.com (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Beauty & Hair Studio",
+    "slug": "beauty-hair-studio-setubal",
+    "city": "Setúbal",
+    "zone": null,
+    "morada": "Rua Camilo Castelo Branco 9C, 2910-449 Setúbal",
+    "codigo_postal": "2910-449",
+    "telefone": "+351 265 114 051",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.522521,
+      -8.8828444
+    ],
+    "horario": "Ter-Sáb 9h-13h e 14h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap (nome e local), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cidália Cabeleireiros (Évora Plaza)",
+    "slug": "cidalia-cabeleireiros-evora-plaza",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Évora Plaza, Rua Luís Adelino Fonseca 2, loja 0.30DA, 7005-345 Évora",
+    "codigo_postal": "7005-345",
+    "telefone": "+351 266 707 931",
+    "website": "https://www.cidalia-cabeleireiros.com/pt/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5493695,
+      -7.9050706
+    ],
+    "horario": "Seg-Dom 9h-22h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "cidalia-cabeleireiros.com (morada), consultado a 2026-12-12",
+      "evoraplaza.pt (telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Paula Caldeira Cabeleireiros",
+    "slug": "paula-caldeira-cabeleireiros-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua Marechal Costa Gomes 40, 7005-145 Évora",
+    "codigo_postal": "7005-145",
+    "telefone": "+351 266 742 951",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5589988,
+      -7.9205534
+    ],
+    "horario": "Ter-Sex 10h-20h; Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "codigopostal.ciberforma.pt (telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Otília Branco Cabeleireiros",
+    "slug": "otilia-branco-cabeleireiros-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Largo Principal 3A e B, 7005-226 Évora",
+    "codigo_postal": "7005-226",
+    "telefone": "+351 266 704 923",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Ot%C3%ADlia-Branco-Cabeleireiros-1408649882787500",
+    "coords": [
+      38.5695358,
+      -7.8963397
+    ],
+    "horario": "Ter-Sex 8h30-19h; Sáb 8h-17h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Diário do Sul (bairro Senhora da Saúde), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Mena Cabeleireiros",
+    "slug": "mena-cabeleireiros-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Travessa dos Arcos 1, 7000-647 Évora",
+    "codigo_postal": "7000-647",
+    "telefone": "+351 266 704 827",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5692931,
+      -7.9049453
+    ],
+    "horario": "Seg 9h-19h; Ter 14h-19h; Qua-Sex 9h-19h; Sáb 8h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/11175534037",
+      "L'Oréal Professionnel (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Joana Hair Artist",
+    "slug": "joana-hair-artist-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua Capitão Salgueiro Maia 5, r/c, 7000-253 Évora",
+    "codigo_postal": "7000-253",
+    "telefone": "+351 928 034 922",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5731302,
+      -7.9314521
+    ],
+    "horario": "Seg-Sex 9h-18h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Casamentos.pt (morada), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Carmo Cabeleireiros",
+    "slug": "carmo-cabeleireiros-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua Diogo do Couto 13, r/c esq., 7000-923 Évora",
+    "codigo_postal": "7000-923",
+    "telefone": "+351 266 736 017",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5769192,
+      -7.9215907
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 8h30-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "Opendi (telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Célia Cabeleireiro",
+    "slug": "celia-cabeleireiro-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua Dr. João Luís Vieira da Silva 10, 7000-737 Évora",
+    "codigo_postal": "7000-737",
+    "telefone": "+351 266 711 458",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.578054,
+      -7.9235886
+    ],
+    "horario": "Seg-Sex 9h-19h; Sáb 8h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/12964545231"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Jessica Camila Hair Designer",
+    "slug": "jessica-camila-hair-designer-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua Almada Negreiros 11, r/c esq., 7005-288 Évora",
+    "codigo_postal": "7005-288",
+    "telefone": "+351 967 693 782",
+    "website": "https://jessicacamilahair.lovable.app/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5634322,
+      -7.9208561
+    ],
+    "horario": "Seg-Sex 10h-19h; Sáb 10h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-12"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "jessicacamilahair.lovable.app (morada e telefone), consultado a 2026-12-12"
+    ],
+    "ultima_validacao": "2026-12-12",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Tânia Cabeleireiros",
+    "slug": "tania-cabeleireiros-evora",
+    "city": "Évora",
+    "zone": null,
+    "morada": "Rua de Serpa Pinto 102, 7000-537 Évora",
+    "codigo_postal": "7000-537",
+    "telefone": "+351 961 247 199",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      38.5704848,
+      -7.9139276
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-12)",
+      "OpenStreetMap node/6138804637 (morada e telefone)"
+    ],
+    "ultima_validacao": "2026-12-12",
     "status": "confirmado",
     "mostrar_no_mapa": true
   }

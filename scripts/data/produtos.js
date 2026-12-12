@@ -203,7 +203,7 @@ module.exports = [
   },
   {
     slug: "ghd-helios",
-    asin: "B084QXY478",
+    asin: "B084QXHHKZ",
     nome: "ghd Helios",
     categoria: "secadores",
     papel: "Para um brushing liso, de cabeleireiro",
@@ -218,7 +218,7 @@ module.exports = [
     ],
     compraSe: "secas o cabelo liso com escova redonda quase todos os dias e queres um secador de marca profissional, preciso e mais silencioso.",
     evitaSe: "tens caracóis e secas com difusor: não é indicado para isso. É um secador de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no.",
-    fonte: { data: "2026-11-29", vendedor: "Amazon" }
+    fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 12/12, vendedor e stock pela Creators API)" }
   },
   {
     slug: "revlon-uniqone-all-in-one",
@@ -1242,7 +1242,7 @@ module.exports = [
   // Fora: Dr. Althea 345, medicube Jelly Cream e Neutrogena Retinol Boost (revendedores); Effaclar H (tratamento da acne).
   {
     slug: "neutrogena-hydro-boost-gel-agua",
-    asin: "B01MF9YDQN",
+    asin: "B09653VXHC",
     nome: "Neutrogena Hydro Boost Gel de Água",
     categoria: "cremes-hidratantes",
     papel: "Leve e fresco, para todos os dias",
@@ -1255,7 +1255,7 @@ module.exports = [
     ],
     compraSe: "a tua pele é normal ou mista e queres um hidratante leve que se sinta fresco na pele.",
     evitaSe: "tens a pele seca que repuxa: um gel leve pode saber a pouco; aí, o [[la-roche-posay-nutritic-intense-rico|Nutritic Intense Rico]].",
-    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+    fonte: { data: "2026-12-02", vendedor: "Amazon (ASIN trocado a 12/12, vendedor e stock pela Creators API)" }
   },
   {
     slug: "cerave-oil-control-gel",

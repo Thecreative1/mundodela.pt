@@ -5,7 +5,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 **Onde está o quê:**
 - **Este ficheiro:** as regras, as decisões em vigor, o estado e a agenda. Lê-o inteiro.
 - **[`DIARIO.md`](DIARIO.md):** o histórico (27/11 a 10/12), com os números e as palavras do utilizador em cada decisão e os procedimentos detalhados. Consulta-o quando precisares de saber *porquê* ou *como se fez*. Entradas novas vão para o fim dele («Registo desde 10/12»). Quando uma entrada cria uma regra ou muda o estado, atualiza também este ficheiro.
-- **[`README.md`](README.md):** como o projeto funciona, comandos, tarefas comuns. **[`EDITORIAL.md`](EDITORIAL.md):** a constituição editorial (obrigatória antes de escrever). **[`PRODUCT.md`](PRODUCT.md):** público, tom, identidade e estratégia de crescimento.
+- **[`README.md`](README.md):** como o projeto funciona, comandos, tarefas comuns. **[`EDITORIAL.md`](EDITORIAL.md):** a constituição editorial (obrigatória antes de escrever). **[`PRODUCT.md`](PRODUCT.md):** público, tom, identidade e estratégia de crescimento. **[`DESIGN_INTELLIGENCE.md`](DESIGN_INTELLIGENCE.md):** regras de cor e design (obrigatório antes de qualquer mudança visual).
 - O que está **a negrito com data** é decisão do utilizador (o dono) e não se desfaz sem lhe perguntar.
 - O repositório é **público** (`Thecreative1/mundodela.pt`): este ficheiro, o diário e os scripts veem-se no GitHub. `radar/` e `trabalho/` estão no `.gitignore`.
 
@@ -13,6 +13,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Opinião franca em cada pedido (07/12).** Se uma proposta prejudicar a experiência, a marca ou o negócio, diz onde discordas, porquê e uma alternativa concreta, com números verificados quando os houver. Explica também porque concordas.
 - Responde sempre em **português europeu**. Ele decide depressa e responde com mensagens curtas ("Sim, faz", "Sim, publica"), às vezes só com capturas de ecrã ou abrindo a página certa no Chrome.
+- **Nada muda no visual sem o consultar (12/12).** Mostrar antes capturas das páginas reais; mudança com peso leva três alternativas ao lado da atual. As cores atuais ficam (decisão de 12/12).
 - **Publicar só com o "sim" dele** (commit + push = publicar). Mudanças com impacto na indexação (URLs, `<title>`, canonical, schema, sitemaps, links internos) → explicar o risco antes.
 - Contas no Chrome dele (Search Console, GoatCounter, Formspree, dominios.pt): usar com cuidado, sem mudar nada além do pedido. **A conta Formspree tem formulários de outros clientes** (AutoRetoma, Serifil, Registo Barbearia): o do Mundo Dela é o `meakeywl` "Mundo Dela · Contacto"; nunca usar outro ID.
 
@@ -118,6 +119,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `scripts/data/lastmod.json` | Hash e data de cada página indexável |
 | `scripts/lib/` | `layout.js` (cabeçalho, rodapé, `versao()`), `diretorio.js`, `contacto.js`, `amazon.js`, `imagens-editoriais.js` |
 | `scripts/check.js`, `scripts/validar-dados.js` | `npm test`; `npm run publicar` = portão antes de publicar |
+| `scripts/cor/` | Contraste WCAG AA da paleta e procura no dicionário de cores de Sanzo Wada (`contraste.js`; dados MIT) |
 | `scripts/ver-guia.js`, `scripts/ver-teste.js` | Um guia em texto simples para rever frase a frase; o que o teste responde a cada combinação |
 | `scripts/relatorio-semanal.js` | Relatório semanal (Search Console + GoatCounter pelas APIs): corre **só localmente** (repositório público), chaves em `trabalho/credenciais/`, saída em `radar/relatorios/<fim>.md`. `--fim AAAA-MM-DD`, `--dias N`, `--teste` (dados inventados) |
 | `scripts/titulos-amazon.js`, `scripts/fotos-amazon.js`, `scripts/indexnow.js` | Creators API (títulos e stock; fotos na publicação) e IndexNow |

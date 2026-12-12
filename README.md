@@ -63,7 +63,7 @@ scripts/data/   →   node scripts/build.js   →   site/   →   GitHub Pages (
 
 **Publicar = commit + push para `main`.** O workflow `.github/workflows/publicar.yml` volta a correr as verificações, junta as fotos da Amazon e publica **só a pasta `site/`**. O workflow não volta a gerar o site: publica o que está no commit, por isso corre o build e faz commit do `site/` antes do push.
 
-- O mesmo workflow volta a publicar **de 4 em 4 horas** para renovar as fotos da Amazon, porque as regras da Amazon só deixam guardar o endereço de uma foto durante 24 horas.
+- O mesmo workflow tenta **de hora a hora** e volta a publicar quando a última publicação tem mais de 4 horas, para renovar as fotos da Amazon, porque as regras da Amazon só deixam guardar o endereço de uma foto durante 24 horas.
 - Quando o sitemap muda, o workflow `indexnow.yml` avisa o Bing.
 - Para ver se a publicação correu: `gh run list --workflow publicar.yml`.
 - Para confirmar no ar sem a cache: `curl -s "https://mundodela.pt/<página>?nc=$(date +%s)"`.

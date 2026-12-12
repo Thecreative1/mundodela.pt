@@ -5,10 +5,13 @@
 #
 # Fotos dos produtos (02/12): depois da verificação, scripts/fotos-amazon.js pede as fotos à Creators API e
 # põe-nas no lugar que o build deixou. O endereço de uma foto só pode ser guardado até 24 horas (regras da
-# Amazon), por isso o site volta a ser publicado a cada 4 horas, com fotos frescas (05/12: era a cada 12 horas,
-# mas o GitHub atrasa ou salta execuções agendadas: a 04/12 a das 05:23 saiu às 14:02 e a de 05/12 não saiu;
-# de 4 em 4 horas, mesmo saltando várias, as fotos nunca passam das 24 horas). Sem credenciais ou sem
-# acesso à API, o site sai sem fotos (como antes) e o resumo do job diz porquê.
+# Amazon), por isso o site volta a ser publicado com fotos frescas. O GitHub atrasa ou salta execuções agendadas
+# (de 4 em 4 horas, só corria 1 ou 2 vezes por dia: a 05/12 houve 21 horas sem publicar), por isso desde 12/12
+# tenta de hora a hora e o job "decidir" só deixa publicar se a última publicação tiver mais de 4 horas ou se o
+# commit no ar não for o atual (o GitHub só guarda uma execução em espera: uma agendada pode ter tomado o lugar
+# de um push). Um push publica sempre. Se a consulta falhar, publica.
+# Testar a decisão: gh workflow run publicar.yml -f so_se_preciso=true
+# Sem credenciais ou sem acesso à API da Amazon, o site sai sem fotos (como antes) e o resumo do job diz porquê.
 # Nota: o GitHub desliga os horários de um repositório público ao fim de 60 dias sem commits.
 name: Publicar no GitHub Pages
 
@@ -16,8 +19,13 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "23 1,5,9,13,17,21 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      so_se_preciso:
+        description: "Decidir como no horário: só publicar se a última publicação tiver mais de 4 horas"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -31,7 +39,41 @@ concurrency:
 # Dois jobs, como no modelo do GitHub: com o envio e a publicação no mesmo job, o deploy-pages
 # às vezes ainda não via o artefacto ("No artifacts named github-pages", 2 vezes em 4 a 01/12).
 jobs:
+  decidir:
+    runs-on: ubuntu-latest
+    permissions:
+      deployments: read
+    outputs:
+      publicar: ${{ steps.ver.outputs.publicar }}
+    steps:
+      - id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          AGENDADA: ${{ github.event_name == 'schedule' || inputs.so_se_preciso == true }}
+          HORAS: 4
+        run: |
+          publicar=true
+          motivo="push ou pedido à mão"
+          if [ "$AGENDADA" = "true" ]; then
+            motivo="não foi possível ler a última publicação"
+            # A publicação mais recente que acabou bem (uma falhada não conta).
+            for d in $(gh api "repos/$REPO/deployments?environment=github-pages&per_page=10" -q '.[] | "\(.id),\(.sha)"' || true); do
+              quando=$(gh api "repos/$REPO/deployments/${d%%,*}/statuses" -q '[.[] | select(.state == "success")][0].created_at // empty' || true)
+              case "$quando" in 20??-??-??T*) ;; *) continue ;; esac # vazio ou uma mensagem de erro
+              minutos=$(( ($(date +%s) - $(date -d "$quando" +%s)) / 60 ))
+              motivo="última publicação há $minutos minutos ($quando)"
+              if [ "${d#*,}" != "$GITHUB_SHA" ]; then motivo="$motivo, de outro commit"
+              elif [ "$minutos" -lt $((HORAS * 60)) ]; then publicar=false; fi
+              break
+            done
+          fi
+          echo "publicar=$publicar" >> "$GITHUB_OUTPUT"
+          echo "Publicar: $publicar · $motivo" | tee -a "$GITHUB_STEP_SUMMARY"
+
   verificar:
+    needs: decidir
+    if: needs.decidir.outputs.publicar == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

@@ -5,7 +5,7 @@
  * Regras da Amazon (Associates Program IP License e páginas da Creators API, lidas a 02/12):
  *  - as fotos só podem vir da API e mostram-se a partir do endereço da Amazon (m.media-amazon.com):
  *    nunca descarregar nem guardar o ficheiro no site (o site dos homens fez isso e está marcado como risco);
- *  - o endereço só pode ser guardado até 24 horas: o workflow de publicação corre também a cada 12 horas;
+ *  - o endereço só pode ser guardado até 24 horas: o workflow de publicação volta a correr quando passam 4 horas;
  *  - cada foto leva à página do produto na Amazon; pode mudar de tamanho, mas não de proporção (sem cortes).
  *
  * Como funciona: o build deixa no HTML um comentário <!--foto-amazon:ASIN:tipo--> no lugar de cada foto

@@ -32,6 +32,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Sem frases negativas sobre o método** (27/11): nada de "não testamos" ou "não mostramos preços". Dizer o que fazemos ("nenhuma marca paga para aparecer aqui").
 - **Nunca "a página (da Amazon.es) não indica…"** (02/12). Dado em falta: não se fala dele (na tabela, "—"). Produto que não serve: "não é indicado para isso".
 - **Cartões escritos para a leitora** (02/12): o que o produto faz por ela e quando; números na ficha técnica dobrada; nada de "o mais comprado nas pesquisas da Amazon.es".
+- **Textos de abertura chiques, que convidam (12/12):** nada de explicar o método no topo das páginas ("confirmados um a um", "nenhuma marca ou salão paga para aparecer aqui", "onde fica aquém"). Isso fica na Sobre, na FAQ, no "Como escolhemos" e na nota do fundo.
 - **"Escolhidos a dedo"** nos textos de montra (01/12); a explicação do método fica no "Como escolhemos", na FAQ, no `llms.txt` e na Sobre.
 - **Só factos publicados pela marca**, com "segundo a <marca>" quando é dito por ela. Nada de benefícios, comparações ou superlativos sem fonte ("todas as marcas…", "o original", "tornou conhecido"). Nunca copiar descrições da Amazon. Cada produto tem "Compra este se / Evita este se" próprios.
 - **Saúde** (queda, caspa, couro cabeludo, coloração, alergias, gravidez, rosácea, acne, irritação forte): só factos do fabricante e remeter para médico ou dermatologista.
@@ -74,6 +75,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Nome e marca (29/11):** "Mundo Dela" no texto, "MundoDela" + `.pt` no logótipo (provisório). Cabeçalho e rodapé ameixa `#3A2227`. Sem marcações online, avaliações, favoritos nem contas.
 - **URLs do diretório por tipo (29/11):** `cabeleireiros/`, `cabeleireiros/{cidade}/`, `cabeleireiros/{slug}/`; tipos e temas futuros em `scripts/data/categorias.js` (manicure, estética, spas, maquilhagem). Tipo ou tema novo só com pesquisa e números mostrados primeiro.
+- **Mapa do diretório (12/12):** um só código para o hub e as cidades (`site/mapa-diretorio.js` e `.css`, dados nos `data-*` dos cartões, `dadosMapa` em `diretorio.js`). Cartão ameixa e dourado com o horário do momento, "Ver salão", "Ligar", "Como chegar" e setas para o salão mais próximo; no telemóvel encaixa no fundo do mapa. Desenho próprio, não copiado do site dos homens.
 - **Guias no telemóvel primeiro (09/12):** no design, os guias vêm antes da homepage. "Resposta rápida" logo a seguir à foto.
 - **Homepage (09/12):** "Os guias mais lidos" logo a seguir ao topo (`MAIS_LIDOS` no build, rever a 21/12); Natal como acima.
 - **Template editorial e redesign da revista (02–03/12):** aberturas em papel claro, índice "Neste guia", cartões com número, "Compra / Evita", "Ver preço na Amazon.es" e ficha dobrada. CSS e JS próprios (`revista.css`, `revista.js`, `rv-`).

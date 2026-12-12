@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="../../mulher.css?v=c4ca7afb" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../../mapa-diretorio.css?v=bb2d444b" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="../../mapa-diretorio.js?v=f9d87b4a"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cabeleireiros na Guarda","url":"https://mundodela.pt/cabeleireiros/guarda/","mainEntity":{"@type":"ItemList","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://mundodela.pt/cabeleireiros/cabeleireiro-morgado-guarda/","name":"Cabeleireiro Morgado"},{"@type":"ListItem","position":2,"url":"https://mundodela.pt/cabeleireiros/camila-pissarra-cabeleireira-guarda/","name":"Camila Pissarra Cabeleireira"},{"@type":"ListItem","position":3,"url":"https://mundodela.pt/cabeleireiros/charme-cabeleireiros-e-estetica-guarda/","name":"Charme Cabeleireiros e Estética"},{"@type":"ListItem","position":4,"url":"https://mundodela.pt/cabeleireiros/christinne-cabeleireiros-guarda/","name":"Christinne Cabeleireiros"},{"@type":"ListItem","position":5,"url":"https://mundodela.pt/cabeleireiros/lourdes-cabeleireiro-guarda/","name":"Lourdes Cabeleireiro"},{"@type":"ListItem","position":6,"url":"https://mundodela.pt/cabeleireiros/new-look-cabeleireiros-maria-da-luz-guarda/","name":"New Look Cabeleireiros - Maria da Luz"},{"@type":"ListItem","position":7,"url":"https://mundodela.pt/cabeleireiros/nova-geracao-guarda/","name":"Nova Geração"},{"@type":"ListItem","position":8,"url":"https://mundodela.pt/cabeleireiros/onda-flex-guarda/","name":"Onda Flex"},{"@type":"ListItem","position":9,"url":"https://mundodela.pt/cabeleireiros/regina-frias-nova-imagem-guarda/","name":"Regina Frias Nova Imagem"},{"@type":"ListItem","position":10,"url":"https://mundodela.pt/cabeleireiros/rosario-e-ze-manuel-cabeleireiros-guarda/","name":"Rosário e Zé Manuel Cabeleireiros"}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://mundodela.pt/"},{"@type":"ListItem","position":2,"name":"Cabeleireiros","item":"https://mundodela.pt/cabeleireiros/"},{"@type":"ListItem","position":3,"name":"Guarda","item":"https://mundodela.pt/cabeleireiros/guarda/"}]}</script>
   <script defer src="../../oc-analytics.js?v=15b5990e"></script>
@@ -36,124 +39,95 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../../">Início</a><span aria-hidden="true">›</span><a href="../../cabeleireiros/">Cabeleireiros</a><span aria-hidden="true">›</span><span aria-current="page">Guarda</span></nav>
     <p class="m-pagehead-eyebrow">Diretório · Guarda</p>
     <h1>Cabeleireiros na Guarda</h1>
-    <p class="m-pagehead-lead">10 salões de cabeleireiro na Guarda confirmados um a um, com morada, telefone e horário. Destes, 7 abrem ao sábado à tarde, 2 fecham à segunda-feira e 1 tem Instagram.</p>
+    <p class="m-pagehead-lead">Descobre 10 salões de cabeleireiro na Guarda, com morada, telefone e horário. Destes, 7 abrem ao sábado à tarde, 2 fecham à segunda-feira e 1 tem Instagram.</p>
     
     
   </div></div>
 </header>
-<div class="container m-hub">
-  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros na Guarda"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
-<script>
-window.addEventListener("load", function () {
-  var el = document.getElementById("mapa");
-  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[40.5374475,-7.2663602,"Rosário e Zé Manuel Cabeleireiros","../../cabeleireiros/rosario-e-ze-manuel-cabeleireiros-guarda/","Guarda","Continente",true],[40.5481465,-7.2500623,"Charme Cabeleireiros e Estética","../../cabeleireiros/charme-cabeleireiros-e-estetica-guarda/","Guarda","Continente",true],[40.5357899,-7.2632495,"New Look Cabeleireiros - Maria da Luz","../../cabeleireiros/new-look-cabeleireiros-maria-da-luz-guarda/","Guarda","Continente",true],[40.5405418,-7.2628084,"Camila Pissarra Cabeleireira","../../cabeleireiros/camila-pissarra-cabeleireira-guarda/","Guarda","Continente",true],[40.5387832,-7.2648153,"Onda Flex","../../cabeleireiros/onda-flex-guarda/","Guarda","Continente",false],[40.5524734,-7.232656,"Nova Geração","../../cabeleireiros/nova-geracao-guarda/","Guarda","Continente",false],[40.5390693,-7.2682993,"Christinne Cabeleireiros","../../cabeleireiros/christinne-cabeleireiros-guarda/","Guarda","Continente",false],[40.5508169,-7.2450362,"Regina Frias Nova Imagem","../../cabeleireiros/regina-frias-nova-imagem-guarda/","Guarda","Continente",false],[40.5459884,-7.2526975,"Lourdes Cabeleireiro","../../cabeleireiros/lourdes-cabeleireiro-guarda/","Guarda","Continente",false],[40.5401498,-7.2660386,"Cabeleireiro Morgado","../../cabeleireiros/cabeleireiro-morgado-guarda/","Guarda","Continente",false]];
-  var map = L.map(el, { scrollWheelZoom: false });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
-  }).addTo(map);
-  pts.forEach(function (p) {
-    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
-    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
-    m.bindPopup(d);
-  });
-  function verArea(area) {
-    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
-    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-  }
-  var atalhos = el.parentElement.querySelector("[data-map-areas]");
-  if (atalhos) {
-    atalhos.hidden = false;
-    atalhos.addEventListener("click", function (ev) {
-      var botao = ev.target.closest("[data-map-area]");
-      if (botao) verArea(botao.dataset.mapArea);
-    });
-  }
-  verArea("Portugal");
-});
-</script>
+<div class="container m-hub" data-mapa-saloes>
+  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros na Guarda"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
   <section class="m-section" aria-labelledby="lista">
     <h2 id="lista">Os 10 salões</h2>
-    <div class="m-salons m-salons--grid"><article class="m-salon">
+    <div class="m-salons m-salons--grid" data-lista-saloes><article class="m-salon" data-salao="Cabeleireiro Morgado" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5401498,-7.2660386" data-approximate="false" data-semana="09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/cabeleireiro-morgado-guarda/">Cabeleireiro Morgado</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua Dr. Manuel de Arriaga 25, 6300-701 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-13h e 15h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271211847" data-oc-click="phone" data-oc-slug="cabeleireiro-morgado-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-morgado-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271211847" data-oc-click="phone" data-oc-slug="cabeleireiro-morgado-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-morgado-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Cabeleireiro Morgado no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Camila Pissarra Cabeleireira" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5405418,-7.2628084" data-approximate="true" data-semana="|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-15:00|">
   <h3><a href="../../cabeleireiros/camila-pissarra-cabeleireira-guarda/">Camila Pissarra Cabeleireira</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Calouste Gulbenkian - Espaço BeUnique, 6300-670 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sex 9h-19h; Sáb 9h-15h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351966383255" data-oc-click="phone" data-oc-slug="camila-pissarra-cabeleireira-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/camila-pissarra-cabeleireira-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351966383255" data-oc-click="phone" data-oc-slug="camila-pissarra-cabeleireira-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/camila-pissarra-cabeleireira-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Camila Pissarra Cabeleireira no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Charme Cabeleireiros e Estética" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5481465,-7.2500623" data-approximate="true" data-semana="08:00-20:00|08:00-20:00|08:00-20:00|08:00-20:00|08:00-20:00|08:00-20:00|">
   <h3><a href="../../cabeleireiros/charme-cabeleireiros-e-estetica-guarda/">Charme Cabeleireiros e Estética</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Cidade de Salamanca 53 R/C Direito Frente, 6300-538 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 8h-20h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351924067060" data-oc-click="phone" data-oc-slug="charme-cabeleireiros-e-estetica-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/charme-cabeleireiros-e-estetica-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351924067060" data-oc-click="phone" data-oc-slug="charme-cabeleireiros-e-estetica-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/charme-cabeleireiros-e-estetica-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Charme Cabeleireiros e Estética no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Christinne Cabeleireiros" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5390693,-7.2682993" data-approximate="false" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-16:00|">
   <h3><a href="../../cabeleireiros/christinne-cabeleireiros-guarda/">Christinne Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua do Comércio 13, 6300-679 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-16h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271225119" data-oc-click="phone" data-oc-slug="christinne-cabeleireiros-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/christinne-cabeleireiros-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271225119" data-oc-click="phone" data-oc-slug="christinne-cabeleireiros-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/christinne-cabeleireiros-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Christinne Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Lourdes Cabeleireiro" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5459884,-7.2526975" data-approximate="false" data-semana="|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/lourdes-cabeleireiro-guarda/">Lourdes Cabeleireiro</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Avenida Cidade de Salamanca 18, r/c, 6300-538 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sex 9h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351962219287" data-oc-click="phone" data-oc-slug="lourdes-cabeleireiro-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/lourdes-cabeleireiro-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351962219287" data-oc-click="phone" data-oc-slug="lourdes-cabeleireiro-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/lourdes-cabeleireiro-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Lourdes Cabeleireiro no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="New Look Cabeleireiros - Maria da Luz" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5357899,-7.2632495" data-approximate="true" data-semana="08:30-18:00|08:30-18:00||08:30-18:00|08:30-18:00|08:00-18:00|">
   <h3><a href="../../cabeleireiros/new-look-cabeleireiros-maria-da-luz-guarda/">New Look Cabeleireiros - Maria da Luz</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Duque de Bragança - Edifício Liberal, 6300-665 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Ter 8h30-18h; Qui-Sex 8h30-18h; Sáb 8h-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271223563" data-oc-click="phone" data-oc-slug="new-look-cabeleireiros-maria-da-luz-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/new-look-cabeleireiros-maria-da-luz-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271223563" data-oc-click="phone" data-oc-slug="new-look-cabeleireiros-maria-da-luz-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/new-look-cabeleireiros-maria-da-luz-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver New Look Cabeleireiros - Maria da Luz no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Nova Geração" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5524734,-7.232656" data-approximate="false" data-semana="14:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|13:00-19:00|">
   <h3><a href="../../cabeleireiros/nova-geracao-guarda/">Nova Geração</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua da Treija, lote A4, 6300-805 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg 14h-19h; Ter-Sex 9h-19h; Sáb 13h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271238825" data-oc-click="phone" data-oc-slug="nova-geracao-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/nova-geracao-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271238825" data-oc-click="phone" data-oc-slug="nova-geracao-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/nova-geracao-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Nova Geração no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Onda Flex" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5387832,-7.2648153" data-approximate="false" data-semana="09:00-12:30,14:00-19:00|09:00-12:30,14:00-19:00|09:00-12:30,14:00-19:00|09:00-12:30,14:00-19:00|09:00-12:30,14:00-19:00|08:30-13:00,14:30-18:00|">
   <h3><a href="../../cabeleireiros/onda-flex-guarda/">Onda Flex</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua General Pinto Monteiro 5, r/c, 6300-713 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-12h30 e 14h-19h; Sáb 8h30-13h e 14h30-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271223318" data-oc-click="phone" data-oc-slug="onda-flex-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/onda-flex-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271223318" data-oc-click="phone" data-oc-slug="onda-flex-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/onda-flex-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Onda Flex no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Regina Frias Nova Imagem" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5508169,-7.2450362" data-approximate="false" data-semana="09:00-18:30|09:00-18:30||09:00-18:30|09:00-18:30|09:00-18:30|">
   <h3><a href="../../cabeleireiros/regina-frias-nova-imagem-guarda/">Regina Frias Nova Imagem</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Avenida da Estação 14, 6300-832 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Ter 9h-18h30; Qui-Sáb 9h-18h30</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351967427708" data-oc-click="phone" data-oc-slug="regina-frias-nova-imagem-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/regina-frias-nova-imagem-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351967427708" data-oc-click="phone" data-oc-slug="regina-frias-nova-imagem-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/regina-frias-nova-imagem-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Regina Frias Nova Imagem no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Rosário e Zé Manuel Cabeleireiros" data-city="Guarda" data-em="na Guarda" data-zone="" data-salon-region="Centro" data-coords="40.5374475,-7.2663602" data-approximate="true" data-semana="08:30-13:00,14:30-19:00|09:00-13:00,14:30-19:00|09:00-13:00,14:30-19:00|09:00-13:00,14:30-19:00|09:00-13:00,14:30-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/rosario-e-ze-manuel-cabeleireiros-guarda/">Rosário e Zé Manuel Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua Marquês de Pombal 61 1 frt, 6300-728 Guarda</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg 8h30-13h e 14h30-19h; Ter-Sex 9h-13h e 14h30-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271227377" data-oc-click="phone" data-oc-slug="rosario-e-ze-manuel-cabeleireiros-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/rosario-e-ze-manuel-cabeleireiros-guarda/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351271227377" data-oc-click="phone" data-oc-slug="rosario-e-ze-manuel-cabeleireiros-guarda">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/rosario-e-ze-manuel-cabeleireiros-guarda/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Rosário e Zé Manuel Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article></div>
   </section>
   
@@ -168,7 +142,7 @@ window.addEventListener("load", function () {
   </aside>
   <p class="m-source">Fichas confirmadas até 12 de dezembro de 2026. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>
-</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
+</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
 <script>
 (function () {
   var nav = document.querySelector(".nav"), toggle = document.querySelector("[data-nav-toggle]");

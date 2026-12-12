@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="../../mulher.css?v=c4ca7afb" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../../mapa-diretorio.css?v=bb2d444b" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="../../mapa-diretorio.js?v=f9d87b4a"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cabeleireiros em Elvas","url":"https://mundodela.pt/cabeleireiros/elvas/","mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://mundodela.pt/cabeleireiros/abel-cabeleireiros-elvas/","name":"Abel Cabeleireiros"},{"@type":"ListItem","position":2,"url":"https://mundodela.pt/cabeleireiros/beauty-for-you-elvas/","name":"Beauty for you"},{"@type":"ListItem","position":3,"url":"https://mundodela.pt/cabeleireiros/ines-canhao-hair-beauty-elvas/","name":"Inês Canhão Hair & Beauty"},{"@type":"ListItem","position":4,"url":"https://mundodela.pt/cabeleireiros/juliene-mota-cabeleireiro-elvas/","name":"Juliene Mota Cabeleireiro"},{"@type":"ListItem","position":5,"url":"https://mundodela.pt/cabeleireiros/lay-cabeleireiro-s-elvas/","name":"Lay Cabeleireiro's"},{"@type":"ListItem","position":6,"url":"https://mundodela.pt/cabeleireiros/lelliany-cabeleireiro-elvas/","name":"Lelliany Cabeleireiro"}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://mundodela.pt/"},{"@type":"ListItem","position":2,"name":"Cabeleireiros","item":"https://mundodela.pt/cabeleireiros/"},{"@type":"ListItem","position":3,"name":"Elvas","item":"https://mundodela.pt/cabeleireiros/elvas/"}]}</script>
   <script defer src="../../oc-analytics.js?v=15b5990e"></script>
@@ -36,92 +39,63 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../../">Início</a><span aria-hidden="true">›</span><a href="../../cabeleireiros/">Cabeleireiros</a><span aria-hidden="true">›</span><span aria-current="page">Elvas</span></nav>
     <p class="m-pagehead-eyebrow">Diretório · Elvas</p>
     <h1>Cabeleireiros em Elvas</h1>
-    <p class="m-pagehead-lead">6 salões de cabeleireiro em Elvas confirmados um a um, com morada, telefone e horário. Destes, 1 abre ao sábado à tarde e 1 fecha à segunda-feira.</p>
+    <p class="m-pagehead-lead">Descobre 6 salões de cabeleireiro em Elvas, com morada, telefone e horário. Destes, 1 abre ao sábado à tarde e 1 fecha à segunda-feira.</p>
     
     
   </div></div>
 </header>
-<div class="container m-hub">
-  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros em Elvas"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
-<script>
-window.addEventListener("load", function () {
-  var el = document.getElementById("mapa");
-  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[38.8766485,-7.1595698,"Beauty for you","../../cabeleireiros/beauty-for-you-elvas/","Elvas","Continente",true],[38.8782014,-7.1629716,"Abel Cabeleireiros","../../cabeleireiros/abel-cabeleireiros-elvas/","Elvas","Continente",true],[38.8695643,-7.1622291,"Inês Canhão Hair & Beauty","../../cabeleireiros/ines-canhao-hair-beauty-elvas/","Elvas","Continente",true],[38.8791237,-7.1657588,"Juliene Mota Cabeleireiro","../../cabeleireiros/juliene-mota-cabeleireiro-elvas/","Elvas","Continente",false],[38.8776843,-7.1622977,"Lay Cabeleireiro's","../../cabeleireiros/lay-cabeleireiro-s-elvas/","Elvas","Continente",false],[38.8792618,-7.1653435,"Lelliany Cabeleireiro","../../cabeleireiros/lelliany-cabeleireiro-elvas/","Elvas","Continente",false]];
-  var map = L.map(el, { scrollWheelZoom: false });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
-  }).addTo(map);
-  pts.forEach(function (p) {
-    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
-    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
-    m.bindPopup(d);
-  });
-  function verArea(area) {
-    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
-    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-  }
-  var atalhos = el.parentElement.querySelector("[data-map-areas]");
-  if (atalhos) {
-    atalhos.hidden = false;
-    atalhos.addEventListener("click", function (ev) {
-      var botao = ev.target.closest("[data-map-area]");
-      if (botao) verArea(botao.dataset.mapArea);
-    });
-  }
-  verArea("Portugal");
-});
-</script>
+<div class="container m-hub" data-mapa-saloes>
+  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros em Elvas"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
   <section class="m-section" aria-labelledby="lista">
     <h2 id="lista">Os 6 salões</h2>
-    <div class="m-salons m-salons--grid"><article class="m-salon">
+    <div class="m-salons m-salons--grid" data-lista-saloes><article class="m-salon" data-salao="Abel Cabeleireiros" data-city="Elvas" data-em="em Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8782014,-7.1629716" data-approximate="true" data-semana="10:00-19:00|10:00-19:00|10:00-19:00|10:00-19:00|10:00-19:00|10:00-13:00|">
   <h3><a href="../../cabeleireiros/abel-cabeleireiros-elvas/">Abel Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. de Alcamim 61a 7350, 7350-074 Elvas</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 10h-19h; Sáb 10h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351268621191" data-oc-click="phone" data-oc-slug="abel-cabeleireiros-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/abel-cabeleireiros-elvas/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351268621191" data-oc-click="phone" data-oc-slug="abel-cabeleireiros-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/abel-cabeleireiros-elvas/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Abel Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Beauty for you" data-city="Elvas" data-em="em Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8766485,-7.1595698" data-approximate="true" data-semana="|10:00-19:00|10:00-19:00|10:00-19:00|10:00-19:00|08:00-13:00|">
   <h3><a href="../../cabeleireiros/beauty-for-you-elvas/">Beauty for you</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. do Rossio do Meio 7350, 7350-135 Elvas</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sex 10h-19h; Sáb 8h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351938343829" data-oc-click="phone" data-oc-slug="beauty-for-you-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/beauty-for-you-elvas/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351938343829" data-oc-click="phone" data-oc-slug="beauty-for-you-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/beauty-for-you-elvas/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Beauty for you no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Inês Canhão Hair &amp; Beauty" data-city="Elvas" data-em="em Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8695643,-7.1622291" data-approximate="true" data-semana="09:00-18:00|09:00-18:00|09:00-18:00|09:00-18:00|09:00-18:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/ines-canhao-hair-beauty-elvas/">Inês Canhão Hair &amp; Beauty</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua Dom Augusto Eduardo Nunes, 7350-128 Elvas</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-18h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351963432070" data-oc-click="phone" data-oc-slug="ines-canhao-hair-beauty-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/ines-canhao-hair-beauty-elvas/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351963432070" data-oc-click="phone" data-oc-slug="ines-canhao-hair-beauty-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/ines-canhao-hair-beauty-elvas/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Inês Canhão Hair &amp; Beauty no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Juliene Mota Cabeleireiro" data-city="Elvas" data-em="em Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8791237,-7.1657588" data-approximate="false" data-semana="09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00,15:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/juliene-mota-cabeleireiro-elvas/">Juliene Mota Cabeleireiro</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua Alferes C. Pinto 4, 7350-137 Elvas</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-13h e 15h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969013710" data-oc-click="phone" data-oc-slug="juliene-mota-cabeleireiro-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/juliene-mota-cabeleireiro-elvas/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969013710" data-oc-click="phone" data-oc-slug="juliene-mota-cabeleireiro-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/juliene-mota-cabeleireiro-elvas/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Juliene Mota Cabeleireiro no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Lay Cabeleireiro's" data-city="Elvas" data-em="em Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8776843,-7.1622977" data-approximate="false" data-semana="09:00-12:00,14:00-19:00|09:00-12:00,14:00-19:00|09:00-12:00,14:00-19:00|09:00-12:00,14:00-19:00|09:00-12:00,14:00-19:00|09:00-12:00|">
   <h3><a href="../../cabeleireiros/lay-cabeleireiro-s-elvas/">Lay Cabeleireiro's</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Avenida de São Domingos, loja 4, 7350-075 Elvas</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-12h e 14h-19h; Sáb 9h-12h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351966215163" data-oc-click="phone" data-oc-slug="lay-cabeleireiro-s-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/lay-cabeleireiro-s-elvas/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351966215163" data-oc-click="phone" data-oc-slug="lay-cabeleireiro-s-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/lay-cabeleireiro-s-elvas/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Lay Cabeleireiro's no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Lelliany Cabeleireiro" data-city="Elvas" data-em="em Elvas" data-zone="" data-salon-region="Alentejo" data-coords="38.8792618,-7.1653435" data-approximate="false" data-semana="09:00-20:00|09:00-20:00|09:00-20:00|09:00-20:00|09:00-20:00|09:00-16:00|">
   <h3><a href="../../cabeleireiros/lelliany-cabeleireiro-elvas/">Lelliany Cabeleireiro</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua de Évora 2, r/c, 7350-253 Elvas</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-20h; Sáb 9h-16h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351960318873" data-oc-click="phone" data-oc-slug="lelliany-cabeleireiro-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/lelliany-cabeleireiro-elvas/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351960318873" data-oc-click="phone" data-oc-slug="lelliany-cabeleireiro-elvas">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/lelliany-cabeleireiro-elvas/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Lelliany Cabeleireiro no mapa" hidden>No mapa</button></div>
 </article></div>
   </section>
   
@@ -136,7 +110,7 @@ window.addEventListener("load", function () {
   </aside>
   <p class="m-source">Fichas confirmadas até 12 de dezembro de 2026. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>
-</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
+</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
 <script>
 (function () {
   var nav = document.querySelector(".nav"), toggle = document.querySelector("[data-nav-toggle]");

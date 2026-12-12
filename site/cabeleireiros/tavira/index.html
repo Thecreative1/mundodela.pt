@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="../../mulher.css?v=c4ca7afb" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../../mapa-diretorio.css?v=bb2d444b" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="../../mapa-diretorio.js?v=f9d87b4a"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cabeleireiros em Tavira","url":"https://mundodela.pt/cabeleireiros/tavira/","mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://mundodela.pt/cabeleireiros/adriana-revez-hairstylist-tavira/","name":"Adriana Revez Hairstylist"},{"@type":"ListItem","position":2,"url":"https://mundodela.pt/cabeleireiros/beauty-brasil-cabeleireiros-sil-gomes-tavira/","name":"Beauty Brasil Cabeleireiros / Sil Gomes"},{"@type":"ListItem","position":3,"url":"https://mundodela.pt/cabeleireiros/hair-and-beauty-at-cara-tavira/","name":"Hair and beauty at Cara"},{"@type":"ListItem","position":4,"url":"https://mundodela.pt/cabeleireiros/rui-barros-cabeleireiros-tavira/","name":"Rui Barros Cabeleireiros"},{"@type":"ListItem","position":5,"url":"https://mundodela.pt/cabeleireiros/tania-nascimento-hair-concept-tavira/","name":"Tânia Nascimento Hair Concept"},{"@type":"ListItem","position":6,"url":"https://mundodela.pt/cabeleireiros/viviane-cabeleireiros-e-estetica-tavira/","name":"Viviane cabeleireiros e estética"}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://mundodela.pt/"},{"@type":"ListItem","position":2,"name":"Cabeleireiros","item":"https://mundodela.pt/cabeleireiros/"},{"@type":"ListItem","position":3,"name":"Tavira","item":"https://mundodela.pt/cabeleireiros/tavira/"}]}</script>
   <script defer src="../../oc-analytics.js?v=15b5990e"></script>
@@ -36,92 +39,63 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../../">Início</a><span aria-hidden="true">›</span><a href="../../cabeleireiros/">Cabeleireiros</a><span aria-hidden="true">›</span><span aria-current="page">Tavira</span></nav>
     <p class="m-pagehead-eyebrow">Diretório · Tavira</p>
     <h1>Cabeleireiros em Tavira</h1>
-    <p class="m-pagehead-lead">6 salões de cabeleireiro em Tavira confirmados um a um, com morada, telefone e horário. Destes, 4 abrem ao sábado à tarde, 4 fecham à segunda-feira e 1 tem Instagram.</p>
+    <p class="m-pagehead-lead">Descobre 6 salões de cabeleireiro em Tavira, com morada, telefone e horário. Destes, 4 abrem ao sábado à tarde, 4 fecham à segunda-feira e 1 tem Instagram.</p>
     
     
   </div></div>
 </header>
-<div class="container m-hub">
-  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros em Tavira"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
-<script>
-window.addEventListener("load", function () {
-  var el = document.getElementById("mapa");
-  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[37.1298457,-7.6514113,"Adriana Revez Hairstylist","../../cabeleireiros/adriana-revez-hairstylist-tavira/","Hotel Maria Nova","Continente",true],[37.131876,-7.6478703,"Beauty Brasil Cabeleireiros / Sil Gomes","../../cabeleireiros/beauty-brasil-cabeleireiros-sil-gomes-tavira/","Tavira","Continente",true],[37.1280587,-7.6439379,"Tânia Nascimento Hair Concept","../../cabeleireiros/tania-nascimento-hair-concept-tavira/","Tavira","Continente",true],[37.123462,-7.6516195,"Rui Barros Cabeleireiros","../../cabeleireiros/rui-barros-cabeleireiros-tavira/","Tavira","Continente",true],[37.1219581,-7.6536881,"Hair and beauty at Cara","../../cabeleireiros/hair-and-beauty-at-cara-tavira/","Tavira","Continente",true],[37.1322346,-7.644381,"Viviane cabeleireiros e estética","../../cabeleireiros/viviane-cabeleireiros-e-estetica-tavira/","Tavira","Continente",true]];
-  var map = L.map(el, { scrollWheelZoom: false });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
-  }).addTo(map);
-  pts.forEach(function (p) {
-    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
-    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
-    m.bindPopup(d);
-  });
-  function verArea(area) {
-    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
-    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-  }
-  var atalhos = el.parentElement.querySelector("[data-map-areas]");
-  if (atalhos) {
-    atalhos.hidden = false;
-    atalhos.addEventListener("click", function (ev) {
-      var botao = ev.target.closest("[data-map-area]");
-      if (botao) verArea(botao.dataset.mapArea);
-    });
-  }
-  verArea("Portugal");
-});
-</script>
+<div class="container m-hub" data-mapa-saloes>
+  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros em Tavira"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
   <section class="m-section" aria-labelledby="lista">
     <h2 id="lista">Os 6 salões</h2>
-    <div class="m-salons m-salons--grid"><article class="m-salon">
+    <div class="m-salons m-salons--grid" data-lista-saloes><article class="m-salon" data-salao="Adriana Revez Hairstylist" data-city="Tavira" data-em="em Tavira" data-zone="Hotel Maria Nova" data-salon-region="Algarve" data-coords="37.1298457,-7.6514113" data-approximate="true" data-semana="|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|">
   <h3><a href="../../cabeleireiros/adriana-revez-hairstylist-tavira/">Adriana Revez Hairstylist</a></h3>
   <p class="m-salon-zone">Hotel Maria Nova</p>
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Hotel Maria Nova, R. António Pinheiro 17, 8800-439 Tavira</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sáb 9h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351913145997" data-oc-click="phone" data-oc-slug="adriana-revez-hairstylist-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/adriana-revez-hairstylist-tavira/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351913145997" data-oc-click="phone" data-oc-slug="adriana-revez-hairstylist-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/adriana-revez-hairstylist-tavira/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Adriana Revez Hairstylist no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Beauty Brasil Cabeleireiros / Sil Gomes" data-city="Tavira" data-em="em Tavira" data-zone="" data-salon-region="Algarve" data-coords="37.131876,-7.6478703" data-approximate="true" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00||">
   <h3><a href="../../cabeleireiros/beauty-brasil-cabeleireiros-sil-gomes-tavira/">Beauty Brasil Cabeleireiros / Sil Gomes</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Álvaro de Campos 11A, 8800-363 Tavira</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351927558647" data-oc-click="phone" data-oc-slug="beauty-brasil-cabeleireiros-sil-gomes-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/beauty-brasil-cabeleireiros-sil-gomes-tavira/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351927558647" data-oc-click="phone" data-oc-slug="beauty-brasil-cabeleireiros-sil-gomes-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/beauty-brasil-cabeleireiros-sil-gomes-tavira/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Beauty Brasil Cabeleireiros / Sil Gomes no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Hair and beauty at Cara" data-city="Tavira" data-em="em Tavira" data-zone="" data-salon-region="Algarve" data-coords="37.1219581,-7.6536881" data-approximate="true" data-semana="09:00-17:00|09:00-17:00|09:00-17:00|09:00-17:00|09:00-17:00||">
   <h3><a href="../../cabeleireiros/hair-and-beauty-at-cara-tavira/">Hair and beauty at Cara</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Dr. Mateus Teixeira de Azevedo 86r/c, 8800-379 Tavira</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-17h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351964456228" data-oc-click="phone" data-oc-slug="hair-and-beauty-at-cara-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/hair-and-beauty-at-cara-tavira/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351964456228" data-oc-click="phone" data-oc-slug="hair-and-beauty-at-cara-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/hair-and-beauty-at-cara-tavira/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Hair and beauty at Cara no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Rui Barros Cabeleireiros" data-city="Tavira" data-em="em Tavira" data-zone="" data-salon-region="Algarve" data-coords="37.123462,-7.6516195" data-approximate="true" data-semana="|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|">
   <h3><a href="../../cabeleireiros/rui-barros-cabeleireiros-tavira/">Rui Barros Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Tv. Zacarias Guerreiro Nr 16, 8800-740 Tavira</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sáb 9h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351281023636" data-oc-click="phone" data-oc-slug="rui-barros-cabeleireiros-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/rui-barros-cabeleireiros-tavira/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351281023636" data-oc-click="phone" data-oc-slug="rui-barros-cabeleireiros-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/rui-barros-cabeleireiros-tavira/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Rui Barros Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Tânia Nascimento Hair Concept" data-city="Tavira" data-em="em Tavira" data-zone="" data-salon-region="Algarve" data-coords="37.1280587,-7.6439379" data-approximate="true" data-semana="|09:30-18:00|09:30-18:00|09:30-18:00|09:30-18:00|09:30-18:00|">
   <h3><a href="../../cabeleireiros/tania-nascimento-hair-concept-tavira/">Tânia Nascimento Hair Concept</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. José Joaquim Jara n°92A, 8800-353 Tavira</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sáb 9h30-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351967824242" data-oc-click="phone" data-oc-slug="tania-nascimento-hair-concept-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/tania-nascimento-hair-concept-tavira/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351967824242" data-oc-click="phone" data-oc-slug="tania-nascimento-hair-concept-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/tania-nascimento-hair-concept-tavira/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Tânia Nascimento Hair Concept no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Viviane cabeleireiros e estética" data-city="Tavira" data-em="em Tavira" data-zone="" data-salon-region="Algarve" data-coords="37.1322346,-7.644381" data-approximate="true" data-semana="|09:30-19:00|09:30-19:00|09:30-19:00|09:30-19:00|09:30-19:00|">
   <h3><a href="../../cabeleireiros/viviane-cabeleireiros-e-estetica-tavira/">Viviane cabeleireiros e estética</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Av. Dr. Eduardo Mansinho 21 A, 8800-301 Tavira</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Ter-Sáb 9h30-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351965087643" data-oc-click="phone" data-oc-slug="viviane-cabeleireiros-e-estetica-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/viviane-cabeleireiros-e-estetica-tavira/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351965087643" data-oc-click="phone" data-oc-slug="viviane-cabeleireiros-e-estetica-tavira">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/viviane-cabeleireiros-e-estetica-tavira/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Viviane cabeleireiros e estética no mapa" hidden>No mapa</button></div>
 </article></div>
   </section>
   
@@ -136,7 +110,7 @@ window.addEventListener("load", function () {
   </aside>
   <p class="m-source">Fichas confirmadas até 5 de dezembro de 2026. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>
-</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
+</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
 <script>
 (function () {
   var nav = document.querySelector(".nav"), toggle = document.querySelector("[data-nav-toggle]");

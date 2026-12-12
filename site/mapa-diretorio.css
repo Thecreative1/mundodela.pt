@@ -20,16 +20,9 @@
 }
 .m-explore-regions { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 20px; }
 .m-explore button { cursor: pointer; }
-.m-explore [aria-pressed="true"], .m-explore-cluster, .m-explore-pin { background: #8e3f43; color: #fdf8f5; }
-.m-explore-cluster, .m-explore-pin {
-  display: grid;
-  place-content: center;
-  border: 2px solid #fdf8f5;
-  border-radius: 50%;
-  box-shadow: 0 0 0 2px #8e3f43;
-  font-size: 15px;
-  font-weight: 700;
-}
+/* Regioes: so a escolhida fica cheia. */
+.m-explore-regions .m-chip { background: transparent; color: var(--green-primary) !important; border: 1px solid var(--border-strong); }
+.m-explore-regions .m-chip[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: var(--on-plum) !important; }
 .m-explore-list {
   list-style: none;
   padding: 0;
@@ -39,12 +32,10 @@
   border-top: 1px solid var(--border-soft);
   padding: 12px 0;
 }
-.m-explore-list .m-salon { border: 0; padding: 0; background: transparent; }
-.m-explore-list [data-show-marker] { margin-top: 8px; }
+.m-explore-list .m-salon, .m-explore-list .m-salon:hover { border: 0; padding: 0; background: transparent; box-shadow: none; border-radius: 0; }
 .m-explore [hidden] { display: none; }
-.m-explore-map .m-map { height: 610px; }
 .m-explore:has([data-explore-controls]:not([hidden])) .m-explore-list {
-  max-height: 410px;
+  max-height: 400px;
   overflow-y: auto;
   scrollbar-gutter: stable;
 }
@@ -53,8 +44,94 @@
 .m-explore-city-group summary { padding: 14px 0; font-weight: 700; cursor: pointer; }
 .m-explore-city-group summary span { margin-inline-start: 8px; color: var(--muted-soft); font-weight: 400; }
 .m-explore-city-group .m-cards { margin: 4px 0 16px; }
+#explorar { scroll-margin-top: 96px; }
+.m-explore-list li { transition: background-color 0.2s ease; }
+.m-explore-list li.is-active { background: var(--bg-surface); box-shadow: inset 3px 0 0 var(--gold-soft); padding-inline: 14px 8px; }
+.m-salon.is-active { border-color: var(--gold-soft); box-shadow: 0 0 0 1px var(--gold-soft), 0 18px 40px rgba(42, 28, 24, 0.12); }
+
+/* Mapa: mosaicos em tons quentes, para os saloes sobressairem. */
+[data-mapa-saloes] .m-map { position: relative; height: 480px; background: #efe6de; font-family: inherit; }
+.m-explore.m-explore .m-map { height: 620px; }
+[data-mapa-saloes] .leaflet-tile-pane { filter: sepia(0.34) saturate(0.7) brightness(0.97); }
+[data-mapa-saloes] .leaflet-bar { border: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 18px rgba(42, 28, 24, 0.2); }
+[data-mapa-saloes] .leaflet-bar a { width: 40px; height: 40px; line-height: 40px; color: var(--plum); background: var(--bg-surface); border-color: var(--border-soft); }
+[data-mapa-saloes] .leaflet-bar a:hover { background: var(--rose-soft); }
+
+.m-mappin svg { display: block; overflow: visible; transform-origin: 50% 100%; transition: transform 0.2s ease; filter: drop-shadow(0 3px 4px rgba(42, 28, 24, 0.32)); }
+.m-mappin path { fill: #8e3f43; stroke: #fdf8f5; stroke-width: 2; transition: fill 0.2s ease; }
+.m-mappin circle { fill: #fdf8f5; }
+.m-mappin:hover svg, .m-mappin.is-hover svg { transform: scale(1.18); }
+.m-mappin.is-active svg { transform: scale(1.3); }
+.m-mappin.is-active path { fill: #3a2227; stroke: #d8b77e; }
+.m-mappin.is-active circle { fill: #d8b77e; }
+.m-mappin:focus-visible, .m-mapgroup:focus-visible { outline: 3px solid #3a2227; outline-offset: 3px; border-radius: 12px; }
+.m-mapgroup { display: grid; place-items: center; }
+.m-mapgroup span {
+  display: grid; place-items: center; box-sizing: border-box; width: 44px; height: 44px; border-radius: 50%;
+  background: #3a2227; color: #fbf6f2; border: 2px solid #d8b77e;
+  box-shadow: 0 0 0 4px rgba(253, 248, 245, 0.82), 0 8px 18px rgba(42, 28, 24, 0.28);
+  font-size: 15px; font-weight: 700; line-height: 1; transition: transform 0.2s ease;
+}
+.m-mapgroup:hover span, .m-mapgroup.is-hover span { transform: scale(1.1); }
+
+/* Cartao do salao: balao no computador, encaixado no fundo do mapa no telemovel. */
+.m-mapcard { font-family: inherit; color: var(--text-main); background: var(--bg-surface); border-radius: 20px; overflow: hidden; }
+.m-mapcard p { margin: 0; }
+.m-mapcard-head { padding: 16px 48px 14px 18px; background: var(--plum); border-bottom: 2px solid var(--gold-soft); }
+.m-mapcard .m-mapcard-place { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold-on-plum); margin-bottom: 4px; }
+.m-mapcard .m-mapcard-name { font-family: "Playfair Display", Georgia, serif; font-size: 1.22rem; font-weight: 600; line-height: 1.2; }
+.m-mapcard .m-mapcard-name a { color: var(--on-plum); text-decoration: none; }
+.m-mapcard .m-mapcard-name a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.m-mapcard-body { padding: 14px 18px 16px; }
+.m-mapcard .m-mapcard-state { position: relative; padding-left: 18px; line-height: 1.4; }
+.m-mapcard-state::before { content: ""; position: absolute; left: 0; top: 6px; width: 9px; height: 9px; border-radius: 50%; background: #a08d85; }
+.m-mapcard-state.is-open::before { background: #3d7a55; box-shadow: 0 0 0 3px rgba(61, 122, 85, 0.18); }
+.m-mapcard-state strong { display: block; font-size: 0.95rem; }
+.m-mapcard-state.is-open strong { color: #2c6344; }
+.m-mapcard-state span { display: block; font-size: 0.8rem; color: var(--text-secondary); }
+.m-mapcard .m-mapcard-address { margin: 10px 0 14px; font-size: 0.86rem; line-height: 1.45; color: var(--text-secondary); }
+.m-mapcard-actions { display: flex; gap: 6px; }
+.m-mapcard-actions a {
+  flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px 10px;
+  border: 1px solid var(--border-strong); border-radius: 999px; white-space: nowrap;
+  font-size: 0.82rem; font-weight: 700; text-decoration: none; color: var(--green-primary);
+}
+.m-mapcard-actions a:hover { background: var(--rose-soft); }
+.m-mapcard-actions a.is-main { background: var(--green-primary); border-color: var(--green-primary); color: #fff; }
+.m-mapcard-actions a.is-main:hover { background: var(--green-hover); }
+.m-mapcard-nav { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-soft); padding: 4px 8px; font-size: 0.8rem; color: var(--text-secondary); }
+.m-mapcard-nav button { width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--green-primary); font: 400 1.7rem/1 Georgia, serif; cursor: pointer; }
+.m-mapcard-nav button:hover { background: var(--rose-soft); }
+.m-mapcard a:focus-visible, .m-mapcard button:focus-visible, .m-mapcard-close:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
+
+.m-mappop .leaflet-popup-content-wrapper { padding: 0; border-radius: 20px; background: var(--bg-surface); box-shadow: 0 22px 50px rgba(42, 28, 24, 0.3); }
+.m-mappop .leaflet-popup-content { margin: 0; font: inherit; line-height: 1.5; }
+.m-mappop .leaflet-popup-tip { background: var(--bg-surface); box-shadow: none; }
+.m-mappop.leaflet-popup a.leaflet-popup-close-button, .m-mapcard-close {
+  position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%;
+  display: grid; place-items: center; background: transparent; color: var(--on-plum); font: 400 1.5rem/1 Georgia, serif; cursor: pointer;
+}
+.m-mappop.leaflet-popup a.leaflet-popup-close-button:hover, .m-mapcard-close:hover { background: rgba(251, 246, 242, 0.16); color: var(--on-plum); }
+.m-mapdock { position: absolute; z-index: 1100; left: 10px; right: 10px; bottom: 10px; cursor: auto; border-radius: 20px; box-shadow: 0 18px 44px rgba(42, 28, 24, 0.36); }
+.m-mapdock[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .m-mappin svg, .m-mappin path, .m-mapgroup span { transition: none; } }
+
 @media (max-width: 760px) {
-  .m-explore { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .m-explore-map .m-map { height: 370px; }
-  .m-explore:has([data-explore-controls]:not([hidden])) .m-explore-list { max-height: 290px; }
+  /* Telemovel: pesquisa, mapa e so depois a lista. */
+  .m-explore { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .m-explore-panel { display: contents; }
+  .m-explore-panel > [data-explore-controls] { order: -2; }
+  .m-explore-map { order: -1; margin-bottom: 22px; }
+  [data-mapa-saloes] .m-map, .m-explore.m-explore .m-map { height: 500px; max-height: 78vh; min-height: 430px; }
+  .m-explore:has([data-explore-controls]:not([hidden])) .m-explore-list { max-height: 480px; }
+  .m-explore-search .btn { flex: 0 0 auto; width: auto; min-height: 44px; padding: 8px 20px; }
+  .m-explore-regions { flex-wrap: nowrap; overflow-x: auto; margin: 10px -16px 16px; padding: 4px 16px; scrollbar-width: none; }
+  .m-explore-regions::-webkit-scrollbar { display: none; }
+  .m-explore-regions .m-chip { flex: 0 0 auto; min-height: 44px; }
+  /* Com o cartao aberto, os creditos do mapa ficam so na linha por baixo. */
+  .m-map:has(.m-mapdock:not([hidden])) .leaflet-control-attribution { visibility: hidden; }
+  .m-mapcard-head { padding: 12px 46px 11px 16px; }
+  .m-mapcard-body { padding: 12px 16px 12px; }
+  .m-mapcard .m-mapcard-address { margin: 7px 0 11px; }
+  .m-mapcard-nav { padding: 0 8px; }
 }

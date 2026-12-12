@@ -936,7 +936,7 @@ write("revista/index.html", page({
       <h1 class="rv-mast-title">${esc(tituloRevista[0])}<em>${esc(tituloRevista[1])}</em></h1>
     </div>
     <div class="rv-mast-aside">
-      <p class="rv-mast-lead">Para decidires o que comprar e como usar, com o que cada opção faz bem e onde fica aquém.</p>
+      <p class="rv-mast-lead">Cabelo, pele, unhas e maquilhagem, explicados com calma, para escolheres bem e usares melhor.</p>
       <p class="rv-mast-meta">${nGuias(ARTIGOS.length)}${SEP}atualizada a ${dataPt(revistaAtualizada)}</p>
     </div>
   </div>${temasRevista.length > 1 ? `
@@ -1198,7 +1198,7 @@ write("index.html", page({
     <div class="m-home-hero-copy">
       <p class="m-home-eyebrow">Cabeleireiros, revista e loja</p>
       <h1 id="m-hero-title">Descobre, inspira-te e <em>cuida de ti</em></h1>
-      <p class="m-home-lead">Cabeleireiros confirmados um a um, guias práticos e produtos escolhidos a dedo para ti. Nenhuma marca ou salão paga para aparecer aqui.</p>
+      <p class="m-home-lead">O cabeleireiro perto de ti, a rotina que te assenta bem e os produtos certos para o teu toucador.</p>
       <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
         <label class="sr-only" for="m-q">Procura uma cidade, um salão, um produto ou um guia</label>
         <span class="m-search-icon">${ICONE_LUPA}</span>
@@ -1221,7 +1221,7 @@ write("index.html", page({
         <span class="m-home-feature-body">
           <span class="m-home-feature-tag">${guiaNatal ? "Guia de Natal" : "Guia em destaque"}</span>
           <strong>${esc(guiaDestaque.h1)}</strong>
-          <span>${guiaNatal ? `${guiaDestaque.escolhas.length} ideias de prendas, com o que cada uma faz bem e onde fica aquém.` : `${guiaDestaque.escolhas.length} escolhas, com o que cada uma faz bem e onde fica aquém.`}</span>
+          <span>${guiaNatal ? `${guiaDestaque.escolhas.length} presentes de beleza para surpreender quem gosta de se cuidar.` : `${guiaDestaque.escolhas.length} escolhas para encontrares a tua.`}</span>
         </span>
       </a>` : ""}
     </div>
@@ -1246,7 +1246,7 @@ ${maisLidos.map((a) => `    <article class="m-story">
     <article class="m-pillar">
       <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">01</span><span class="m-tag">Diretório</span></p>
       <h2>Cabeleireiros perto de ti</h2>
-      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, confirmados um a um. Vê a morada de cada salão e consulta o telefone e o horário quando disponíveis.${sabTardeHome ? ` Há ${sabTardeHome} salões com horário confirmado ao sábado à tarde.` : ""}</p>
+      <p>${noDiretorio.length} salões em ${nomesCidades.length} cidades, do corte à cor. Espreita o mapa e escolhe o que fica mais perto de ti.${sabTardeHome ? ` ${sabTardeHome} abrem ao sábado à tarde.` : ""}</p>
       <a class="btn btn-primary" href="${PASTA_CAB}/">Ver no mapa</a>
     </article>
     <article class="m-pillar">

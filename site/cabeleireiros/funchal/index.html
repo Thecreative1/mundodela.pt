@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="../../mulher.css?v=c4ca7afb" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../../mapa-diretorio.css?v=bb2d444b" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="../../mapa-diretorio.js?v=f9d87b4a"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cabeleireiros no Funchal","url":"https://mundodela.pt/cabeleireiros/funchal/","mainEntity":{"@type":"ItemList","numberOfItems":4,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://mundodela.pt/cabeleireiros/cabeleireiro-helena-pinheiro-funchal/","name":"Cabeleireiro Helena Pinheiro"},{"@type":"ListItem","position":2,"url":"https://mundodela.pt/cabeleireiros/hair-beauty-funchal/","name":"Hair & Beauty"},{"@type":"ListItem","position":3,"url":"https://mundodela.pt/cabeleireiros/hair-makeup-by-liva-bambale-funchal/","name":"Hair & Makeup by Liva Bambale"},{"@type":"ListItem","position":4,"url":"https://mundodela.pt/cabeleireiros/the-vanity-beauty-studio-funchal/","name":"The Vanity Beauty Studio"}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://mundodela.pt/"},{"@type":"ListItem","position":2,"name":"Cabeleireiros","item":"https://mundodela.pt/cabeleireiros/"},{"@type":"ListItem","position":3,"name":"Funchal","item":"https://mundodela.pt/cabeleireiros/funchal/"}]}</script>
   <script defer src="../../oc-analytics.js?v=15b5990e"></script>
@@ -36,76 +39,47 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../../">Início</a><span aria-hidden="true">›</span><a href="../../cabeleireiros/">Cabeleireiros</a><span aria-hidden="true">›</span><span aria-current="page">Funchal</span></nav>
     <p class="m-pagehead-eyebrow">Diretório · Funchal</p>
     <h1>Cabeleireiros no Funchal</h1>
-    <p class="m-pagehead-lead">4 salões de cabeleireiro no Funchal confirmados um a um, todos com morada e horário, 2 com telefone. Destes, 3 abrem ao sábado à tarde e 1 tem Instagram.</p>
+    <p class="m-pagehead-lead">Descobre 4 salões de cabeleireiro no Funchal, todos com morada e horário, 2 com telefone. Destes, 3 abrem ao sábado à tarde e 1 tem Instagram.</p>
     
     
   </div></div>
 </header>
-<div class="container m-hub">
-  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros no Funchal"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
-<script>
-window.addEventListener("load", function () {
-  var el = document.getElementById("mapa");
-  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[32.6489475,-16.9108324,"Hair & Beauty","../../cabeleireiros/hair-beauty-funchal/","Funchal","Madeira",true],[32.6531608,-16.9096375,"The Vanity Beauty Studio","../../cabeleireiros/the-vanity-beauty-studio-funchal/","Funchal","Madeira",true],[32.6500356,-16.9066654,"Cabeleireiro Helena Pinheiro","../../cabeleireiros/cabeleireiro-helena-pinheiro-funchal/","Funchal","Madeira",true],[32.6522358,-16.9074323,"Hair & Makeup by Liva Bambale","../../cabeleireiros/hair-makeup-by-liva-bambale-funchal/","Funchal","Madeira",true]];
-  var map = L.map(el, { scrollWheelZoom: false });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
-  }).addTo(map);
-  pts.forEach(function (p) {
-    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
-    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
-    m.bindPopup(d);
-  });
-  function verArea(area) {
-    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
-    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-  }
-  var atalhos = el.parentElement.querySelector("[data-map-areas]");
-  if (atalhos) {
-    atalhos.hidden = false;
-    atalhos.addEventListener("click", function (ev) {
-      var botao = ev.target.closest("[data-map-area]");
-      if (botao) verArea(botao.dataset.mapArea);
-    });
-  }
-  verArea("Portugal");
-});
-</script>
+<div class="container m-hub" data-mapa-saloes>
+  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros no Funchal"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
   <section class="m-section" aria-labelledby="lista">
     <h2 id="lista">Os 4 salões</h2>
-    <div class="m-salons m-salons--grid"><article class="m-salon">
+    <div class="m-salons m-salons--grid" data-lista-saloes><article class="m-salon" data-salao="Cabeleireiro Helena Pinheiro" data-city="Funchal" data-em="no Funchal" data-zone="" data-salon-region="Madeira" data-coords="32.6500356,-16.9066654" data-approximate="true" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-14:00|">
   <h3><a href="../../cabeleireiros/cabeleireiro-helena-pinheiro-funchal/">Cabeleireiro Helena Pinheiro</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. da Conceição 25, 9050-026 Funchal</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-14h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-helena-pinheiro-funchal/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-helena-pinheiro-funchal/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Cabeleireiro Helena Pinheiro no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Hair &amp; Beauty" data-city="Funchal" data-em="no Funchal" data-zone="" data-salon-region="Madeira" data-coords="32.6489475,-16.9108324" data-approximate="true" data-semana="09:00-18:00|09:00-18:00|09:00-18:00|09:00-18:00|09:00-18:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/hair-beauty-funchal/">Hair &amp; Beauty</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua da Carreira 61, São Martinho, 9000-042 Funchal</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-18h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351291223868" data-oc-click="phone" data-oc-slug="hair-beauty-funchal">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/hair-beauty-funchal/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351291223868" data-oc-click="phone" data-oc-slug="hair-beauty-funchal">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/hair-beauty-funchal/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Hair &amp; Beauty no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Hair &amp; Makeup by Liva Bambale" data-city="Funchal" data-em="no Funchal" data-zone="" data-salon-region="Madeira" data-coords="32.6522358,-16.9074323" data-approximate="true" data-semana="10:00-18:00|10:00-18:00|10:00-18:00|10:00-18:00|10:00-18:00|10:00-18:00|">
   <h3><a href="../../cabeleireiros/hair-makeup-by-liva-bambale-funchal/">Hair &amp; Makeup by Liva Bambale</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Elias Garcia 1, 9050-026 Funchal</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 10h-18h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../../cabeleireiros/hair-makeup-by-liva-bambale-funchal/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip m-chip--ghost" href="../../cabeleireiros/hair-makeup-by-liva-bambale-funchal/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Hair &amp; Makeup by Liva Bambale no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="The Vanity Beauty Studio" data-city="Funchal" data-em="no Funchal" data-zone="" data-salon-region="Madeira" data-coords="32.6531608,-16.9096375" data-approximate="true" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-17:00|">
   <h3><a href="../../cabeleireiros/the-vanity-beauty-studio-funchal/">The Vanity Beauty Studio</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. das Dificuldades 34, 9050-015 Funchal</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-17h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351962322992" data-oc-click="phone" data-oc-slug="the-vanity-beauty-studio-funchal">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/the-vanity-beauty-studio-funchal/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351962322992" data-oc-click="phone" data-oc-slug="the-vanity-beauty-studio-funchal">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/the-vanity-beauty-studio-funchal/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver The Vanity Beauty Studio no mapa" hidden>No mapa</button></div>
 </article></div>
   </section>
   
@@ -120,7 +94,7 @@ window.addEventListener("load", function () {
   </aside>
   <p class="m-source">Fichas confirmadas até 5 de dezembro de 2026. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>
-</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
+</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
 <script>
 (function () {
   var nav = document.querySelector(".nav"), toggle = document.querySelector("[data-nav-toggle]");

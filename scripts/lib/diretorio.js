@@ -108,48 +108,17 @@ const km = (a, b) => {
 const MAPA_HEAD = `  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
 `;
-function mapa(pontos, root, rotuloMapa) {
-  const dados = pontos.map((c) => {
-    const cidade = CIDADES[c.city];
-    const area = cidade.regiao === "Ilhas" ? cidade.distrito : "Continente";
-    const aproximada = c.fontes?.some((fonte) => fonte.startsWith("OpenStreetMap: localização aproximada na rua"));
-    return [c.coords[0], c.coords[1], c.nome, `${root}${urlPerfil(c)}`, c.zone || c.city, area, !!aproximada];
-  });
-  const areas = [...new Set(dados.map((p) => p[5]))];
-  const atalhos = areas.length > 1 ? `<div data-map-areas hidden><div class="m-salon-actions" role="group" aria-label="Zonas do mapa">
-    ${["Portugal", ...areas].map((area) => `<button class="m-chip" type="button" data-map-area="${esc(area)}" aria-controls="mapa">${esc(area)}</button>`).join("")}
-  </div></div>` : "";
-  return `<div class="m-map-shell">${atalhos}<div id="mapa" class="m-map" role="region" aria-label="Mapa: ${esc(rotuloMapa)}"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
-<script>
-window.addEventListener("load", function () {
-  var el = document.getElementById("mapa");
-  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = ${JSON.stringify(dados)};
-  var map = L.map(el, { scrollWheelZoom: false });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
-  }).addTo(map);
-  pts.forEach(function (p) {
-    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
-    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
-    m.bindPopup(d);
-  });
-  function verArea(area) {
-    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
-    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-  }
-  var atalhos = el.parentElement.querySelector("[data-map-areas]");
-  if (atalhos) {
-    atalhos.hidden = false;
-    atalhos.addEventListener("click", function (ev) {
-      var botao = ev.target.closest("[data-map-area]");
-      if (botao) verArea(botao.dataset.mapArea);
-    });
-  }
-  verArea("Portugal");
-});
-</script>`;
+// Cabeçalho das páginas com mapa: Leaflet, agrupamento de pontos e o nosso mapa (mapa-diretorio.*).
+const mapaHead = (root) => `${MAPA_HEAD}  <link rel="stylesheet" href="${root}${versao("mapa-diretorio.css")}" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="${root}${versao("mapa-diretorio.js")}"></script>
+`;
+const mapa = (rotuloMapa) => `<div id="mapa" class="m-map" role="region" aria-label="${esc(rotuloMapa)}"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p>`;
+// O que o mapa precisa de saber de cada salão. data-semana: 7 dias separados por "|" (segunda primeiro).
+function dadosMapa(c) {
+  const sem = semana(c);
+  return `data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-em="${esc(CIDADES[c.city].em)}" data-zone="${esc(c.zone || "")}" data-salon-region="${esc(regiaoMapa(c.city))}" data-coords="${c.coords.join(",")}" data-approximate="${!!c.fontes?.some((f) => f.startsWith("OpenStreetMap: localização aproximada"))}"${c.sem_maps ? ' data-morada="true"' : ""}${sem ? ` data-semana="${sem.map((d) => d.map((i) => i.join("-")).join(",")).join("|")}"` : ""}`;
 }
 
 // ── Peças ───────────────────────────────────────────────────────────
@@ -180,14 +149,14 @@ const confirmadaEm = (c) => {
 };
 const telHref = (t) => "tel:" + t.replace(/\s+/g, "");
 
-function cartaoSalao(c, root) {
-  return `<article class="m-salon">
+function cartaoSalao(c, root, { attrs = "", noMapa = false } = {}) {
+  return `<article class="m-salon"${attrs ? " " + attrs : ""}>
   <h3><a href="${root}${urlPerfil(c)}">${esc(c.nome)}</a></h3>
   ${c.zone ? `<p class="m-salon-zone">${esc(c.zone)}</p>` : ""}
   <p class="m-salon-line m-salon-where">${ICO_PIN}<span>${esc(c.morada)}</span></p>
   <p class="m-salon-line m-salon-hours">${ICO_RELOGIO}<span>${esc(resumoHorario(c))}</span></p>
   ${abreSabadoTarde(c) ? `<p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>` : ""}
-  <div class="m-salon-actions">${c.telefone ? `<a class="m-chip" href="${telHref(c.telefone)}" data-oc-click="phone" data-oc-slug="${c.slug}">Ligar</a>` : ""}<a class="m-chip m-chip--ghost" href="${root}${urlPerfil(c)}">Ver ficha</a></div>
+  <div class="m-salon-actions">${c.telefone ? `<a class="m-chip" href="${telHref(c.telefone)}" data-oc-click="phone" data-oc-slug="${c.slug}">Ligar</a>` : ""}<a class="m-chip m-chip--ghost" href="${root}${urlPerfil(c)}">Ver ficha</a>${noMapa ? `<button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver ${esc(c.nome)} no mapa" hidden>No mapa</button>` : ""}</div>
 </article>`;
 }
 
@@ -365,13 +334,13 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
     crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [nome]],
     eyebrow: `Diretório · ${nome}`,
     h1: `${rot} ${cid.em}`,
-    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}${n} ${esc(cat.plural)} ${esc(cid.em)} confirmados um a um, ${comQue}${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
+    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}Descobre ${n} ${esc(cat.plural)} ${esc(cid.em)}, ${comQue}${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
   })}
-<div class="container m-hub">
-  ${mapa(lista, root, `${rot} ${cid.em}`)}
+<div class="container m-hub" data-mapa-saloes>
+  <div class="m-map-shell">${mapa(`Mapa: ${rot} ${cid.em}`)}</div>
   <section class="m-section" aria-labelledby="lista">
     <h2 id="lista">Os ${n} ${esc(cat.curto)}</h2>
-    <div class="m-salons m-salons--grid">${ordenada.map((c) => cartaoSalao(c, root)).join("\n")}</div>
+    <div class="m-salons m-salons--grid" data-lista-saloes>${ordenada.map((c) => cartaoSalao(c, root, { attrs: dadosMapa(c), noMapa: true })).join("\n")}</div>
   </section>
   ${outros.length ? `<nav class="m-also" aria-label="Também ${esc(cid.em)}">
     <h2>Também ${esc(cid.em)}</h2>
@@ -396,7 +365,7 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
     title: `${rot} ${cid.em}: ${n} ${cat.curto} com morada e horário | ${CONFIG.SITE_NAME}`,
     description: `${fem ? `Procuras ${cat.procuraNorte} ${cid.em}? ` : ""}${n} ${fem ? cat.curto : `${cat.procuraPlural} ${cid.em}`} confirmados um a um, com morada e mapa. Consulta também os contactos e horários disponíveis.`,
     navCurrent: `${cat.pasta}/`,
-    extraHead: MAPA_HEAD,
+    extraHead: mapaHead(root),
     main,
     jsonLd: [
       {
@@ -416,20 +385,15 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
 }
 
 // ── Hub de um tipo ({pasta}/): todas as cidades com página, com mapa ──────────────
-const EXPLORADOR_HEAD = `${MAPA_HEAD}
-  <link rel="stylesheet" href="../${versao("mapa-diretorio.css")}" />
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
-  <script defer src="../${versao("mapa-diretorio.js")}"></script>`;
-
-function exploradorCabeleireiros(todos) {
+function explorador(todos, cat) {
   const regiao = (c) => regiaoMapa(c.city);
   const saloes = todos.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
-  return `<section id="explorar" class="m-explore" aria-label="Pesquisa e mapa de cabeleireiros">
+  return `<section id="explorar" class="m-explore" data-mapa-saloes data-lista-rola aria-label="Pesquisa e mapa de ${esc(cat.plural)}">
   <div class="m-explore-panel">
     <div data-explore-controls hidden>
       <form class="m-explore-search">
         <label for="pesquisa-saloes">Procura por cidade, zona ou nome</label>
-        <input id="pesquisa-saloes" type="search" />
+        <input id="pesquisa-saloes" type="search" placeholder="Cidade ou salão" />
         <button class="btn btn-primary" type="submit">Procurar</button>
         <button class="m-chip m-chip--ghost" type="button" data-nearby hidden>Perto de mim</button>
       </form>
@@ -440,16 +404,12 @@ function exploradorCabeleireiros(todos) {
     </div>
     <h2>Resultados <span data-result-count></span></h2>
     <p data-result-message role="status"></p>
-    <ul class="m-explore-list">
-      ${saloes.map((c) => `<li data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-zone="${esc(c.zone)}" data-salon-region="${esc(regiao(c))}" data-coords="${c.coords.join(",")}" data-approximate="${c.fontes?.some((f) => f.startsWith("OpenStreetMap: localização aproximada")) ? "true" : "false"}">
-        ${cartaoSalao(c, "../")}
-        <button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" hidden>Ver no mapa</button>
-      </li>`).join("")}
+    <ul class="m-explore-list" data-lista-saloes>
+      ${saloes.map((c) => `<li ${dadosMapa(c)}>${cartaoSalao(c, "../", { noMapa: true })}</li>`).join("")}
     </ul>
   </div>
   <div class="m-explore-map">
-    <div id="mapa" class="m-map" role="region" aria-label="Mapa de cabeleireiros"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
-    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p>
+    ${mapa(`Mapa de ${cat.plural}`)}
   </div>
 </section>`;
 }
@@ -473,10 +433,10 @@ function hub(porCidade, todos, catKey, CONFIG) {
     crumbs: [["Início", root], [cat.nome]],
     eyebrow: `Diretório · ${cat.nome}`,
     h1: cat.hubH1,
-    lead: `${esc(maiuscula(cat.plural))} confirmados um a um, com morada e, quando disponíveis, telefone e horário. ${nomes.length > 3 ? `Já estamos em ${nomes.length} cidades, com ${todos.length} ${esc(cat.curto)} até agora.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
+    lead: `${nomes.length > 3 ? `Do corte à cor, encontra o teu entre ${todos.length} ${esc(cat.plural)} em ${nomes.length} cidades. Escolhe no mapa e vê logo a morada, o horário e o contacto.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
   })}
 <div class="container m-hub">
-  ${catKey === "cabeleireiro" ? exploradorCabeleireiros(todos) : mapa(todos, root, cat.nome)}
+  ${explorador(todos, cat)}
   <h2 class="m-explore-cities">Cidades por região</h2>
   ${catKey === "cabeleireiro" ? cidadesPorRegiao : `<div class="m-cards">${nomes.map(cartaoCidade).join("")}</div>`}
   ${CONTACTO.ATIVO ? `<aside class="m-owner">
@@ -490,7 +450,7 @@ function hub(porCidade, todos, catKey, CONFIG) {
     title: `${cat.nome} por cidade | ${CONFIG.SITE_NAME}`,
     description: `${maiuscula(cat.plural)} confirmados um a um em ${nomes.length > 4 ? `${nomes.length} cidades, entre elas ${nomes.slice(0, 3).join(", ")} e ${nomes[3]}` : listaCidades}, com morada, telefone e horário. Vê no mapa e encontra o teu.`,
     navCurrent: `${cat.pasta}/`,
-    extraHead: catKey === "cabeleireiro" ? EXPLORADOR_HEAD : MAPA_HEAD,
+    extraHead: mapaHead(root),
     main
   };
 }

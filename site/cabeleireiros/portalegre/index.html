@@ -23,6 +23,9 @@
   <link rel="stylesheet" href="../../mulher.css?v=c4ca7afb" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="../../mapa-diretorio.css?v=bb2d444b" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="../../mapa-diretorio.js?v=f9d87b4a"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cabeleireiros em Portalegre","url":"https://mundodela.pt/cabeleireiros/portalegre/","mainEntity":{"@type":"ItemList","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://mundodela.pt/cabeleireiros/alice-cabeleireiros-portalegre/","name":"Alice Cabeleireiros"},{"@type":"ListItem","position":2,"url":"https://mundodela.pt/cabeleireiros/alice-e-silvina-cabeleireiros-portalegre/","name":"Alice e Silvina Cabeleireiros"},{"@type":"ListItem","position":3,"url":"https://mundodela.pt/cabeleireiros/cabeleireiro-joao-candido-portalegre/","name":"Cabeleireiro João Cândido"},{"@type":"ListItem","position":4,"url":"https://mundodela.pt/cabeleireiros/cabeleireiro-mina-portalegre/","name":"Cabeleireiro Mina"},{"@type":"ListItem","position":5,"url":"https://mundodela.pt/cabeleireiros/cabeleireiro-rute-portalegre/","name":"Cabeleireiro Rute"},{"@type":"ListItem","position":6,"url":"https://mundodela.pt/cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/","name":"Eduarda & Sandra Cabeleireiros"},{"@type":"ListItem","position":7,"url":"https://mundodela.pt/cabeleireiros/maria-cabeleireiros-portalegre/","name":"Maria Cabeleireiros"}]}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://mundodela.pt/"},{"@type":"ListItem","position":2,"name":"Cabeleireiros","item":"https://mundodela.pt/cabeleireiros/"},{"@type":"ListItem","position":3,"name":"Portalegre","item":"https://mundodela.pt/cabeleireiros/portalegre/"}]}</script>
   <script defer src="../../oc-analytics.js?v=15b5990e"></script>
@@ -36,100 +39,71 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../../">Início</a><span aria-hidden="true">›</span><a href="../../cabeleireiros/">Cabeleireiros</a><span aria-hidden="true">›</span><span aria-current="page">Portalegre</span></nav>
     <p class="m-pagehead-eyebrow">Diretório · Portalegre</p>
     <h1>Cabeleireiros em Portalegre</h1>
-    <p class="m-pagehead-lead">7 salões de cabeleireiro em Portalegre confirmados um a um, com morada, telefone e horário. Destes, 3 abrem ao sábado à tarde.</p>
+    <p class="m-pagehead-lead">Descobre 7 salões de cabeleireiro em Portalegre, com morada, telefone e horário. Destes, 3 abrem ao sábado à tarde.</p>
     
     
   </div></div>
 </header>
-<div class="container m-hub">
-  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros em Portalegre"></div><p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
-<script>
-window.addEventListener("load", function () {
-  var el = document.getElementById("mapa");
-  if (!el || !window.L) { if (el) el.innerHTML = '<p class="m-map-fallback">O mapa não carregou. A lista está abaixo.</p>'; return; }
-  var pts = [[39.2777217,-7.4287227,"Cabeleireiro Rute","../../cabeleireiros/cabeleireiro-rute-portalegre/","Portalegre","Continente",true],[39.2894365,-7.4293531,"Cabeleireiro João Cândido","../../cabeleireiros/cabeleireiro-joao-candido-portalegre/","Portalegre","Continente",true],[39.2980134,-7.4308913,"Alice Cabeleireiros","../../cabeleireiros/alice-cabeleireiros-portalegre/","Portalegre","Continente",true],[39.2984125,-7.4310324,"Eduarda & Sandra Cabeleireiros","../../cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/","Portalegre","Continente",true],[39.2937166,-7.4326802,"Alice e Silvina Cabeleireiros","../../cabeleireiros/alice-e-silvina-cabeleireiros-portalegre/","Portalegre","Continente",false],[39.2973603,-7.4281042,"Maria Cabeleireiros","../../cabeleireiros/maria-cabeleireiros-portalegre/","Portalegre","Continente",false],[39.2991146,-7.4298405,"Cabeleireiro Mina","../../cabeleireiros/cabeleireiro-mina-portalegre/","Portalegre","Continente",false]];
-  var map = L.map(el, { scrollWheelZoom: false });
-  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
-  }).addTo(map);
-  pts.forEach(function (p) {
-    var m = L.circleMarker([p[0], p[1]], { radius: 8, color: "#fdf8f5", weight: 2, fillColor: "#8e3f43", fillOpacity: 0.95 }).addTo(map);
-    var a = document.createElement("a"); a.href = p[3]; a.textContent = p[2];
-    var d = document.createElement("div"); d.appendChild(a); var s = document.createElement("span"); s.textContent = p[4] + (p[6] ? " · Localização aproximada na rua" : ""); d.appendChild(document.createElement("br")); d.appendChild(s);
-    m.bindPopup(d);
-  });
-  function verArea(area) {
-    var bounds = pts.filter(function (p) { return area === "Portugal" || p[5] === area; }).map(function (p) { return [p[0], p[1]]; });
-    if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-  }
-  var atalhos = el.parentElement.querySelector("[data-map-areas]");
-  if (atalhos) {
-    atalhos.hidden = false;
-    atalhos.addEventListener("click", function (ev) {
-      var botao = ev.target.closest("[data-map-area]");
-      if (botao) verArea(botao.dataset.mapArea);
-    });
-  }
-  verArea("Portugal");
-});
-</script>
+<div class="container m-hub" data-mapa-saloes>
+  <div class="m-map-shell"><div id="mapa" class="m-map" role="region" aria-label="Mapa: Cabeleireiros em Portalegre"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
+    <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p></div>
   <section class="m-section" aria-labelledby="lista">
     <h2 id="lista">Os 7 salões</h2>
-    <div class="m-salons m-salons--grid"><article class="m-salon">
+    <div class="m-salons m-salons--grid" data-lista-saloes><article class="m-salon" data-salao="Alice Cabeleireiros" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2980134,-7.4308913" data-approximate="true" data-semana="09:00-20:00|09:00-20:00|09:00-20:00|09:00-20:00|09:00-20:00|09:00-14:00|">
   <h3><a href="../../cabeleireiros/alice-cabeleireiros-portalegre/">Alice Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Alexandre Herculano 5, 7300-126 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-20h; Sáb 9h-14h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245202119" data-oc-click="phone" data-oc-slug="alice-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/alice-cabeleireiros-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245202119" data-oc-click="phone" data-oc-slug="alice-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/alice-cabeleireiros-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Alice Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Alice e Silvina Cabeleireiros" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2937166,-7.4326802" data-approximate="false" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/alice-e-silvina-cabeleireiros-portalegre/">Alice e Silvina Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Rua 1.º de Maio 81, piso 0, loja Q, 7300-205 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245208367" data-oc-click="phone" data-oc-slug="alice-e-silvina-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/alice-e-silvina-cabeleireiros-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245208367" data-oc-click="phone" data-oc-slug="alice-e-silvina-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/alice-e-silvina-cabeleireiros-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Alice e Silvina Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Cabeleireiro João Cândido" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2894365,-7.4293531" data-approximate="true" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/cabeleireiro-joao-candido-portalegre/">Cabeleireiro João Cândido</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Praça da República, 7300-109 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245331696" data-oc-click="phone" data-oc-slug="cabeleireiro-joao-candido-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-joao-candido-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245331696" data-oc-click="phone" data-oc-slug="cabeleireiro-joao-candido-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-joao-candido-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Cabeleireiro João Cândido no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Cabeleireiro Mina" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2991146,-7.4298405" data-approximate="false" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|">
   <h3><a href="../../cabeleireiros/cabeleireiro-mina-portalegre/">Cabeleireiro Mina</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Avenida Movimento das Forças Armadas 10, 7300-072 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sáb 9h-19h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245204520" data-oc-click="phone" data-oc-slug="cabeleireiro-mina-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-mina-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245204520" data-oc-click="phone" data-oc-slug="cabeleireiro-mina-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-mina-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Cabeleireiro Mina no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Cabeleireiro Rute" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2777217,-7.4287227" data-approximate="true" data-semana="10:00-19:00|10:00-19:00|10:00-19:00|10:00-19:00|10:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/cabeleireiro-rute-portalegre/">Cabeleireiro Rute</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Luís Pathé, Traseiras, loja n. 12, 7300-044 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 10h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969022318" data-oc-click="phone" data-oc-slug="cabeleireiro-rute-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-rute-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351969022318" data-oc-click="phone" data-oc-slug="cabeleireiro-rute-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/cabeleireiro-rute-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Cabeleireiro Rute no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Eduarda &amp; Sandra Cabeleireiros" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2984125,-7.4310324" data-approximate="true" data-semana="09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-19:00|09:00-13:00|">
   <h3><a href="../../cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/">Eduarda &amp; Sandra Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>R. Alexandre Herculano 81, 7300-126 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Sex 9h-19h; Sáb 9h-13h</span></p>
   
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245205782" data-oc-click="phone" data-oc-slug="eduarda-sandra-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351245205782" data-oc-click="phone" data-oc-slug="eduarda-sandra-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/eduarda-sandra-cabeleireiros-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Eduarda &amp; Sandra Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article>
-<article class="m-salon">
+<article class="m-salon" data-salao="Maria Cabeleireiros" data-city="Portalegre" data-em="em Portalegre" data-zone="" data-salon-region="Alentejo" data-coords="39.2973603,-7.4281042" data-approximate="false" data-semana="09:00-20:00|09:00-20:00||09:00-20:00|09:00-20:00|09:00-15:00|">
   <h3><a href="../../cabeleireiros/maria-cabeleireiros-portalegre/">Maria Cabeleireiros</a></h3>
   
   <p class="m-salon-line m-salon-where"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Mercado Municipal, loja 102, Rua General Conde Jorge de Avilez, 7300-126 Portalegre</span></p>
   <p class="m-salon-line m-salon-hours"><svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7.5V12l3 2"/></svg><span>Seg-Ter 9h-20h; Qui-Sex 9h-20h; Sáb 9h-15h</span></p>
   <p class="m-salon-badges"><span class="m-badge">Abre ao sábado à tarde</span></p>
-  <div class="m-salon-actions"><a class="m-chip" href="tel:+351962628143" data-oc-click="phone" data-oc-slug="maria-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/maria-cabeleireiros-portalegre/">Ver ficha</a></div>
+  <div class="m-salon-actions"><a class="m-chip" href="tel:+351962628143" data-oc-click="phone" data-oc-slug="maria-cabeleireiros-portalegre">Ligar</a><a class="m-chip m-chip--ghost" href="../../cabeleireiros/maria-cabeleireiros-portalegre/">Ver ficha</a><button class="m-chip m-chip--ghost" type="button" data-show-marker aria-controls="mapa" aria-label="Ver Maria Cabeleireiros no mapa" hidden>No mapa</button></div>
 </article></div>
   </section>
   
@@ -144,7 +118,7 @@ window.addEventListener("load", function () {
   </aside>
   <p class="m-source">Fichas confirmadas até 12 de dezembro de 2026. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>
-</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros confirmados um a um, guias práticos e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
+</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../../cabeleireiros/">Cabeleireiros</a><a href="../../revista/">Revista</a><a href="../../loja/">Loja</a><a href="../../autoras/">A redação</a><a href="../../sobre/">Sobre</a><a href="../../perguntas-frequentes/">Perguntas frequentes</a><a href="../../privacidade/">Privacidade</a><a href="../../contacto/">Contacto</a></div></div></footer></div>
 <script>
 (function () {
   var nav = document.querySelector(".nav"), toggle = document.querySelector("[data-nav-toggle]");

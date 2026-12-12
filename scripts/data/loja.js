@@ -16,7 +16,7 @@ module.exports = {
     padrao: {
       eyebrow: "A Boutique Mundo Dela",
       titulo: "A beleza começa contigo.",
-      texto: "Descobre produtos que merecem um lugar na tua rotina: escolhidos a dedo, cada um com o que faz bem e onde fica aquém.",
+      texto: "Descobre produtos que merecem um lugar na tua rotina, escolhidos a dedo para cada gesto de beleza.",
       botao: ["Explorar a seleção", "#categorias"]
     },
     campanhas: [

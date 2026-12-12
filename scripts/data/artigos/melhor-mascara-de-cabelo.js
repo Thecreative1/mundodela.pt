@@ -19,7 +19,7 @@ module.exports = {
   eyebrow: "Guia de compra · Cuidados",
   lead: "Uma máscara é o tratamento mais fácil de fazer em casa, mas só resulta se for a certa para o teu cabelo e se a usares bem. Escolhemos a dedo cinco máscaras, uma para cada problema, e explicamos como e quando as usar.",
   publicado: "2026-11-30",
-  modificado: "2026-11-30",
+  modificado: "2026-12-12",
   leitura: "6 min",
   capa: {
     src: "imagens/revista/tratamento-lavatorio-salao.jpg",
@@ -29,14 +29,14 @@ module.exports = {
     credito: "Foto: Quentin Mahe / Unsplash" // https://unsplash.com/photos/JZxYImAay2Y, licença confirmada a 30/11; cortada para 16:9
   },
   escolhas: [
-    "loreal-professionnel-metal-detox-mascara",
+    "loreal-professionnel-vitamino-color-spectrum-mascara",
     "pantene-repara-protege-mascara",
     "ziaja-mascara-cabelo-proteinas-leite",
     "wella-fusion-mascara",
     "kerastase-nutritive-masquintense"
   ],
   respostaRapida: [
-    ["Tens cabelo pintado ou com madeixas", "loreal-professionnel-metal-detox-mascara"],
+    ["Tens cabelo pintado ou com madeixas", "loreal-professionnel-vitamino-color-spectrum-mascara"],
     ["Queres uma de supermercado para pontas danificadas", "pantene-repara-protege-mascara"],
     ["Queres começar com uma máscara simples", "ziaja-mascara-cabelo-proteinas-leite"],
     ["O teu cabelo parte com facilidade", "wella-fusion-mascara"],
@@ -63,7 +63,7 @@ module.exports = {
       ] }
     ],
     regras: [
-      { se: { cabelo: "pintado" }, produto: "loreal-professionnel-metal-detox-mascara", porque: "É pensada para cabelo pintado, segundo a ficha, e a L'Oréal Professionnel diz que neutraliza os metais da água dura, hidrata e reduz a quebra. Usa-se no cabelo molhado, de meios a pontas, 2 a 5 minutos." },
+      { se: { cabelo: "pintado" }, produto: "loreal-professionnel-vitamino-color-spectrum-mascara", porque: "É pensada para cabelo pintado: a L'Oréal Professionnel diz que nutre, amacia e prolonga a cor. Usa-se no cabelo molhado, dos comprimentos às pontas, 5 minutos. Se o teu também parte, vê a [[wella-fusion-mascara|Wella Fusion]]." },
       { se: { cabelo: "parte" }, produto: "wella-fusion-mascara", porque: "Para cabelo que parte quando o escovas ou penteias: segundo a Wella, protege contra a quebra ao escovar e contra os metais da água, e ainda ajuda a desembaraçar." },
       { se: { cabelo: "fino", quero: "salao" }, produto: "kerastase-nutritive-masquintense", porque: "Uma máscara de gama alta que não pesa, que a Kérastase indica para cabelo muito seco, de fino a médio. Fica 3 a 5 minutos nos comprimentos e pontas." },
       { se: { cabelo: "fino", quero: "experimentar" }, produto: "ziaja-mascara-cabelo-proteinas-leite", porque: "Para experimentar sem gastar muito: com queratina e proteínas de leite, segundo a Ziaja, para cabelo baço e seco. Se mais tarde quiseres gama alta, a [[kerastase-nutritive-masquintense|Kérastase Masquintense]] é indicada para o teu tipo de cabelo." },
@@ -79,7 +79,7 @@ module.exports = {
     cabecalho: "Máscara",
     colunas: [["pintado", "Para cabelo pintado"], ["quebra", "Contra a quebra"], ["queratina", "Com queratina"], ["salao", "Marca de cabeleireiro"]],
     marcas: {
-      "loreal-professionnel-metal-detox-mascara": ["pintado", "quebra", "salao"],
+      "loreal-professionnel-vitamino-color-spectrum-mascara": ["pintado", "salao"],
       "pantene-repara-protege-mascara": ["quebra", "queratina"],
       "ziaja-mascara-cabelo-proteinas-leite": ["queratina"],
       "wella-fusion-mascara": ["quebra", "salao"],
@@ -98,7 +98,7 @@ module.exports = {
 <li><strong>Tira o excesso de água</strong> com a toalha: com o cabelo encharcado, a máscara escorre.</li>
 <li>Aplica <strong>de meios a pontas</strong>, longe da raiz, sobretudo se o teu cabelo fica oleoso depressa.</li>
 <li>Penteia com um pente de dentes largos para espalhar por igual.</li>
-<li>Deixa atuar o tempo que o rótulo indica (na Metal Detox, 2 a 5 minutos; na Kérastase, 3 a 5) e <strong>enxagua bem</strong>.</li>
+<li>Deixa atuar o tempo que o rótulo indica (na Vitamino Color Spectrum, 5 minutos; na Kérastase, 3 a 5) e <strong>enxagua bem</strong>.</li>
 </ol>
 <p>Deixar mais tempo do que o indicado não faz a máscara resultar mais. Na maioria dos cabelos, uma a duas vezes por semana chega; no lugar do amaciador, não por cima dele, a não ser que o rótulo diga o contrário.</p>`
     },
@@ -111,7 +111,7 @@ module.exports = {
 <h3>Seco ou sem brilho</h3>
 <p>Uma máscara nutritiva simples, como a [[pantene-repara-protege-mascara|Pantene]] ou a [[ziaja-mascara-cabelo-proteinas-leite|Ziaja]], uma ou duas vezes por semana.</p>
 <h3>Pintado, descolorado ou com madeixas</h3>
-<p>Cabelo com químicos costuma ficar mais seco e quebradiço. A [[loreal-professionnel-metal-detox-mascara|L'Oréal Professionnel Metal Detox]] é pensada para cabelo pintado. Para descolorações fortes, pergunta ao teu cabeleireiro.</p>
+<p>Cabelo com químicos costuma ficar mais seco e quebradiço. A [[loreal-professionnel-vitamino-color-spectrum-mascara|L'Oréal Professionnel Vitamino Color Spectrum]] é pensada para cabelo pintado e, segundo a marca, prolonga a cor. Se o cabelo também parte, a [[wella-fusion-mascara|Wella Fusion]] foca-se na quebra. Para descolorações fortes, pergunta ao teu cabeleireiro.</p>
 <h3>Que parte</h3>
 <p>Se o cabelo parte ao pentear, escolhe uma máscara focada na quebra, como a [[wella-fusion-mascara|Wella Fusion]], e penteia com cuidado, de baixo para cima. Se a queda ou a quebra for fora do normal, fala com um dermatologista.</p>`
     },
@@ -138,8 +138,8 @@ module.exports = {
     ["Quantas vezes por semana se deve usar máscara?", "Na maioria dos cabelos, uma a duas vezes por semana. Cabelo muito seco ou pintado pode precisar de mais; segue o que o rótulo indica."],
     ["A máscara substitui o amaciador?", "Nos dias em que usas máscara, podes dispensar o amaciador, a não ser que o rótulo diga o contrário. Nos outros dias, usa o amaciador."],
     ["Qual é a melhor máscara para cabelo fino?", "Uma que a marca indique para cabelo fino, em pouca quantidade e bem enxaguada. Nesta lista, a [[kerastase-nutritive-masquintense|Kérastase Nutritive]] é indicada para cabelo fino a médio."],
-    ["Qual é a melhor máscara para cabelo pintado?", "Uma pensada para cabelo com cor, como a [[loreal-professionnel-metal-detox-mascara|L'Oréal Professionnel Metal Detox]], que é também a mais comprada nas pesquisas da Amazon.es."],
+    ["Qual é a melhor máscara para cabelo pintado?", "Uma pensada para cabelo com cor, como a [[loreal-professionnel-vitamino-color-spectrum-mascara|L'Oréal Professionnel Vitamino Color Spectrum]], que, segundo a marca, amacia e prolonga a cor."],
     ["Deixar a máscara mais tempo resulta melhor?", "Não. Segue o tempo indicado no rótulo: mais tempo não faz a máscara resultar mais e pode deixar o cabelo pesado."],
-    ["Qual é a máscara de cabelo mais vendida?", "Nas pesquisas de máscaras de cabelo da Amazon.es, a 30 de novembro de 2026, a mais comprada no último mês era a [[loreal-professionnel-metal-detox-mascara|L'Oréal Professionnel Metal Detox]], com mais de 6 mil compras."]
+    ["Qual é a máscara de cabelo mais vendida?", "Nas pesquisas de máscaras de cabelo da Amazon.es, a 30 de novembro de 2026, a mais comprada no último mês era a L'Oréal Professionnel Metal Detox, com mais de 6 mil compras. Da mesma marca, escolhemos para cabelo pintado a [[loreal-professionnel-vitamino-color-spectrum-mascara|Vitamino Color Spectrum]]."]
   ]
 };

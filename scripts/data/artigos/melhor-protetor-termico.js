@@ -17,7 +17,7 @@ module.exports = {
   eyebrow: "Guia de compra · Cuidados",
   lead: "Se usas secador, prancha ou modelador, o protetor térmico é o passo que falta a muita gente. Aqui tens para que serve e o que não faz, como se usa e três protetores escolhidos a dedo, um para cada tipo de cabelo.",
   publicado: "2026-11-30",
-  modificado: "2026-11-30",
+  modificado: "2026-12-12",
   leitura: "6 min",
   capa: {
     src: "imagens/revista/cabelo-ondulado-praia.jpg",
@@ -28,12 +28,12 @@ module.exports = {
   },
   escolhas: [
     "revlon-uniqone-all-in-one",
-    "redken-one-united",
+    "ogx-bond-protein-repair-spray",
     "ghd-bodyguard"
   ],
   respostaRapida: [
     ["Queres um só spray que também desembarace", "revlon-uniqone-all-in-one"],
-    ["O frizz é o teu maior problema", "redken-one-united"],
+    ["O frizz é o teu maior problema", "ogx-bond-protein-repair-spray"],
     ["Tens cabelo fino e não queres peso", "ghd-bodyguard"]
   ],
   // Teste de 2 perguntas (03/12, pedido do utilizador, como nos outros guias de cabelo). Cada resposta sai do que o
@@ -61,7 +61,7 @@ module.exports = {
     regras: [
       // Que não pese: o ghd Bodyguard ("leve e invisível", segundo a ghd).
       { se: { quero: "leve", cabelo: "seco" }, produto: "ghd-bodyguard",
-        porque: "Protege do calor sem pesar: a ghd descreve-o como leve e invisível. Foca-se na proteção: se o frizz é o que mais te incomoda, o [[redken-one-united|Redken One United]] também condiciona e disciplina." },
+        porque: "Protege do calor sem pesar: a ghd descreve-o como leve e invisível. Foca-se na proteção: se o frizz é o que mais te incomoda, a OGX diz que o [[ogx-bond-protein-repair-spray|Bond Protein Repair]] também o controla." },
       { se: { quero: "leve", cabelo: "pintado" }, produto: "ghd-bodyguard",
         porque: "Protege do calor sem pesar: a ghd descreve-o como leve e invisível. Se também queres proteger a cor, a Revlon diz que o [[revlon-uniqone-all-in-one|UniqOne]] o faz; como é também condicionador, usa pouco." },
       { se: { quero: "leve" }, produto: "ghd-bodyguard",
@@ -75,19 +75,19 @@ module.exports = {
         porque: "Um só spray que protege do calor, amacia e ajuda a desembaraçar, e a Revlon diz que também protege a cor. Para cuidados de cor mais específicos, pergunta ao teu cabeleireiro." },
       { se: { quero: "simples" }, produto: "revlon-uniqone-all-in-one",
         porque: "Protege do calor, amacia e ajuda a desembaraçar, num spray sem enxaguar. Usa-se no cabelo húmido ou seco, antes do secador ou da prancha, e a Revlon diz que também controla o frizz." },
-      // Menos frizz: o Redken One United; em cabelo fino ou oleoso, o Revlon usado com pouca mão; pintado, o Revlon (cor).
+      // Menos frizz: o OGX Bond Protein Repair (12/12: o Redken One United ficou indisponível); em cabelo fino ou oleoso, o Revlon usado com pouca mão; pintado, o Revlon (cor).
       { se: { quero: "frizz", cabelo: "fino" }, produto: "revlon-uniqone-all-in-one",
-        porque: "A Revlon diz que controla o frizz, além de proteger do calor. Como também é condicionador, em cabelo fino usa pouco e só nas pontas. O [[redken-one-united|Redken One United]] é o desta lista mais pensado para o frizz, mas para cabelo fino há opções mais leves." },
+        porque: "A Revlon diz que controla o frizz, além de proteger do calor. Como também é condicionador, em cabelo fino usa pouco e só nas pontas. Se o teu cabelo também está seco ou castigado pelo calor, vê o [[ogx-bond-protein-repair-spray|OGX Bond Protein Repair]]." },
       { se: { quero: "frizz", cabelo: "oleoso" }, produto: "revlon-uniqone-all-in-one",
-        porque: "A Revlon diz que controla o frizz, além de proteger do calor. Como também é condicionador, em cabelo oleoso usa pouco e só nas pontas, longe da raiz. O [[redken-one-united|Redken One United]] é o desta lista mais pensado para o frizz, mas para cabelo oleoso há opções mais leves." },
+        porque: "A Revlon diz que controla o frizz, além de proteger do calor. Como também é condicionador, em cabelo oleoso usa pouco e só nas pontas, longe da raiz. Se as pontas estão secas ou castigadas pelo calor, vê o [[ogx-bond-protein-repair-spray|OGX Bond Protein Repair]]." },
       { se: { quero: "frizz", cabelo: "pintado" }, produto: "revlon-uniqone-all-in-one",
         porque: "A Revlon diz que controla o frizz e protege a cor, além de proteger do calor, num só spray que também ajuda a desembaraçar." },
-      { se: { quero: "frizz" }, produto: "redken-one-united",
-        porque: "Para o cabelo que fica rebelde assim que o secas: protege do calor, controla o frizz e deixa-o mais fácil de pentear, num spray que não se enxagua. Aplica no cabelo lavado, de meios a pontas." }
+      { se: { quero: "frizz" }, produto: "ogx-bond-protein-repair-spray",
+        porque: "Para o cabelo que fica rebelde assim que o secas: a OGX diz que protege do calor até 230 °C e controla o frizz, num spray que não se enxagua. Aplica de meios a pontas e segue o rótulo." }
     ]
   },
-  // Lado a lado (03/12): um ponto = o que a marca indica na ficha ou o nosso "Compra este se". Sem medida (só a ficha
-  // do Redken diz o volume).
+  // Lado a lado (03/12): um ponto = o que a marca indica na ficha ou o nosso "Compra este se". Sem medida (nem todas as fichas
+  // dizem o volume).
   comparar: {
     titulo: "Os três lado a lado",
     intro: "O que diz cada marca e para que cabelo escolhemos cada protetor. Toca no nome para ver a ficha.",
@@ -95,7 +95,7 @@ module.exports = {
     colunas: [["frizz", "Controla o frizz"], ["desembaraca", "Desembaraça"], ["cor", "Protege a cor"], ["seco", "Também no cabelo seco"], ["fino", "Cabelo fino"]],
     marcas: {
       "revlon-uniqone-all-in-one": ["frizz", "desembaraca", "cor", "seco"],
-      "redken-one-united": ["frizz", "desembaraca"],
+      "ogx-bond-protein-repair-spray": ["frizz"],
       "ghd-bodyguard": ["fino"]
     },
     nota: "Um ponto quer dizer que a marca o indica na ficha ou que é para isso que escolhemos o protetor. Se o aplicas no cabelo húmido ou seco depende de cada um: lê o rótulo do teu."
@@ -129,7 +129,7 @@ module.exports = {
 <h3>Cabelo oleoso</h3>
 <p>Aplica só nas pontas e nos comprimentos, longe da raiz, e em pouca quantidade.</p>
 <h3>Cabelo com frizz, seco ou encaracolado</h3>
-<p>Aqui faz sentido um protetor que também condicione e discipline, como o [[redken-one-united|Redken One United]].</p>
+<p>Aqui faz sentido um protetor que também controle o frizz, como o [[ogx-bond-protein-repair-spray|OGX Bond Protein Repair]].</p>
 <h3>Cabelo pintado ou loiro</h3>
 <p>Algumas marcas dizem que o produto também protege a cor, como a Revlon no [[revlon-uniqone-all-in-one|UniqOne]]. Para cuidados de cor mais específicos, pergunta ao teu cabeleireiro.</p>`
     },

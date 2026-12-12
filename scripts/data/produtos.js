@@ -238,21 +238,21 @@ module.exports = [
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
-    slug: "redken-one-united",
-    asin: "B00YO38G4Q",
-    nome: "Redken One United",
+    slug: "ogx-bond-protein-repair-spray",
+    asin: "B0FMF3H7LZ",
+    nome: "OGX Bond Protein Repair (spray protetor térmico)",
     categoria: "protetores-termicos",
     papel: "Para domar o frizz",
-    porque: "Para o cabelo que fica rebelde assim que o secas: protege do calor, controla o frizz e deixa-o mais fácil de pentear, num spray que não se enxagua.",
+    porque: "Para o cabelo seco que fica rebelde assim que o secas: a OGX diz que protege do calor até 230 °C e controla o frizz, num spray que não se enxagua e deixa um acabamento leve.",
     factos: [
-      ["Formato", "spray sem enxaguar, 150 ml"],
-      ["Quando", "no cabelo lavado, de meios a pontas"],
-      ["Para", "cabelo seco ou rebelde, com frizz"],
-      ["O que a marca diz", "fala em 25 benefícios num spray, entre eles anti-frizz e desembaraçar"]
+      ["Formato", "spray sem enxaguar, 193 ml"],
+      ["Calor", "protege até 230 °C, segundo a OGX"],
+      ["Para", "todos os tipos de cabelo, incluindo seco e danificado pelo calor, segundo a OGX"],
+      ["O que a marca diz", "controla o frizz, reduz a quebra e deixa o cabelo mais suave"]
     ],
-    compraSe: "o teu cabelo é seco ou rebelde e o frizz é o que mais te incomoda quando secas.",
-    evitaSe: "queres só proteção do calor, sem efeito condicionador: para cabelo fino ou oleoso há opções mais leves.",
-    fonte: { data: "2026-11-29", vendedor: "Amazon" }
+    compraSe: "o teu cabelo é seco ou está castigado pelo calor e o frizz é o que mais te incomoda quando o secas.",
+    evitaSe: "procuras sobretudo ajuda para desembaraçar: para isso, o [[revlon-uniqone-all-in-one|Revlon UniqOne]] junta as duas coisas.",
+    fonte: { data: "2026-12-12", vendedor: "Amazon (Creators API)" }
   },
   {
     slug: "ghd-bodyguard",
@@ -554,21 +554,22 @@ module.exports = [
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
-    slug: "loreal-professionnel-metal-detox-mascara",
-    asin: "B09716YCGX",
-    nome: "L'Oréal Professionnel Metal Detox (máscara)",
+    slug: "loreal-professionnel-vitamino-color-spectrum-mascara",
+    asin: "B0DSLK91GR",
+    nome: "L'Oréal Professionnel Vitamino Color Spectrum (máscara)",
     categoria: "mascaras-de-cabelo",
     papel: "Para cabelo pintado",
-    porque: "Uma máscara de cabeleireiro para usar em casa, pensada para cabelo pintado e com madeixas: a L'Oréal diz que neutraliza os metais da água e reduz a quebra. Bastam 2 a 5 minutos.",
+    porque: "Uma máscara de cabeleireiro para usar em casa, pensada para cabelo pintado: a L'Oréal Professionnel diz que nutre, amacia e prolonga a cor. Bastam cinco minutos antes de enxaguar.",
     factos: [
       ["Volume", "250 ml"],
-      ["Para", "cabelo pintado, segundo a ficha"],
-      ["O que a marca diz", "neutraliza os metais da água dura, hidrata e reduz a quebra"],
-      ["Como se usa", "no cabelo molhado, de meios a pontas, 2 a 5 minutos, e enxaguar"]
+      ["Para", "cabelo pintado, segundo a marca"],
+      ["Textura", "cremosa"],
+      ["O que a marca diz", "prolonga a cor, amacia, ajuda a desembaraçar e dá brilho"],
+      ["Como se usa", "no cabelo molhado, dos comprimentos às pontas, 5 minutos, e enxaguar"]
     ],
-    compraSe: "pintas o cabelo ou fazes madeixas e queres uma máscara de marca de cabeleireiro para usar em casa.",
+    compraSe: "pintas o cabelo e queres uma máscara de marca de cabeleireiro para cuidar da cor em casa.",
     evitaSe: "o teu cabelo é natural e só está um pouco seco: uma máscara de supermercado, como a [[pantene-repara-protege-mascara|Pantene]], faz o essencial.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    fonte: { data: "2026-12-12", vendedor: "Amazon (Creators API)", marca: "https://www.lorealprofessionnel.es/todos-los-productos/tratamientos/vitamino-color-spectrum-mascarilla" }
   },
   {
     slug: "pantene-repara-protege-mascara",
@@ -1001,21 +1002,21 @@ module.exports = [
   // só SPF, filtros, textura e tipo de pele que a marca indica; nada de promessas (manchas, envelhecimento, ADN).
   {
     slug: "neutrogena-hydro-boost-fluido-spf50",
-    asin: "B0D9NL89YN",
-    nome: "Neutrogena Hydro Boost Fluido Hidratante SPF 50",
+    asin: "B0DYVFQWM9",
+    nome: "Neutrogena Hydro Boost Aqua Fluid SPF 50",
     categoria: "protetores-solares",
     papel: "Protege e hidrata, todos os dias",
-    porque: "Proteção alta num fluido hidratante leve e sem perfume: o último passo da rotina da manhã.",
+    porque: "Proteção alta e hidratação no mesmo frasco, sem perfume: absorve depressa e fica bem como último passo da rotina da manhã.",
     factos: [
-      ["Proteção", "SPF 50, UVA, UVB e UVA longos"],
+      ["Proteção", "SPF 50, UVA e UVB"],
       ["Com", "ácido hialurónico, provitamina B5, niacinamida e vitaminas C e E"],
-      ["Textura", "fluido leve, não pegajoso; sem perfume e não comedogénico, segundo a marca"],
+      ["Textura", "absorção rápida, não gordurosa; sem perfume e não comedogénico, segundo a marca"],
       ["Pele", "todos os tipos"],
       ["Volume", "50 ml"]
     ],
     compraSe: "queres um protetor para todos os dias que também hidrate, sem perfume, e não gostas de texturas pesadas.",
-    evitaSe: "vais para a praia ou fazer desporto: a marca não o apresenta como resistente à água.",
-    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+    evitaSe: "vais para a praia ou fazer desporto: para isso, escolhe um resistente à água e ao suor, como o [[la-roche-posay-anthelios-uvmune-400-fluido|Anthelios UVMune 400]].",
+    fonte: { data: "2026-12-12", vendedor: "Amazon (Creators API)" }
   },
   {
     slug: "cerave-locao-hidratante-rosto-spf50",
@@ -1055,20 +1056,20 @@ module.exports = [
   },
   {
     slug: "eucerin-oil-control-dry-touch-fps50",
-    asin: "B01598S1OY",
-    nome: "Eucerin Sun Gel-Creme Oil Control Dry Touch FPS 50+",
+    asin: "B0GXX9F3SJ",
+    nome: "Eucerin Sun Gel-Creme Oil Control Dry Touch FPS 50+ (2 × 50 ml)",
     categoria: "protetores-solares",
     papel: "Para pele oleosa, sem brilho",
-    porque: "Para quem fugia do protetor por ficar com a cara a brilhar: toque seco e acabamento mate, numa fórmula pensada para pele oleosa e com tendência para borbulhas.",
+    porque: "Para quem fugia do protetor por ficar com a cara a brilhar: toque seco e acabamento mate, numa fórmula pensada para pele oleosa e com tendência para borbulhas. Vem em conjunto de dois.",
     factos: [
       ["Proteção", "FPS 50+, UVA, UVB e luz visível de alta energia, segundo a marca"],
       ["Textura", "gel-creme de toque seco, matificante; não comedogénica, segundo a marca"],
       ["Pele", "oleosa e com tendência acneica"],
-      ["Volume", "50 ml"]
+      ["Formato", "conjunto de 2 × 50 ml"]
     ],
-    compraSe: "tens pele oleosa ou borbulhas e fugias do protetor por te deixar a cara a brilhar.",
-    evitaSe: "tens acne inflamada ou estás a fazer tratamento para a acne: aí, a escolha do protetor deve ser feita com o dermatologista.",
-    fonte: { data: "2026-12-01", vendedor: "Amazon" }
+    compraSe: "tens pele oleosa ou borbulhas, fugias do protetor por te deixar a cara a brilhar e vais usá-lo todos os dias.",
+    evitaSe: "preferes experimentar uma só embalagem primeiro: o [[isdin-fusion-water-magic-spf50|ISDIN Fusion Water MAGIC]] também tem acabamento mate. Se tens acne inflamada ou estás a fazer tratamento para a acne, escolhe o protetor com o dermatologista.",
+    fonte: { data: "2026-12-12", vendedor: "Amazon (Creators API)" }
   },
   {
     slug: "la-roche-posay-anthelios-uvmune-400-fluido",
@@ -1634,16 +1635,21 @@ module.exports = [
     fonte: {"data":"2026-12-05","vendedor":"Amazon","marca":"https://www.isdin.com/es/p/zincation-champu-anticaspa-400-ml/3201"}
   },
   {
-    slug: "neutrogena-cica-corpo-duo",
-    asin: "B0D1GK2ZKB",
-    nome: "Neutrogena Fórmula Norueguesa CICA 2 × 750 ml",
+    slug: "neutrogena-cica-corpo",
+    asin: "B00BN7XKOW",
+    nome: "Neutrogena Fórmula Norueguesa CICA 400 ml",
     categoria: "cremes-de-corpo",
     papel: "Para as zonas que repuxam no inverno",
-    porque: "As canelas a repuxar depois do banho pedem um cuidado diferente do que procuras quando só queres espalhar uma loção e vestir-te. A Neutrogena apresenta o bálsamo CICA para pele muito seca. Começa pelas zonas que sentes mais desconfortáveis, como os cotovelos, os joelhos e as canelas, e segue as instruções da embalagem. O formato merece tanta atenção como a fórmula. Dois frascos de 750 ml são uma reposição generosa para quem já conhece o produto, mas exigem espaço e comprometem-te com a mesma textura durante bastante tempo. Se ainda estás a descobrir que consistência te agrada, uma embalagem individual permite experimentar sem acumular quase litro e meio de creme no armário.",
-    factos: [["Formato da oferta","2 × 750 ml"],["Tipo","bálsamo corporal"],["Indicação da marca","pele muito seca"]],
-    compraSe: "já usas regularmente um bálsamo corporal para pele muito seca e queres repor a fórmula em dois frascos.",
-    evitaSe: "estás a experimentar ou procuras uma loção leve para aplicar antes de te vestires. A [[nivea-hidratacao-express-corpo|Nivea Express]] tem outro perfil.",
-    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.neutrogena.es/productos-cuidado-corporal/reparacion/neutrogena-reparacion-intensa-balsamo-cica"}
+    porque: "As canelas a repuxar depois do banho pedem um cuidado diferente do resto do corpo. A Neutrogena indica a loção CICA para pele muito seca, com 10% de glicerina e centella asiática, e descreve uma textura não gordurosa que te deixa vestir logo a seguir. Começa pelas zonas que sentes mais desconfortáveis, como os cotovelos, os joelhos e as canelas, e repara em como ficam ao fim do dia. O frasco de 400 ml tem doseador e chega para perceberes se a textura te agrada, sem te comprometeres com litros de creme. Se depois disso ainda quiseres mais conforto nessas zonas, o passo seguinte é uma textura mais densa, em creme ou bálsamo, só aí.",
+    factos: [
+      ["Volume", "400 ml"],
+      ["Textura", "loção não gordurosa, segundo a marca"],
+      ["Com", "10% de glicerina e centella asiática"],
+      ["Indicação da marca", "pele muito seca"]
+    ],
+    compraSe: "tens zonas muito secas, como as canelas ou os cotovelos, e queres uma loção que não deixe a pele gordurosa.",
+    evitaSe: "a tua pele é normal a seca e só queres uma loção leve para todos os dias: a [[nivea-hidratacao-express-corpo|Nivea Express]] é indicada para isso.",
+    fonte: { data: "2026-12-12", vendedor: "Amazon (Creators API)" }
   },
   {
     slug: "elizabeth-arden-green-tea-corpo",
@@ -1654,7 +1660,7 @@ module.exports = [
     porque: "Há quem queira que o creme desapareça logo depois de o aplicar e há quem goste de continuar a sentir o aroma na pele. Este boião da Elizabeth Arden destina-se ao segundo grupo. A marca descreve uma textura rica com mel e extrato aromático de chá verde. Pensa na ocasião em que o usarias. Ao fim do dia, com tempo para espalhar o creme, o boião pode assentar bem na rotina. De manhã, se já usas um perfume cujo cheiro queres preservar, o aroma do creme pode competir com ele. O boião de 500 ml também pede mais espaço do que um frasco pequeno. A razão editorial para o escolher é a combinação de textura e fragrância que procuras de propósito.",
     factos: [["Formato","boião de 500 ml"],["Textura","creme rico"],["Com","mel e extrato de chá verde, segundo a marca"]],
     compraSe: "gostas do aroma Green Tea e procuras um creme rico que também faça parte do teu ritual de perfume.",
-    evitaSe: "preferes cuidados corporais sem fragrância. Nesse caso, vê a [[neutrogena-hipoalergenica-corpo-duo|loção sem perfume da Neutrogena]].",
+    evitaSe: "preferes cuidados corporais sem fragrância. Nesse caso, vê a [[cerave-locao-hidratante-corpo|loção sem perfume da CeraVe]].",
     fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.elizabetharden.com/products/green-tea-honey-drops-body-cream"}
   },
   {
@@ -1682,16 +1688,22 @@ module.exports = [
     fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.nivea.es/productos/locion-corporal-hidratante-express-40059009585250244.html"}
   },
   {
-    slug: "neutrogena-hipoalergenica-corpo-duo",
-    asin: "B00CD1ZEOQ",
-    nome: "Neutrogena Hidratação Profunda Hipoalergénica 2 × 750 ml",
+    slug: "cerave-locao-hidratante-corpo",
+    asin: "B07CG2TD9F",
+    nome: "CeraVe Loção Hidratante 236 ml",
     categoria: "cremes-de-corpo",
     papel: "Para uma rotina sem perfume",
-    porque: "Esta loção interessa a quem quer hidratar a pele seca sem acrescentar outro aroma ao banho. A Neutrogena apresenta a versão hipoalergénica como uma loção sem perfume. É o pormenor a confirmar no rótulo, porque a família Hidratação Profunda inclui outras versões com nomes muito parecidos. Se gostas de usar o teu perfume depois de te vestires, uma loção sem fragrância é mais fácil de encaixar. O formato de duas unidades serve sobretudo para repor uma fórmula que já conheces. A palavra «hipoalergénica» identifica a versão da marca e a tolerância continua a ser pessoal. Se a tua pele reage a determinados ingredientes, vale a pena ler a lista da embalagem antes de comprar o conjunto.",
-    factos: [["Formato da oferta","2 × 750 ml"],["Textura","loção corporal"],["Perfume","sem perfume, segundo a marca"]],
-    compraSe: "já sabes que te dás bem com esta loção e queres um conjunto sem perfume.",
-    evitaSe: "preferes testar uma unidade antes de te comprometeres com dois frascos de 750 ml.",
-    fonte: {"data":"2026-12-06","vendedor":"Amazon","marca":"https://www.neutrogena.es/cuerpo/hidratacion-profunda-piel-seca/neutrogena-hidratacion-profunda-locion-hipoalergenica"}
+    porque: "Esta loção interessa a quem quer hidratar a pele sem acrescentar outro aroma ao banho. A CeraVe apresenta-a como sem perfume, de textura leve, com três ceramidas e ácido hialurónico. Se gostas de usar o teu perfume depois de te vestires, uma loção sem fragrância é mais fácil de encaixar. Serve para o rosto e para o corpo, o que dá jeito numa mala de fim de semana ou numa prateleira pequena. O frasco de 236 ml é bom para experimentar, mas acaba depressa se hidratas o corpo inteiro todos os dias. Sem perfume não quer dizer que sirva a toda a gente: se a tua pele reage a determinados ingredientes, lê a lista da embalagem antes de comprar.",
+    factos: [
+      ["Volume", "236 ml"],
+      ["Textura", "loção leve"],
+      ["Perfume", "sem perfume, segundo a marca"],
+      ["Com", "três ceramidas e ácido hialurónico"],
+      ["Onde", "rosto e corpo"]
+    ],
+    compraSe: "queres uma loção leve e sem perfume, num frasco pequeno, para o corpo e também para o rosto.",
+    evitaSe: "hidratas o corpo inteiro todos os dias e queres um frasco que dure: o [[nivea-body-milk-corpo|Nivea Body Milk]] tem 625 ml.",
+    fonte: { data: "2026-12-12", vendedor: "Amazon (Creators API)", marca: "https://www.cerave.pt/todos-os-produtos/locao-hidratante" }
   },
   {
     slug: "garnier-micelar-classica-700",

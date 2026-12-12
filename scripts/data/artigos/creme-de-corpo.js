@@ -17,7 +17,7 @@ module.exports = {
   eyebrow: "Guia de compra · Pele",
   lead: "Há um momento, depois do banho, em que a pele te diz mais do que o rótulo. Se são só as canelas a repuxar, podes guardar a textura mais rica para essa zona. Se deixas o creme fechado porque demora a espalhar, a consistência é tão importante como a fórmula. O melhor ponto de partida é reparar quando é que o teu creme atual te faz falta e quando é que te apetece saltá-lo.",
   publicado: "2026-12-06",
-  modificado: "2026-12-06",
+  modificado: "2026-12-12",
   leitura: "7 min",
   capa: {
     src: "imagens/revista/locao-no-dispensador.jpg",
@@ -27,16 +27,16 @@ module.exports = {
     credito: "Foto: Nataliya Melnychuk / Unsplash"
   },
   escolhas: [
-    "neutrogena-cica-corpo-duo",
+    "neutrogena-cica-corpo",
     "elizabeth-arden-green-tea-corpo",
     "nivea-body-milk-corpo",
     "nivea-hidratacao-express-corpo",
-    "neutrogena-hipoalergenica-corpo-duo"
+    "cerave-locao-hidratante-corpo"
   ],
   respostaRapida: [
     [
       "Para as zonas que repuxam no inverno",
-      "neutrogena-cica-corpo-duo"
+      "neutrogena-cica-corpo"
     ],
     [
       "Para quem também escolhe pelo aroma",
@@ -52,7 +52,7 @@ module.exports = {
     ],
     [
       "Para uma rotina sem perfume",
-      "neutrogena-hipoalergenica-corpo-duo"
+      "cerave-locao-hidratante-corpo"
     ]
   ],
   seccoes: [
@@ -64,7 +64,7 @@ module.exports = {
     {
       id: "perfume",
       titulo: "O perfume é uma escolha à parte",
-      html: "<p>Há bons motivos para gostar de um creme perfumado: o aroma pode ser parte do que te faz querer usá-lo. Se já aplicas outro perfume ou sabes que certas fragrâncias te incomodam, lê a indicação da embalagem. [[elizabeth-arden-green-tea-corpo|Green Tea Honey Drops]] e a [[neutrogena-hipoalergenica-corpo-duo|loção sem perfume da Neutrogena]] respondem a preferências diferentes. É uma decisão que vale a pena tomar antes de comprares um boião inteiro.</p>"
+      html: "<p>Há bons motivos para gostar de um creme perfumado: o aroma pode ser parte do que te faz querer usá-lo. Se já aplicas outro perfume ou sabes que certas fragrâncias te incomodam, lê a indicação da embalagem. [[elizabeth-arden-green-tea-corpo|Green Tea Honey Drops]] e a [[cerave-locao-hidratante-corpo|loção sem perfume da CeraVe]] respondem a preferências diferentes. É uma decisão que vale a pena tomar antes de comprares um boião inteiro.</p>"
     },
     {
       id: "aplicar",
@@ -75,13 +75,13 @@ module.exports = {
     {
       id: "embalagem",
       titulo: "Antes de escolher o conjunto de dois",
-      html: "<p>Um conjunto de 2 × 750 ml é uma decisão sobre 1,5 litros de produto. Se já usas a fórmula e acabas o frasco até à última dose, há uma lógica em comprar a reposição de uma vez. Se ainda estás a perceber se te agrada o cheiro, a textura ou a sensação na pele depois de te vestires, começa por uma embalagem individual. Aqui tens a [[nivea-hidratacao-express-corpo|Express de 400 ml]] e o [[nivea-body-milk-corpo|Body Milk de 625 ml]].</p>"
+      html: "<p>Um conjunto de 2 × 750 ml é uma decisão sobre 1,5 litros de produto. Se já usas a fórmula e acabas o frasco até à última dose, há uma lógica em comprar a reposição de uma vez. Se ainda estás a perceber se te agrada o cheiro, a textura ou a sensação na pele depois de te vestires, começa por uma embalagem individual. As cinco desta lista são todas individuais, do frasco de 236 ml da [[cerave-locao-hidratante-corpo|CeraVe]] ao de 625 ml do [[nivea-body-milk-corpo|Body Milk]].</p>"
     }
   ],
   faq: [
     [
       "Que creme de corpo escolher para pele muito seca?",
-      "Uma textura mais rica pode ser um bom ponto de partida nas zonas mais secas. A Neutrogena apresenta o [[neutrogena-cica-corpo-duo|bálsamo CICA]] para esse perfil. Se houver comichão ou irritação persistente, fala com um dermatologista."
+      "Procura a indicação «pele muito seca» na embalagem, como na [[neutrogena-cica-corpo|loção CICA da Neutrogena]]. Nas zonas que continuam a repuxar, experimenta uma textura mais rica, em creme ou bálsamo. Se houver comichão ou irritação persistente, fala com um dermatologista."
     ],
     [
       "É melhor aplicar o creme antes ou depois do banho?",
@@ -89,7 +89,7 @@ module.exports = {
     ],
     [
       "Qual das escolhas é sem perfume?",
-      "A [[neutrogena-hipoalergenica-corpo-duo|loção Hidratação Profunda Hipoalergénica]] é apresentada pela Neutrogena como sem perfume. Confirma a designação completa no frasco."
+      "A [[cerave-locao-hidratante-corpo|Loção Hidratante da CeraVe]], que a marca apresenta como sem perfume."
     ]
   ]
 };

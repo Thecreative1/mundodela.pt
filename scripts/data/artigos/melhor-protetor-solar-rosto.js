@@ -20,7 +20,7 @@ module.exports = {
   eyebrow: "Guia de compra · Pele",
   lead: "O protetor solar é o passo da rotina de pele que mais se salta fora do verão, e o que mais diferença faz. Explicamos o que dizem os rótulos (SPF, UVA, 50+), quanto pôr, quando reaplicar e qual escolher para o teu tipo de pele, com seis protetores, do hidratante de todos os dias ao de praia.",
   publicado: "2026-12-01",
-  modificado: "2026-12-01",
+  modificado: "2026-12-12",
   leitura: "8 min",
   capa: {
     src: "imagens/revista/creme-rosto-fundo-claro.jpg",
@@ -115,6 +115,6 @@ module.exports = {
     ["O protetor solar com cor protege?", "Sim, se tiver SPF e proteção UVA no rótulo, como o [[isdin-fusion-water-magic-color-spf50|ISDIN Fusion Water MAGIC Color]], que é SPF 50. A cor é um extra: a proteção vem dos filtros."],
     ["O protetor solar vai antes ou depois do creme hidratante?", "Depois. É o último passo da rotina de pele, antes da maquilhagem."],
     ["De quanto em quanto tempo devo reaplicar?", "Se estiveres ao sol, mais ou menos de duas em duas horas, e sempre depois de nadar, suar ou te secares com a toalha."],
-    ["Qual é o protetor solar de rosto mais vendido?", "Nas pesquisas de protetor solar facial da Amazon.es, a 1 de dezembro de 2026, o mais comprado era um protetor coreano vendido pela loja da marca. Entre os vendidos pela própria Amazon, o mais comprado era o [[neutrogena-hydro-boost-fluido-spf50|Neutrogena Hydro Boost Fluido SPF 50]]."]
+    ["Qual é o protetor solar de rosto mais vendido?", "Nas pesquisas de protetor solar facial da Amazon.es, a 1 de dezembro de 2026, o mais comprado era um protetor coreano vendido pela loja da marca. Entre os vendidos pela própria Amazon, o mais comprado era o Neutrogena Hydro Boost Fluido Hidratante SPF 50, da mesma gama do [[neutrogena-hydro-boost-fluido-spf50|Aqua Fluid]] desta lista."]
   ]
 };

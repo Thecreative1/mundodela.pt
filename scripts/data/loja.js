@@ -40,10 +40,8 @@ module.exports = {
     "cecotec-ceramiccare-14in1-airglisse",
     "revlon-uniqone-all-in-one",
     "loreal-elvive-oleo-extraordinario",
-    "loreal-professionnel-metal-detox-mascara",
     "cecotec-surfcare-curlclip-25",
     "beter-escova-esqueleto-fibras-trigo",
-    "neutrogena-hydro-boost-fluido-spf50",
     "essie-gel-couture-top-coat"
   ],
 

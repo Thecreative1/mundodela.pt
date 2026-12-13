@@ -24,7 +24,7 @@ module.exports = {
       tipo: "fotografia", autor: "marcen27",
       fonte: "https://commons.wikimedia.org/wiki/File:Adele_-_Live_2016,_Glasgow_SSE_Hydro_03_(cropped).jpg",
       licenca: "CC BY 2.0", urlLicenca: "https://creativecommons.org/licenses/by/2.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte existente na fonte, redimensionamento e compressão JPEG."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte publicado na fonte, redimensionado."
     }
   },
   relacionados: ["mascara-de-pestanas", "labios-nude-kim-kardashian", "maquilhagem-jennifer-lopez"],

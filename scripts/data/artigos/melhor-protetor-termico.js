@@ -90,7 +90,7 @@ module.exports = {
   // dizem o volume).
   comparar: {
     titulo: "Os três lado a lado",
-    intro: "O que diz cada marca e para que cabelo escolhemos cada protetor. Toca no nome para ver a ficha.",
+    intro: "O que indica cada marca e o cabelo para que recomendamos cada protetor. Toca no nome para saberes mais.",
     cabecalho: "Protetor",
     colunas: [["frizz", "Controla o frizz"], ["desembaraca", "Desembaraça"], ["cor", "Protege a cor"], ["seco", "Também no cabelo seco"], ["fino", "Cabelo fino"]],
     marcas: {
@@ -98,7 +98,7 @@ module.exports = {
       "ogx-bond-protein-repair-spray": ["frizz"],
       "ghd-bodyguard": ["fino"]
     },
-    nota: "Um ponto quer dizer que a marca o indica na ficha ou que é para isso que escolhemos o protetor. Se o aplicas no cabelo húmido ou seco depende de cada um: lê o rótulo do teu."
+    nota: "O ponto assinala os usos indicados pela marca ou aqueles para que recomendamos cada protetor. Se o aplicas no cabelo húmido ou seco depende de cada um: lê o rótulo do teu."
   },
   seccoes: [
     {

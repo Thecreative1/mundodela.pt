@@ -24,7 +24,7 @@ module.exports = {
       tipo: "fotografia", autor: "Angela George",
       fonte: "https://commons.wikimedia.org/wiki/File:JenniferAnistonFeb09.jpg",
       licenca: "CC BY 3.0", urlLicenca: "https://creativecommons.org/licenses/by/3.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Compressão JPEG e versão reduzida para telemóvel."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Fotografia redimensionada."
     }
   },
   relacionados: ["melhor-escova-de-cabelo", "alternativas-dyson-airwrap", "penteado-para-festa-cabelo-solto-ou-apanhado"],

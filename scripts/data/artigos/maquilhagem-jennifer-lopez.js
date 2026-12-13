@@ -24,7 +24,7 @@ module.exports = {
       tipo: "fotografia", autor: "John Bauld",
       fonte: "https://commons.wikimedia.org/wiki/File:2019_TIFF_premiere_of_Hustlers,_Jennifer_Lopez_(48696670846).jpg",
       licenca: "CC BY 2.0", urlLicenca: "https://creativecommons.org/licenses/by/2.0/",
-      estado: "verificada", verificadaEm: "2026-12-07", alteracoes: "Redimensionamento e compressão JPEG."
+      estado: "verificada", verificadaEm: "2026-12-07", alteracoes: "Fotografia redimensionada."
     }
   },
   relacionados: ["base-de-maquilhagem", "blush", "unhas-peroladas-hailey-bieber"],
@@ -37,7 +37,7 @@ module.exports = {
     {
       id: "base", titulo: "Começa onde queres uniformizar a pele",
       html: `<p>Aplica o teu hidratante habitual. Quando a pele já estiver confortável ao toque, põe um pouco de base nas costas da mão. Começa junto às abas do nariz e espalha para fora. Ao chegar à maçã do rosto, trabalha só com o que ficou nos dedos ou na esponja. Assim, a pele conserva alguma transparência precisamente onde vai apanhar luz.</p>
-<p>Afasta-te um passo do espelho. Se ainda vires uma zona que gostavas de cobrir, acrescenta uma pequena quantidade só aí. Se já gostas do acabamento da tua base, podes passar ao blush. Para quem prefere uma camada leve, o [[loreal-accord-parfait-serum-light|Accord Parfait Sérum com Cor da L’Oréal Paris]] é uma escolha da nossa loja. A ficha abre no tom Light 2–3. Para escolheres o teu, observa a transição entre o maxilar e o pescoço à luz do dia.</p>`,
+<p>Afasta-te um passo do espelho. Se ainda vires uma zona que gostavas de cobrir, acrescenta uma pequena quantidade só aí. Se já gostas do acabamento da tua base, podes passar ao blush. Para quem prefere uma camada leve, o [[loreal-accord-parfait-serum-light|Accord Parfait Sérum com Cor da L’Oréal Paris]] é uma escolha da nossa loja. Na Amazon.es, vais vê-lo no tom Light 2–3. Para escolheres o teu, observa a transição entre o maxilar e o pescoço à luz do dia.</p>`,
       produto: "loreal-accord-parfait-serum-light"
     },
     {
@@ -60,7 +60,7 @@ module.exports = {
       id: "luz", titulo: "Escolhe o ponto que queres iluminar",
       html: `<p>Volta à janela e vira a cabeça devagar. Se o alto da face já devolver um reflexo suave, fica por aqui. Para o acentuar, toca com o dedo num iluminador que já tenhas e pousa-o na parte mais alta do osso, acima do blush. Um toque costuma chegar para veres se te agrada. De frente, a cor e a luz devem fundir-se. De lado, o reflexo torna-se mais visível.</p>
 <p>Um iluminador muito claro pode deixar uma marca acinzentada quando sais da luz direta. Experimenta um reflexo mais próximo da tua pele, como champanhe, dourado ou bronze, e olha outra vez de frente. Se a faixa ficar demasiado nítida, pressiona a zona com a parte limpa da esponja. Esfregar tende a levantar também a cor que está por baixo.</p>
-<p>Se te falta esse toque de luz, o [[loreal-lumi-glotion-medium|Lumi Glotion da L’Oréal Paris]] é a nossa escolha líquida. Na Amazon.es, o link abre no tom Medium. Experimenta primeiro sobre a base que costumas usar, porque é a combinação das duas cores que vais ver ao espelho.</p>`,
+<p>Se te falta esse toque de luz, o [[loreal-lumi-glotion-medium|Lumi Glotion da L’Oréal Paris]] é a nossa escolha líquida. Na Amazon.es, vais vê-lo no tom Medium. Experimenta primeiro sobre a base que costumas usar, porque é a combinação das duas cores que vais ver ao espelho.</p>`,
       produto: "loreal-lumi-glotion-medium"
     },
     {

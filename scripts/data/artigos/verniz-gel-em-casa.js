@@ -87,7 +87,7 @@ module.exports = {
       "essence-extreme-gel-top-coat": ["rapida"]
     },
     volume: true,
-    nota: "Todas as colunas saem da ficha de cada verniz (o que diz a marca): a Sally Hansen indica até 14 dias e a OPI até 11; a Rimmel indica removedor com acetona; a essence indica secagem rápida. O volume é o da página de cada verniz na Amazon.es."
+    nota: "As colunas seguem as indicações de cada marca: a Sally Hansen indica até 14 dias e a OPI até 11; a Rimmel indica removedor com acetona; a essence indica secagem rápida."
   },
   seccoes: [
     {
@@ -144,7 +144,7 @@ module.exports = {
   ],
   faq: [
     ["Qual é a diferença entre verniz gel e verniz efeito gel?", "O verniz gel endurece numa lâmpada UV ou LED e dura mais. O efeito gel seca ao ar, sem lâmpada: lembra o gel no brilho, mas dura menos e tira-se com removedor."],
-    ["Preciso de lâmpada para o verniz efeito gel?", "Não. Os cinco vernizes desta lista dizem na página que não precisam de lâmpada UV."],
+    ["Preciso de lâmpada para o verniz efeito gel?", "Não. Segundo as marcas, nenhum dos cinco vernizes desta lista precisa de lâmpada UV."],
     ["Quanto tempo dura o verniz efeito gel?", "Depende das tuas mãos e do que fazes com elas. As marcas falam em até 11 dias ([[opi-infinite-shine-base-top-coat|OPI]]) ou até 14 dias ([[sally-hansen-miracle-gel-top-coat|Sally Hansen]])."],
     ["Como tiro o verniz gel em casa sem estragar a unha?", "Lima só o brilho de cima, põe algodão com acetona embrulhado em alumínio, espera o tempo indicado e retira com cuidado. Nunca arranques o gel à força."],
     ["Posso usar o top coat de efeito gel com qualquer verniz?", "Os sistemas são pensados para funcionar com a cor da mesma linha. Com outros vernizes pode resultar, mas sem a duração prometida."],

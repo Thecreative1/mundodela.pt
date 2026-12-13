@@ -12,6 +12,7 @@ const CONTACTO = require("./lib/contacto.js");
 // Fichas do diretório (hoje só cabeleireiros; o tipo de cada uma vem de `categorias`, ver data/categorias.js).
 const FICHAS = require("./data/cabeleireiros.js").filter((c) => c.mostrar_no_mapa !== false && c.status === "confirmado");
 const { TEMAS } = require("./data/categorias.js");
+const EM_LEITURA = require("./data/em-leitura.js"); // guias que não mudam até à leitura de 21/12
 const { validarImagemEditorial } = require("./lib/imagens-editoriais.js");
 const RUBRICAS = {
   "estilo-das-estrelas": {
@@ -212,8 +213,8 @@ const CATEGORIAS = {
   retinol: {
     tema: "pele",
     titulo: "Retinol",
-    plural: "os sérums e cremes de retinol",
-    lead: "Quatro sérums e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).",
+    plural: "os séruns e cremes de retinol",
+    lead: "Quatro séruns e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).",
     guia: "melhor-retinol"
   },
   "cosmetica-coreana": {
@@ -221,7 +222,7 @@ const CATEGORIAS = {
     titulo: "Cosmética coreana",
     vitrine: "O Ritual de Beleza Coreano", // nome editorial na boutique (h1, mosaico, "Mais na boutique"); o <title> fica com o título
     plural: "os produtos de cosmética coreana",
-    lead: "Sete produtos coreanos, das lojas oficiais das marcas ou da própria Amazon, para uma rotina simples: limpeza, hidratação, sérums e protetor solar.",
+    lead: "Sete produtos coreanos, das lojas oficiais das marcas ou da própria Amazon, para uma rotina simples: limpeza, hidratação, séruns e protetor solar.",
     guia: "cosmetica-coreana"
   },
   "cremes-hidratantes": {
@@ -235,7 +236,7 @@ const CATEGORIAS = {
     tema: "pele",
     titulo: "Contorno de olhos",
     plural: "os cremes de olhos",
-    lead: "Seis cremes e sérums de olhos escolhidos a dedo: para os olhos inchados de manhã, papos, olheiras, pele sensível, primeiras rugas e firmeza.",
+    lead: "Seis cremes e séruns de olhos escolhidos a dedo: para os olhos inchados de manhã, papos, olheiras, pele sensível, primeiras rugas e firmeza.",
     guia: "melhor-creme-de-olhos"
   },
   "serum-vitamina-c": {
@@ -463,7 +464,7 @@ function ladoALadoHtml(a, escolhas) {
     if (!a.escolhas.includes(slug)) throw new Error(`${a.slug}: comparar: "${slug}" não está nas escolhas do guia`);
     for (const m of marcas) if (!colunas.includes(m)) throw new Error(`${a.slug}: comparar: coluna "${m}" não existe`);
   }
-  const med = c.medida || (c.volume ? { chave: "Volume", unidade: "ml", fonte: "Volumes da página de cada produto na Amazon.es" } : null);
+  const med = c.medida || (c.volume ? { chave: "Volume", unidade: "ml", fonte: "Volumes indicados na página de cada produto na Amazon.es" } : null);
   const numMed = (s) => new RegExp(`([\\d.,]+)\\s*${med.unidade}\\b`, "i").exec(s);
   const vol = (p) => {
     if (!med) return "";
@@ -517,7 +518,7 @@ function creditoImagem(f) {
   const d = f.direitos;
   const origem = d.tipo === "fotografia"
     ? `<a href="${esc(d.fonte)}">${esc(d.autor)}</a> · <a rel="license" href="${esc(d.urlLicenca)}">${esc(d.licenca)}</a>. ${esc(d.alteracoes)}`
-    : `Demonstração gerada por IA para ${esc(d.autor)}.`;
+    : "Imagem ilustrativa criada com inteligência artificial.";
   return `${esc(f.legenda)} <span>${origem}</span>`;
 }
 const fotoSeccao = (f) => {
@@ -672,7 +673,7 @@ ${testeHtml(a)}
 
   <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
-    <p>${a.lojasOficiais ? `Todos estão à venda na Amazon.es, vendidos pela loja oficial de cada marca, com envio da Amazon, ou pela própria Amazon (confirmado a ${dataPt(a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
+    <p>${a.lojasOficiais ? `Todas estão à venda na Amazon.es, vendidas pela loja oficial de cada marca, com envio da Amazon, ou pela própria Amazon (confirmado a ${dataPt(a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
     <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1, ctx: ctxGuia })).join("\n")}</div>
   </section>
 
@@ -698,10 +699,10 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLiga
 
   <section id="como-escolhemos" class="m-section m-method">
     <h2>Como escolhemos</h2>
-    <p>Começamos pelo que as pessoas procuram em Portugal (sugestões do Google e Google Trends) e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica sobre os seus modelos, confirmamos que estão à venda e são enviados pela própria Amazon, e dizemos-te para quem serve cada um e onde fica aquém. Nenhuma marca paga para aparecer aqui. ${AVISO_AFILIADO}</p>
+    <p>Começamos pelo que as pessoas procuram em Portugal${EM_LEITURA.includes(a.slug) ? " (sugestões do Google e Google Trends)" : ""} e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica sobre os seus modelos, confirmamos que estão à venda e são enviados pela própria Amazon, e dizemos-te para quem serve cada um e onde fica aquém. Nenhuma marca paga para aparecer aqui. ${AVISO_AFILIADO}</p>
   </section>`}
 
-  <aside class="m-signature" aria-label="${autora.slug === "duarte-vale" ? "Sobre o convidado" : "Sobre a autora"}">
+  <aside class="m-signature" aria-label="${autora.masculino ? "Sobre o convidado" : "Sobre a autora"}">
     ${monograma(autora, "m")}
     <div>
       <p class="m-signature-name">Texto de <a href="../../autoras/${autora.slug}/">${esc(autora.nome)}</a></p>
@@ -1104,8 +1105,8 @@ write("loja/index.html", page({
 <div class="container m-shop">
 ${prendasAtivas ? secaoLoja("prendas", "Natal", LOJA.prendas.titulo, esc(LOJA.prendas.texto), filaProdutos(produtosDe(LOJA.prendas.produtos)),
     LOJA.prendas.guia && ARTIGOS.some((a) => a.slug === LOJA.prendas.guia) ? `    <p class="m-shop-more"><a class="m-card-link" href="../revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal →</a></p>` : "") : ""}
-${secaoLoja("mais-comprados", `Pesquisas da Amazon.es, ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Os mais comprados de cada categoria",
-    "O produto com mais compras nas pesquisas de cada categoria, entre os vendidos e enviados pela própria Amazon.", filaProdutos(produtosDe(LOJA.maisComprados)))}
+${secaoLoja("mais-comprados", `Na Amazon.es, de ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Os mais comprados de cada categoria",
+    "O produto mais comprado em cada categoria, entre os vendidos e enviados pela própria Amazon.", filaProdutos(produtosDe(LOJA.maisComprados)))}
 ${secaoLoja("categorias", "Por categoria", "A Nossa Seleção", "Cada categoria reúne as escolhas de um guia da revista.", temasLoja.map(([t, xs]) => `    <div class="m-tiles-group" id="tema-${t}">
       <h3>${esc(TEMAS[t].nome)}</h3>
       <div class="m-tiles">${xs.map((i) => tileCategoria(i.cat, i)).join("")}</div>
@@ -1349,7 +1350,7 @@ ${prendasHome.length ? `  <section class="m-home-latest m-home-gifts" id="prenda
     if (!q) { msg.textContent = "Escreve uma cidade, um salão, um produto ou um guia."; input.focus(); return; }
     var hit = procura(q);
     if (hit) { location.href = hit.url; return; }
-    aviso("Ainda não temos \\u201c" + input.value.trim() + "\\u201d. Experimenta outra palavra ou vê ", "todos os guias da revista", "revista/");
+    aviso("Não encontrámos resultados para \\u201c" + input.value.trim() + "\\u201d. Experimenta outra palavra ou vê ", "todos os guias da revista", "revista/");
   });
 
   var perto = document.querySelector("[data-m-perto]");
@@ -1369,7 +1370,7 @@ ${prendasHome.length ? `  <section class="m-home-latest m-home-gifts" id="prenda
       if (melhor && melhor.d <= 25) { location.href = melhor.url; return; }
       if (melhor) aviso("Ainda não temos salões perto de ti. A cidade mais perto onde já estamos é ", melhor.nome + " (a " + Math.round(melhor.d) + " km)", melhor.url);
     }, function () {
-      msg.textContent = "Não deu para saber onde estás. Escolhe a tua cidade aqui em baixo.";
+      msg.textContent = "Não conseguimos saber onde estás. Escreve o nome da tua cidade ou escolhe a tua região.";
     }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
   });
 })();
@@ -1403,37 +1404,39 @@ ${p.seccoes.map(([t, html, id]) => `  <section class="m-section"${id ? ` id="${i
 }
 
 // ── Contacto (10/12): formulário enviado pelo Formspree (FORMSPREE_ID em site.config.js) ──
-// Os links do site trazem ?tema= (escolhe o assunto) e ?sobre= (referência, ex.: a ficha). Sem JS, o formulário é
-// um POST normal ao Formspree; com JS, envia sem sair da página e, se o Formspree pedir verificação, faz o POST normal.
+// Os links do site trazem ?tema= (escolhe o assunto) e ?sobre= (referência, ex.: o salão). A validação, o envio e as
+// mensagens dos dois formulários estão em site/formulario.js (13/12): com JS, a pessoa nunca sai do site, nem quando falha.
+// O captcha do Formspree tem de ficar desligado: com ele, o envio é recusado e aparece a mensagem de erro.
 if (CONTACTO.FORM) {
   write("contacto/index.html", page({
     path: "contacto/",
     page: "page",
+    extraHead: `  <script defer src="../${versao("formulario.js")}"></script>\n`,
     title: "Contacto | " + CONFIG.SITE_NAME,
-    description: "Escreve ao Mundo Dela: correções e pedidos de remoção de fichas, salões e cidades para o diretório, sugestões para a revista e a loja e assuntos de privacidade.",
+    description: "Escreve ao Mundo Dela: correções e registos de salões no diretório, sugestões para a revista e a loja e assuntos de privacidade.",
     main: `${cabeca({
     largura: "texto",
     crumbs: [["Início", "../"], ["Contacto"]],
     eyebrow: "Contacto",
     h1: "Escreve-nos",
-    lead: "Para corrigir ou retirar uma ficha, juntar um salão, pedir uma cidade ou dizer-nos o que achas da revista e da loja. Respondemos para o email que indicares."
+    lead: "Para corrigir a informação de um salão, sugerir uma cidade, fazer uma pergunta sobre a revista ou a loja, ou tratar de um assunto de privacidade. Respondemos para o email que indicares."
   })}
 <div class="container m-article-wrap">
 <article class="m-article m-prose">
-<form class="m-form" action="${CONTACTO.ENDPOINT}" method="POST" data-contacto>
+<form class="m-form" action="${CONTACTO.ENDPOINT}" method="POST" data-formulario data-contacto data-enviada="Recebemos a tua mensagem. Vamos responder para o email que indicaste." data-falhou="Não foi possível enviar a tua mensagem.">
   <p class="m-form-field"><label for="c-email">O teu email <span>(obrigatório)</span></label>
-    <input id="c-email" name="email" type="email" required autocomplete="email" maxlength="200" /></p>
+    <input id="c-email" name="email" type="email" required autocomplete="email" maxlength="200" data-falta="Indica o teu email para te podermos responder." data-invalido="Confirma o teu email: deve ter o formato nome@exemplo.pt." /></p>
   <p class="m-form-field"><label for="c-nome">O teu nome <span>(opcional)</span></label>
     <input id="c-nome" name="nome" type="text" autocomplete="name" maxlength="120" /></p>
   <p class="m-form-field"><label for="c-tema">Assunto</label>
     <select id="c-tema" name="assunto">${CONTACTO.TEMAS.map(([v, t]) => `<option value="${esc(t)}" data-tema="${v}">${esc(t)}</option>`).join("")}</select></p>
-  <p class="m-form-field" data-sobre-campo hidden><label for="c-sobre">Sobre</label>
+  <p class="m-form-field" data-sobre-campo hidden><label for="c-sobre">Referente a</label>
     <input id="c-sobre" name="sobre" type="text" maxlength="200" readonly /></p>
   <p class="m-form-field"><label for="c-msg">Mensagem</label>
-    <textarea id="c-msg" name="mensagem" rows="7" required maxlength="5000"></textarea></p>
+    <textarea id="c-msg" name="mensagem" rows="7" required maxlength="5000" data-falta="Escreve a tua mensagem antes de a enviares."></textarea></p>
   <p class="m-form-hp" aria-hidden="true"><label for="c-gotcha">Não preenchas este campo</label><input id="c-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>
   <input type="hidden" name="_subject" value="Mundo Dela: mensagem do site" data-subject />
-  <p class="m-form-note">A mensagem é enviada pelo Formspree e usada só para te respondermos. Sabe mais na <a href="../privacidade/">política de privacidade</a>.</p>
+  <p class="m-form-note">Usamos os teus dados apenas para responder à tua mensagem. Consulta a <a href="../privacidade/">política de privacidade</a>.</p>
   <p><button class="btn btn-primary" type="submit" data-oc-click="contacto-enviar">Enviar mensagem</button></p>
   <p class="m-form-status" role="status" aria-live="polite" data-estado hidden></p>
 </form>
@@ -1443,7 +1446,7 @@ if (CONTACTO.FORM) {
 (function () {
   var f = document.querySelector("[data-contacto]"); if (!f) return;
   var q = new URLSearchParams(location.search), tema = q.get("tema"), sobre = q.get("sobre");
-  var sel = f.querySelector("#c-tema"), assunto = f.querySelector("[data-subject]"), estado = f.querySelector("[data-estado]");
+  var sel = f.querySelector("#c-tema"), assunto = f.querySelector("[data-subject]");
   function atualizar() { assunto.value = "Mundo Dela: " + sel.value + (sobre ? " (" + sobre.slice(0, 120) + ")" : ""); }
   function preencher() {
     if (tema) for (var i = 0; i < sel.options.length; i++) if (sel.options[i].getAttribute("data-tema") === tema) sel.selectedIndex = i;
@@ -1451,19 +1454,7 @@ if (CONTACTO.FORM) {
     atualizar();
   }
   sel.addEventListener("change", atualizar); preencher();
-  var normal = false;
-  f.addEventListener("submit", function (e) {
-    if (normal || !window.fetch) return;
-    e.preventDefault();
-    var b = f.querySelector("button[type=submit]"); b.disabled = true;
-    estado.hidden = false; estado.textContent = "A enviar…";
-    fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
-      .then(function (r) {
-        if (r.ok) { f.reset(); preencher(); estado.textContent = "Mensagem enviada. Respondemos para o email que indicaste."; b.disabled = false; return; }
-        normal = true; f.submit();
-      })
-      .catch(function () { estado.textContent = "Não deu para enviar. Verifica a ligação e tenta outra vez."; b.disabled = false; });
-  });
+  f.addEventListener("reset", function () { setTimeout(preencher); });
 })();
 </script>`
   }));
@@ -1477,57 +1468,58 @@ if (CONTACTO.FORM) {
   write("adicionar-salao/index.html", page({
     path: "adicionar-salao/",
     page: "page",
+    extraHead: `  <script defer src="../${versao("formulario.js")}"></script>\n`,
     noindex: true,
     title: "Adiciona o teu salão | " + CONFIG.SITE_NAME,
-    description: "Junta o teu salão ao diretório do Mundo Dela: morada, contactos, horário e serviços. É grátis.",
+    description: "Pede o registo do teu salão no diretório do Mundo Dela, com morada, contactos, horário e serviços. O registo é gratuito.",
     main: `${cabeca({
     largura: "ficha",
     crumbs: [["Início", "../"], ["Cabeleireiros", "../cabeleireiros/"], ["Adicionar salão"]],
     eyebrow: "Para salões",
     h1: "Adiciona o teu salão",
-    lead: "Uma página só tua, para te encontrarem quando procuram cabeleireiro na tua cidade. Para salões de mulher ou unissexo. É grátis."
+    lead: "Apresenta o teu salão a quem procura cabeleireiro na tua cidade, com uma página própria no Mundo Dela. O diretório reúne salões de mulher e unissexo, e o registo é gratuito."
   })}
 <div class="container m-article-wrap">
 <div class="m-juntar">
-<form class="m-form" action="${CONTACTO.ENDPOINT}" method="POST" data-juntar>
+<form class="m-form" action="${CONTACTO.ENDPOINT}" method="POST" data-formulario data-juntar data-enviada="Recebemos o teu pedido de registo. Vamos validar as informações e entraremos em contacto contigo por email." data-falhou="Não foi possível submeter o teu pedido.">
   <fieldset>
     <legend>O salão</legend>
-    ${campo("salao", "Nome do salão", "", 'type="text" required maxlength="120" autocomplete="organization"')}
-    ${campo("morada", "Morada", "", 'type="text" required maxlength="200" placeholder="Rua e número" autocomplete="street-address"')}
+    ${campo("salao", "Nome do salão", "", 'type="text" required maxlength="120" autocomplete="organization" data-falta="Indica o nome do salão."')}
+    ${campo("morada", "Morada", "", 'type="text" required maxlength="200" placeholder="Rua e número" autocomplete="street-address" data-falta="Indica a morada do salão, com rua e número."')}
     <div class="m-form-par">
-    ${campo("codigo_postal", "Código postal", "", 'type="text" required inputmode="numeric" pattern="[0-9]{4}-[0-9]{3}" maxlength="8" placeholder="0000-000" title="Quatro números, hífen e três números" autocomplete="postal-code"')}
-    ${campo("cidade", "Cidade", "", 'type="text" required maxlength="80" autocomplete="address-level2"')}
-    ${campo("telefone", "Telefone do salão", "", 'type="tel" required maxlength="30" autocomplete="tel"')}
+    ${campo("codigo_postal", "Código postal", "", 'type="text" required inputmode="numeric" pattern="[0-9]{4}-[0-9]{3}" maxlength="8" placeholder="0000-000" title="Quatro números, hífen e três números" autocomplete="postal-code" data-falta="Indica o código postal do salão." data-invalido="Confirma o código postal: deve ter o formato 0000-000."')}
+    ${campo("cidade", "Cidade", "", 'type="text" required maxlength="80" autocomplete="address-level2" data-falta="Indica a cidade do salão."')}
+    ${campo("telefone", "Telefone do salão", "", 'type="tel" required maxlength="30" autocomplete="tel" data-falta="Indica o telefone do salão."')}
     ${campo("link", "Instagram ou site", "opcional", 'type="text" maxlength="200" autocomplete="url"')}
     </div>
     ${campo("horario", "Horário", "opcional", 'type="text" maxlength="200" placeholder="Ex.: terça a sábado, das 9h às 19h"')}
   </fieldset>
   <fieldset>
-    <legend>A apresentação</legend>
-    <p class="m-form-field"><label for="s-apresentacao">Como apresentas o salão a quem ainda não o conhece? <span>(opcional)</span></label>
+    <legend>Apresentação do salão</legend>
+    <p class="m-form-field"><label for="s-apresentacao">Como apresentarias o salão a quem ainda não o conhece? <span>(opcional)</span></label>
       <textarea id="s-apresentacao" name="apresentacao" rows="4" maxlength="400"></textarea></p>
     ${campo("servicos", "Serviços", "opcional", 'type="text" maxlength="300" placeholder="Ex.: corte, coloração, madeixas, penteados de noiva"')}
   </fieldset>
   <fieldset>
-    <legend>Quem nos escreve</legend>
+    <legend>Os teus dados</legend>
     <div class="m-form-par">
-    ${campo("email", "O teu email", "", 'type="email" required maxlength="200" autocomplete="email"')}
-    <p class="m-form-field"><label for="s-ligacao">A tua ligação ao salão</label>
+    ${campo("email", "O teu email", "", 'type="email" required maxlength="200" autocomplete="email" data-falta="Indica o teu email para te podermos responder." data-invalido="Confirma o teu email: deve ter o formato nome@exemplo.pt."')}
+    <p class="m-form-field"><label for="s-ligacao">A tua relação com o salão</label>
       <select id="s-ligacao" name="ligacao"><option>Trabalho no salão</option><option>Sou cliente</option></select></p>
     </div>
   </fieldset>
   <p class="m-form-hp" aria-hidden="true"><label for="s-gotcha">Não preenchas este campo</label><input id="s-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>
-  <input type="hidden" name="_subject" value="Mundo Dela: salão novo" data-subject />
-  <p class="m-form-note">O pedido é enviado pelo Formspree. O teu email serve só para te respondermos e nunca aparece no site. Os dados do salão são para publicar. Sabe mais na <a href="../privacidade/">política de privacidade</a>.</p>
-  <p><button class="btn btn-primary" type="submit" data-oc-click="salao-enviar">Enviar o salão</button></p>
+  <input type="hidden" name="_subject" value="Mundo Dela: pedido de registo" data-subject />
+  <p class="m-form-note">Usamos o teu email apenas para te responder: nunca é publicado. As informações do salão destinam-se à página pública no diretório. Consulta a <a href="../privacidade/">política de privacidade</a>.</p>
+  <p><button class="btn btn-primary" type="submit" data-oc-click="salao-enviar">Submeter pedido de registo</button></p>
   <p class="m-form-status" role="status" aria-live="polite" data-estado hidden></p>
 </form>
 <aside class="m-passos" aria-labelledby="passos">
   <h2 id="passos">O que acontece a seguir</h2>
   <ol>
-    <li><strong>Confirmamos os dados</strong>A morada, o telefone e o horário.</li>
-    <li><strong>Criamos a página do salão</strong>Com mapa, contactos e a tua apresentação.</li>
-    <li><strong>Avisamos-te por email</strong>Assim que estiver no ar.</li>
+    <li><strong>Validamos as informações</strong>A morada, os contactos e o horário.</li>
+    <li><strong>Preparamos a página do salão</strong>Com mapa, contactos e a tua apresentação.</li>
+    <li><strong>Avisamos-te por email</strong>Assim que a página for publicada.</li>
   </ol>
 </aside>
 </div>
@@ -1535,25 +1527,15 @@ if (CONTACTO.FORM) {
 <script>
 (function () {
   var f = document.querySelector("[data-juntar]"); if (!f) return;
-  var estado = f.querySelector("[data-estado]"), cp = f.elements.codigo_postal, normal = false;
+  var cp = f.elements.codigo_postal;
   f.elements.cidade.value = (new URLSearchParams(location.search).get("cidade") || "").slice(0, 80);
   cp.addEventListener("input", function (e) {
     if (e.inputType && e.inputType.indexOf("delete") === 0) return;
     var n = cp.value.replace(/[^0-9]/g, "").slice(0, 7);
     cp.value = n.length > 4 ? n.slice(0, 4) + "-" + n.slice(4) : n;
   });
-  f.addEventListener("submit", function (e) {
-    f.querySelector("[data-subject]").value = "Mundo Dela: salão novo, " + f.elements.salao.value + " (" + f.elements.cidade.value + ")";
-    if (normal || !window.fetch) return;
-    e.preventDefault();
-    var b = f.querySelector("button[type=submit]"); b.disabled = true;
-    estado.hidden = false; estado.textContent = "A enviar…";
-    fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
-      .then(function (r) {
-        if (r.ok) { f.reset(); estado.textContent = "Recebemos o salão. Confirmamos os dados e respondemos para o teu email."; b.disabled = false; return; }
-        normal = true; f.submit();
-      })
-      .catch(function () { estado.textContent = "Não deu para enviar. Verifica a ligação e tenta outra vez."; b.disabled = false; });
+  f.addEventListener("submit", function () {
+    f.querySelector("[data-subject]").value = "Mundo Dela: pedido de registo, " + f.elements.salao.value + " (" + f.elements.cidade.value + ")";
   });
 })();
 </script>`
@@ -1568,7 +1550,7 @@ write("perguntas-frequentes/index.html", page({
   page: "page",
   title: "Perguntas frequentes | " + CONFIG.SITE_NAME,
   description: CONTACTO.ATIVO
-    ? "Como confirmamos os salões, como juntas ou corriges o teu, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns."
+    ? "Como confirmamos os salões, como registas ou corriges o teu, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns."
     : "Como confirmamos os salões, como escolhemos os produtos e como o site se financia: as respostas às perguntas mais comuns.",
   main: `${cabeca({
     largura: "texto",
@@ -1599,11 +1581,11 @@ write("404.html", page({
   page: "page",
   noindex: true,
   title: "Página não encontrada | " + CONFIG.SITE_NAME,
-  description: "Esta página não existe.",
+  description: "Não encontrámos a página que procuras.",
   main: cabeca({
-    eyebrow: "Erro 404",
-    h1: "Esta página não existe",
-    lead: "Pode ter mudado de sítio. Experimenta começar pelo início ou procurar um cabeleireiro na tua cidade.",
+    eyebrow: "Página não encontrada",
+    h1: "Não encontrámos esta página",
+    lead: "O endereço pode ter mudado ou a página já não estar disponível. Volta ao início ou procura um cabeleireiro na tua cidade.",
     extra: `<div class="m-ready-actions m-pagehead-cta"><a class="btn btn-primary" href="/">Ir para o início</a><a class="btn btn-secondary" href="/${PASTA_CAB}/">Ver cabeleireiros</a></div>`
   })
 }));
@@ -1655,8 +1637,8 @@ for (const u of AUTORAS) {
 ${u.apresentacao}
     <div class="m-author-topics"><p>Escreve sobre</p><ul>${u.especialidades.map((e) => `<li>${esc(e)}</li>`).join("")}</ul></div>
   </div>
-${gs.length ? `  <h2 class="m-author-h2">Guias da ${esc(u.nome.split(" ")[0])}</h2>
-  <div class="m-cards">\n${gs.map((a) => cartaoArtigo(a, "h3").replace(/(src|srcset)="\.\.\//g, '$1="../../').replace(/, \.\.\/imagens/g, ", ../../imagens").replace(/href="([a-z0-9-]+\/)"/, 'href="../../revista/$1"')).join("\n")}\n  </div>` : `  <p class="m-author-empty">Os primeiros textos da ${esc(u.nome.split(" ")[0])} chegam em breve.</p>`}
+${gs.length ? `  <h2 class="m-author-h2">Guias ${u.masculino ? "do" : "da"} ${esc(u.nome.split(" ")[0])}</h2>
+  <div class="m-cards">\n${gs.map((a) => cartaoArtigo(a, "h3").replace(/(src|srcset)="\.\.\//g, '$1="../../').replace(/, \.\.\/imagens/g, ", ../../imagens").replace(/href="([a-z0-9-]+\/)"/, 'href="../../revista/$1"')).join("\n")}\n  </div>` : `  <p class="m-author-empty">Os primeiros textos ${u.masculino ? "do" : "da"} ${esc(u.nome.split(" ")[0])} chegam em breve.</p>`}
 </div>`,
     jsonLd: [{ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: { "@type": "Person", name: u.nome, description: u.papel + " no " + CONFIG.SITE_NAME + ".", url: CONFIG.SITE_URL + "autoras/" + u.slug + "/", worksFor: { "@type": "Organization", name: CONFIG.SITE_NAME, url: CONFIG.SITE_URL } } }]
   }));
@@ -1678,7 +1660,7 @@ write("llms.txt", `# ${CONFIG.SITE_NAME}
 > Site de beleza para mulheres em Portugal, em português europeu: diretório de cabeleireiros confirmados um a um, revista de guias práticos de ${listaPt(porTema(ARTIGOS).map(([t]) => TEMAS[t].nome.toLowerCase()))} e loja com links de afiliado da Amazon.es.
 
 - Os salões são confirmados um a um (existência, morada com código postal, horário com fonte e data). Nenhum salão paga para aparecer.
-- Os produtos são escolhidos pela procura em Portugal (Google, Google Trends) e pelas compras na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
+- Os produtos são escolhidos a partir do que se procura em Portugal e do que mais se compra na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
 - Como Afiliado da Amazon, o site recebe por compras qualificadas.
 
 ## Revista
@@ -1696,7 +1678,7 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 - [A redação](${CONFIG.SITE_URL}autoras/): ${listaPt(AUTORAS.map((u) => u.nome + ", " + u.papel.toLowerCase()))}
 - [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
 - [Privacidade](${CONFIG.SITE_URL}privacidade/)
-${CONTACTO.FORM ? `- [Contacto](${CONFIG.SITE_URL}contacto/): formulário para correções, pedidos de remoção e sugestões\n- [Adicionar um salão](${CONFIG.SITE_URL}adicionar-salao/): formulário para juntar um salão ao diretório\n` : CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
+${CONTACTO.FORM ? `- [Contacto](${CONFIG.SITE_URL}contacto/): correções, pedidos de remoção e sugestões\n- [Adicionar um salão](${CONFIG.SITE_URL}adicionar-salao/): pedido de registo de um salão no diretório\n` : CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
 const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
 const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
 // MANTER_DATAS=1 (02/12): para mudanças só de apresentação (CSS, template, marcação) que mudam o HTML de muitas

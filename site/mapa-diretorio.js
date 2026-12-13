@@ -161,6 +161,8 @@
       popup = current;
       current.on("remove", () => { if (popup === current) close(); });
       current.openOn(map);
+      const x = current.getElement().querySelector(".leaflet-popup-close-button");
+      if (x) x.setAttribute("aria-label", "Fechar");
     }
     return shown;
   }
@@ -183,10 +185,11 @@
 
   if (window.L) {
     mapElement.replaceChildren();
-    map = L.map(mapElement, { scrollWheelZoom: false });
-    map.attributionControl.setPrefix('<a href="https://leafletjs.com" rel="noopener">Leaflet</a>');
+    map = L.map(mapElement, { scrollWheelZoom: false, zoomControl: false });
+    L.control.zoom({ zoomInTitle: "Aproximar", zoomOutTitle: "Afastar" }).addTo(map);
+    map.attributionControl.setPrefix(false);
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
-      maxZoom: 18, attribution: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors"
+      maxZoom: 18, attribution: "Mapa &copy; Esri, HERE, Garmin, USGS e contribuidores do OpenStreetMap"
     }).addTo(map);
     dock = make("div", "m-mapdock");
     dock.hidden = true;
@@ -268,7 +271,7 @@
     }
     list.scrollTop = 0;
     count.textContent = "(" + matching.length + ")";
-    message.textContent = locationMessage || (matching.length ? (position ? "Ordenados por distância em linha reta." : "") : "Sem resultados. Experimenta outra pesquisa ou região.");
+    message.textContent = locationMessage || (matching.length ? (position ? "Os salões mais perto de ti aparecem primeiro (distância em linha reta)." : "") : "Não encontrámos salões com essa pesquisa. Experimenta outra cidade, zona ou nome.");
     draw();
   }
 
@@ -304,7 +307,7 @@
     nearby.addEventListener("click", () => {
       const request = ++locationRequest;
       nearby.disabled = true;
-      message.textContent = "A obter a tua localização…";
+      message.textContent = "A procurar os salões mais perto de ti…";
       navigator.geolocation.getCurrentPosition(({ coords }) => {
         if (request !== locationRequest) return;
         nearby.disabled = false;
@@ -317,7 +320,7 @@
       }, () => {
         if (request !== locationRequest) return;
         nearby.disabled = false;
-        locationMessage = "Não foi possível obter a localização. Podes procurar pela tua cidade.";
+        locationMessage = "Não conseguimos saber onde estás. Procura pelo nome da tua cidade.";
         render();
       }, { timeout: 10000 });
     });

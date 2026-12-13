@@ -230,7 +230,7 @@ module.exports = [
     factos: [
       ["Formato", "spray sem enxaguar"],
       ["Quando", "em cabelo húmido ou seco, de meios a pontas, antes do secador ou da prancha"],
-      ["Para", "todos os tipos de cabelo, segundo a ficha"],
+      ["Para", "todos os tipos de cabelo"],
       ["O que a marca diz", "junta 10 benefícios, entre eles proteção do calor, controlo do frizz e proteção da cor"]
     ],
     compraSe: "queres um só produto para desembaraçar e proteger antes do secador, sem uma rotina de cinco frascos.",
@@ -283,7 +283,7 @@ module.exports = [
       ["Aquecimento", "15 segundos, segundo a Remington"],
       ["Placas", "estreitas, 110 mm, com molas; revestimento cerâmico com queratina"],
       ["Sensor", "regula a temperatura, segundo a marca"],
-      ["Peso", "560 g, segundo a ficha técnica"],
+      ["Peso", "560 g"],
       ["Extras", "cabo giratório e estojo resistente ao calor"]
     ],
     compraSe: "queres uma prancha para o dia a dia em que escolhes a temperatura certa no ecrã, e as placas estreitas também te deixam fazer ondas.",
@@ -298,7 +298,7 @@ module.exports = [
     papel: "A prancha de cabeleireiro",
     porque: "A prancha profissional da ghd: sem temperaturas para escolher, liga e está pronta. Alisa, faz ondas e faz caracóis, e desliga sozinha se te esqueceres dela.",
     factos: [
-      ["Temperatura", "fixa, 185 °C, segundo a ficha técnica"],
+      ["Temperatura", "fixa, 185 °C"],
       ["Sensores", "dois, um por placa (a ghd chama-lhe Dual-Zone)"],
       ["Placas", "basculantes, com contornos, em cerâmica"],
       ["Aquecimento", "30 segundos, segundo a ghd"],
@@ -320,7 +320,7 @@ module.exports = [
       ["Temperatura", "8 níveis, de 150 a 230 °C"],
       ["Aquecimento", "15 segundos, segundo a Remington"],
       ["Placas", "flutuantes, finas, 110 mm; cerâmica com turmalina"],
-      ["Peso", "272 g, segundo a ficha técnica"],
+      ["Peso", "272 g"],
       ["Segurança", "desliga sozinha após 60 minutos"],
       ["Viagem", "tensão universal, bloqueio das placas e capa resistente ao calor"]
     ],
@@ -651,7 +651,7 @@ module.exports = [
       ["Temperatura", "5 níveis, de 120 a 200 °C"],
       ["Revestimento", "cerâmica com queratina, segundo a Cecotec"],
       ["Extras", "luva protetora, bolsa de viagem e cabo giratório 360°"],
-      ["Peso", "340 g, segundo a ficha técnica"]
+      ["Peso", "340 g"]
     ],
     compraSe: "queres o teu primeiro \"babyliss\": um modelador de pinça simples, para caracóis médios, com luva para não te queimares.",
     evitaSe: "queres caracóis muito largos e soltos em cabelo comprido: o [[babyliss-c332e-32|de 32 mm da BaByliss]] é mais indicado.",
@@ -669,7 +669,7 @@ module.exports = [
       ["Temperatura", "10 níveis, até 180 °C"],
       ["Segurança", "ponta fria e suporte para pousar"],
       ["Cabo", "giratório, 1,8 m"],
-      ["Peso", "303 g, segundo a ficha técnica"]
+      ["Peso", "303 g"]
     ],
     compraSe: "tens cabelo médio a comprido e queres caracóis largos ou ondas soltas, com controlo fino da temperatura.",
     evitaSe: "tens cabelo curto: um barril de 32 mm faz pouco em cabelo curto. Para caracóis pequenos, o [[rowenta-cf2133-16|Rowenta de 16 mm]].",
@@ -688,9 +688,9 @@ module.exports = [
       ["Aquecimento", "30 segundos, segundo a Remington"],
       ["Revestimento", "cerâmica com pérolas, segundo a marca"],
       ["Segurança", "desliga sozinho após 60 minutos; luva resistente ao calor incluída"],
-      ["Peso", "395 g, segundo a ficha técnica"]
+      ["Peso", "395 g"]
     ],
-    compraSe: "queres ondas e caracóis com aspeto mais natural (o modelo diz servir para caracóis em espiral e ondas de praia) e já tens alguma prática.",
+    compraSe: "queres ondas e caracóis com aspeto mais natural (a Remington indica-o para caracóis em espiral e ondas de praia) e já tens alguma prática.",
     evitaSe: "é o teu primeiro modelador e queres facilidade: os modeladores cónicos pedem mais jeito do que os de pinça. Aí, o [[cecotec-surfcare-curlclip-25|CurlClip]] ou o [[babyliss-curl-secret-lite|automático da BaByliss]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
@@ -707,7 +707,7 @@ module.exports = [
       ["Temperatura", "5 níveis, de 150 a 210 °C"],
       ["Ajustes", "3 tempos e 3 sentidos do caracol (esquerda, direita ou alternado)"],
       ["Viagem", "voltagem para usar em todo o mundo, cabo rotativo de 1,8 m e tapete resistente ao calor"],
-      ["Peso", "210 g, segundo a ficha técnica"]
+      ["Peso", "210 g"]
     ],
     compraSe: "nunca te entendeste com o modelador de pinça e queres caracóis certinhos sem jeito nem queimaduras.",
     evitaSe: "queres caracóis muito largos: o barril é de 19 mm. Segue o manual na quantidade de cabelo de cada madeixa.",
@@ -743,7 +743,7 @@ module.exports = [
       ["Temperatura", "180 °C (a Rowenta indica esta temperatura)"],
       ["Revestimento", "cerâmica"],
       ["Segurança", "ponta fria e gancho para pendurar"],
-      ["Peso", "360 g, segundo a ficha técnica"]
+      ["Peso", "360 g"]
     ],
     compraSe: "tens cabelo curto ou queres caracóis pequenos e marcados.",
     evitaSe: "tens cabelo muito fino ou pintado e queres baixar a temperatura: trabalha sempre a 180 °C.",
@@ -2047,7 +2047,7 @@ module.exports = [
     nome: "L'Oréal Paris Lumi Glotion Medium",
     categoria: "iluminadores",
     papel: "Para dar um reflexo suave ao alto da face",
-    porque: "Uma pequena quantidade deste iluminador líquido permite escolher onde a luz aparece. Pousa um ponto acima do blush e esbate a borda com a ponta do dedo. A ficha abre no tom Medium. Observa a cor de frente e de lado, sobretudo se costumas preferir reflexos mais claros ou mais profundos.",
+    porque: "Uma pequena quantidade deste iluminador líquido permite escolher onde a luz aparece. Pousa um ponto acima do blush e esbate a borda com a ponta do dedo. Na Amazon.es, vais vê-lo no tom Medium. Observa a cor de frente e de lado, sobretudo se costumas preferir reflexos mais claros ou mais profundos.",
     compraSe: "gostas de aplicar iluminador com os dedos e o tom Medium se funde com a tua pele.",
     evitaSe: "preferes um iluminador compacto em pó ou já tens um que te dá o reflexo que procuras.",
     factos: [["Formato","Iluminador líquido"],["Tom da referência","Medium"]],
@@ -2080,9 +2080,9 @@ module.exports = [
     factos: [
       ["Volume", "100 ml"],
       ["Como se usa", "no cabelo molhado, antes do champô, 3 minutos, e enxaguar (segundo a Olaplex)"],
-      ["Quando", "a cada 1 a 3 lavagens, ou todos os dias se quiseres, segundo o título da página"],
+      ["Quando", "a cada 1 a 3 lavagens, ou todos os dias, se quiseres"],
       ["O que a marca diz", "cabelo 3 vezes mais forte e 3 vezes mais macio em 3 minutos"],
-      ["Fórmula", "sem proteínas, segura para cabelo pintado, segundo o título da página"]
+      ["Fórmula", "sem proteínas, segura para cabelo pintado"]
     ],
     fonte: { data: "2026-12-09", vendedor: "Amazon", marca: "https://olaplex.com/blogs/news/no3-vs-no3plus" }
   },
@@ -2113,7 +2113,7 @@ module.exports = [
     evitaSe: "tens cabelo fino: a Olaplex indica o Nº 5FINE, que não pesa. Nos dias de máscara, a máscara entra no lugar do condicionador.",
     factos: [
       ["Volume", "250 ml"],
-      ["Para", "cabelo médio a grosso, segundo o título da página"],
+      ["Para", "cabelo médio a grosso"],
       ["Como se usa", "nos meios e nas pontas, 1 a 3 minutos, e enxaguar (segundo a Olaplex)"],
       ["Fórmula", "sem sulfatos (SLS e SLES) nem parabenos, vegan e segura para cabelo pintado, segundo a Olaplex"]
     ],
@@ -2132,7 +2132,7 @@ module.exports = [
       ["Volume", "100 ml"],
       ["Tipo", "creme sem enxaguar"],
       ["O que a marca diz", "controlo do frizz e da humidade até 72 horas"],
-      ["Proteção do calor", "até 232 °C (450 °F), segundo o título da página"]
+      ["Proteção do calor", "até 232 °C (450 °F)"]
     ],
     fonte: { data: "2026-12-09", vendedor: "Amazon" }
   },
@@ -2148,7 +2148,7 @@ module.exports = [
     factos: [
       ["Volume", "90 ml"],
       ["O que a marca diz", "protege do calor, suaviza e nutre sem pesar, reduz os nós e a eletricidade estática"],
-      ["Fórmula", "sem sulfatos nem parabenos, segundo o título da página"]
+      ["Fórmula", "sem sulfatos nem parabenos"]
     ],
     fonte: { data: "2026-12-09", vendedor: "Amazon" }
   }

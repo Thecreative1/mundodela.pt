@@ -86,7 +86,7 @@ module.exports = {
       "kerastase-nutritive-masquintense": ["salao"]
     },
     volume: true,
-    nota: "\"Para cabelo pintado\", \"Contra a quebra\" e \"Com queratina\" saem da ficha de cada máscara (o que diz a marca); \"Marca de cabeleireiro\" é a nossa leitura do \"Compra este se\". O volume é o da página de cada máscara na Amazon.es."
+    nota: "\"Para cabelo pintado\", \"Contra a quebra\" e \"Com queratina\" seguem as indicações de cada marca; \"Marca de cabeleireiro\" é a nossa leitura."
   },
   seccoes: [
     {

@@ -5,7 +5,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 **Onde está o quê:**
 - **Este ficheiro:** as regras, as decisões em vigor, o estado e a agenda. Lê-o inteiro.
 - **[`DIARIO.md`](DIARIO.md):** o histórico (27/11 a 10/12), com os números e as palavras do utilizador em cada decisão e os procedimentos detalhados. Consulta-o quando precisares de saber *porquê* ou *como se fez*. Entradas novas vão para o fim dele («Registo desde 10/12»). Quando uma entrada cria uma regra ou muda o estado, atualiza também este ficheiro.
-- **[`README.md`](README.md):** como o projeto funciona, comandos, tarefas comuns. **[`EDITORIAL.md`](EDITORIAL.md):** a constituição editorial (obrigatória antes de escrever). **[`PRODUCT.md`](PRODUCT.md):** público, tom, identidade e estratégia de crescimento. **[`DESIGN_INTELLIGENCE.md`](DESIGN_INTELLIGENCE.md):** regras de cor e design (obrigatório antes de qualquer mudança visual).
+- **[`README.md`](README.md):** como o projeto funciona, comandos, tarefas comuns. **[`EDITORIAL.md`](EDITORIAL.md):** a constituição editorial (obrigatória antes de escrever). **[`UX_WRITING_GUIDELINES.md`](UX_WRITING_GUIDELINES.md):** linguagem de interface, formulários, mensagens e nomes de terras (obrigatório antes de escrever ou mudar qualquer texto do site). **[`PRODUCT.md`](PRODUCT.md):** público, tom, identidade e estratégia de crescimento. **[`DESIGN_INTELLIGENCE.md`](DESIGN_INTELLIGENCE.md):** regras de cor e design (obrigatório antes de qualquer mudança visual).
 - O que está **a negrito com data** é decisão do utilizador (o dono) e não se desfaz sem lhe perguntar.
 - O repositório é **público** (`Thecreative1/mundodela.pt`): este ficheiro, o diário e os scripts veem-se no GitHub. `radar/` e `trabalho/` estão no `.gitignore`.
 
@@ -28,6 +28,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 **Regras editoriais e de afiliação** (herdadas do OndeCortar; o `EDITORIAL.md` detalha):
 - **Português europeu, por tu.** Nunca «você», "perto de si", imperativos formais. Textos legais neutros.
+- **Linguagem de publicação, não de programador (13/12):** nada de tecnologias, fornecedores ou mecanismos internos nos textos públicos (exceto onde a lei obriga), nenhuma confirmação antes de a operação terminar, erros que dizem o que fazer. **«No Porto», «na Guarda», nunca «em Porto»:** usar sempre o campo `em` da cidade. Regras, glossário e modelos no `UX_WRITING_GUIDELINES.md`; o `check.js` falha com termos técnicos, expressões a evitar e cidades sem artigo.
 - **Procura primeiro, depois a página:** antes de qualquer artigo, produto ou categoria, ver as sugestões do Google PT (`suggestqueries.google.com/complete/search?client=firefox&hl=pt-PT&gl=pt&q=…`), o Google Trends PT e o volume na Amazon.es ("comprados el mes pasado"), e **mostrar os números ao utilizador antes de criar**. Ignorar o Brasil.
 - **Sem preços** (só pela Creators API, e duram 1 hora), sem estrelas nem n.º de avaliações. **Nunca "testámos"**.
 - **Sem frases negativas sobre o método** (27/11): nada de "não testamos" ou "não mostramos preços". Dizer o que fazemos ("nenhuma marca paga para aparecer aqui").
@@ -92,7 +93,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Piloto de Albufeira:** a revisão de 12/12 ficou **sem amostra** (0 visitas aos 4 perfis de 01 a 10/12; `DIARIO.md`, «Registo desde 10/12»). Próxima leitura a **04/01/2027** (secção do relatório semanal; método no `DIARIO.md`, «Piloto de marcação»).
 - **14/12:** leitura do Search Console com janelas completas equivalentes. **Títulos das páginas de cidade: ficam como estão** (12/12: o utilizador preferiu juntar salões e horários; todas as cidades têm agora pelo menos um horário). Ler as consultas do modelador (posição 9,3 sem cliques), de Viseu e Braga.
-- **21/12:** ler os 4 guias revistos a 09/12 contra a base: Airwrap CTR 2,2% e posição 8,2; secador 494 impressões, 5 cliques, posição 18,3; óleo CTR 3,4% e 17,2; creme hidratante CTR 1% e 26,9. Rever a lista "Os guias mais lidos".
+- **21/12:** ler os 4 guias revistos a 09/12 contra a base: Airwrap CTR 2,2% e posição 8,2; secador 494 impressões, 5 cliques, posição 18,3; óleo CTR 3,4% e 17,2; creme hidratante CTR 1% e 26,9. Rever a lista "Os guias mais lidos". Depois da leitura, esvaziar `scripts/data/em-leitura.js` e passar estes 4 guias pelas regras de linguagem de 13/12 (notas das tabelas, "segundo a ficha técnica").
 - **25–26/12:** confirmar que o build agendado fez o commit e que a homepage já não mostra o "Guia de Natal".
 - **Antes de 01/01/2027:** decidir o **"de 2026" nos títulos dos guias** (proposta: "2027" só nos guias com escolhas revistas, tirar o ano nos outros; mexe no `<title>`, fazer nos primeiros dias de janeiro).
 
@@ -114,6 +115,8 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `site/commerce.css`, `site/mulher.css` | CSS base (copiado dos homens a 27/11, não partilhado) e o tema deste site, carregado depois |
 | `site/revista.css`, `site/revista.js`, `site/guia.js` | Só nas páginas da revista; `guia.js` só nos guias com teste |
 | `site/horario-salao.js` | "Aberto até às…", "Fechado · abre…": um só cálculo para o perfil e o mapa, com feriados nacionais e a hora dos Açores |
+| `site/formulario.js` | Validação, envio e mensagens dos dois formulários (`contacto/`, `adicionar-salao/`); os textos vêm dos `data-*` do HTML |
+| `scripts/data/em-leitura.js` | Guias que não mudam enquanto se mede o resultado (vazia depois de 21/12) |
 | `site.config.js` | URL, nome, email (`EMAIL_ATIVO`), `FORMSPREE_ID`, GoatCounter e tracking ID da Amazon |
 | `scripts/build.js` | Build do site inteiro (idempotente). Dados em `scripts/data/` |
 | `scripts/data/artigos/*.js` | Um ficheiro por artigo (texto, secções, FAQ, escolhas, `quiz`, `comparar`) |

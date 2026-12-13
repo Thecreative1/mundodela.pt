@@ -24,7 +24,7 @@ module.exports = {
       tipo: "fotografia", autor: "SWinxy",
       fonte: "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_177.jpg",
       licenca: "CC BY 4.0", urlLicenca: "https://creativecommons.org/licenses/by/4.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Redimensionamento e compressão JPEG."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Fotografia redimensionada."
     }
   },
   relacionados: ["verniz-gel-em-casa", "maquilhagem-jennifer-lopez"],

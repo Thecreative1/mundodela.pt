@@ -8,11 +8,11 @@ const ENDPOINT = FORM ? `https://formspree.io/f/${CONFIG.FORMSPREE_ID}` : "";
 
 // Temas do formulário: [valor, texto]. O valor vai no link (?tema=) e escolhe a opção.
 const TEMAS = [
-  ["ficha", "Corrigir ou retirar uma ficha"],
-  ["salao", "Juntar um salão ao diretório"],
-  ["cidade", "Pedir uma cidade nova"],
+  ["ficha", "Corrigir ou retirar a página de um salão"],
+  ["salao", "Registar um salão"],
+  ["cidade", "Sugerir uma cidade"],
   ["revista", "Revista ou loja"],
-  ["privacidade", "Privacidade e os teus dados"],
+  ["privacidade", "Privacidade e dados pessoais"],
   ["outro", "Outro assunto"]
 ];
 

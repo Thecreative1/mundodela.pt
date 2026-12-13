@@ -17,7 +17,7 @@ module.exports = {
   h1: "Prendas de Natal para mulher: 8 ideias de beleza para acertar",
   migalha: "Prendas de Natal",
   eyebrow: "Guia de prendas · Natal",
-  lead: "Uma prenda de beleza acerta quando entra na rotina dela: o secador que usa todos os dias, a prancha que já anda cansada, o óleo que nunca compra para si. Juntámos oito ideias, dos aparelhos de marca às prendas mais pequenas, com para quem é cada uma e quando não a escolher.",
+  lead: "Uma prenda de beleza acerta quando entra na rotina dela: o secador que usa todos os dias, a prancha que já anda cansada, o óleo que nunca compra para si. Juntámos oito ideias, dos aparelhos de marca às prendas mais pequenas, e dizemos-te para quem é cada uma e quando não a escolher.",
   publicado: "2026-12-02",
   modificado: "2026-12-02",
   leitura: "6 min",

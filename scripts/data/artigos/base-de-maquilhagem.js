@@ -59,7 +59,7 @@ module.exports = {
     {
       id: "subtom",
       titulo: "O teste faz-se junto ao maxilar",
-      html: "<p>Em vez de comparares as bases no pulso, faz duas ou três riscas pequenas desde a face até perto do maxilar. Deixa assentar e vê à luz natural qual se liga melhor ao pescoço. O subtom diz respeito à tendência da cor, que pode ser mais quente, fria ou neutra. Uma letra como N ajuda a navegar dentro da gama, mas a mesma numeração noutra marca pode dar um resultado diferente.</p><p>A [[loreal-accord-parfait-base-2n|Accord Parfait 2N]] é uma referência concreta, útil para comparar se já conheces esse tom. O importante é selecionar a variante que encaixa na tua pele na ficha que vais encomendar.</p>"
+      html: "<p>Em vez de comparares as bases no pulso, faz duas ou três riscas pequenas desde a face até perto do maxilar. Deixa assentar e vê à luz natural qual se liga melhor ao pescoço. O subtom diz respeito à tendência da cor, que pode ser mais quente, fria ou neutra. Uma letra como N ajuda a navegar dentro da gama, mas a mesma numeração noutra marca pode dar um resultado diferente.</p><p>A [[loreal-accord-parfait-base-2n|Accord Parfait 2N]] é uma referência concreta, útil para comparar se já conheces esse tom. O importante é escolheres, no momento da encomenda, a variante que combina com a tua pele.</p>"
     },
     {
       id: "cobertura",

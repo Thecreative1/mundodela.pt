@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Adiciona o teu salão | Mundo Dela</title>
-  <meta name="description" content="Junta o teu salão ao diretório do Mundo Dela: morada, contactos, horário e serviços. É grátis." />
+  <meta name="description" content="Pede o registo do teu salão no diretório do Mundo Dela, com morada, contactos, horário e serviços. O registo é gratuito." />
   <meta name="robots" content="noindex" />
   <link rel="canonical" href="https://mundodela.pt/adicionar-salao/" />
   <link rel="icon" href="../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <meta property="og:title" content="Adiciona o teu salão | Mundo Dela" />
-  <meta property="og:description" content="Junta o teu salão ao diretório do Mundo Dela: morada, contactos, horário e serviços. É grátis." />
+  <meta property="og:description" content="Pede o registo do teu salão no diretório do Mundo Dela, com morada, contactos, horário e serviços. O registo é gratuito." />
   <meta property="og:url" content="https://mundodela.pt/adicionar-salao/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -22,6 +22,7 @@
   <link rel="preload" href="../fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../commerce.css?v=ff971b11" />
   <link rel="stylesheet" href="../mulher.css?v=7d6764bd" />
+  <script defer src="../formulario.js?v=afc396d2"></script>
   <script defer src="../oc-analytics.js?v=15b5990e"></script>
 </head>
 <body data-page="page" data-root="../">
@@ -33,27 +34,27 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../">Início</a><span aria-hidden="true">›</span><a href="../cabeleireiros/">Cabeleireiros</a><span aria-hidden="true">›</span><span aria-current="page">Adicionar salão</span></nav>
     <p class="m-pagehead-eyebrow">Para salões</p>
     <h1>Adiciona o teu salão</h1>
-    <p class="m-pagehead-lead">Uma página só tua, para te encontrarem quando procuram cabeleireiro na tua cidade. Para salões de mulher ou unissexo. É grátis.</p>
+    <p class="m-pagehead-lead">Apresenta o teu salão a quem procura cabeleireiro na tua cidade, com uma página própria no Mundo Dela. O diretório reúne salões de mulher e unissexo, e o registo é gratuito.</p>
     
     
   </div></div>
 </header>
 <div class="container m-article-wrap">
 <div class="m-juntar">
-<form class="m-form" action="https://formspree.io/f/meakeywl" method="POST" data-juntar>
+<form class="m-form" action="https://formspree.io/f/meakeywl" method="POST" data-formulario data-juntar data-enviada="Recebemos o teu pedido de registo. Vamos validar as informações e entraremos em contacto contigo por email." data-falhou="Não foi possível submeter o teu pedido.">
   <fieldset>
     <legend>O salão</legend>
     <p class="m-form-field"><label for="s-salao">Nome do salão</label>
-      <input id="s-salao" name="salao" type="text" required maxlength="120" autocomplete="organization" /></p>
+      <input id="s-salao" name="salao" type="text" required maxlength="120" autocomplete="organization" data-falta="Indica o nome do salão." /></p>
     <p class="m-form-field"><label for="s-morada">Morada</label>
-      <input id="s-morada" name="morada" type="text" required maxlength="200" placeholder="Rua e número" autocomplete="street-address" /></p>
+      <input id="s-morada" name="morada" type="text" required maxlength="200" placeholder="Rua e número" autocomplete="street-address" data-falta="Indica a morada do salão, com rua e número." /></p>
     <div class="m-form-par">
     <p class="m-form-field"><label for="s-codigo_postal">Código postal</label>
-      <input id="s-codigo_postal" name="codigo_postal" type="text" required inputmode="numeric" pattern="[0-9]{4}-[0-9]{3}" maxlength="8" placeholder="0000-000" title="Quatro números, hífen e três números" autocomplete="postal-code" /></p>
+      <input id="s-codigo_postal" name="codigo_postal" type="text" required inputmode="numeric" pattern="[0-9]{4}-[0-9]{3}" maxlength="8" placeholder="0000-000" title="Quatro números, hífen e três números" autocomplete="postal-code" data-falta="Indica o código postal do salão." data-invalido="Confirma o código postal: deve ter o formato 0000-000." /></p>
     <p class="m-form-field"><label for="s-cidade">Cidade</label>
-      <input id="s-cidade" name="cidade" type="text" required maxlength="80" autocomplete="address-level2" /></p>
+      <input id="s-cidade" name="cidade" type="text" required maxlength="80" autocomplete="address-level2" data-falta="Indica a cidade do salão." /></p>
     <p class="m-form-field"><label for="s-telefone">Telefone do salão</label>
-      <input id="s-telefone" name="telefone" type="tel" required maxlength="30" autocomplete="tel" /></p>
+      <input id="s-telefone" name="telefone" type="tel" required maxlength="30" autocomplete="tel" data-falta="Indica o telefone do salão." /></p>
     <p class="m-form-field"><label for="s-link">Instagram ou site <span>(opcional)</span></label>
       <input id="s-link" name="link" type="text" maxlength="200" autocomplete="url" /></p>
     </div>
@@ -61,33 +62,33 @@
       <input id="s-horario" name="horario" type="text" maxlength="200" placeholder="Ex.: terça a sábado, das 9h às 19h" /></p>
   </fieldset>
   <fieldset>
-    <legend>A apresentação</legend>
-    <p class="m-form-field"><label for="s-apresentacao">Como apresentas o salão a quem ainda não o conhece? <span>(opcional)</span></label>
+    <legend>Apresentação do salão</legend>
+    <p class="m-form-field"><label for="s-apresentacao">Como apresentarias o salão a quem ainda não o conhece? <span>(opcional)</span></label>
       <textarea id="s-apresentacao" name="apresentacao" rows="4" maxlength="400"></textarea></p>
     <p class="m-form-field"><label for="s-servicos">Serviços <span>(opcional)</span></label>
       <input id="s-servicos" name="servicos" type="text" maxlength="300" placeholder="Ex.: corte, coloração, madeixas, penteados de noiva" /></p>
   </fieldset>
   <fieldset>
-    <legend>Quem nos escreve</legend>
+    <legend>Os teus dados</legend>
     <div class="m-form-par">
     <p class="m-form-field"><label for="s-email">O teu email</label>
-      <input id="s-email" name="email" type="email" required maxlength="200" autocomplete="email" /></p>
-    <p class="m-form-field"><label for="s-ligacao">A tua ligação ao salão</label>
+      <input id="s-email" name="email" type="email" required maxlength="200" autocomplete="email" data-falta="Indica o teu email para te podermos responder." data-invalido="Confirma o teu email: deve ter o formato nome@exemplo.pt." /></p>
+    <p class="m-form-field"><label for="s-ligacao">A tua relação com o salão</label>
       <select id="s-ligacao" name="ligacao"><option>Trabalho no salão</option><option>Sou cliente</option></select></p>
     </div>
   </fieldset>
   <p class="m-form-hp" aria-hidden="true"><label for="s-gotcha">Não preenchas este campo</label><input id="s-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>
-  <input type="hidden" name="_subject" value="Mundo Dela: salão novo" data-subject />
-  <p class="m-form-note">O pedido é enviado pelo Formspree. O teu email serve só para te respondermos e nunca aparece no site. Os dados do salão são para publicar. Sabe mais na <a href="../privacidade/">política de privacidade</a>.</p>
-  <p><button class="btn btn-primary" type="submit" data-oc-click="salao-enviar">Enviar o salão</button></p>
+  <input type="hidden" name="_subject" value="Mundo Dela: pedido de registo" data-subject />
+  <p class="m-form-note">Usamos o teu email apenas para te responder: nunca é publicado. As informações do salão destinam-se à página pública no diretório. Consulta a <a href="../privacidade/">política de privacidade</a>.</p>
+  <p><button class="btn btn-primary" type="submit" data-oc-click="salao-enviar">Submeter pedido de registo</button></p>
   <p class="m-form-status" role="status" aria-live="polite" data-estado hidden></p>
 </form>
 <aside class="m-passos" aria-labelledby="passos">
   <h2 id="passos">O que acontece a seguir</h2>
   <ol>
-    <li><strong>Confirmamos os dados</strong>A morada, o telefone e o horário.</li>
-    <li><strong>Criamos a página do salão</strong>Com mapa, contactos e a tua apresentação.</li>
-    <li><strong>Avisamos-te por email</strong>Assim que estiver no ar.</li>
+    <li><strong>Validamos as informações</strong>A morada, os contactos e o horário.</li>
+    <li><strong>Preparamos a página do salão</strong>Com mapa, contactos e a tua apresentação.</li>
+    <li><strong>Avisamos-te por email</strong>Assim que a página for publicada.</li>
   </ol>
 </aside>
 </div>
@@ -95,25 +96,15 @@
 <script>
 (function () {
   var f = document.querySelector("[data-juntar]"); if (!f) return;
-  var estado = f.querySelector("[data-estado]"), cp = f.elements.codigo_postal, normal = false;
+  var cp = f.elements.codigo_postal;
   f.elements.cidade.value = (new URLSearchParams(location.search).get("cidade") || "").slice(0, 80);
   cp.addEventListener("input", function (e) {
     if (e.inputType && e.inputType.indexOf("delete") === 0) return;
     var n = cp.value.replace(/[^0-9]/g, "").slice(0, 7);
     cp.value = n.length > 4 ? n.slice(0, 4) + "-" + n.slice(4) : n;
   });
-  f.addEventListener("submit", function (e) {
-    f.querySelector("[data-subject]").value = "Mundo Dela: salão novo, " + f.elements.salao.value + " (" + f.elements.cidade.value + ")";
-    if (normal || !window.fetch) return;
-    e.preventDefault();
-    var b = f.querySelector("button[type=submit]"); b.disabled = true;
-    estado.hidden = false; estado.textContent = "A enviar…";
-    fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
-      .then(function (r) {
-        if (r.ok) { f.reset(); estado.textContent = "Recebemos o salão. Confirmamos os dados e respondemos para o teu email."; b.disabled = false; return; }
-        normal = true; f.submit();
-      })
-      .catch(function () { estado.textContent = "Não deu para enviar. Verifica a ligação e tenta outra vez."; b.disabled = false; });
+  f.addEventListener("submit", function () {
+    f.querySelector("[data-subject]").value = "Mundo Dela: pedido de registo, " + f.elements.salao.value + " (" + f.elements.cidade.value + ")";
   });
 })();
 </script>

@@ -24,7 +24,7 @@ module.exports = {
         de: "2026-12-01", ate: "2026-12-24",
         eyebrow: "A Boutique Mundo Dela · Natal",
         titulo: "A beleza começa contigo.",
-        texto: "Descobre produtos que merecem um lugar na tua rotina, e prendas de beleza para quem gosta de cuidar de si. Escolhidos a dedo, sem conversa de catálogo.",
+        texto: "Descobre produtos que merecem um lugar na tua rotina, e prendas de beleza para quem gosta de cuidar de si. Escolhidos a dedo, para cada gesto de beleza.",
         botao: ["Ver as prendas", "#prendas"],
         botao2: ["Explorar a seleção", "#categorias"]
       }

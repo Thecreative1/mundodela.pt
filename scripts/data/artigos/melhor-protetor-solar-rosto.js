@@ -104,7 +104,7 @@ module.exports = {
       id: "supermercado",
       titulo: "E o protetor do Mercadona, do Lidl ou do Continente?",
       html: `
-<p>As pesquisas mostram muito interesse nos protetores de supermercado. Podem ser uma boa escolha: o que conta é ter SPF 30 ou 50, o símbolo UVA e uma textura que te faça usá-lo todos os dias. Nesta lista ficam só os vendidos e enviados pela própria Amazon, com os dados de cada marca.</p>`
+<p>Os protetores de supermercado despertam muito interesse e podem ser uma boa escolha: o que conta é ter SPF 30 ou 50, o símbolo UVA e uma textura que te faça usá-lo todos os dias. Nesta lista ficam só os vendidos e enviados pela própria Amazon, com os dados de cada marca.</p>`
     }
   ],
   faq: [

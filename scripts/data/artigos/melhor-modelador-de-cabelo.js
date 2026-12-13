@@ -108,7 +108,7 @@ module.exports = {
   // se". Medida: o diâmetro da ficha (no automático, o barril; no ondulador, cada um dos dois barris).
   comparar: {
     titulo: "Os seis lado a lado",
-    intro: "O que diz a ficha de cada modelador e para que cabelo escolhemos cada um. Toca no nome para ver a ficha.",
+    intro: "As características de cada modelador e o cabelo para que o recomendamos. Toca no nome para saberes mais.",
     cabecalho: "Modelador",
     colunas: [["temperatura", "Escolhes a temperatura"], ["comecar", "Fácil para começar"], ["ondas", "Ondas"], ["curto", "Cabelo curto"], ["comprido", "Cabelo comprido"]],
     marcas: {
@@ -119,8 +119,8 @@ module.exports = {
       "cecotec-ritualcare-2000-summer-waves": ["temperatura", "ondas", "comprido"],
       "rowenta-cf2133-16": ["curto"]
     },
-    medida: { chave: "Diâmetro", chaves: ["Diâmetro", "Barril", "Tipo"], unidade: "mm", curto: true, fonte: "Diâmetro da página de cada modelador na Amazon.es" },
-    nota: "Escolher a temperatura vem da ficha de cada modelador; nas outras colunas, um ponto quer dizer que é para isso que o escolhemos. O Rowenta trabalha sempre a 180 °C. Quanto mais fino o cilindro, mais pequeno o caracol; no ondulador, o diâmetro é o de cada um dos dois barris."
+    medida: { chave: "Diâmetro", chaves: ["Diâmetro", "Barril", "Tipo"], unidade: "mm", curto: true, fonte: "Diâmetros indicados na página de cada modelador na Amazon.es" },
+    nota: "A escolha da temperatura segue as indicações da marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada modelador. O Rowenta trabalha sempre a 180 °C. Quanto mais fino o cilindro, mais pequeno o caracol; no ondulador, o diâmetro é o de cada um dos dois barris."
   },
   seccoes: [
     {

@@ -100,7 +100,7 @@ module.exports = {
       "moroccanoil-treatment-light": ["fino"],
       "wella-oil-reflections": ["brilho"]
     },
-    volume: true,
+    medida: { chave: "Volume", unidade: "ml", fonte: "Volumes da página de cada produto na Amazon.es" },
     nota: "Um ponto quer dizer que a marca o indica para esse caso ou que é para isso que o escolhemos."
   },
   seccoes: [

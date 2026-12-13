@@ -24,7 +24,7 @@ module.exports = {
       tipo: "fotografia", autor: "Raph_PH",
       fonte: "https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_061_(cropped).jpg",
       licenca: "CC BY 2.0", urlLicenca: "https://creativecommons.org/licenses/by/2.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte da parte de baixo, redimensionamento, compressão JPEG e versão reduzida para telemóvel."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Fotografia recortada e redimensionada."
     }
   },
   relacionados: ["blush", "maquilhagem-jennifer-lopez", "labios-nude-kim-kardashian"],
@@ -49,7 +49,7 @@ module.exports = {
         }
       },
       html: `<p>Olha de frente com o rosto relaxado. Pousa um pouco de cor no alto da maçã do rosto, abaixo da metade exterior do olho. A partir daí, esbate com pequenas batidas em direção à têmpora. Usa a parte limpa da esponja na borda para que a cor acabe aos poucos. Afasta-te do espelho antes de decidires se queres uma segunda camada.</p>
-<p>O [[essence-baby-got-blush-stick|Essence Baby Got Blush em stick]] serve para começar com pouco produto. Na Amazon.es, o link abre no tom 030 Rosé All Day. Apanha a cor com o dedo ou com a esponja para evitar arrastar a base ao passar o stick diretamente na pele.</p>`,
+<p>O [[essence-baby-got-blush-stick|Essence Baby Got Blush em stick]] serve para começar com pouco produto. Na Amazon.es, vais vê-lo no tom 030 Rosé All Day. Apanha a cor com o dedo ou com a esponja para evitar arrastar a base ao passar o stick diretamente na pele.</p>`,
       produto: "essence-baby-got-blush-stick"
     },
     {

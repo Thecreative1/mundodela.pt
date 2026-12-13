@@ -10,12 +10,12 @@ module.exports = {
   relacionados: ["melhor-creme-hidratante-rosto", "melhor-retinol", "melhor-protetor-solar-rosto"],
   tema: "pele",
   titulo: "Creme de olhos (contorno de olhos): como escolher e os 6 melhores de 2026",
-  description: "Olheiras, papos, rugas ou pele sensível: o que um creme de olhos consegue fazer, como o escolher e aplicar, e 6 cremes e sérums de contorno de olhos vendidos pela Amazon.es.",
+  description: "Olheiras, papos, rugas ou pele sensível: o que um creme de olhos consegue fazer, como o escolher e aplicar, e 6 cremes e séruns de contorno de olhos vendidos pela Amazon.es.",
   h1: "Que creme de olhos escolher?",
   migalha: "Creme de olhos",
   botaoHome: "Ler o guia: creme de olhos",
   eyebrow: "Guia de compra · Pele",
-  lead: "A pele à volta dos olhos é a mais fina do rosto, e é a primeira a contar uma noite mal dormida. Um bom creme de olhos hidrata, descongestiona e suaviza; não apaga uma olheira de família nem um papo que sempre lá esteve. Explicamos a diferença, como escolher pelo que te preocupa e seis cremes e sérums, do mais simples ao mais completo.",
+  lead: "A pele à volta dos olhos é a mais fina do rosto, e é a primeira a contar uma noite mal dormida. Um bom creme de olhos hidrata, descongestiona e suaviza; não apaga uma olheira de família nem um papo que sempre lá esteve. Explicamos a diferença, como escolher pelo que te preocupa e seis cremes e séruns, do mais simples ao mais completo.",
   publicado: "2026-12-02",
   modificado: "2026-12-02",
   leitura: "8 min",
@@ -99,7 +99,7 @@ module.exports = {
       titulo: "E os testes da DECO?",
       html: `
 <p>A DECO PROteste testa cosméticos e publica os resultados no site, parte deles só para assinantes. Se queres resultados de laboratório, é lá que os encontras.</p>
-<p>Este guia faz outra coisa: parte dos cremes e sérums de olhos mais vendidos, escolhe a dedo, lê o que cada marca publica e diz-te para que preocupação serve cada um e onde fica aquém.</p>`
+<p>Este guia faz outra coisa: parte dos cremes e séruns de olhos mais vendidos, escolhe a dedo, lê o que cada marca publica e diz-te para que preocupação serve cada um e onde fica aquém.</p>`
     }
   ],
   faq: [
@@ -108,6 +108,6 @@ module.exports = {
     ["O que é melhor para os papos?", "Para os papos da manhã, cafeína e frio: um sérum com cafeína, guardado no frigorífico, ou um aplicador metálico como o do [[loreal-revitalift-filler-serum-olhos|Revitalift Filler]]. Bolsas que nunca desaparecem não se resolvem com um creme."],
     ["A partir de que idade se deve usar creme de olhos?", "Não há uma idade certa. Faz sentido quando sentes a pele à volta dos olhos seca, quando o creme de rosto te irrita os olhos ou quando começas a ver as primeiras linhas."],
     ["Posso usar o creme de rosto à volta dos olhos?", "Se não te arder nem irritar os olhos, sim, com cuidado e sem chegar às pestanas. Se pica, se usas lentes de contacto ou se usas retinol no rosto, prefere um produto próprio para os olhos."],
-    ["Creme de olhos de manhã ou à noite?", "Depende do produto: confirma no rótulo. Os sérums com cafeína fazem mais sentido de manhã, por causa dos papos. De manhã, aplica-o antes do protetor solar e espera um pouco antes da maquilhagem."]
+    ["Creme de olhos de manhã ou à noite?", "Depende do produto: confirma no rótulo. Os séruns com cafeína fazem mais sentido de manhã, por causa dos papos. De manhã, aplica-o antes do protetor solar e espera um pouco antes da maquilhagem."]
   ]
 };

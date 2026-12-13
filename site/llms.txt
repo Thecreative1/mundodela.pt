@@ -3,7 +3,7 @@
 > Site de beleza para mulheres em Portugal, em português europeu: diretório de cabeleireiros confirmados um a um, revista de guias práticos de cabelo, unhas, pele e maquilhagem e loja com links de afiliado da Amazon.es.
 
 - Os salões são confirmados um a um (existência, morada com código postal, horário com fonte e data). Nenhum salão paga para aparecer.
-- Os produtos são escolhidos pela procura em Portugal (Google, Google Trends) e pelas compras na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
+- Os produtos são escolhidos a partir do que se procura em Portugal e do que mais se compra na Amazon.es, com os factos publicados por cada marca. Cada produto tem "Compra este se" e "Evita este se".
 - Como Afiliado da Amazon, o site recebe por compras qualificadas.
 
 ## Revista
@@ -25,8 +25,8 @@
 - [Que champô anticaspa escolher?](https://mundodela.pt/revista/champo-anticaspa/): Quatro champôs anticaspa comparados pelo tipo de couro cabeludo, pela frequência de lavagem e pelo formato. Aprende a distinguir a recarga do frasco.
 - [Que máscara de pestanas escolher?](https://mundodela.pt/revista/mascara-de-pestanas/): Compara cinco máscaras pretas pelo formato da escova, pelo efeito nas pestanas e pela forma de desmaquilhar. Com uma opção tubular que sai com água morna.
 - [Sérum de vitamina C: para que serve e qual escolher?](https://mundodela.pt/revista/melhor-serum-vitamina-c/): Para que serve a vitamina C no rosto, como a usar de manhã com protetor solar, os cuidados para pele sensível e 5 séruns vendidos pela Amazon.es, das manchas às peles maduras.
-- [Cosmética coreana: por onde começar?](https://mundodela.pt/revista/cosmetica-coreana/): O que muda na cosmética coreana, uma rotina simples sem 10 passos e 7 produtos da Anua, COSRX, d'Alba e SKIN1004, das lojas oficiais ou da própria Amazon: limpeza, hidratação, sérums e protetor solar.
-- [Que creme de olhos escolher?](https://mundodela.pt/revista/melhor-creme-de-olhos/): Olheiras, papos, rugas ou pele sensível: o que um creme de olhos consegue fazer, como o escolher e aplicar, e 6 cremes e sérums de contorno de olhos vendidos pela Amazon.es.
+- [Cosmética coreana: por onde começar?](https://mundodela.pt/revista/cosmetica-coreana/): O que muda na cosmética coreana, uma rotina simples sem 10 passos e 7 produtos da Anua, COSRX, d'Alba e SKIN1004, das lojas oficiais ou da própria Amazon: limpeza, hidratação, séruns e protetor solar.
+- [Que creme de olhos escolher?](https://mundodela.pt/revista/melhor-creme-de-olhos/): Olheiras, papos, rugas ou pele sensível: o que um creme de olhos consegue fazer, como o escolher e aplicar, e 6 cremes e séruns de contorno de olhos vendidos pela Amazon.es.
 - [Que creme hidratante de rosto escolher?](https://mundodela.pt/revista/melhor-creme-hidratante-rosto/): Os 6 melhores cremes hidratantes para o rosto na Amazon.es, para pele oleosa, mista, seca ou depois dos 50: de dia ou de noite, com ou sem SPF, e como escolher.
 - [Prendas de Natal para mulher: 8 ideias de beleza para acertar](https://mundodela.pt/revista/prendas-de-natal-para-mulher/): 8 prendas de Natal para mulher, de aparelhos de cabelo ghd e Shark a óleos, escovas e vernizes: para quem é cada uma, ideias para a mãe, a namorada e o amigo secreto.
 - [Que escova de cabelo escolher?](https://mundodela.pt/revista/melhor-escova-de-cabelo/): Desembaraçadora, esqueleto, javali, raquete ou redonda: que escova de cabelo serve para o teu cabelo e 5 escovas vendidas pela Amazon.es, cada uma para um uso.
@@ -37,7 +37,7 @@
 - [Os 6 melhores óleos de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-oleo-de-cabelo/): Os 6 melhores óleos de cabelo na Amazon.es, do Elvive ao Kérastase: que óleo capilar para o cabelo seco, ondulado, fino ou pintado, e como se usa.
 - [As 5 melhores pranchas de cabelo: qual é a certa para ti?](https://mundodela.pt/revista/melhor-prancha-de-cabelo/): As 5 melhores pranchas de cabelo à venda na Amazon.es: para que cabelo serve cada uma, o que não faz e como escolher (temperatura, placas, largura) sem estragar o cabelo.
 - [Qual é o melhor protetor térmico para o teu cabelo?](https://mundodela.pt/revista/melhor-protetor-termico/): Para que serve o protetor térmico, como se usa antes do secador e da prancha e 3 protetores escolhidos a dedo, para cabelo fino, com frizz ou para tudo.
-- [Retinol: para que serve e qual escolher?](https://mundodela.pt/revista/melhor-retinol/): Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 sérums e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.
+- [Retinol: para que serve e qual escolher?](https://mundodela.pt/revista/melhor-retinol/): Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 séruns e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.
 - [Verniz gel em casa: com lâmpada ou efeito gel?](https://mundodela.pt/revista/verniz-gel-em-casa/): Verniz gel em casa: a diferença entre o gel com lâmpada (gelinho) e o efeito gel, como tirar sem estragar a unha e os 5 melhores vernizes efeito gel da Amazon.es.
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.
 
@@ -122,10 +122,10 @@
 - [Escovas de cabelo](https://mundodela.pt/loja/escovas/): Cinco escovas de cabelo vendidas pela Amazon.es, uma para cada uso: desembaraçar, caracóis, brilho, alisar com o secador e brushing.
 - [Vernizes efeito gel](https://mundodela.pt/loja/vernizes/): Cinco vernizes efeito gel, sem lâmpada, escolhidos a dedo: de dois ou três passos, para todos os orçamentos.
 - [Protetores solares de rosto](https://mundodela.pt/loja/protetores-solares/): Seis protetores solares de rosto vendidos pela Amazon.es, todos SPF 50: hidratantes, para pele oleosa, para a praia e com cor.
-- [Retinol](https://mundodela.pt/loja/retinol/): Quatro sérums e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).
-- [Cosmética coreana](https://mundodela.pt/loja/cosmetica-coreana/): Sete produtos coreanos, das lojas oficiais das marcas ou da própria Amazon, para uma rotina simples: limpeza, hidratação, sérums e protetor solar.
+- [Retinol](https://mundodela.pt/loja/retinol/): Quatro séruns e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).
+- [Cosmética coreana](https://mundodela.pt/loja/cosmetica-coreana/): Sete produtos coreanos, das lojas oficiais das marcas ou da própria Amazon, para uma rotina simples: limpeza, hidratação, séruns e protetor solar.
 - [Cremes hidratantes de rosto](https://mundodela.pt/loja/cremes-hidratantes/): Cinco cremes hidratantes de rosto vendidos pela Amazon.es, um para cada pele: normal, mista, oleosa, seca e a partir dos 50.
-- [Contorno de olhos](https://mundodela.pt/loja/contorno-de-olhos/): Seis cremes e sérums de olhos escolhidos a dedo: para os olhos inchados de manhã, papos, olheiras, pele sensível, primeiras rugas e firmeza.
+- [Contorno de olhos](https://mundodela.pt/loja/contorno-de-olhos/): Seis cremes e séruns de olhos escolhidos a dedo: para os olhos inchados de manhã, papos, olheiras, pele sensível, primeiras rugas e firmeza.
 - [Sérum de vitamina C](https://mundodela.pt/loja/serum-vitamina-c/): Cinco séruns de vitamina C escolhidos a dedo: para manchas, para pele sensível, para mais luminosidade e para peles maduras.
 
 ## Sobre o site
@@ -133,5 +133,5 @@
 - [A redação](https://mundodela.pt/autoras/): Helena Valmont, beleza, cosmética e cuidados de pele, Sofia Almeida, cabelo, maquilhagem e tendências de beleza, Inês Laurent, moda, lifestyle e bem-estar, Amália Belmonte, estilo das estrelas e Duarte Vale, convidado editorial de estilo
 - [Perguntas frequentes](https://mundodela.pt/perguntas-frequentes/)
 - [Privacidade](https://mundodela.pt/privacidade/)
-- [Contacto](https://mundodela.pt/contacto/): formulário para correções, pedidos de remoção e sugestões
-- [Adicionar um salão](https://mundodela.pt/adicionar-salao/): formulário para juntar um salão ao diretório
+- [Contacto](https://mundodela.pt/contacto/): correções, pedidos de remoção e sugestões
+- [Adicionar um salão](https://mundodela.pt/adicionar-salao/): pedido de registo de um salão no diretório

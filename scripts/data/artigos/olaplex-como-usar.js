@@ -71,7 +71,7 @@ module.exports = {
 <li><strong>Antes do champô, se quiseres:</strong> o 3PLUS no cabelo molhado, 3 minutos, e enxaguas.</li>
 <li><strong>Lavar:</strong> o Nº 4, massajado no couro cabeludo e espalhado até às pontas.</li>
 <li><strong>Condicionar:</strong> o Nº 5 nos meios e nas pontas, 1 a 3 minutos, e enxaguas. Nos dias de máscara, a Olaplex diz para trocares o Nº 5 pela máscara.</li>
-<li><strong>Antes de secar:</strong> o Nº 6 se o problema é o frizz, ou o Nº 9 se queres algo mais leve. Os dois protegem do calor, segundo a página de cada um na Amazon.es.</li>
+<li><strong>Antes de secar:</strong> o Nº 6 se o problema é o frizz, ou o Nº 9 se queres algo mais leve. Os dois protegem do calor, segundo a Olaplex.</li>
 <li><strong>No fim:</strong> o Nº 7, o óleo que fecha a rotina.</li>
 </ol>
 <p>Não precisas de tudo. A própria Olaplex diz que o Nº 4 e o Nº 5 servem sozinhos para o dia a dia e que o 3PLUS é o passo ocasional.</p>`,
@@ -87,7 +87,7 @@ module.exports = {
 <li>Deixa atuar <strong>3 minutos</strong>.</li>
 <li>Enxagua, lava e condiciona como de costume.</li>
 </ol>
-<p>Repete <strong>uma vez a cada uma a três lavagens</strong>. O título da página na Amazon.es diz também que o podes usar todos os dias, se quiseres.</p>
+<p>Repete <strong>uma vez a cada uma a três lavagens</strong>. Segundo a Olaplex, também o podes usar todos os dias, se quiseres.</p>
 <h3>Nº 3 ou Nº 3PLUS: o que mudou</h3>
 <p>Segundo a Olaplex, o Nº 3 deixava-se 3 a 10 minutos e era pensado sobretudo para cabelo pintado ou descolorado. O 3PLUS fica só 3 minutos, é para todos os tipos de cabelo e, além de reparar, protege dos danos seguintes. Se ainda tens um Nº 3 em casa, usa-o até ao fim, como antes.</p>`
     },
@@ -118,7 +118,7 @@ module.exports = {
     ["Qual é a diferença entre o Olaplex Nº 3 e o Nº 3PLUS?", "O 3PLUS substitui o Nº 3, segundo a Olaplex. Fica 3 minutos em vez de 3 a 10, é para todos os tipos de cabelo e, além de reparar, protege dos danos seguintes."],
     ["Preciso do Olaplex Nº 0?", "Com o 3PLUS, não. A Olaplex diz que o Nº 0 foi pensado para usar com o antigo Nº 3 e que a fórmula nova já não precisa dele."],
     ["Posso usar o Nº 4 e o Nº 5 sem o Nº 3?", "Podes. A Olaplex diz que o champô Nº 4 e o condicionador Nº 5 servem sozinhos para o dia a dia, e que o 3PLUS é o passo ocasional para reparar mais."],
-    ["A Olaplex serve para cabelo pintado?", "Sim. A Olaplex diz que o Nº 4 e o Nº 5 são seguros para cabelo pintado, e o título do 3PLUS na Amazon.es também o diz."],
+    ["A Olaplex serve para cabelo pintado?", "Sim. A Olaplex indica o Nº 3PLUS, o Nº 4 e o Nº 5 como seguros para cabelo pintado."],
     ["Que Olaplex escolher para o frizz?", "O [[olaplex-n6-bond-smoother|Nº 6]], um creme sem enxaguar que, segundo a Olaplex, controla o frizz e a humidade até 72 horas. Se o teu cabelo é fino, o [[olaplex-n9-bond-protector|Nº 9]] é mais leve."]
   ]
 };

@@ -76,11 +76,11 @@ module.exports = {
         porque: "Placas com contornos, pensadas para alisar mas também para ondas e caracóis, sempre a 185 °C. É de gama alta: se não a vais usar muitas vezes, a [[remington-s8593-ecra-digital|Remington S8593]], de placas estreitas, também faz ondas." },
       // Leve, para começar ou viajar: a Ceramic Slim; com muito cabelo, o aviso do "Evita este se" dela.
       { se: { quero: "viagem", cabelo: "comprido" }, produto: "remington-ceramic-slim",
-        porque: "Pesa 272 g, segundo a ficha, tem tensão universal e as placas fecham para ir na mala. Para alisar muito cabelo todos os dias, as placas finas pedem mais passagens: a [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]], de placas largas, também tem tensão universal." },
+        porque: "Pesa 272 g, tem tensão universal e as placas fecham para ir na mala. Para alisar muito cabelo todos os dias, as placas finas pedem mais passagens: a [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]], de placas largas, também tem tensão universal." },
       { se: { quero: "viagem", cabelo: "grosso" }, produto: "remington-ceramic-slim",
-        porque: "Pesa 272 g, segundo a ficha, tem tensão universal e as placas fecham para ir na mala. Se alisas cabelo grosso todos os dias, as placas finas pedem mais passagens; em casa, a [[babyliss-st393e|BaByliss ST393E]] é a pensada para isso." },
+        porque: "Pesa 272 g, tem tensão universal e as placas fecham para ir na mala. Se alisas cabelo grosso todos os dias, as placas finas pedem mais passagens; em casa, a [[babyliss-st393e|BaByliss ST393E]] é a pensada para isso." },
       { se: { quero: "viagem" }, produto: "remington-ceramic-slim",
-        porque: "Leve (272 g, segundo a ficha) e simples, é uma boa primeira prancha. As placas fecham para ir na mala, traz capa resistente ao calor e tem tensão universal para usares em qualquer país." },
+        porque: "Leve (272 g) e simples, é uma boa primeira prancha. As placas fecham para ir na mala, traz capa resistente ao calor e tem tensão universal para usares em qualquer país." },
       // Dia a dia: grosso → BaByliss; comprido → Pro-Ceramic Extra; o resto → S8593.
       { se: { cabelo: "grosso" }, produto: "babyliss-st393e",
         porque: "Para o cabelo que resiste à prancha: chega aos 235 °C e tem função iónica contra o frizz, segundo a BaByliss. Traz um tapete para a pousares ainda quente." },
@@ -94,7 +94,7 @@ module.exports = {
   // é o nosso "Compra este se". Peso da ficha (a da BaByliss não o diz: fica "—").
   comparar: {
     titulo: "As cinco lado a lado",
-    intro: "O que diz a ficha de cada prancha e para que cabelo escolhemos cada uma. Toca no nome para ver a ficha.",
+    intro: "As características de cada prancha e o cabelo para que a recomendamos. Toca no nome para saberes mais.",
     cabecalho: "Prancha",
     colunas: [["temperatura", "Escolhes a temperatura"], ["ondas", "Ondas e caracóis"], ["grosso", "Cabelo grosso"], ["comprido", "Cabelo comprido"], ["viagem", "Tensão universal"]],
     marcas: {
@@ -104,8 +104,8 @@ module.exports = {
       "babyliss-st393e": ["temperatura", "grosso"],
       "remington-pro-ceramic-extra-s5525": ["temperatura", "comprido", "viagem"]
     },
-    medida: { chave: "Peso", chaves: ["Peso", "Peso e voltagem"], unidade: "g", curto: true, fonte: "Peso da página de cada prancha na Amazon.es" },
-    nota: "Escolher a temperatura e a tensão universal vêm da ficha de cada prancha; nas outras colunas, um ponto quer dizer que é para isso que a escolhemos. A ghd Gold trabalha sempre a 185 °C."
+    medida: { chave: "Peso", chaves: ["Peso", "Peso e voltagem"], unidade: "g", curto: true, fonte: "Pesos indicados na página de cada prancha na Amazon.es" },
+    nota: "A escolha da temperatura e a tensão universal seguem as indicações da marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada prancha. A ghd Gold trabalha sempre a 185 °C."
   },
   seccoes: [
     {
@@ -114,7 +114,7 @@ module.exports = {
       html: `
 <p>Antes da marca, olha para o teu cabelo. São três perguntas: quanto calor aguenta, quanto cabelo tens e o que queres fazer com ele além de alisar.</p>
 <h3>Temperatura: quanto menos, melhor</h3>
-<p>Cabelo fino, pintado ou com madeixas alisa com pouco calor; cabelo grosso ou com muito frizz pede as temperaturas mais altas. Por isso vale a pena poderes escolher, e veres no ecrã em que nível estás. A [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]] tem dez níveis, a [[remington-ceramic-slim|Ceramic Slim]] oito e a [[remington-s8593-ecra-digital|Remington S8593]] cinco. A exceção é a [[ghd-gold|ghd Gold]]: trabalha sempre a 185 °C, segundo a ficha, e não há nada para regular.</p>
+<p>Cabelo fino, pintado ou com madeixas alisa com pouco calor; cabelo grosso ou com muito frizz pede as temperaturas mais altas. Por isso vale a pena poderes escolher, e veres no ecrã em que nível estás. A [[remington-pro-ceramic-extra-s5525|Remington Pro-Ceramic Extra]] tem dez níveis, a [[remington-ceramic-slim|Ceramic Slim]] oito e a [[remington-s8593-ecra-digital|Remington S8593]] cinco. A exceção é a [[ghd-gold|ghd Gold]]: trabalha sempre a 185 °C e não há nada para regular.</p>
 <h3>Placas: o revestimento conta menos do que parece</h3>
 <p>Cerâmica, turmalina, titânio, queratina: as cinco desta lista têm placas de cerâmica, cada uma com o seu acrescento. As marcas dizem que estes revestimentos espalham o calor por igual e ajudam a placa a deslizar. No dia a dia, pesa mais a temperatura que escolhes e quantas vezes passas a prancha na mesma madeixa.</p>
 <h3>Largura: estreitas para ondas, largas para cabelo comprido</h3>
@@ -137,7 +137,7 @@ module.exports = {
       id: "sem-estragar",
       titulo: "Prancha que não danifica: existe?",
       html: `
-<p>É das coisas que mais se pesquisa, e a resposta honesta é não: nenhuma prancha é inofensiva. Calor alto, todos os dias, acaba por se notar no cabelo. O que conta mais do que o aparelho são os gestos:</p>
+<p>É uma das perguntas mais frequentes, e a resposta honesta é não: nenhuma prancha é inofensiva. Calor alto, todos os dias, acaba por se notar no cabelo. O que conta mais do que o aparelho são os gestos:</p>
 <ul>
 <li><strong>cabelo bem seco</strong>, sempre (e confirma no manual da tua prancha);</li>
 <li>um <a href="../melhor-protetor-termico/">protetor térmico</a> antes de começar;</li>

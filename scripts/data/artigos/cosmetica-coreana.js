@@ -14,7 +14,7 @@ module.exports = {
   tema: "pele",
   lojasOficiais: true,
   titulo: "Cosmética coreana: por onde começar e 7 produtos que valem a pena",
-  description: "O que muda na cosmética coreana, uma rotina simples sem 10 passos e 7 produtos da Anua, COSRX, d'Alba e SKIN1004, das lojas oficiais ou da própria Amazon: limpeza, hidratação, sérums e protetor solar.",
+  description: "O que muda na cosmética coreana, uma rotina simples sem 10 passos e 7 produtos da Anua, COSRX, d'Alba e SKIN1004, das lojas oficiais ou da própria Amazon: limpeza, hidratação, séruns e protetor solar.",
   h1: "Cosmética coreana: por onde começar?",
   migalha: "Cosmética coreana",
   botaoHome: "Ler o guia: cosmética coreana",
@@ -75,7 +75,7 @@ module.exports = {
       titulo: "Para cada tipo de pele",
       html: `
 <h3>Pele oleosa</h3>
-<p>É uma das pesquisas mais feitas sobre protetor solar coreano, e por boa razão: as texturas leves são o ponto forte destas marcas. Um protetor fluido como o da COSRX e um creme em gel em vez de um creme rico costumam ser suficientes. A pele oleosa também precisa de hidratação; o erro comum é cortá-la.</p>
+<p>É uma das perguntas mais frequentes sobre protetor solar coreano, e por boa razão: as texturas leves são o ponto forte destas marcas. Um protetor fluido como o da COSRX e um creme em gel em vez de um creme rico costumam ser suficientes. A pele oleosa também precisa de hidratação; o erro comum é cortá-la.</p>
 <h3>Pele seca</h3>
 <p>Aqui as camadas fazem sentido: essência, depois creme. Se o [[cosrx-snail-92-creme|Snail 92]] te souber a pouco, é sinal de que a tua pele pede um creme mais rico, e não de que precisas de mais passos.</p>
 <h3>Pele madura</h3>
@@ -86,7 +86,7 @@ module.exports = {
       titulo: "E se tenho rosácea?",
       estilo: "nota",
       html: `
-<p>"Cosmética coreana para rosácea" é uma pesquisa frequente, mas a rosácea é uma doença de pele e não se trata com um sérum escolhido na internet. Um produto calmante pode tornar o dia a dia mais confortável; o diagnóstico e o tratamento são do dermatologista.</p>
+<p>Muita gente procura cosmética coreana para a rosácea, mas a rosácea é uma doença de pele e não se trata com um sérum escolhido na internet. Um produto calmante pode tornar o dia a dia mais confortável; o diagnóstico e o tratamento são do dermatologista.</p>
 <p>Se a vermelhidão não passa, arde, vem com borbulhas ou piora com o calor e o álcool, fala primeiro com um dermatologista e leva-lhe a lista do que usas. Com pele reativa, introduz um produto de cada vez e experimenta primeiro numa zona pequena.</p>`
     },
     {

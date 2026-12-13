@@ -13,7 +13,7 @@ module.exports = {
   relacionados: ["melhor-protetor-solar-rosto", "verniz-gel-em-casa", "melhor-mascara-de-cabelo"],
   tema: "pele",
   titulo: "Retinol: para que serve, como usar e os 4 melhores de 2026",
-  description: "Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 sérums e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.",
+  description: "Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 séruns e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.",
   h1: "Retinol: para que serve e qual escolher?",
   migalha: "Retinol",
   botaoHome: "Ler o guia: retinol",
@@ -69,7 +69,7 @@ module.exports = {
 <ul>
 <li><strong>Gravidez e amamentação</strong>: se estás grávida, a tentar engravidar ou a amamentar, fala com o teu médico antes de usar qualquer produto com retinol.</li>
 <li><strong>Pele sensível</strong>: começa ainda mais devagar, com concentração baixa, e experimenta primeiro numa zona pequena.</li>
-<li><strong>Não mistures retinoides</strong>: usa um produto com retinol de cada vez (a The Ordinary indica-o na página do produto).</li>
+<li><strong>Não mistures retinoides</strong>: usa um produto com retinol de cada vez (é o que recomenda a The Ordinary).</li>
 <li><strong>Acne ativa, rosácea, eczema ou medicação para a pele</strong>: fala primeiro com um dermatologista.</li>
 </ul>`
     },
@@ -83,7 +83,7 @@ module.exports = {
       id: "supermercado-coreano",
       titulo: "E o retinol do Mercadona, do Lidl ou o coreano?",
       html: `
-<p>As pesquisas mostram muito interesse no retinol de supermercado e no "retinol shot" coreano. Faz sentido experimentar, desde que saibas a concentração e sigas as mesmas regras: começar devagar, à noite, e protetor solar de dia.</p>
+<p>O retinol de supermercado e o "retinol shot" coreano despertam muita curiosidade. Faz sentido experimentar, desde que saibas a concentração e sigas as mesmas regras: começar devagar, à noite, e protetor solar de dia.</p>
 <p>Nesta lista ficam só produtos vendidos e enviados pela própria Amazon, com a concentração ou a forma de uso indicadas pela marca. O sérum coreano mais comprado na Amazon.es, por exemplo, é vendido pela loja da marca e não pela Amazon, por isso não entrou.</p>`
     }
   ],

@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#3a2227" />
   <title>Contacto | Mundo Dela</title>
-  <meta name="description" content="Escreve ao Mundo Dela: correções e pedidos de remoção de fichas, salões e cidades para o diretório, sugestões para a revista e a loja e assuntos de privacidade." />
+  <meta name="description" content="Escreve ao Mundo Dela: correções e registos de salões no diretório, sugestões para a revista e a loja e assuntos de privacidade." />
   <link rel="canonical" href="https://mundodela.pt/contacto/" />
   <link rel="icon" href="../favicon.ico" type="image/x-icon" />
   <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <meta property="og:title" content="Contacto | Mundo Dela" />
-  <meta property="og:description" content="Escreve ao Mundo Dela: correções e pedidos de remoção de fichas, salões e cidades para o diretório, sugestões para a revista e a loja e assuntos de privacidade." />
+  <meta property="og:description" content="Escreve ao Mundo Dela: correções e registos de salões no diretório, sugestões para a revista e a loja e assuntos de privacidade." />
   <meta property="og:url" content="https://mundodela.pt/contacto/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://mundodela.pt/imagens/logo-mundodela-512.png" />
@@ -21,6 +21,7 @@
   <link rel="preload" href="../fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../commerce.css?v=ff971b11" />
   <link rel="stylesheet" href="../mulher.css?v=7d6764bd" />
+  <script defer src="../formulario.js?v=afc396d2"></script>
   <script defer src="../oc-analytics.js?v=15b5990e"></script>
 </head>
 <body data-page="page" data-root="../">
@@ -32,27 +33,27 @@
     <nav class="m-crumbs" aria-label="Caminho"><a href="../">Início</a><span aria-hidden="true">›</span><span aria-current="page">Contacto</span></nav>
     <p class="m-pagehead-eyebrow">Contacto</p>
     <h1>Escreve-nos</h1>
-    <p class="m-pagehead-lead">Para corrigir ou retirar uma ficha, juntar um salão, pedir uma cidade ou dizer-nos o que achas da revista e da loja. Respondemos para o email que indicares.</p>
+    <p class="m-pagehead-lead">Para corrigir a informação de um salão, sugerir uma cidade, fazer uma pergunta sobre a revista ou a loja, ou tratar de um assunto de privacidade. Respondemos para o email que indicares.</p>
     
     
   </div></div>
 </header>
 <div class="container m-article-wrap">
 <article class="m-article m-prose">
-<form class="m-form" action="https://formspree.io/f/meakeywl" method="POST" data-contacto>
+<form class="m-form" action="https://formspree.io/f/meakeywl" method="POST" data-formulario data-contacto data-enviada="Recebemos a tua mensagem. Vamos responder para o email que indicaste." data-falhou="Não foi possível enviar a tua mensagem.">
   <p class="m-form-field"><label for="c-email">O teu email <span>(obrigatório)</span></label>
-    <input id="c-email" name="email" type="email" required autocomplete="email" maxlength="200" /></p>
+    <input id="c-email" name="email" type="email" required autocomplete="email" maxlength="200" data-falta="Indica o teu email para te podermos responder." data-invalido="Confirma o teu email: deve ter o formato nome@exemplo.pt." /></p>
   <p class="m-form-field"><label for="c-nome">O teu nome <span>(opcional)</span></label>
     <input id="c-nome" name="nome" type="text" autocomplete="name" maxlength="120" /></p>
   <p class="m-form-field"><label for="c-tema">Assunto</label>
-    <select id="c-tema" name="assunto"><option value="Corrigir ou retirar uma ficha" data-tema="ficha">Corrigir ou retirar uma ficha</option><option value="Juntar um salão ao diretório" data-tema="salao">Juntar um salão ao diretório</option><option value="Pedir uma cidade nova" data-tema="cidade">Pedir uma cidade nova</option><option value="Revista ou loja" data-tema="revista">Revista ou loja</option><option value="Privacidade e os teus dados" data-tema="privacidade">Privacidade e os teus dados</option><option value="Outro assunto" data-tema="outro">Outro assunto</option></select></p>
-  <p class="m-form-field" data-sobre-campo hidden><label for="c-sobre">Sobre</label>
+    <select id="c-tema" name="assunto"><option value="Corrigir ou retirar a página de um salão" data-tema="ficha">Corrigir ou retirar a página de um salão</option><option value="Registar um salão" data-tema="salao">Registar um salão</option><option value="Sugerir uma cidade" data-tema="cidade">Sugerir uma cidade</option><option value="Revista ou loja" data-tema="revista">Revista ou loja</option><option value="Privacidade e dados pessoais" data-tema="privacidade">Privacidade e dados pessoais</option><option value="Outro assunto" data-tema="outro">Outro assunto</option></select></p>
+  <p class="m-form-field" data-sobre-campo hidden><label for="c-sobre">Referente a</label>
     <input id="c-sobre" name="sobre" type="text" maxlength="200" readonly /></p>
   <p class="m-form-field"><label for="c-msg">Mensagem</label>
-    <textarea id="c-msg" name="mensagem" rows="7" required maxlength="5000"></textarea></p>
+    <textarea id="c-msg" name="mensagem" rows="7" required maxlength="5000" data-falta="Escreve a tua mensagem antes de a enviares."></textarea></p>
   <p class="m-form-hp" aria-hidden="true"><label for="c-gotcha">Não preenchas este campo</label><input id="c-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>
   <input type="hidden" name="_subject" value="Mundo Dela: mensagem do site" data-subject />
-  <p class="m-form-note">A mensagem é enviada pelo Formspree e usada só para te respondermos. Sabe mais na <a href="../privacidade/">política de privacidade</a>.</p>
+  <p class="m-form-note">Usamos os teus dados apenas para responder à tua mensagem. Consulta a <a href="../privacidade/">política de privacidade</a>.</p>
   <p><button class="btn btn-primary" type="submit" data-oc-click="contacto-enviar">Enviar mensagem</button></p>
   <p class="m-form-status" role="status" aria-live="polite" data-estado hidden></p>
 </form>
@@ -62,7 +63,7 @@
 (function () {
   var f = document.querySelector("[data-contacto]"); if (!f) return;
   var q = new URLSearchParams(location.search), tema = q.get("tema"), sobre = q.get("sobre");
-  var sel = f.querySelector("#c-tema"), assunto = f.querySelector("[data-subject]"), estado = f.querySelector("[data-estado]");
+  var sel = f.querySelector("#c-tema"), assunto = f.querySelector("[data-subject]");
   function atualizar() { assunto.value = "Mundo Dela: " + sel.value + (sobre ? " (" + sobre.slice(0, 120) + ")" : ""); }
   function preencher() {
     if (tema) for (var i = 0; i < sel.options.length; i++) if (sel.options[i].getAttribute("data-tema") === tema) sel.selectedIndex = i;
@@ -70,19 +71,7 @@
     atualizar();
   }
   sel.addEventListener("change", atualizar); preencher();
-  var normal = false;
-  f.addEventListener("submit", function (e) {
-    if (normal || !window.fetch) return;
-    e.preventDefault();
-    var b = f.querySelector("button[type=submit]"); b.disabled = true;
-    estado.hidden = false; estado.textContent = "A enviar…";
-    fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
-      .then(function (r) {
-        if (r.ok) { f.reset(); preencher(); estado.textContent = "Mensagem enviada. Respondemos para o email que indicaste."; b.disabled = false; return; }
-        normal = true; f.submit();
-      })
-      .catch(function () { estado.textContent = "Não deu para enviar. Verifica a ligação e tenta outra vez."; b.disabled = false; });
-  });
+  f.addEventListener("reset", function () { setTimeout(preencher); });
 })();
 </script>
 </main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../cabeleireiros/">Cabeleireiros</a><a href="../revista/">Revista</a><a href="../loja/">Loja</a><a href="../autoras/">A redação</a><a href="../sobre/">Sobre</a><a href="../perguntas-frequentes/">Perguntas frequentes</a><a href="../privacidade/">Privacidade</a><a href="../adicionar-salao/">Adicionar salão</a><a href="../contacto/">Contacto</a></div></div></footer></div>

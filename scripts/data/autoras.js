@@ -59,6 +59,7 @@ module.exports = [
   {
     slug: "duarte-vale",
     nome: "Duarte Vale",
+    masculino: true, // "Guias do Duarte", "Sobre o convidado"
     iniciais: "DV",
     papel: "Convidado editorial de estilo",
     temas: [],

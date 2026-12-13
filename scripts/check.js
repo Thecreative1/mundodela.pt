@@ -6,10 +6,13 @@
 //  - páginas com links Amazon têm a frase de afiliado, rel sponsored e o tag próprio;
 //  - sem Google Fonts; canonical no domínio deste site;
 //  - nenhuma menção ao OndeCortar nos ficheiros publicados (marca antiga) e email de contacto ativo antes de publicar;
-//  - fotos da Amazon (02/12): nunca no commit; na publicação, só pelo endereço da Amazon e dentro de um link para o produto.
+//  - fotos da Amazon (02/12): nunca no commit; na publicação, só pelo endereço da Amazon e dentro de um link para o produto;
+//  - linguagem (13/12, UX_WRITING_GUIDELINES.md): sem termos técnicos nem expressões banidas, e «no Porto», «na Guarda».
 const fs = require("fs");
 const path = require("path");
 const CONFIG = require("../site.config.js");
+const EM_LEITURA = require("./data/em-leitura.js");
+const { CIDADES } = require("./lib/diretorio.js");
 
 // --site <pasta>: verificar outra pasta (ex.: uma cópia com fotos de teste).
 const SITE = process.argv.includes("--site") ? path.resolve(process.argv[process.argv.indexOf("--site") + 1]) : path.join(__dirname, "..", "site");
@@ -66,6 +69,24 @@ for (const f of files) {
 const MENS = /https?:\/\/(www\.)?ondecortar\.pt(\/|["'\s<])/i;
 const noindex = [];
 
+// ── Linguagem (UX_WRITING_GUIDELINES.md) ────────────────────
+// Texto que a pessoa lê ou ouve: o da página, os atributos com texto e o que o Google mostra. A Privacidade nomeia
+// fornecedores por obrigação legal; os guias em leitura não mudam até ao dia marcado em em-leitura.js.
+const TECNICO = /(?<![\p{L}])(formspree|goatcounter|leaflet|cloudflare|cdnjs|github|google trends|openai|javascript|html|css|json|api|browser|servidor|framework|base de dados|compressão jpeg|mosaicos)(?![\p{L}])/iu;
+const BANIDO = /(?<![\p{L}])(recebemos o salão|enviar o salão|não deu para|ocorreu um erro|algo correu mal|é grátis|sérums|revêem|(?:ver|vê a|esta|cada) ficha(?! técnica))(?![\p{L}])/iu;
+// Cidades que levam artigo: «no Porto», «na Guarda», «nas Caldas da Rainha». A forma certa está em CIDADES (campo `em`).
+const COM_ARTIGO = Object.keys(CIDADES).filter((n) => !CIDADES[n].em.startsWith("em "));
+const SEM_ARTIGO = new RegExp(`(?<![\\p{L}])(?:em|de|por) (?:${COM_ARTIGO.join("|")})(?![\\p{L}])`, "u");
+function textoPublico(h) {
+  const ld = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  const semScripts = h.replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1>/g, " ");
+  const atributos = [...semScripts.matchAll(/\s(?:aria-label|placeholder|title|alt|content|data-falta|data-invalido|data-enviada|data-falhou)="([^"]*)"/g)].map((m) => m[1]);
+  return [semScripts.replace(/<[^>]+>/g, " "), ...atributos, ...ld].join(" | ").replace(/https?:\/\/[^\s"|]+/g, " ").replace(/\s+/g, " ");
+}
+for (const [cidade, d] of Object.entries(CIDADES)) {
+  if (!/^(em|no|na|nos|nas) /.test(d.em || "")) errors.push(`diretorio.js: ${cidade} sem o campo "em" ("em Braga", "no Porto", "na Guarda")`);
+}
+
 for (const f of html) {
   const h = fs.readFileSync(f, "utf8");
   const name = rel(f);
@@ -78,6 +99,14 @@ for (const f of html) {
   if (!canonical) errors.push(`${name}: sem canonical`);
   else if (!canonical.startsWith(CONFIG.SITE_URL)) errors.push(`${name}: canonical fora de ${CONFIG.SITE_URL}: ${canonical}`);
   if (/<meta name="robots" content="[^"]*noindex/.test(h)) noindex.push(name);
+
+  if (name !== "privacidade/index.html" && !EM_LEITURA.some((s) => name === `revista/${s}/index.html`)) {
+    const texto = textoPublico(h);
+    for (const [regra, porque] of [[TECNICO, "termo técnico ou fornecedor"], [BANIDO, "expressão a evitar"], [SEM_ARTIGO, "cidade sem artigo"]]) {
+      const m = texto.match(regra);
+      if (m) errors.push(`${name}: ${porque} «${m[0]}» em «…${texto.slice(Math.max(0, m.index - 30), m.index + 50)}…» (UX_WRITING_GUIDELINES.md)`);
+    }
+  }
 
   // Amazon
   const amazonLinks = [...h.matchAll(/<a\b[^>]*href="(https?:\/\/(?:www\.)?amazon\.[a-z.]+\/[^"]*)"[^>]*>/gi)];

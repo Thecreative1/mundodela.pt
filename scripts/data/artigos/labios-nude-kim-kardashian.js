@@ -24,7 +24,7 @@ module.exports = {
       tipo: "fotografia", autor: "David Shankbone",
       fonte: "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_at_the_2009_Tribeca_Film_Festival_2_crop.jpg",
       licenca: "CC BY 3.0", urlLicenca: "https://creativecommons.org/licenses/by/3.0/",
-      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte existente na fonte, redimensionamento e compressão JPEG."
+      estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Recorte publicado na fonte, redimensionado."
     }
   },
   relacionados: ["gloss-de-labios", "maquilhagem-jennifer-lopez", "blush"],

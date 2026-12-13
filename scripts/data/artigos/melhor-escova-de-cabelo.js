@@ -95,7 +95,7 @@ module.exports = {
   // Sem medida: o peso e o tamanho não vêm em todas as fichas, e numa escova dizem pouco.
   comparar: {
     titulo: "As cinco lado a lado",
-    intro: "Para que serve cada escova e quais se usam com o secador. Toca no nome para ver a ficha.",
+    intro: "Para que serve cada escova e quais se usam com o secador. Toca no nome para saberes mais.",
     cabecalho: "Escova",
     colunas: [["nos", "Muitos nós"], ["caracois", "Ondas e caracóis"], ["polido", "Liso e polido"], ["volume", "Volume"], ["secador", "Com o secador"], ["mala", "Para a mala"]],
     marcas: {
@@ -105,7 +105,7 @@ module.exports = {
       "ghd-the-all-rounder": ["polido", "secador"],
       "beter-escova-termica-ceramica-43": ["volume", "secador"]
     },
-    nota: "«Com o secador» vem da ficha de cada escova; nas outras colunas, um ponto quer dizer que é para isso que a escolhemos. A esqueleto da Beter não é para usar com o secador, segundo a própria marca."
+    nota: "«Com o secador» segue as indicações da marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada escova. A esqueleto da Beter não é para usar com o secador, segundo a própria marca."
   },
   seccoes: [
     {

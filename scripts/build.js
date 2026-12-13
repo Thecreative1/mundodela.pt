@@ -1469,6 +1469,97 @@ if (CONTACTO.FORM) {
   }));
 }
 
+// ── Adicionar um salão (12/12): mesmo formulário do Formspree. noindex: é para os salões, não para quem pesquisa ──
+// ?cidade= (páginas de cidade) escreve a cidade. Nada entra sozinho no site: cada pedido é confirmado antes.
+if (CONTACTO.FORM) {
+  const campo = (id, rotulo, nota, attrs) => `<p class="m-form-field"><label for="s-${id}">${rotulo}${nota ? ` <span>(${nota})</span>` : ""}</label>
+      <input id="s-${id}" name="${id}" ${attrs} /></p>`;
+  write("adicionar-salao/index.html", page({
+    path: "adicionar-salao/",
+    page: "page",
+    noindex: true,
+    title: "Adiciona o teu salão | " + CONFIG.SITE_NAME,
+    description: "Junta o teu salão ao diretório do Mundo Dela: morada, contactos, horário e serviços. É grátis.",
+    main: `${cabeca({
+    largura: "ficha",
+    crumbs: [["Início", "../"], ["Cabeleireiros", "../cabeleireiros/"], ["Adicionar salão"]],
+    eyebrow: "Para salões",
+    h1: "Adiciona o teu salão",
+    lead: "Uma página só tua, para te encontrarem quando procuram cabeleireiro na tua cidade. Para salões de mulher ou unissexo. É grátis."
+  })}
+<div class="container m-article-wrap">
+<div class="m-juntar">
+<form class="m-form" action="${CONTACTO.ENDPOINT}" method="POST" data-juntar>
+  <fieldset>
+    <legend>O salão</legend>
+    ${campo("salao", "Nome do salão", "", 'type="text" required maxlength="120" autocomplete="organization"')}
+    ${campo("morada", "Morada", "", 'type="text" required maxlength="200" placeholder="Rua e número" autocomplete="street-address"')}
+    <div class="m-form-par">
+    ${campo("codigo_postal", "Código postal", "", 'type="text" required inputmode="numeric" pattern="[0-9]{4}-[0-9]{3}" maxlength="8" placeholder="0000-000" title="Quatro números, hífen e três números" autocomplete="postal-code"')}
+    ${campo("cidade", "Cidade", "", 'type="text" required maxlength="80" autocomplete="address-level2"')}
+    ${campo("telefone", "Telefone do salão", "", 'type="tel" required maxlength="30" autocomplete="tel"')}
+    ${campo("link", "Instagram ou site", "opcional", 'type="text" maxlength="200" autocomplete="url"')}
+    </div>
+    ${campo("horario", "Horário", "opcional", 'type="text" maxlength="200" placeholder="Ex.: terça a sábado, das 9h às 19h"')}
+  </fieldset>
+  <fieldset>
+    <legend>A apresentação</legend>
+    <p class="m-form-field"><label for="s-apresentacao">Como apresentas o salão a quem ainda não o conhece? <span>(opcional)</span></label>
+      <textarea id="s-apresentacao" name="apresentacao" rows="4" maxlength="400"></textarea></p>
+    ${campo("servicos", "Serviços", "opcional", 'type="text" maxlength="300" placeholder="Ex.: corte, coloração, madeixas, penteados de noiva"')}
+  </fieldset>
+  <fieldset>
+    <legend>Quem nos escreve</legend>
+    <div class="m-form-par">
+    ${campo("email", "O teu email", "", 'type="email" required maxlength="200" autocomplete="email"')}
+    <p class="m-form-field"><label for="s-ligacao">A tua ligação ao salão</label>
+      <select id="s-ligacao" name="ligacao"><option>Trabalho no salão</option><option>Sou cliente</option></select></p>
+    </div>
+  </fieldset>
+  <p class="m-form-hp" aria-hidden="true"><label for="s-gotcha">Não preenchas este campo</label><input id="s-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>
+  <input type="hidden" name="_subject" value="Mundo Dela: salão novo" data-subject />
+  <p class="m-form-note">O pedido é enviado pelo Formspree. O teu email serve só para te respondermos e nunca aparece no site. Os dados do salão são para publicar. Sabe mais na <a href="../privacidade/">política de privacidade</a>.</p>
+  <p><button class="btn btn-primary" type="submit" data-oc-click="salao-enviar">Enviar o salão</button></p>
+  <p class="m-form-status" role="status" aria-live="polite" data-estado hidden></p>
+</form>
+<aside class="m-passos" aria-labelledby="passos">
+  <h2 id="passos">O que acontece a seguir</h2>
+  <ol>
+    <li><strong>Confirmamos os dados</strong>A morada, o telefone e o horário.</li>
+    <li><strong>Criamos a página do salão</strong>Com mapa, contactos e a tua apresentação.</li>
+    <li><strong>Avisamos-te por email</strong>Assim que estiver no ar.</li>
+  </ol>
+</aside>
+</div>
+</div>
+<script>
+(function () {
+  var f = document.querySelector("[data-juntar]"); if (!f) return;
+  var estado = f.querySelector("[data-estado]"), cp = f.elements.codigo_postal, normal = false;
+  f.elements.cidade.value = (new URLSearchParams(location.search).get("cidade") || "").slice(0, 80);
+  cp.addEventListener("input", function (e) {
+    if (e.inputType && e.inputType.indexOf("delete") === 0) return;
+    var n = cp.value.replace(/[^0-9]/g, "").slice(0, 7);
+    cp.value = n.length > 4 ? n.slice(0, 4) + "-" + n.slice(4) : n;
+  });
+  f.addEventListener("submit", function (e) {
+    f.querySelector("[data-subject]").value = "Mundo Dela: salão novo, " + f.elements.salao.value + " (" + f.elements.cidade.value + ")";
+    if (normal || !window.fetch) return;
+    e.preventDefault();
+    var b = f.querySelector("button[type=submit]"); b.disabled = true;
+    estado.hidden = false; estado.textContent = "A enviar…";
+    fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } })
+      .then(function (r) {
+        if (r.ok) { f.reset(); estado.textContent = "Recebemos o salão. Confirmamos os dados e respondemos para o teu email."; b.disabled = false; return; }
+        normal = true; f.submit();
+      })
+      .catch(function () { estado.textContent = "Não deu para enviar. Verifica a ligação e tenta outra vez."; b.disabled = false; });
+  });
+})();
+</script>`
+  }));
+}
+
 // ── Perguntas frequentes (01/12; dados em data/faq.js) ──────
 const FAQ = require("./data/faq.js");
 const faqTodas = FAQ.grupos.flatMap((g) => g.perguntas);
@@ -1605,7 +1696,7 @@ ${Object.entries(CATEGORIAS).map(([cat, info]) => `- [${info.titulo}](${CONFIG.S
 - [A redação](${CONFIG.SITE_URL}autoras/): ${listaPt(AUTORAS.map((u) => u.nome + ", " + u.papel.toLowerCase()))}
 - [Perguntas frequentes](${CONFIG.SITE_URL}perguntas-frequentes/)
 - [Privacidade](${CONFIG.SITE_URL}privacidade/)
-${CONTACTO.FORM ? `- [Contacto](${CONFIG.SITE_URL}contacto/): formulário para correções, pedidos de remoção e sugestões\n` : CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
+${CONTACTO.FORM ? `- [Contacto](${CONFIG.SITE_URL}contacto/): formulário para correções, pedidos de remoção e sugestões\n- [Adicionar um salão](${CONFIG.SITE_URL}adicionar-salao/): formulário para juntar um salão ao diretório\n` : CONFIG.EMAIL_ATIVO ? `- Contacto: ${CONFIG.EMAIL}\n` : ""}`);
 const LASTMOD_FILE = path.join(__dirname, "data", "lastmod.json");
 const lastmods = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
 // MANTER_DATAS=1 (02/12): para mudanças só de apresentação (CSS, template, marcação) que mudam o HTML de muitas

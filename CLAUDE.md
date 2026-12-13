@@ -76,6 +76,8 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Nome e marca (29/11):** "Mundo Dela" no texto, "MundoDela" + `.pt` no logótipo (provisório). Cabeçalho e rodapé ameixa `#3A2227`. Sem marcações online, avaliações, favoritos nem contas.
 - **URLs do diretório por tipo (29/11):** `cabeleireiros/`, `cabeleireiros/{cidade}/`, `cabeleireiros/{slug}/`; tipos e temas futuros em `scripts/data/categorias.js` (manicure, estética, spas, maquilhagem). Tipo ou tema novo só com pesquisa e números mostrados primeiro.
+- **Perfil do salão (12/12):** "deve funcionar como uma pequena página de apresentação do estabelecimento", mais do que uma ficha. À direita, o mapa fixo da rua (imagens, sem Leaflet: "pré-visualização leve") e o estado **dinâmico** de aberto ou fechado, que se mantém. Abertura e "Bom saber" só com factos da ficha. `apresentacao` (até 400 caracteres) e `servicos` (lista) são opcionais e **só com texto enviado pelo salão**.
+- **Adicionar um salão (12/12):** página `adicionar-salao/` (noindex, mesmo Formspree `meakeywl`), com convites no diretório, nas cidades, na FAQ e no rodapé. Nada entra sozinho: confirmar sempre antes (regras dos dados do diretório).
 - **Mapa do diretório (12/12):** um só código para o hub e as cidades (`site/mapa-diretorio.js` e `.css`, dados nos `data-*` dos cartões, `dadosMapa` em `diretorio.js`). Cartão ameixa e dourado com o horário do momento, "Ver salão", "Ligar", "Como chegar" e setas para o salão mais próximo; no telemóvel encaixa no fundo do mapa. Desenho próprio, não copiado do site dos homens. Mosaicos filtrados para o creme da marca: não usar só `sepia`, que puxa para verde-azeitona.
 - **Guias no telemóvel primeiro (09/12):** no design, os guias vêm antes da homepage. "Resposta rápida" logo a seguir à foto.
 - **Homepage (09/12):** "Os guias mais lidos" logo a seguir ao topo (`MAIS_LIDOS` no build, rever a 21/12); Natal como acima.
@@ -111,6 +113,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `site/` | **Raiz publicada** (só esta pasta vai para o GitHub Pages). Nada interno aqui dentro |
 | `site/commerce.css`, `site/mulher.css` | CSS base (copiado dos homens a 27/11, não partilhado) e o tema deste site, carregado depois |
 | `site/revista.css`, `site/revista.js`, `site/guia.js` | Só nas páginas da revista; `guia.js` só nos guias com teste |
+| `site/horario-salao.js` | "Aberto até às…", "Fechado · abre…": um só cálculo para o perfil e o mapa, com feriados nacionais e a hora dos Açores |
 | `site.config.js` | URL, nome, email (`EMAIL_ATIVO`), `FORMSPREE_ID`, GoatCounter e tracking ID da Amazon |
 | `scripts/build.js` | Build do site inteiro (idempotente). Dados em `scripts/data/` |
 | `scripts/data/artigos/*.js` | Um ficheiro por artigo (texto, secções, FAQ, escolhas, `quiz`, `comparar`) |

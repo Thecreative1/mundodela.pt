@@ -49,6 +49,9 @@ for (const c of DADOS) {
   for (const k of ["website", "instagram", "facebook", "booking"]) if (c[k] && !/^https?:\/\//.test(c[k])) e(`${k} não é um link`);
   if (c.whatsapp && !/^https:\/\/wa\.me\/351[29]\d{8}$/.test(c.whatsapp)) e("WhatsApp sem ligação direta para um número português");
   if (c.instagram && !/instagram\.com\//.test(c.instagram)) e("instagram não aponta para instagram.com");
+  // Apresentação enviada pelo salão (12/12), opcional.
+  if (c.apresentacao != null && (typeof c.apresentacao !== "string" || !c.apresentacao.trim() || c.apresentacao.length > 400)) e("apresentacao tem de ser um texto até 400 caracteres");
+  if (c.servicos != null && (!Array.isArray(c.servicos) || !c.servicos.length || c.servicos.some((s) => typeof s !== "string" || !s.trim()))) e("servicos tem de ser uma lista de textos");
   if (c.facebook && !/facebook\.com\//.test(c.facebook)) e("facebook não aponta para facebook.com");
   // Salões confirmados sem o Google Maps (pedido do utilizador a 01/12: salões só com redes sociais):
   // `confirmada_em` diz onde ("Instagram", "Facebook" ou "site"); essa página tem de estar na ficha e em `fontes`.

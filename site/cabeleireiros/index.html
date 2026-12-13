@@ -20,12 +20,13 @@
   <link rel="preload" href="../fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="../fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../commerce.css?v=ff971b11" />
-  <link rel="stylesheet" href="../mulher.css?v=27a762ea" />
+  <link rel="stylesheet" href="../mulher.css?v=7d6764bd" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==" crossorigin="anonymous" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="../mapa-diretorio.css?v=4f4d7463" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
-  <script defer src="../mapa-diretorio.js?v=f9d87b4a"></script>
+  <script defer src="../horario-salao.js?v=7ac68862"></script>
+  <script defer src="../mapa-diretorio.js?v=7fb08b22"></script>
   <script defer src="../oc-analytics.js?v=15b5990e"></script>
 </head>
 <body data-page="hub" data-root="../">
@@ -33,13 +34,19 @@
   <div id="app" class="page-shell"><header class="site-header"><div class="container"><nav class="nav" aria-label="Navegação principal"><div class="nav-main-row"><a class="brand" href="../"><img class="brand-logo" src="../imagens/logo-mundodela-round.png" alt="" width="44" height="44" /><span class="brand-text"><strong>MundoDela<sup>.pt</sup></strong><span>Beleza · cabeleireiros</span></span></a><div class="nav-mobile-actions"><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNavLinks" data-nav-toggle><span class="nav-toggle-label">Menu</span><span class="nav-toggle-box" aria-hidden="true"><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span></span></button></div></div><div class="nav-links" id="siteNavLinks"><a class="is-current" aria-current="page" href="../cabeleireiros/">Cabeleireiros</a><a href="../revista/">Revista</a><a href="../loja/">Loja</a></div></nav><button class="nav-backdrop" type="button" aria-label="Fechar menu" aria-hidden="true" data-nav-backdrop hidden></button></div></header>
 <main id="conteudo" tabindex="-1">
 <header class="m-pagehead">
-  <div class="container"><div class="m-pagehead-inner">
+  <div class="container"><div class="m-pagehead-inner m-pagehead-inner--lado">
     <nav class="m-crumbs" aria-label="Caminho"><a href="../">Início</a><span aria-hidden="true">›</span><span aria-current="page">Cabeleireiros</span></nav>
-    <p class="m-pagehead-eyebrow">Diretório · Cabeleireiros</p>
+    <div class="m-pagehead-main"><p class="m-pagehead-eyebrow">Diretório · Cabeleireiros</p>
     <h1>Encontra cabeleireiro ou cabeleireira na tua cidade</h1>
     <p class="m-pagehead-lead">Do corte à cor, encontra o teu entre 342 salões de cabeleireiro em 53 cidades. Escolhe no mapa e vê logo a morada, o horário e o contacto.</p>
     
     
+    </div>
+    <aside class="m-pagehead-convite">
+      <h2>Tens um salão?</h2>
+      <p>Junta-o ao Mundo Dela e mostra-te a quem procura cabeleireiro na tua cidade. É grátis.</p>
+      <a class="btn btn-secondary" href="../adicionar-salao/" data-oc-click="adicionar-salao">Adicionar o meu salão</a>
+    </aside>
   </div></div>
 </header>
 <div class="container m-hub">
@@ -2462,6 +2469,10 @@
     <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p>
   </div>
 </section>
+  <aside class="m-owner m-owner--movel">
+    <h2>Tens um salão?</h2>
+    <p><a href="../adicionar-salao/">Adiciona o teu salão</a> e mostra-te a quem procura cabeleireiro na tua cidade. É grátis.</p>
+  </aside>
   <h2 class="m-explore-cities">Cidades por região</h2>
   <details class="m-explore-city-group"><summary>Norte <span>14 cidades</span></summary>
     <div class="m-cards"><article class="m-card">
@@ -2635,7 +2646,7 @@
     <p>Vamos acrescentar cidades aos poucos, sempre com os salões confirmados. Diz-nos onde queres que comecemos: escreve-nos pelo <a href="../contacto/?tema=cidade&amp;sobre=Cabeleireiros%20na%20minha%20cidade">formulário de contacto</a>.</p>
   </aside>
 </div>
-</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../cabeleireiros/">Cabeleireiros</a><a href="../revista/">Revista</a><a href="../loja/">Loja</a><a href="../autoras/">A redação</a><a href="../sobre/">Sobre</a><a href="../perguntas-frequentes/">Perguntas frequentes</a><a href="../privacidade/">Privacidade</a><a href="../contacto/">Contacto</a></div></div></footer></div>
+</main><footer><div class="container footer-shell"><div class="footer-intro"><div class="footer-brand"><img src="../imagens/logo-mundodela-round.png" alt="" width="36" height="36" loading="lazy" decoding="async" /><strong>MundoDela<sup>.pt</sup></strong></div><p class="m-footer-tagline">Descobre, inspira-te e cuida de ti.</p><p>Cabeleireiros perto de ti, guias de beleza e produtos de cabelo, unhas, pele e maquilhagem, escolhidos a dedo.</p></div><div class="footer-links"><a href="../cabeleireiros/">Cabeleireiros</a><a href="../revista/">Revista</a><a href="../loja/">Loja</a><a href="../autoras/">A redação</a><a href="../sobre/">Sobre</a><a href="../perguntas-frequentes/">Perguntas frequentes</a><a href="../privacidade/">Privacidade</a><a href="../adicionar-salao/">Adicionar salão</a><a href="../contacto/">Contacto</a></div></div></footer></div>
 <script>
 (function () {
   var nav = document.querySelector(".nav"), toggle = document.querySelector("[data-nav-toggle]");

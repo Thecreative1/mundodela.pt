@@ -26,7 +26,7 @@
       approximate: approximate === "true",
       onlyAddress: morada === "true",
       phone: phone ? phone.getAttribute("href") : "",
-      week: semana ? semana.split("|").map((day) => day ? day.split(",").map((range) => range.split("-")) : []) : null
+      week: HorarioSalao.parse(semana)
     };
   });
   let matching = salons;
@@ -44,31 +44,8 @@
       Math.cos(a[0] * rad) * Math.cos(b[0] * rad) * Math.sin((a[1] - b[1]) * rad / 2) ** 2;
   }
 
-  // ── Horário habitual, à hora do salão (os Açores têm menos uma hora) ──
-  const DAYS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"];
-  const hour = (value) => value.replace(/^0/, "").replace(":", "h").replace(/h00$/, "h");
-  const at = (value) => (/^0?1:/.test(value) ? "à " : "às ") + hour(value);
-  function status(salon) {
-    if (!salon.week) return { text: "Horário por confirmar", detail: salon.phone ? "Liga antes de ir." : "Confirma antes de ir.", state: "unknown" };
-    const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {
-      weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
-      timeZone: salon.region === "Açores" ? "Atlantic/Azores" : "Europe/Lisbon"
-    }).formatToParts(new Date()).map((part) => [part.type, part.value]));
-    const day = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(parts.weekday);
-    const now = parts.hour + ":" + parts.minute;
-    const today = salon.week[day];
-    const detail = "Horário habitual de hoje: " +
-      (today.length ? today.map((range) => range.map(hour).join("–")).join(" e ") : "fechado");
-    const open = today.find(([start, end]) => start <= now && now < end);
-    if (open) return { text: "Aberto até " + at(open[1]), detail, state: "open" };
-    const later = today.find(([start]) => start > now);
-    if (later) return { text: (later === today[0] ? "Abre hoje " : "Reabre ") + at(later[0]), detail, state: "closed" };
-    for (let i = 1; i <= 7; i++) {
-      const next = salon.week[(day + i) % 7];
-      if (next.length) return { text: "Fechado · abre " + (i === 1 ? "amanhã" : DAYS[(day + i) % 7]) + " " + at(next[0][0]), detail, state: "closed" };
-    }
-    return { text: "Horário por confirmar", detail: salon.phone ? "Liga antes de ir." : "Confirma antes de ir.", state: "unknown" };
-  }
+  // O horário e o "Aberto até…" vêm de horario-salao.js, o mesmo cálculo do perfil.
+  const status = (salon) => HorarioSalao.status({ week: salon.week, azores: salon.region === "Açores", phone: salon.phone });
 
   // Percurso dentro da cidade: começa a oeste e segue sempre para o salão mais próximo.
   function route(city) {

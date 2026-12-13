@@ -111,14 +111,46 @@ const MAPA_HEAD = `  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/a
 // Cabeçalho das páginas com mapa: Leaflet, agrupamento de pontos e o nosso mapa (mapa-diretorio.*).
 const mapaHead = (root) => `${MAPA_HEAD}  <link rel="stylesheet" href="${root}${versao("mapa-diretorio.css")}" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js" integrity="sha512-TiMWaqipFi2Vqt4ugRzsF8oRoGFlFFuqIi30FFxEPNw58Ov9mOy6LgC05ysfkxwLE0xVeZtmr92wVg9siAFRWA==" crossorigin="anonymous"></script>
+  <script defer src="${root}${versao("horario-salao.js")}"></script>
   <script defer src="${root}${versao("mapa-diretorio.js")}"></script>
 `;
 const mapa = (rotuloMapa) => `<div id="mapa" class="m-map" role="region" aria-label="${esc(rotuloMapa)}"><p class="m-map-fallback">Consulta a lista para encontrar um salão.</p></div>
     <p class="m-map-note">Mapa: mosaicos © Esri. Dados: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a>.</p>`;
-// O que o mapa precisa de saber de cada salão. data-semana: 7 dias separados por "|" (segunda primeiro).
+// A semana para horario-salao.js: 7 dias separados por "|" (segunda primeiro), intervalos por vírgula.
+const semanaTexto = (sem) => sem.map((d) => d.map((i) => i.join("-")).join(",")).join("|");
+const aproximado = (c) => !!c.fontes?.some((f) => f.startsWith("OpenStreetMap: localização aproximada"));
+
+// Cartão à direita no topo do perfil (12/12): mapa fixo da rua e o estado do momento. Só os mosaicos que cabem
+// na caixa (480 × 230 px), em <img>, sem carregar a Leaflet. O texto do estado é escrito por horario-salao.js.
+const MAPA_FIXO = { z: 16, meiaLargura: 240, acima: 130, abaixo: 100 };
+function cartaoLocal(c) {
+  const { z, meiaLargura, acima, abaixo } = MAPA_FIXO;
+  const n = 2 ** z, rad = c.coords[0] * Math.PI / 180;
+  const x = (c.coords[1] + 180) / 360 * n, y = (1 - Math.asinh(Math.tan(rad)) / Math.PI) / 2 * n;
+  const mosaicos = [];
+  for (let ty = Math.floor(y - acima / 256); ty <= Math.floor(y + abaixo / 256); ty++) {
+    for (let tx = Math.floor(x - meiaLargura / 256); tx <= Math.floor(x + meiaLargura / 256); tx++) {
+      mosaicos.push(`<img src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/${z}/${ty}/${tx}" alt="" width="256" height="256" loading="lazy" decoding="async" style="left:${Math.round((tx - x) * 256)}px;top:${Math.round((ty - y) * 256)}px" />`);
+    }
+  }
+  const sem = semana(c);
+  return `<section class="m-local" aria-label="Onde fica e horário de hoje">
+      <div class="m-local-map">
+        <a href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa-topo" tabindex="-1" aria-hidden="true"><span class="m-local-tiles">${mosaicos.join("")}</span><svg class="m-local-pin" viewBox="0 0 36 46" width="36" height="46"><path d="M18 44S3 29 3 17a15 15 0 0 1 30 0c0 12-15 27-15 27z"/><circle cx="18" cy="17" r="5.5"/></svg></a>
+        ${aproximado(c) ? '<p class="m-local-aprox">Localização aproximada na rua</p>' : ""}
+        <p class="m-local-attr">© Esri · © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></p>
+      </div>
+      <div class="m-local-info">
+        <p class="m-local-state is-unknown"${sem ? ` data-horario-salao="${semanaTexto(sem)}"${regiaoMapa(c.city) === "Açores" ? " data-acores" : ""}${c.telefone ? " data-telefone" : ""}` : ""}><strong>${sem ? "Horário habitual" : "Horário por confirmar"}</strong><span>${sem ? "Vê os dias mais abaixo." : c.telefone ? "Liga antes de ir." : "Confirma antes de ir."}</span></p>
+        <a class="m-local-link" href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa-topo">Ver no mapa ↗</a>
+      </div>
+    </section>`;
+}
+
+// O que o mapa precisa de saber de cada salão.
 function dadosMapa(c) {
   const sem = semana(c);
-  return `data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-em="${esc(CIDADES[c.city].em)}" data-zone="${esc(c.zone || "")}" data-salon-region="${esc(regiaoMapa(c.city))}" data-coords="${c.coords.join(",")}" data-approximate="${!!c.fontes?.some((f) => f.startsWith("OpenStreetMap: localização aproximada"))}"${c.sem_maps ? ' data-morada="true"' : ""}${sem ? ` data-semana="${sem.map((d) => d.map((i) => i.join("-")).join(",")).join("|")}"` : ""}`;
+  return `data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-em="${esc(CIDADES[c.city].em)}" data-zone="${esc(c.zone || "")}" data-salon-region="${esc(regiaoMapa(c.city))}" data-coords="${c.coords.join(",")}" data-approximate="${aproximado(c)}"${c.sem_maps ? ' data-morada="true"' : ""}${sem ? ` data-semana="${semanaTexto(sem)}"` : ""}`;
 }
 
 // ── Peças ───────────────────────────────────────────────────────────
@@ -162,6 +194,41 @@ function cartaoSalao(c, root, { attrs = "", noMapa = false } = {}) {
 
 // ── Perfil ──────────────────────────────────────────────────────────
 // comPerfil: só as fichas que têm página (os vizinhos têm de ter ficha para onde ligar).
+// ── Apresentação do perfil (12/12): só com factos da ficha ──
+// "de segunda a sábado", "de segunda a sábado, exceto à quarta", "à quinta e à sexta"
+function diasAbertos(sem) {
+  const ds = sem.map((d, i) => (d.length ? i : -1)).filter((i) => i >= 0), nomes = DIAS.map((d) => d.toLowerCase());
+  if (ds.length === 7) return "todos os dias";
+  const [primeiro, ultimo] = [ds[0], ds[ds.length - 1]], falta = sem.findIndex((d, i) => i > primeiro && i < ultimo && !d.length);
+  if (ds.length > 2 && ultimo - primeiro === ds.length - 1) return `de ${nomes[primeiro]} a ${nomes[ultimo]}`;
+  if (ds.length > 3 && ultimo - primeiro === ds.length) return `de ${nomes[primeiro]} a ${nomes[ultimo]}, exceto ${falta > 4 ? "ao" : "à"} ${nomes[falta]}`;
+  return listaE(ds.map((i) => `${i > 4 ? "ao" : "à"} ${nomes[i]}`));
+}
+function abertura(c, links) {
+  const sem = semana(c), tem = (t) => links.find((l) => l.tipo === t);
+  const rede = tem("instagram") ? "o Instagram" : tem("facebook") ? "o Facebook" : tem("website") ? "o site" : "";
+  const marcar = tem("booking") ? "Marca online a tua próxima visita."
+    : c.telefone && rede ? `Espreita ${rede} e liga para marcares a tua visita.`
+      : c.telefone ? "Liga e marca a tua próxima visita."
+        : rede ? `Espreita ${rede} e marca por lá a tua visita.` : "Passa por lá para marcares a tua visita.";
+  const onde = maiuscula(CIDADES[c.city].em);
+  return sem && sem.some((d) => d.length) ? `${onde}, de portas abertas ${diasAbertos(sem)}. ${marcar}` : `${onde}, à tua espera. ${marcar}`;
+}
+// "Bom saber": o que o horário e a ficha dizem e interessa a quem vai marcar.
+function bomSaber(c, links) {
+  const sem = semana(c), out = [];
+  if (links.some((l) => l.tipo === "booking")) out.push("Marcação online");
+  if (sem) {
+    const uteis = sem.slice(0, 5).filter((d) => d.length);
+    if (abreSabadoTarde(c)) out.push("Abre ao sábado à tarde");
+    if (sem[6].length) out.push("Abre ao domingo");
+    if (uteis.length && uteis.every((d) => d.some(([a, f]) => a <= "12:30" && f >= "14:30"))) out.push("Aberto à hora de almoço");
+    if (uteis.some((d) => d[d.length - 1][1] >= "20:00")) out.push("Aberto até às 20h ou mais tarde");
+    if (fechaSegunda(c)) out.push("Fecha à segunda-feira");
+  }
+  return out;
+}
+
 function perfil(c, comPerfil, CONFIG) {
   const cid = CIDADES[c.city];
   const catKey = categoriasDe(c)[0];
@@ -200,24 +267,38 @@ function perfil(c, comPerfil, CONFIG) {
   ].join("");
 
   const acoes = `<section class="m-pagehead-actions" aria-labelledby="pronto">
-      <h2 id="pronto">Pronta para marcar?</h2>${piloto && sem ? '\n      <p data-ready-hours hidden></p>' : ""}
+      <h2 id="pronto">Pronta para marcar?</h2>
       <div class="m-ready-actions">
         ${piloto && marcacao ? linkContacto(marcacao, "btn-primary") + ligar("btn-secondary") : ligar("btn-primary")}
         ${!piloto && links[0] ? linkContacto(links[0], "btn-secondary") : ""}
         <a class="btn btn-secondary" href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa-resumo">Como chegar ↗</a>
       </div>
     </section>`;
+  // `apresentacao` e `servicos`: opcionais, só com texto enviado pelo salão (formulário adicionar-salao/ ou contacto/).
+  const saber = bomSaber(c, links);
+  const apresenta = `${c.apresentacao || c.servicos?.length ? `  <section class="m-section m-sobre-salao" aria-labelledby="sobre-salao">
+    <h2 id="sobre-salao">O salão</h2>
+    ${c.apresentacao ? `<p>${esc(c.apresentacao)}</p>` : ""}${c.servicos?.length ? `
+    <ul class="m-servicos" aria-label="Serviços">${c.servicos.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
+    <p class="m-source">Apresentação enviada pelo salão.</p>
+  </section>
+` : ""}${saber.length ? `  <section class="m-saber" aria-labelledby="bom-saber">
+    <h2 id="bom-saber">Bom saber</h2>
+    <ul>${saber.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+  </section>
+` : ""}`;
   const main = `${cabeca({
     largura: "ficha",
     crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [c.city, root + urlCidade], [c.nome]],
     eyebrow: `${maiuscula(cat.singular)} ${c.zone ? `· ${c.zone}, ${c.city}` : cid.em}`,
     h1: c.nome,
-    lead: `${maiuscula(listaE(["morada", c.telefone && "telefone", c.horario && "horário"].filter(Boolean)))} de ${esc(c.nome)}, ${esc(c.zone ? `em ${c.zone}, ${c.city}` : cid.em)}.`,
-    extra: acoes
+    lead: esc(abertura(c, links)),
+    extra: acoes,
+    lado: cartaoLocal(c)
   })}
 <div class="container m-article-wrap">
 <article class="m-article m-profile">
-  <div class="m-profile-grid">
+${apresenta}  <div class="m-profile-grid">
     <section class="m-section" aria-labelledby="contactos">
       <h2 id="contactos">Contactos</h2>
       <dl class="m-contacts">${contactos}</dl>
@@ -227,19 +308,7 @@ function perfil(c, comPerfil, CONFIG) {
       <h2 id="horario">Horário</h2>
       ${horarioHtml}
     </section>
-  </div>${piloto && sem ? `
-
-  <script>
-  (function () {
-    const weekday = new Intl.DateTimeFormat("en", { weekday: "short", timeZone: "Europe/Lisbon" }).format(new Date());
-    const index = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(weekday);
-    const hours = document.querySelector('.m-hours tr[data-d="' + index + '"] td');
-    const summary = document.querySelector("[data-ready-hours]");
-    if (!hours || !summary) return;
-    summary.textContent = "Horário habitual de hoje · " + hours.textContent;
-    summary.hidden = false;
-  })();
-  </script>` : ""}${piloto ? `
+  </div>${piloto ? `
 
   <aside class="m-section" aria-labelledby="cuidados-guia">
     <h2 id="cuidados-guia">Cuida do cabelo entre visitas</h2>
@@ -248,7 +317,7 @@ function perfil(c, comPerfil, CONFIG) {
 
   ${CONTACTO.ATIVO ? `<aside class="m-owner">
     <h2>Trabalhas neste ${esc(cat.casa)}?</h2>
-    <p>Corrige ou completa esta ficha (horário, Instagram, marcação online): ${CONTACTO.escreveNos(root, "ficha", `Ficha: ${c.nome} (${c.city})`)}. É grátis.</p>
+    <p>Esta página pode contar mais sobre a casa. Envia-nos a apresentação do salão e os serviços, ou corrige o que faltar: ${CONTACTO.escreveNos(root, "ficha", `Ficha: ${c.nome} (${c.city})`)}. É grátis.</p>
   </aside>` : ""}
 
   ${vizinhos.length ? `<section class="m-section" aria-labelledby="perto">
@@ -279,6 +348,7 @@ function perfil(c, comPerfil, CONFIG) {
   return {
     path: urlPerfil(c),
     page: "profile",
+    extraHead: sem ? `  <script defer src="${root}${versao("horario-salao.js")}"></script>\n` : "",
     slug: c.slug,
     title: `${c.nome} – ${cat.singular} em ${c.city} | ${CONFIG.SITE_NAME}`,
     description,
@@ -353,7 +423,7 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
   </nav>` : ""}
   ${CONTACTO.ATIVO ? `<aside class="m-owner">
     <h2>Falta o teu ${esc(cat.casa)}?</h2>
-    <p>Estamos a juntar os ${esc(cat.procuraPlural)} ${esc(cid.em)} um a um. Se o teu ainda não está, ${CONTACTO.escreveNos(root, "salao", `Novo ${cat.casa} em ${nome}`)} com o nome e a morada. É grátis.</p>
+    <p>Estamos a juntar os ${esc(cat.procuraPlural)} ${esc(cid.em)} um a um. Se o teu ainda não está, ${CONTACTO.juntarSalao(root, `adiciona o teu ${cat.casa}`, nome)}. É grátis.</p>
   </aside>` : ""}
   <p class="m-source">Fichas confirmadas até ${dataPt(ultima)}. Base: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">contribuidores do OpenStreetMap</a> (ODbL).</p>
 </div>`;
@@ -433,10 +503,19 @@ function hub(porCidade, todos, catKey, CONFIG) {
     crumbs: [["Início", root], [cat.nome]],
     eyebrow: `Diretório · ${cat.nome}`,
     h1: cat.hubH1,
-    lead: `${nomes.length > 3 ? `Do corte à cor, encontra o teu entre ${todos.length} ${esc(cat.plural)} em ${nomes.length} cidades. Escolhe no mapa e vê logo a morada, o horário e o contacto.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`
+    lead: `${nomes.length > 3 ? `Do corte à cor, encontra o teu entre ${todos.length} ${esc(cat.plural)} em ${nomes.length} cidades. Escolhe no mapa e vê logo a morada, o horário e o contacto.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`,
+    lado: CONTACTO.FORM ? `<aside class="m-pagehead-convite">
+      <h2>Tens um salão?</h2>
+      <p>Junta-o ao Mundo Dela e mostra-te a quem procura cabeleireiro na tua cidade. É grátis.</p>
+      <a class="btn btn-secondary" href="${root}adicionar-salao/" data-oc-click="adicionar-salao">Adicionar o meu salão</a>
+    </aside>` : ""
   })}
 <div class="container m-hub">
   ${explorador(todos, cat)}
+  ${CONTACTO.FORM ? `<aside class="m-owner m-owner--movel">
+    <h2>Tens um salão?</h2>
+    <p>${CONTACTO.juntarSalao(root, "Adiciona o teu salão")} e mostra-te a quem procura cabeleireiro na tua cidade. É grátis.</p>
+  </aside>` : ""}
   <h2 class="m-explore-cities">Cidades por região</h2>
   ${catKey === "cabeleireiro" ? cidadesPorRegiao : `<div class="m-cards">${nomes.map(cartaoCidade).join("")}</div>`}
   ${CONTACTO.ATIVO ? `<aside class="m-owner">

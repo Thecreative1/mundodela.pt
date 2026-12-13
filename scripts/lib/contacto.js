@@ -35,9 +35,15 @@ function escreveNos(root, tema, sobre) {
     : `escreve-nos para <a href="${href}">${esc(CONFIG.EMAIL)}</a>`;
 }
 
+// Convite para juntar um salão (12/12): a página adicionar-salao/ (com a cidade já escrita) ou, sem formulário, o email.
+function juntarSalao(root, texto, cidade) {
+  if (!FORM) return escreveNos(root, "salao", `Novo salão${cidade ? ` em ${cidade}` : ""}`);
+  return `<a href="${root}adicionar-salao/${cidade ? `?cidade=${encodeURIComponent(cidade)}` : ""}">${esc(texto)}</a>`;
+}
+
 // Versão em texto simples (JSON-LD, llms.txt).
 const escreveNosTexto = () => FORM
   ? `escreve-nos pelo formulário de contacto (${CONFIG.SITE_URL}contacto/)`
   : `escreve-nos para ${CONFIG.EMAIL}`;
 
-module.exports = { ATIVO, FORM, ENDPOINT, TEMAS, urlContacto, escreveNos, escreveNosTexto };
+module.exports = { ATIVO, FORM, ENDPOINT, TEMAS, urlContacto, escreveNos, juntarSalao, escreveNosTexto };

@@ -1030,3 +1030,68 @@ html { -webkit-tap-highlight-color: rgba(142, 63, 67, 0.12); }
 .m-form-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .m-form-note { font-size: 0.92rem; color: var(--text-main); }
 .m-form-status { font-weight: 700; color: var(--ink-strong); }
+.m-form fieldset { border: 0; margin: 0 0 14px; padding: 0; min-width: 0; }
+.m-form legend { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.45rem; color: var(--ink-strong); margin: 0 0 14px; padding: 0; }
+.m-form-par { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; align-items: start; }
+
+/* Adicionar um salão (12/12): formulário e, ao lado, o que acontece a seguir */
+.m-juntar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 320px); gap: 24px 56px; align-items: start; max-width: 1040px; margin: 0 auto; }
+.m-juntar .m-form { max-width: none; }
+.m-passos { padding: 24px 26px 14px; border-radius: var(--radius-lg); background: var(--rose-soft); border: 1px solid var(--border-soft); color: var(--text-main); }
+.m-passos h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.35rem; margin: 0 0 12px; color: var(--ink-strong); }
+.m-passos ol { list-style: none; margin: 0; padding: 0; }
+.m-passos li { padding: 12px 0; border-top: 1px solid var(--border-strong); line-height: 1.55; }
+.m-passos strong { display: block; color: var(--ink-strong); }
+
+/* Faixa de topo com uma coluna à direita (12/12): mapa no perfil, convite aos salões no diretório */
+.m-pagehead-inner--lado { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 0 48px; align-items: center; }
+.m-pagehead-inner--lado > .m-crumbs { grid-column: 1 / -1; }
+.m-pagehead-convite { justify-self: end; width: 100%; max-width: 340px; padding: 4px 0 4px 28px; border-left: 1px solid var(--plum-line); }
+.m-pagehead-convite h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.35rem; margin: 0 0 6px; color: var(--on-plum); }
+.m-pagehead-convite p { margin: 0 0 14px; line-height: 1.55; color: var(--on-plum-soft); }
+.m-owner--movel { display: none; }
+
+/* Perfil: cartão "onde fica e se está aberto". O mapa são imagens fixas, sem Leaflet. */
+.m-local { width: 100%; max-width: 480px; overflow: hidden; border-radius: var(--radius-lg); background: var(--bg-surface); color: var(--text-main); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.28); }
+.m-local p { margin: 0; }
+.m-local-map { position: relative; height: 210px; overflow: hidden; background: var(--bg-soft); }
+.m-local-map > a { position: absolute; inset: 0; }
+.m-local-tiles { position: absolute; left: 50%; top: 58%; filter: grayscale(0.8) brightness(0.94) sepia(0.2) hue-rotate(-22deg) contrast(1.04); }
+.m-local-tiles img { position: absolute; width: 256px; height: 256px; max-width: none; }
+.m-local-pin { position: absolute; left: 50%; top: 58%; transform: translate(-50%, -100%); }
+.m-local-pin path { fill: var(--plum); stroke: var(--gold-on-plum); stroke-width: 2; }
+.m-local-pin circle { fill: var(--gold-on-plum); }
+.m-local p.m-local-aprox, .m-local p.m-local-attr { position: absolute; background: rgba(253, 248, 245, 0.9); color: var(--text-secondary); }
+.m-local p.m-local-aprox { left: 12px; top: 12px; padding: 4px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.m-local p.m-local-attr { right: 0; bottom: 0; padding: 1px 7px; font-size: 0.7rem; }
+.m-local-attr a { color: inherit; }
+.m-local-info { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 20px; }
+.m-local-state { position: relative; padding-left: 20px; }
+.m-local-state::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); }
+.m-local-state.is-open::before { background: var(--sage); box-shadow: 0 0 0 3px rgba(63, 106, 75, 0.18); }
+.m-local-state strong { display: block; font-size: 1.06rem; color: var(--ink-strong); }
+.m-local-state.is-open strong { color: var(--sage); }
+.m-local-state span { font-size: 0.92rem; color: var(--text-secondary); }
+.m-local-link { flex: none; padding: 10px 0; font-weight: 700; color: var(--green-primary); text-decoration: none; }
+.m-local-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.m-pagehead .m-local a:focus-visible { outline-color: var(--green-primary); }
+
+/* Perfil: "Bom saber" e a apresentação enviada pelo salão */
+.m-saber { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 24px; margin: 0 0 34px; padding: 18px 0; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-soft); }
+.m-saber h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 1.35rem; margin: 0; color: var(--ink-strong); }
+.m-saber ul, .m-servicos { display: flex; flex-wrap: wrap; gap: 6px 22px; list-style: none; margin: 0; padding: 0; }
+.m-saber li { position: relative; padding-left: 16px; color: var(--text-main); }
+.m-saber li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold-soft); }
+.m-sobre-salao > p:not(.m-source) { max-width: 66ch; font-size: 1.1rem; line-height: 1.7; }
+.m-section ul.m-servicos { gap: 8px; margin: 0 0 14px; padding: 0; }
+.m-section ul.m-servicos li { margin: 0; }
+.m-servicos li { padding: 5px 14px; border: 1px solid var(--border-soft); border-radius: 999px; background: var(--bg-surface); font-weight: 600; color: var(--ink-strong); }
+
+@media (max-width: 860px) {
+  .m-pagehead-inner--lado { grid-template-columns: minmax(0, 1fr); gap: 26px 0; }
+  .m-pagehead-inner--lado > .m-crumbs { margin-bottom: -8px; }
+  .m-pagehead-convite { display: none; } /* no telemóvel o convite vem depois do mapa: .m-owner--movel */
+  .m-owner--movel { display: block; margin-top: 26px; }
+  .m-juntar { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) { .m-form-par { grid-template-columns: minmax(0, 1fr); } }

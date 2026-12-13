@@ -134,3 +134,4 @@
 - [Perguntas frequentes](https://mundodela.pt/perguntas-frequentes/)
 - [Privacidade](https://mundodela.pt/privacidade/)
 - [Contacto](https://mundodela.pt/contacto/): formulário para correções, pedidos de remoção e sugestões
+- [Adicionar um salão](https://mundodela.pt/adicionar-salao/): formulário para juntar um salão ao diretório

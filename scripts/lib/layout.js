@@ -33,6 +33,7 @@ const FOOTER_LINKS = [
   { label: "Sobre", path: "sobre/" },
   { label: "Perguntas frequentes", path: "perguntas-frequentes/" },
   { label: "Privacidade", path: "privacidade/" },
+  ...(require("./contacto.js").FORM ? [{ label: "Adicionar salão", path: "adicionar-salao/" }] : []),
   // Contacto (10/12): só com o formulário do Formspree ligado (FORMSPREE_ID em site.config.js).
   ...(require("./contacto.js").FORM ? [{ label: "Contacto", path: "contacto/" }] : [])
 ];
@@ -53,7 +54,8 @@ function footer(root) {
  * Faixa ameixa do topo das páginas interiores (29/11), a mesma linguagem do hero da homepage.
  * o: { crumbs: [[label, href], …, [label]] (o último é a página atual), eyebrow, h1 (texto),
  *      lead (HTML já escapado), meta (HTML), extra (HTML: botões, ações),
- *      largura: "texto" (780 px, artigos) | "ficha" (1040 px, perfis), cover: a capa sobe para a faixa }
+ *      largura: "texto" (780 px, artigos) | "ficha" (1040 px, perfis), cover: a capa sobe para a faixa,
+ *      lado: HTML à direita no computador, por baixo no telemóvel (perfil: mapa; hub: convite aos salões) }
  */
 function cabeca(o) {
   const n = (o.crumbs || []).length;
@@ -62,13 +64,15 @@ function cabeca(o) {
     : `<a href="${h}">${esc(l)}</a><span aria-hidden="true">›</span>`)).join("")}</nav>` : "";
   const cls = ["m-pagehead", o.largura ? `m-pagehead--${o.largura}` : "", o.cover ? "m-pagehead--cover" : ""].filter(Boolean).join(" ");
   return `<header class="${cls}">
-  <div class="container"><div class="m-pagehead-inner">
+  <div class="container"><div class="m-pagehead-inner${o.lado ? " m-pagehead-inner--lado" : ""}">
     ${crumbs}
-    ${o.eyebrow ? `<p class="m-pagehead-eyebrow">${esc(o.eyebrow)}</p>` : ""}
+    ${o.lado ? '<div class="m-pagehead-main">' : ""}${o.eyebrow ? `<p class="m-pagehead-eyebrow">${esc(o.eyebrow)}</p>` : ""}
     <h1>${esc(o.h1)}</h1>
     ${o.lead ? `<p class="m-pagehead-lead">${o.lead}</p>` : ""}
     ${o.meta ? `<p class="m-pagehead-meta">${o.meta}</p>` : ""}
-    ${o.extra || ""}
+    ${o.extra || ""}${o.lado ? `
+    </div>
+    ${o.lado}` : ""}
   </div></div>
 </header>`;
 }

@@ -27,6 +27,8 @@
       if (response.ok && result.ok) {
         form.reset();
         say(form.dataset.enviada);
+        // Só a contagem, sem dados da pessoa: formulario/contacto ou formulario/adicionar-salao.
+        window.goatcounter?.count?.({ path: "formulario/" + location.pathname.split("/").filter(Boolean).pop(), title: "Formulário enviado", event: true });
       } else {
         const email = (result.errors || []).some((error) => error.field === "email");
         say(form.dataset.falhou + (email

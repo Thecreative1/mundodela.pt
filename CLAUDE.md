@@ -6,12 +6,14 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Este ficheiro:** as regras, as decisões em vigor, o estado e a agenda. Lê-o inteiro.
 - **[`DIARIO.md`](DIARIO.md):** o histórico (27/11 a 10/12), com os números e as palavras do utilizador em cada decisão e os procedimentos detalhados. Consulta-o quando precisares de saber *porquê* ou *como se fez*. Entradas novas vão para o fim dele («Registo desde 10/12»). Quando uma entrada cria uma regra ou muda o estado, atualiza também este ficheiro.
 - **[`README.md`](README.md):** como o projeto funciona, comandos, tarefas comuns. **[`EDITORIAL.md`](EDITORIAL.md):** a constituição editorial (obrigatória antes de escrever). **[`UX_WRITING_GUIDELINES.md`](UX_WRITING_GUIDELINES.md):** linguagem de interface, formulários, mensagens e nomes de terras (obrigatório antes de escrever ou mudar qualquer texto do site). **[`PRODUCT.md`](PRODUCT.md):** público, tom, identidade e estratégia de crescimento. **[`DESIGN_INTELLIGENCE.md`](DESIGN_INTELLIGENCE.md):** regras de cor e design (obrigatório antes de qualquer mudança visual).
+- **[`QUALITY_STANDARDS.md`](QUALITY_STANDARDS.md):** o portão antes de dizer «feito». **[`LESSONS_LEARNED.md`](LESSONS_LEARNED.md):** erros anteriores e o que os evita. **[`CHANGELOG.md`](CHANGELOG.md):** o que foi implementado. **Só neste computador, em `radar/` (têm números do negócio):** `AUDIT.md` (problemas e evidências), `ROADMAP.md` (prioridades), `BUSINESS.md` e `STRATEGY.md` (estratégia comercial), `METRICS.md`, `EXPERIMENTS.md`.
 - O que está **a negrito com data** é decisão do utilizador (o dono) e não se desfaz sem lhe perguntar.
 - O repositório é **público** (`Thecreative1/mundodela.pt`): este ficheiro, o diário e os scripts veem-se no GitHub. `radar/` e `trabalho/` estão no `.gitignore`.
 
 ## Como trabalhar com o utilizador
 
 - **Opinião franca em cada pedido (07/12).** Se uma proposta prejudicar a experiência, a marca ou o negócio, diz onde discordas, porquê e uma alternativa concreta, com números verificados quando os houver. Explica também porque concordas.
+- **Postura de dono (13/12):** procurar por iniciativa própria problemas e oportunidades, questionar também as decisões anteriores, corrigir sozinho o que for comprovado e de baixo risco, e **propor** o que for estrutural, comercial ou arriscado. Nada de funcionalidades sem evidência; atividade não é progresso. Continua a valer: visual só depois de mostrar, publicar só com o "sim".
 - Responde sempre em **português europeu**. Ele decide depressa e responde com mensagens curtas ("Sim, faz", "Sim, publica"), às vezes só com capturas de ecrã ou abrindo a página certa no Chrome.
 - **Nada muda no visual sem o consultar (12/12).** Mostrar antes capturas das páginas reais; mudança com peso leva três alternativas ao lado da atual. As cores atuais ficam (decisão de 12/12).
 - **Publicar só com o "sim" dele** (commit + push = publicar). Mudanças com impacto na indexação (URLs, `<title>`, canonical, schema, sitemaps, links internos) → explicar o risco antes.
@@ -71,7 +73,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Contas:** domínio `mundodela.pt` no dominios.pt (TXT da Search Console e CNAME do Bing: **não apagar**); Search Console (propriedade de domínio); Bing Webmaster; IndexNow (chave em `site/6b788ee2….txt`, não apagar); GoatCounter `mundodela`; Amazon `mundodela-21` e Creators API (segredos no repositório); **Formspree `meakeywl`** (contacto, 50 envios/mês no plano grátis).
 - **Contacto:** **só o formulário `contacto/` (decisão do utilizador, 10/12)**, testado nesse dia. A caixa `contacto@mundodela.pt` fica para quando falarmos com salões ou marcas (MX + SMTP; `EMAIL_ATIVO: true`).
 - **Natal:** de 01 a 24/12 a homepage tem o "Guia de Natal" no destaque e uma fila de prendas, e a loja tem a campanha; sai sozinho a 25/12 (`build-agendado.yml`).
-- **Números:** Search Console, 28 dias até 10/12: 28 cliques, 3,17 mil impressões. Os cliques vêm dos guias (Airwrap, secador, óleo); as páginas de cidade têm ~1 030 impressões e 0 cliques. Ver «Agenda».
+- **Números:** Search Console, 30/11 a 11/12: 55 cliques, 5,9 mil impressões, posição 15; metade dos cliques vem de 3 guias (Airwrap, secador, óleo). **0 links de outros sites** e 72 páginas rastreadas mas não indexadas: o que limita o crescimento é a autoridade, não a falta de páginas (auditoria de 13/12). Ver «Agenda».
 
 ## Decisões em vigor (detalhe e números no `DIARIO.md`)
 
@@ -93,7 +95,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Piloto de Albufeira:** a revisão de 12/12 ficou **sem amostra** (0 visitas aos 4 perfis de 01 a 10/12; `DIARIO.md`, «Registo desde 10/12»). Próxima leitura a **04/01/2027** (secção do relatório semanal; método no `DIARIO.md`, «Piloto de marcação»).
 - **14/12:** leitura do Search Console com janelas completas equivalentes. **Títulos das páginas de cidade: ficam como estão** (12/12: o utilizador preferiu juntar salões e horários; todas as cidades têm agora pelo menos um horário). Ler as consultas do modelador (posição 9,3 sem cliques), de Viseu e Braga.
-- **21/12:** ler os 4 guias revistos a 09/12 contra a base: Airwrap CTR 2,2% e posição 8,2; secador 494 impressões, 5 cliques, posição 18,3; óleo CTR 3,4% e 17,2; creme hidratante CTR 1% e 26,9. Rever a lista "Os guias mais lidos". Depois da leitura, esvaziar `scripts/data/em-leitura.js` e passar estes 4 guias pelas regras de linguagem de 13/12 (notas das tabelas, "segundo a ficha técnica").
+- **21/12:** ler os 4 guias revistos a 09/12 contra a base: Airwrap CTR 2,2% e posição 8,2; secador 494 impressões, 5 cliques, posição 18,3; óleo CTR 3,4% e 17,2; creme hidratante CTR 1% e 26,9. Rever a lista "Os guias mais lidos". Depois da leitura, ler também a indexação (a 07/12: 103 indexadas, 72 rastreadas e não indexadas) antes de criar mais perfis de salões ou peças de Estilo das Estrelas; esvaziar `scripts/data/em-leitura.js` e passar estes 4 guias pelas regras de linguagem de 13/12 (notas das tabelas, "segundo a ficha técnica").
 - **25–26/12:** confirmar que o build agendado fez o commit e que a homepage já não mostra o "Guia de Natal".
 - **Antes de 01/01/2027:** decidir o **"de 2026" nos títulos dos guias** (proposta: "2027" só nos guias com escolhas revistas, tirar o ano nos outros; mexe no `<title>`, fazer nos primeiros dias de janeiro).
 

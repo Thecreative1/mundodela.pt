@@ -231,7 +231,7 @@ function relatorio(d, avisos) {
   L.push("## Notas", "",
     "- Google: dados finais do Search Console (2 a 3 dias de atraso). A soma por página não bate com o total da propriedade (o Google conta de forma diferente por página).",
     "- GoatCounter: visitantes únicos por página; cliques são eventos e podem repetir-se na mesma visita. As visitas nossas também contam.",
-    "- O envio do formulário de contacto não é medido no GoatCounter (vê-se no Formspree).", "");
+    "- Formulários enviados: eventos `formulario/…`, medidos desde a publicação da auditoria de 13/12 (o texto vê-se no Formspree; ver também o Spam).", "");
   return L.join("\n");
 }
 

@@ -8,6 +8,7 @@ Site estático (mundodela.pt) para mulheres: revista de beleza, loja com links d
 - [CLAUDE.md](CLAUDE.md): decisões do proprietário, regras e estado. O que está a negrito com data não se desfaz sem lhe perguntar.
 - [EDITORIAL.md](EDITORIAL.md): obrigatório antes de escrever ou rever qualquer texto.
 - [UX_WRITING_GUIDELINES.md](UX_WRITING_GUIDELINES.md): obrigatório antes de escrever ou mudar qualquer texto do site (botões, formulários, mensagens, títulos, nomes de terras).
+- [QUALITY_STANDARDS.md](QUALITY_STANDARDS.md) e [LESSONS_LEARNED.md](LESSONS_LEARNED.md): o que tem de ser verdade antes de dizer «feito» e os erros a não repetir.
 - [PRODUCT.md](PRODUCT.md): público, tom e identidade visual.
 - [RADAR.md](RADAR.md): como se mede a procura antes de um guia novo.
 - [ESTILO-DAS-ESTRELAS.md](ESTILO-DAS-ESTRELAS.md): regras da rubrica com o mesmo nome.

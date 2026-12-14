@@ -74,6 +74,8 @@ const noindex = [];
 // fornecedores por obrigação legal; os guias em leitura não mudam até ao dia marcado em em-leitura.js.
 const TECNICO = /(?<![\p{L}])(formspree|goatcounter|leaflet|cloudflare|cdnjs|github|google trends|openai|javascript|html|css|json|api|browser|servidor|framework|base de dados|compressão jpeg|mosaicos)(?![\p{L}])/iu;
 const BANIDO = /(?<![\p{L}])(recebemos o salão|enviar o salão|não deu para|ocorreu um erro|algo correu mal|é grátis|sérums|revêem|(?:ver|vê a|esta|cada) ficha(?! técnica))(?![\p{L}])/iu;
+// Fora da revista e da loja (onde há fichas técnicas de produtos), um salão tem uma página, não uma ficha.
+const FICHA = /(?<![\p{L}])fichas?(?! técnicas?)(?![\p{L}])/iu;
 // Cidades que levam artigo: «no Porto», «na Guarda», «nas Caldas da Rainha». A forma certa está em CIDADES (campo `em`).
 const COM_ARTIGO = Object.keys(CIDADES).filter((n) => !CIDADES[n].em.startsWith("em "));
 const SEM_ARTIGO = new RegExp(`(?<![\\p{L}])(?:em|de|por) (?:${COM_ARTIGO.join("|")})(?![\\p{L}])`, "u");
@@ -100,9 +102,12 @@ for (const f of html) {
   else if (!canonical.startsWith(CONFIG.SITE_URL)) errors.push(`${name}: canonical fora de ${CONFIG.SITE_URL}: ${canonical}`);
   if (/<meta name="robots" content="[^"]*noindex/.test(h)) noindex.push(name);
 
-  if (name !== "privacidade/index.html" && !EM_LEITURA.some((s) => name === `revista/${s}/index.html`)) {
+  if (!EM_LEITURA.some((s) => name === `revista/${s}/index.html`)) {
     const texto = textoPublico(h);
-    for (const [regra, porque] of [[TECNICO, "termo técnico ou fornecedor"], [BANIDO, "expressão a evitar"], [SEM_ARTIGO, "cidade sem artigo"]]) {
+    const regras = [[BANIDO, "expressão a evitar"], [SEM_ARTIGO, "cidade sem artigo"]];
+    if (name !== "privacidade/index.html") regras.push([TECNICO, "termo técnico ou fornecedor"]);
+    if (!/^(revista|loja|autoras)\//.test(name)) regras.push([FICHA, "«ficha» em vez de «página do salão»"]);
+    for (const [regra, porque] of regras) {
       const m = texto.match(regra);
       if (m) errors.push(`${name}: ${porque} «${m[0]}» em «…${texto.slice(Math.max(0, m.index - 30), m.index + 50)}…» (UX_WRITING_GUIDELINES.md)`);
     }

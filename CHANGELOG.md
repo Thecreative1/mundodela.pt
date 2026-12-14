@@ -1,0 +1,17 @@
+# Alterações
+
+Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
+
+## 13/12/2026 · Auditoria geral
+
+- **Medição:** cada formulário enviado com sucesso conta um evento `formulario/contacto` ou `formulario/adicionar-salao`, sem dados da pessoa. Dito na Privacidade.
+- **Desempenho:** no mapa geral, o browser só desenha os salões à vista (`content-visibility`). Tempo de disposição de cerca de 1060 para 345 ms (3 medições alternadas), sem mudança visual.
+- **Textos:** a Privacidade diz «página do salão» em vez de «ficha».
+- **Verificação:** o `check.js` passa a ver a linguagem da Privacidade (exceto os nomes de fornecedores) e a recusar «ficha» fora da revista, da loja e das autoras.
+- **Documentação:** `CHANGELOG.md`, `QUALITY_STANDARDS.md` e `LESSONS_LEARNED.md`.
+
+## 13/12/2026 · Linguagem (`ba17680`)
+
+- Textos de interface revistos em todo o site, `UX_WRITING_GUIDELINES.md` e verificação automática da linguagem.
+- «no Porto», «na Guarda» nos títulos de 54 salões.
+- Formulários com mensagens próprias: a pessoa nunca sai do site (`site/formulario.js`).

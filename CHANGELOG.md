@@ -2,6 +2,19 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## Por publicar · Direção B (ramo local `direcao-b`, para depois de 21/12)
+
+- **Direção B:** a linguagem da revista em todo o site. Fundo liso, cantos retos, filetes em vez de caixas, uma ação cheia por bloco, sem etiquetas nas aberturas (exceto nos perfis).
+- **Defeitos:** link da FAQ legível, título dos resultados, títulos dos artigos nas páginas de autora, seis produtos em 3 + 3, rodapé no fundo nas páginas curtas, espaços apertados.
+- Sem mudança em títulos, endereços, descrições e dados estruturados (comparadas as 474 páginas).
+
+## 14/12/2026 · Pesquisa de salões e regras de design
+
+- **Pesquisa de salões:** no telemóvel, «Procurar» desce até aos resultados ou à mensagem de que não há nenhum. O mesmo quando a localização é recusada.
+
+- `ART_DIRECTION.md` e `DESIGN_SYSTEM.md`: direção artística e sistema de design, com o que está em vigor separado do que é proposta.
+- Skill de projeto `mundodela-design`, com a regra do proprietário: nenhuma alteração visual sem aprovação explícita. Integrada no `CLAUDE.md`, no `AGENTS.md` e no `QUALITY_STANDARDS.md`.
+
 ## 13/12/2026 · Auditoria geral
 
 - **Medição:** cada formulário enviado com sucesso conta um evento `formulario/contacto` ou `formulario/adicionar-salao`, sem dados da pessoa. Dito na Privacidade.

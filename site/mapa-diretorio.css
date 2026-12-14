@@ -41,6 +41,7 @@
   overflow-y: auto;
   scrollbar-gutter: stable;
 }
+.m-explore-panel h2 { scroll-margin-top: 84px; } /* a pesquisa desce até aqui no telemóvel; não fica debaixo do cabeçalho */
 .m-explore-cities { margin-bottom: 16px; }
 .m-explore-city-group { border-top: 1px solid var(--border-soft); }
 .m-explore-city-group summary { padding: 14px 0; font-weight: 700; cursor: pointer; }

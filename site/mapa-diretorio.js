@@ -287,10 +287,21 @@
     nearby.disabled = false;
   }
 
+  // No telemóvel, a lista vem depois do mapa: sem isto, procurar parecia não fazer nada (14/12).
+  function showResults() {
+    const heading = count.parentElement;
+    const { top } = heading.getBoundingClientRect();
+    if (top > 0 && top < innerHeight - 160) return;
+    heading.scrollIntoView({ block: "start", behavior: calm.matches ? "auto" : "smooth" });
+  }
+
   controls.querySelector("form").addEventListener("submit", (event) => {
     event.preventDefault();
     cancelNearby();
     render();
+    if (!input.value.trim()) return;
+    input.blur(); // fecha o teclado do telemóvel
+    showResults();
   });
   input.addEventListener("input", () => {
     cancelNearby();
@@ -322,6 +333,7 @@
         nearby.disabled = false;
         locationMessage = "Não conseguimos saber onde estás. Procura pelo nome da tua cidade.";
         render();
+        showResults();
       }, { timeout: 10000 });
     });
   }

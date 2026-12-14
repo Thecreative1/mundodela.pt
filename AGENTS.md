@@ -15,6 +15,7 @@ Site estático (mundodela.pt) para mulheres: revista de beleza, loja com links d
 
 ## Regras que não se dispensam
 
+- **Nenhuma alteração de design, layout ou identidade visual sem aprovação explícita do proprietário (14/12/2026),** nem sequer pequena. Investigar e propor é livre: problema com capturas, alteração, justificação, benefício, protótipo, páginas afetadas e riscos; depois, esperar. Regras completas na skill `.claude/skills/mundodela-design/SKILL.md`, no [ART_DIRECTION.md](ART_DIRECTION.md) e no [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md).
 - Português europeu, por tu. Nada de tecnologias, fornecedores ou mecanismos internos nos textos públicos. «No Porto», «na Guarda», nunca «em Porto».
 - Publicar é fazer push para `main` e só acontece com autorização explícita do proprietário. Até lá, as alterações ficam preparadas localmente.
 - Os dados vivem em `scripts/data/`; muda-se a fonte e corre-se o build (`node scripts/build.js`), nunca o HTML em `site/` à mão. Antes de terminar: `node scripts/validar-dados.js` e `npm test` sem erros.

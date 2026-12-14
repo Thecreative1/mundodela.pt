@@ -7,7 +7,7 @@ O portão por onde passa qualquer alteração. As regras completas estão nos do
 | Dados e links | Dados válidos, 0 links partidos, afiliados com `rel` e `tag` | `CLAUDE.md` | `npm test` |
 | Linguagem | Sem termos técnicos, sem expressões a evitar, cidades com artigo | `UX_WRITING_GUIDELINES.md` | `npm test` + leitura |
 | Artigos | Só factos publicados pela marca; saúde remete para médico | `EDITORIAL.md` | leitura frase a frase |
-| Design | Nenhuma mudança visual sem mostrar antes; contraste AA | `DESIGN_INTELLIGENCE.md` | proprietário, `scripts/cor/contraste.js` |
+| Design | Nenhuma mudança visual sem proposta e aprovação explícita; contraste AA; capturas a 360, 390, 768, 1024, 1440 e 1920 px | skill `mundodela-design`, `DESIGN_SYSTEM.md`, `DESIGN_INTELLIGENCE.md` | proprietário, `scripts/cor/contraste.js` |
 | Google | URLs, `<title>`, canonical e dados estruturados só mudam com o risco explicado | `CLAUDE.md` | comparação antes/depois |
 | Guias em leitura | Iguais byte a byte até à data marcada | `scripts/data/em-leitura.js` | comparação antes/depois |
 | Telemóvel | Visto a 375 px e em computador, sem deslocamento lateral | `CLAUDE.md` | browser |

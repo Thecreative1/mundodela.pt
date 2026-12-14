@@ -13,7 +13,7 @@ Site para mulheres, em português europeu, com três partes:
 > 2. **[`CLAUDE.md`](CLAUDE.md)**: as regras, as decisões em vigor do dono do projeto, o estado atual e a agenda (o histórico, com os números de cada decisão, está no [`DIARIO.md`](DIARIO.md));
 > 3. **[`EDITORIAL.md`](EDITORIAL.md)**: como se escreve (tom, rigor, expressões proibidas e o controlo de qualidade antes de publicar).
 >
-> Para textos de interface (botões, formulários, mensagens, títulos, nomes de terras), segue o [`UX_WRITING_GUIDELINES.md`](UX_WRITING_GUIDELINES.md). O [`PRODUCT.md`](PRODUCT.md) descreve o público e a identidade visual.
+> Para textos de interface (botões, formulários, mensagens, títulos, nomes de terras), segue o [`UX_WRITING_GUIDELINES.md`](UX_WRITING_GUIDELINES.md). O [`PRODUCT.md`](PRODUCT.md) descreve o público e a identidade visual. Para trabalho visual: [`ART_DIRECTION.md`](ART_DIRECTION.md), [`DESIGN_SYSTEM.md`](DESIGN_SYSTEM.md) e a skill `mundodela-design`; nada do que se vê muda sem aprovação do proprietário.
 
 Para criar uma peça da rubrica de Amália Belmonte, segue [Como publicar o próximo artigo de Estilo das Estrelas](ESTILO-DAS-ESTRELAS.md). O guia inclui o piloto, o registo de direitos de imagem, a lista de compras e as verificações em produção.
 

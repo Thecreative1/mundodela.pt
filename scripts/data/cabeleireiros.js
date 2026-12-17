@@ -22,7 +22,7 @@ module.exports = [
     "horario": "Ter 9h-12h e 13h-19h; Qua 9h-17h; Qui-Sáb 9h-12h e 13h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/2295681445",
@@ -51,7 +51,7 @@ module.exports = [
     "horario": "Seg-Sex 9h30-19h; Sáb 9h30-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/7302417777",
@@ -80,7 +80,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-20h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/8815230008",
@@ -109,7 +109,7 @@ module.exports = [
     "horario": "Seg-Sáb 8h30-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9555208284",
@@ -138,7 +138,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9564599461",
@@ -167,7 +167,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9925731100",
@@ -196,7 +196,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9928001265",
@@ -225,7 +225,7 @@ module.exports = [
     "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9946021389",
@@ -254,7 +254,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h; Sáb 9h-15h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9946058057",
@@ -283,7 +283,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-13h e 14h-19h; Sáb 9h-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9946066342",
@@ -338,7 +338,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/10156178468",
@@ -367,7 +367,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/10734238666",
@@ -396,7 +396,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/10910523918",
@@ -451,7 +451,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11297275357",
@@ -480,7 +480,7 @@ module.exports = [
     "horario": "Seg 9h-19h; Qua-Sex 9h-19h; Sáb 8h-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/3871125052",
@@ -509,7 +509,7 @@ module.exports = [
     "horario": "Seg-Ter 9h30-20h; Qui-Sex 9h30-20h; Sáb 9h-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11758979662",
@@ -538,7 +538,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-19h; Sáb 8h-15h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/13931235648",
@@ -567,7 +567,7 @@ module.exports = [
     "horario": "Seg-Ter 9h-19h30; Qui-Sex 9h-19h30; Sáb 8h-16h30",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/3761368034",
@@ -596,7 +596,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/8324934997",
@@ -625,7 +625,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/13423150098",
@@ -654,7 +654,7 @@ module.exports = [
     "horario": "Ter-Sex 11h-20h; Sáb 10h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/4839836039",
@@ -706,10 +706,10 @@ module.exports = [
       38.7113529,
       -9.1422263
     ],
-    "horario": "Seg-Sáb 10h-19h",
+    "horario": "Ter-Sáb 10h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/9481760094",
@@ -738,7 +738,7 @@ module.exports = [
     "horario": "Seg-Sáb 8h-20h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/12144224577",
@@ -767,7 +767,7 @@ module.exports = [
     "horario": "Seg-Sex 8h30-19h; Sáb 8h30-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/4312018189",
@@ -796,7 +796,7 @@ module.exports = [
     "horario": "Seg-Sex 8h30-19h; Sáb 8h30-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/8687870023",
@@ -851,7 +851,7 @@ module.exports = [
     "horario": "Seg-Sex 8h-20h; Sáb 8h-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/12369638792",
@@ -880,7 +880,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/14159301310",
@@ -909,7 +909,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/8660673037",
@@ -964,7 +964,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/13652830701",
@@ -993,7 +993,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-20h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5070395746",
@@ -1022,7 +1022,7 @@ module.exports = [
     "horario": "Seg-Sex 8h30-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11882012660",
@@ -1051,7 +1051,7 @@ module.exports = [
     "horario": "Seg-Sex 9h30-19h; Sáb 9h30-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11876709713",
@@ -1080,7 +1080,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/7058526772",
@@ -1135,7 +1135,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h30; Sáb 8h30-19h30",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/8990072017",
@@ -1190,7 +1190,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-18h30; Sáb 8h30-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/4393940274",
@@ -1245,7 +1245,7 @@ module.exports = [
     "horario": "Ter-Sex 9h30-19h; Sáb 9h-18h30",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/12068784080",
@@ -1274,7 +1274,7 @@ module.exports = [
     "horario": "Ter-Sex 10h-20h; Sáb 9h-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/7063262674",
@@ -1303,7 +1303,7 @@ module.exports = [
     "horario": "Ter-Sex 10h-18h; Sáb 10h-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/7070748489",
@@ -1332,7 +1332,7 @@ module.exports = [
     "horario": "Ter-Sex 9h30-19h; Sáb 9h-19h30",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap way/288954164",
@@ -1361,7 +1361,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h30; Sáb 8h30-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/13911872101",
@@ -1390,7 +1390,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-18h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/6082330085",
@@ -1419,7 +1419,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-20h; Sáb 8h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1479237455",
@@ -1448,7 +1448,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-13h e 14h-19h; Sáb 8h30-13h e 13h30-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1410585658",
@@ -1477,7 +1477,7 @@ module.exports = [
     "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1699881431",
@@ -1506,7 +1506,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-13h e 14h30-19h30",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1699881442",
@@ -1535,7 +1535,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-12h e 14h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1799520978",
@@ -1564,7 +1564,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/14382478037",
@@ -1593,7 +1593,7 @@ module.exports = [
     "horario": "Seg-Qui 10h-20h; Sex 10h-21h; Sáb 9h-21h; Dom 10h-20h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11439357705",
@@ -1622,7 +1622,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h30-12h30 e 14h30-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1699716430",
@@ -1651,7 +1651,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-19h; Sáb 9h-17h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/2533512721",
@@ -1680,7 +1680,7 @@ module.exports = [
     "horario": "Seg-Ter 9h30-19h; Qua-Sex 9h30-20h; Sáb 9h-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/2541249493",
@@ -1735,7 +1735,7 @@ module.exports = [
     "horario": "Ter-Sex 10h-19h; Sáb 9h-15h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/4770024238",
@@ -1764,7 +1764,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-13h e 15h-19h; Sáb 8h30-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11042601192",
@@ -1793,7 +1793,7 @@ module.exports = [
     "horario": "Seg-Ter 9h-13h e 15h-19h; Qui-Sex 9h-13h e 15h-19h; Sáb 9h-14h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/1581851404",
@@ -1822,7 +1822,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-13h e 14h30-19h; Sáb 9h-13h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5606415765",
@@ -1851,7 +1851,7 @@ module.exports = [
     "horario": "Seg-Dom 9h-23h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/10243293261",
@@ -1880,7 +1880,7 @@ module.exports = [
     "horario": "Ter-Sex 9h-19h; Sáb 9h-16h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11031975919",
@@ -1987,7 +1987,7 @@ module.exports = [
     "horario": "Seg 8h30-19h; Qua-Sáb 8h30-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5862379973",
@@ -2016,7 +2016,7 @@ module.exports = [
     "horario": "Seg-Ter 9h-19h; Qui-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/11363231415",
@@ -2071,7 +2071,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5862132738",
@@ -2126,7 +2126,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5863119188",
@@ -2155,7 +2155,7 @@ module.exports = [
     "horario": "Seg-Qua 8h-19h; Sex 8h-19h; Sáb 8h-18h30",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5883025979",
@@ -2184,7 +2184,7 @@ module.exports = [
     "horario": "Ter-Sáb 10h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5893491738",
@@ -2213,7 +2213,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-13h e 14h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/5893518012",
@@ -2242,7 +2242,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h-19h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/6070656347",
@@ -2271,7 +2271,7 @@ module.exports = [
     "horario": "Seg-Sáb 9h-20h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/6126296660",
@@ -2300,7 +2300,7 @@ module.exports = [
     "horario": "Seg-Sex 9h-19h; Sáb 9h-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/12495912885",
@@ -2329,7 +2329,7 @@ module.exports = [
     "horario": "Ter-Sáb 9h30-12h30 e 14h-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/13125487011",
@@ -2358,7 +2358,7 @@ module.exports = [
     "horario": "Seg 9h-19h; Qua-Sex 9h-19h; Sáb 10h-18h",
     "horario_fonte": {
       "nome": "Google Maps",
-      "data": "2026-11-27"
+      "data": "2026-12-17"
     },
     "fontes": [
       "OpenStreetMap node/13158708475",

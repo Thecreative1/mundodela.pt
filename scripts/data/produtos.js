@@ -454,6 +454,97 @@ module.exports = [
     fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
+    slug: "rowenta-power-straight-cf5820",
+    asin: "B07C7FMN5X",
+    nome: "Rowenta Power Straight CF5820",
+    categoria: "escovas-alisadoras",
+    papel: "Para cabelo muito encaracolado",
+    porque: "Três filas que trabalham por ordem: púas que seguram desde a raiz, uma malha que estica e cerdas aquecidas que alisam até às pontas. A Rowenta pensou-a para cabelo muito encaracolado ou rebelde.",
+    factos: [
+      ["Temperatura", "de 160 a 200 °C, com sensor"],
+      ["Cerdas", "40 púas, uma malha de cerdas e 100 cerdas aquecidas"],
+      ["Revestimento", "cerâmica"],
+      ["Iões", "gerador de iões, contra o frizz e a eletricidade estática, segundo a Rowenta"]
+    ],
+    compraSe: "tens cabelo encaracolado, grosso ou rebelde e queres alisá-lo com o gesto de quem penteia, sem as madeixas finas que a prancha pede.",
+    evitaSe: "o teu cabelo é muito fino ou pintado e alisa com pouco calor: esta começa nos 160 °C, e a [[cecotec-instantcare-lisse-iontech|Cecotec]] desce aos 130 °C.",
+    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  {
+    slug: "cecotec-instantcare-lisse-iontech",
+    asin: "B0FKTBPBJH",
+    nome: "Cecotec InstantCare Lisse IonTech",
+    categoria: "escovas-alisadoras",
+    papel: "Mais temperaturas para escolher",
+    porque: "Nove níveis de calor, a começar nos 130 °C, para acertares a temperatura ao teu cabelo. Desembaraça e alisa na mesma passagem, e traz luva térmica e molas para trabalhares por secções.",
+    factos: [
+      ["Temperatura", "9 níveis, de 130 a 210 °C"],
+      ["Dentes", "23, com 22 pontos de aquecimento"],
+      ["Aquecimento", "30 segundos, segundo a Cecotec"],
+      ["Revestimento", "cerâmica, com emissores de iões"],
+      ["Extras", "luva térmica e 2 molas para separar o cabelo"]
+    ],
+    compraSe: "o teu cabelo é fino, pintado ou com madeixas e precisas de começar com pouco calor, ou queres uma primeira escova alisadora para perceberes se o gesto é para ti.",
+    evitaSe: "tens cabelo muito encaracolado e grosso: a [[rowenta-power-straight-cf5820|Rowenta Power Straight]] foi pensada para esse cabelo, com três filas que seguram, esticam e alisam.",
+    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  {
+    slug: "remington-keratin-protect-cb7480",
+    asin: "B073ZDGXYV",
+    nome: "Remington Keratin Protect Straight Brush CB7480",
+    categoria: "escovas-alisadoras",
+    papel: "Cabeça larga, também para viajar",
+    porque: "Uma cabeça larga, que apanha secções maiores, e três temperaturas fáceis de escolher. Tem tensão universal e cabo giratório de 3 metros, por isso também vai de férias contigo.",
+    factos: [
+      ["Temperatura", "3 níveis: 150, 190 e 230 °C"],
+      ["Cerdas", "cerâmica com queratina e óleo de amêndoa, segundo a Remington"],
+      ["Iões", "gerador iónico, contra o frizz"],
+      ["Aquecimento", "30 segundos, segundo a Remington"],
+      ["Cabo e viagem", "giratório, de 3 m; tensão universal"]
+    ],
+    compraSe: "queres uma escova simples, de três níveis, com cabeça larga para cabelo médio a comprido, e que funcione em viagens fora da Europa.",
+    evitaSe: "gostas de afinar o calor ao pormenor: entre os 150 e os 190 °C não há meio-termo, e a [[cecotec-instantcare-lisse-iontech|Cecotec]] tem nove níveis.",
+    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  {
+    slug: "ghd-glide-plus",
+    asin: "B0GYFFSSLV",
+    nome: "ghd Glide+",
+    categoria: "escovas-alisadoras",
+    papel: "Sem temperaturas para escolher",
+    porque: "Liga e trabalha sempre a 185 °C, como a prancha ghd Gold. Tem púas de duas alturas: as de fora alisam junto à raiz e as de dentro desembaraçam. É para cabelo já seco.",
+    factos: [
+      ["Temperatura", "fixa, 185 °C"],
+      ["Púas", "duplas: ativas junto à borda, passivas escalonadas para desembaraçar"],
+      ["Tecnologia", "cerâmica, com ionizador"],
+      ["Segurança", "desliga-se ao fim de 60 minutos sem uso"],
+      ["Cabo", "2,7 m"],
+      ["Garantia", "3 anos, segundo a ghd"]
+    ],
+    compraSe: "queres retocar o liso de manhã sem pensar em níveis e o teu cabelo é curto a médio.",
+    evitaSe: "o teu cabelo é muito fino ou pintado e pede menos calor: aqui a temperatura não se escolhe. É de gama alta: se a vais usar de vez em quando, a [[cecotec-instantcare-lisse-iontech|Cecotec]] faz o essencial.",
+    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  {
+    slug: "ghd-glide-plus-max",
+    asin: "B0GYFM8Z87",
+    nome: "ghd Glide+ Max",
+    categoria: "escovas-alisadoras",
+    papel: "Para cabelo comprido e abundante",
+    porque: "A mesma escova da ghd Glide+, com uma pala mais larga, pensada pela ghd para cabelo comprido, grosso e encaracolado: apanha madeixas maiores de cada vez.",
+    factos: [
+      ["Pala", "extragrande, para secções compridas e grossas"],
+      ["Temperatura", "fixa, 185 °C"],
+      ["Tecnologia", "cerâmica, com ionizador"],
+      ["Segurança", "desliga-se ao fim de 60 minutos sem uso"],
+      ["Cabo", "2,7 m"],
+      ["Garantia", "3 anos, segundo a ghd"]
+    ],
+    compraSe: "tens cabelo comprido e muito, e as manhãs não chegam para trabalhar madeixas pequenas.",
+    evitaSe: "tens cabelo curto ou pelos ombros: a pala larga é demais para isso, e a [[ghd-glide-plus|ghd Glide+]] chega. Também não escolhes a temperatura.",
+    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  {
     slug: "loreal-elvive-oleo-extraordinario",
     asin: "B00X9WCH9S",
     nome: "L'Oréal Paris Elvive Óleo Extraordinário",

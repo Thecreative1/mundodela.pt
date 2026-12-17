@@ -68,8 +68,8 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 ## Estado a 10/12/2026
 
-- **Revista:** 33 artigos (cabelo 13, maquilhagem 10, pele 8, unhas 2), incluindo a rubrica Estilo das Estrelas e o guia de prendas de Natal. Todos revistos um a um (05–08/12; o Olaplex a 10/12). Teste e "lado a lado" em 9 guias (os de cabelo e o verniz gel).
-- **Loja:** 135 produtos em 29 categorias. `loja/` é indexável; as categorias são noindex. Cada produto aparece uma só vez na montra (o build falha se não).
+- **Revista:** 34 artigos (cabelo 14, maquilhagem 10, pele 8, unhas 2), incluindo a rubrica Estilo das Estrelas e o guia de prendas de Natal. Todos revistos um a um (05–08/12; o Olaplex a 10/12). Teste e "lado a lado" em 9 guias (os de cabelo e o verniz gel).
+- **Loja:** 140 produtos em 30 categorias. `loja/` é indexável; as categorias são noindex. Cada produto aparece uma só vez na montra (o build falha se não).
 - **Diretório:** 342 salões em 53 cidades, 302 com horário (12/12; Covilhã, Tomar e Chaves são novas). Piloto de marcação nos 4 perfis de Albufeira (05/12).
 - **Contas:** domínio `mundodela.pt` no dominios.pt (TXT da Search Console e CNAME do Bing: **não apagar**); Search Console (propriedade de domínio); Bing Webmaster; IndexNow (chave em `site/6b788ee2….txt`, não apagar); GoatCounter `mundodela`; Amazon `mundodela-21` e Creators API (segredos no repositório); **Formspree `meakeywl`** (contacto, 50 envios/mês no plano grátis).
 - **Contacto:** **só o formulário `contacto/` (decisão do utilizador, 10/12)**, testado nesse dia. A caixa `contacto@mundodela.pt` fica para quando falarmos com salões ou marcas (MX + SMTP; `EMAIL_ATIVO: true`).

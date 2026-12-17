@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 17/12/2026 · Guia da escova alisadora
+
+- **Guia novo:** `revista/melhor-escova-alisadora/` (Sofia Almeida), com 5 escovas vendidas pela Amazon (Rowenta Power Straight CF5820, Cecotec InstantCare Lisse IonTech, Remington Keratin Protect CB7480, ghd Glide+ e Glide+ Max) e a categoria da loja `escovas-alisadoras`. Sem ano no título.
+- O guia das escovas de cabelo passa a ligar a este guia quando fala de escovas alisadoras.
+- Gerado com `MANTER_DATAS=1`: só mudaram as datas do guia novo, da homepage, de `revista/`, de `loja/` e das páginas de autoras.
+
 ## Por publicar · Direção B (ramo local `direcao-b`, para depois de 21/12)
 
 - **Direção B:** a linguagem da revista em todo o site. Fundo liso, cantos retos, filetes em vez de caixas, uma ação cheia por bloco, sem etiquetas nas aberturas (exceto nos perfis).

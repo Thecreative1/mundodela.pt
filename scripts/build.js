@@ -161,6 +161,13 @@ const CATEGORIAS = {
     lead: "Cinco alternativas ao Dyson Airwrap: modeladores com caracóis automáticos e escovas secadoras simples, cada uma para um tipo de cabelo.",
     guia: "alternativas-dyson-airwrap"
   },
+  "escovas-alisadoras": {
+    tema: "cabelo",
+    titulo: "Escovas alisadoras",
+    plural: "as escovas alisadoras",
+    lead: "Cinco escovas alisadoras escolhidas a dedo: para cabelo encaracolado, com mais temperaturas, de cabeça larga para viajar e duas que trabalham sempre a 185 °C.",
+    guia: "melhor-escova-alisadora"
+  },
   "oleos-de-cabelo": {
     tema: "cabelo",
     titulo: "Óleos de cabelo",
@@ -595,7 +602,8 @@ const FOCO_CAPA = {
   "imagens/revista/cabelo-ondulado-praia.jpg": "34% 50%",
   "imagens/revista/aplicar-gloss-labios.jpg": "30% 50%",
   "imagens/revista/aplicar-mascara-pestanas.jpg": "38% 50%",
-  "imagens/revista/cabelo-molhado-olhos-fechados.jpg": "53% 38%"
+  "imagens/revista/cabelo-molhado-olhos-fechados.jpg": "53% 38%",
+  "imagens/revista/cabelo-liso-perfil.jpg": "78% 42%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).

@@ -470,7 +470,7 @@ module.exports = [
     "morada": "Rua dos Padres Carmelitas 5, 4715-595 Braga",
     "codigo_postal": "4715-595",
     "telefone": "+351 253 467 923",
-    "website": "https://orlandarodrigues.pt",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [
@@ -2290,7 +2290,7 @@ module.exports = [
     "morada": "Rua Deficientes das Forças Armadas, lote 10A, r/c, 3510-059 Viseu",
     "codigo_postal": "3510-059",
     "telefone": "+351 232 096 690",
-    "website": "http://www.epicushairstudio.pt",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [
@@ -3854,7 +3854,7 @@ module.exports = [
     "morada": "R. Pedro de Santarém 132, 2000-223 Santarém",
     "codigo_postal": "2000-223",
     "telefone": "+351 243 107 259",
-    "website": "https://g.page/doracabeleireirossantarem",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [
@@ -4678,7 +4678,7 @@ module.exports = [
     "morada": "Av. do Brasil 2 Lj B, 8500-504 Portimão",
     "codigo_postal": "8500-504",
     "telefone": "+351 914 433 758",
-    "website": "https://wa.link/sb8rvv",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [
@@ -5095,7 +5095,7 @@ module.exports = [
     "morada": "R. Álvaro de Campos 11A, 8800-363 Tavira",
     "codigo_postal": "8800-363",
     "telefone": "+351 927 558 647",
-    "website": "https://bit.ly/beautybrasiltavira",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [
@@ -5767,7 +5767,7 @@ module.exports = [
     "morada": "R. Raul Proença 10A, 2500-248 Caldas da Rainha",
     "codigo_postal": "2500-248",
     "telefone": "+351 919 770 462",
-    "website": "https://spa.massage.ivof.com/pretty-hair-and-beauty/",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [
@@ -5879,7 +5879,7 @@ module.exports = [
     "morada": "R. Afonso de Albuquerque 16 1 Esq, 3080-041 Figueira da Foz",
     "codigo_postal": "3080-041",
     "telefone": "+351 233 429 140",
-    "website": "https://salaobrasilbymariapereira.findleads.pt/",
+    "website": null,
     "instagram": null,
     "facebook": null,
     "coords": [

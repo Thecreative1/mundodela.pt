@@ -1334,7 +1334,7 @@ module.exports = [
   // Fora: Dr. Althea 345, medicube Jelly Cream e Neutrogena Retinol Boost (revendedores); Effaclar H (tratamento da acne).
   {
     slug: "neutrogena-hydro-boost-gel-agua",
-    asin: "B09653VXHC",
+    asin: "B01MF9YDQN",
     nome: "Neutrogena Hydro Boost Gel de Água",
     categoria: "cremes-hidratantes",
     papel: "Leve e fresco, para todos os dias",
@@ -1347,7 +1347,7 @@ module.exports = [
     ],
     compraSe: "a tua pele é normal ou mista e queres um hidratante leve que se sinta fresco na pele.",
     evitaSe: "tens a pele seca que repuxa: um gel leve pode saber a pouco; aí, o [[la-roche-posay-nutritic-intense-rico|Nutritic Intense Rico]].",
-    fonte: { data: "2026-12-02", vendedor: "Amazon (ASIN trocado a 12/12, vendedor e stock pela Creators API)" }
+    fonte: { data: "2026-12-02", vendedor: "Amazon (ASIN trocado a 21/12, vendedor e stock pela Creators API)" }
   },
   {
     slug: "cerave-oil-control-gel",

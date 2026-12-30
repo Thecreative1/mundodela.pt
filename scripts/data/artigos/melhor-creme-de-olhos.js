@@ -59,7 +59,7 @@ module.exports = {
       html: `
 <p>Antes de escolher, olha bem para o espelho, com luz natural. O tipo de olheira diz muito sobre o que um creme pode ou não fazer.</p>
 <ul class="m-types">
-<li class="m-type"><strong>Olheiras arroxeadas ou azuladas.</strong> São vasos sanguíneos a notar-se por baixo de uma pele fina, e pioram com o cansaço. Um creme que hidrate e ilumine ajuda a disfarçar; o [[isdin-k-ox-eyes|ISDIN K-Ox Eyes]] é apresentado pela marca precisamente para a cor roxa.</li>
+<li class="m-type"><strong>Olheiras arroxeadas ou azuladas.</strong> São vasos sanguíneos a notar-se por baixo de uma pele fina, e pioram com o cansaço. Um creme que hidrate e ilumine ajuda a disfarçar; o [[isdin-k-ox-eyes|ISDIN K-Ox Eyes]] é apresentado pela marca precisamente para a cor roxa. Para tapar a cor nos dias em que faz falta, o passo seguinte é um <a href="../corretor-de-olheiras/">corretor de olheiras</a>.</li>
 <li class="m-type"><strong>Olheiras castanhas.</strong> São pigmento, muitas vezes de família e mais comuns em peles morenas. Aqui conta muito a proteção solar todos os dias; se te incomodam, um dermatologista pode dizer-te que opções há.</li>
 <li class="m-type"><strong>Sombra.</strong> Se a olheira desaparece quando inclinas a cara para a luz, é o relevo do rosto. Nenhum creme muda isso.</li>
 <li class="m-type"><strong>Papos de manhã.</strong> É líquido acumulado durante a noite, e costuma desaparecer ao longo da manhã. A cafeína e o frio ajudam: o [[the-ordinary-caffeine-solution-5-egcg|The Ordinary 5% + EGCG]] ou o [[loreal-revitalift-filler-serum-olhos|Revitalift Filler]], com o aplicador de bolas de aço.</li>

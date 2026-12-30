@@ -509,3 +509,9 @@ npm test
   - **O que se perdeu:** a escova «também para viajar» (a Remington tinha tensão universal). O guia passa a dizer para confirmar a voltagem na etiqueta.
   - **MultiWaves:** começa nos 180 °C. Para cabelo fino ou pintado, o teste responde com o Remington Pearl, desde os 130 °C.
   - **Erro nosso corrigido:** o guia das alternativas ao Airwrap dizia que a Air Wand funciona «sem trocar de cabeças»; tem três acessórios. Só saiu essa frase, porque o guia está em medição até 20/01.
+- **30/12, segundo «vamos expandir!»** (relatório em `radar/2026-12-30-expansao-2.md`). Preparado em disco, à espera do «sim» para publicar:
+  - **Diretório: 90 salões em 12 cidades** (558 em 84, 454 com horário). Maia 22, Montijo 19, Mafra 8, Fátima 7, Trofa 6, Valongo 5, Lousada, Vila Verde, Paredes, Póvoa de Lanhoso e Paços de Ferreira 4, Marco de Canaveses 3. Vizela, Ponte da Barca, Tondela e Almeirim ficaram abaixo do mínimo de 3. Ficheiros `trabalho/*-r4*`.
+  - **Dois passos novos no método do diretório.** (1) Críticas do Google Maps quando o nome não diz se atende mulheres (`expansao-2/genero.js`): apanhou um salão com a categoria certa e uma crítica a dizer que não fazem cortes femininos. (2) Código postal conferido pela rua (`expansao-2/cps.js` e `ruas.js`): o Google Maps dá por vezes o da rua ao lado.
+  - **25 códigos postais corrigidos em fichas já publicadas.** Só quando a rua tem um único código naquela zona e fica a menos de 170 m do salão. Ficam 88 por conferir.
+  - **Procura:** Kérastase tem 7,7 vezes a procura do Olaplex e poucas publicações portuguesas a responder. Proposto um só guia novo («Kérastase: qual escolher»), sem categoria de champôs para já.
+  - **Telemóvel:** nenhuma falha comprovada em 6 aparelhos e 13 larguras.

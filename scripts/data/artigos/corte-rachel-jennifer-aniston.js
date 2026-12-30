@@ -53,7 +53,7 @@ module.exports = {
     },
     {
       id: "preparar", titulo: "Retira o excesso de água antes de usar a escova",
-      html: `<p>Pressiona o cabelo com uma toalha e tira o excesso de água. Aplica o protetor térmico conforme o rótulo, divide o cabelo em zonas e seca-o primeiro com os dedos até ficar apenas ligeiramente húmido. Vais ter mais controlo quando passares à escova.</p>
+      html: `<p>Pressiona o cabelo com uma toalha e tira o excesso de água. Aplica o <a href="../melhor-protetor-termico/">protetor térmico</a> conforme o rótulo, divide o cabelo em zonas e seca-o primeiro com os dedos até ficar apenas ligeiramente húmido. Vais ter mais controlo quando passares à escova.</p>
 <p>Entre as escolhas da redação, o [[revlon-uniqone-all-in-one|Revlon UniqOne]] é um cuidado sem enxaguar com proteção térmica indicada pela marca. Se já tens um protetor de que gostas, usa-o nesta etapa.</p>`,
       produto: "revlon-uniqone-all-in-one"
     },

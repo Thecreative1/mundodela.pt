@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Doze cidades novas e códigos postais corrigidos
+
+- **Diretório:** 90 salões e 12 cidades novas (558 salões em 84 cidades): Maia, Montijo, Mafra, Fátima, Trofa, Valongo, Lousada, Vila Verde, Paredes, Póvoa de Lanhoso, Paços de Ferreira e Marco de Canaveses.
+- **Códigos postais:** 25 fichas antigas tinham o código da rua ao lado.
+- **Ligações entre guias:** penteado de festa, corte Rachel, Jennifer Lopez e creme de olhos passam a ligar aos guias de que já falavam.
+
 ## 30/12/2026 · Sete produtos esgotados trocados
 
 - **Modeladores:** Rowenta Precious Curls 25 mm e Cecotec MultiWaves 5in1 no lugar do Cecotec CurlClip e do Summer Waves. O teste deixa de sugerir o ondulador a quem tem cabelo fino ou pintado, porque o novo começa nos 180 °C.

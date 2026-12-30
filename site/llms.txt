@@ -46,7 +46,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo na Amazon.es: leves a partir de 320 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 468 salões em 72 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 558 salões em 84 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 14 salões
@@ -74,6 +74,18 @@
 - [Cabeleireiros em Barcelos](https://mundodela.pt/cabeleireiros/barcelos/): 3 salões
 - [Cabeleireiros nas Caldas da Rainha](https://mundodela.pt/cabeleireiros/caldas-da-rainha/): 4 salões
 - [Cabeleireiros na Figueira da Foz](https://mundodela.pt/cabeleireiros/figueira-da-foz/): 3 salões
+- [Cabeleireiros em Lousada](https://mundodela.pt/cabeleireiros/lousada/): 4 salões
+- [Cabeleireiros em Vila Verde](https://mundodela.pt/cabeleireiros/vila-verde/): 4 salões
+- [Cabeleireiros no Marco de Canaveses](https://mundodela.pt/cabeleireiros/marco-de-canaveses/): 3 salões
+- [Cabeleireiros em Paredes](https://mundodela.pt/cabeleireiros/paredes/): 4 salões
+- [Cabeleireiros na Póvoa de Lanhoso](https://mundodela.pt/cabeleireiros/povoa-de-lanhoso/): 4 salões
+- [Cabeleireiros na Trofa](https://mundodela.pt/cabeleireiros/trofa/): 6 salões
+- [Cabeleireiros em Paços de Ferreira](https://mundodela.pt/cabeleireiros/pacos-de-ferreira/): 4 salões
+- [Cabeleireiros em Fátima](https://mundodela.pt/cabeleireiros/fatima/): 7 salões
+- [Cabeleireiros em Mafra](https://mundodela.pt/cabeleireiros/mafra/): 8 salões
+- [Cabeleireiros no Montijo](https://mundodela.pt/cabeleireiros/montijo/): 19 salões
+- [Cabeleireiros em Valongo](https://mundodela.pt/cabeleireiros/valongo/): 5 salões
+- [Cabeleireiros na Maia](https://mundodela.pt/cabeleireiros/maia/): 22 salões
 - [Cabeleireiros em Penafiel](https://mundodela.pt/cabeleireiros/penafiel/): 3 salões
 - [Cabeleireiros em Fafe](https://mundodela.pt/cabeleireiros/fafe/): 6 salões
 - [Cabeleireiros em Felgueiras](https://mundodela.pt/cabeleireiros/felgueiras/): 3 salões

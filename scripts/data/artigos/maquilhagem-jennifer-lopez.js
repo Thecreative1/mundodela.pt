@@ -66,7 +66,7 @@ module.exports = {
     {
       id: "acabamento", titulo: "Guarda o pó para onde te faz falta",
       html: `<p>O brilho do nariz pode chamar a atenção antes do reflexo da face. Carrega um pincel pequeno com pouco pó, sacode o excesso e toca apenas junto às narinas ou no centro da testa. Deixa a zona do blush para o fim. Às vezes, vista à distância de uma conversa, já está como queres.</p>
-<p>Para uma festa longa, quem procura uma opção premium pode considerar o [[urban-decay-all-nighter|spray fixador Urban Decay All Nighter]] para prolongar a maquilhagem. É um extra para a duração. Para um almoço ou uma tarde fora, leva o blush que usaste e retoca com o dedo se te apetecer. Consulta os <a href="../../loja/blushes/">blushes da loja</a> se ainda estiveres a escolher entre creme, pó e líquido.</p>`,
+<p>Para uma festa longa, quem procura uma opção premium pode considerar o [[urban-decay-all-nighter|spray fixador Urban Decay All Nighter]] para prolongar a maquilhagem. É um extra para a duração, e o <a href="../spray-fixador-de-maquilhagem/">guia dos sprays fixadores</a> tem mais opções. Para um almoço ou uma tarde fora, leva o blush que usaste e retoca com o dedo se te apetecer. Consulta os <a href="../../loja/blushes/">blushes da loja</a> se ainda estiveres a escolher entre creme, pó e líquido.</p>`,
       produto: "urban-decay-all-nighter"
     }
   ],

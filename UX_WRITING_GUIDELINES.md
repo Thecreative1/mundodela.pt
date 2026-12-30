@@ -33,7 +33,7 @@ Regras permanentes para **todo o texto que uma pessoa lê no site**: páginas, a
 Pedido do proprietário a 13/12, depois de ver «cabeleireiro em Porto» no Google. O erro vinha de juntar «em» ao nome da cidade no código.
 
 - **Nunca escrever «em», «de» ou «por» colado a um nome de cidade que vem dos dados.** A forma certa está no campo `em` de cada cidade (`CIDADES`, em `scripts/lib/diretorio.js`): usar `${cid.em}`.
-- **Levam artigo:** no Porto, no Funchal, no Fundão, na Guarda, na Covilhã, na Horta, na Figueira da Foz, na Ribeira Brava, nas Caldas da Rainha. Também, se entrarem: na Amadora, na Maia, na Trofa, no Barreiro, no Seixal, no Entroncamento, na Nazaré, na Marinha Grande, na Póvoa de Varzim.
+- **Levam artigo:** no Porto, no Funchal, no Fundão, na Guarda, na Covilhã, na Horta, na Figueira da Foz, na Ribeira Brava, nas Caldas da Rainha, na Maia, na Trofa, no Montijo, no Marco de Canaveses, na Póvoa de Lanhoso. Também, se entrarem: na Amadora, no Barreiro, no Seixal, no Entroncamento, na Nazaré, na Marinha Grande, na Póvoa de Varzim.
 - **Não levam:** em Lisboa, em Braga, em Coimbra, em Aveiro, em Faro, em Viseu e a maioria das outras.
 - **Regiões:** no Norte, no Centro, no Algarve, no Alentejo, na Madeira, nos Açores.
 - O artigo acompanha todas as preposições: do Porto, ao Porto, pelo Porto; da Guarda, à Guarda, pela Guarda.

@@ -44,7 +44,7 @@ module.exports = {
       titulo: "Cabelo solto, mesmo quando a festa é comprida",
       html: `
 <p>Para um jantar junto ao mar, imagina o penteado também lá fora, quando houver vento. Se passas o tempo a afastar o cabelo dos olhos, um gancho de um lado ou um semiapanhado pode ser mais confortável. Num salão, há uma maneira simples de explicar o que queres: «Quero movimento do meio para as pontas, com a frente livre.»</p>
-<p>Se quiseres fazer ondas em casa, podes começar por duas madeixas junto ao rosto e ver se é suficiente. O [[babyliss-c332e-32|modelador BaByliss de 32 mm]] é uma das escolhas do nosso guia para ondas largas. Usa o aparelho de acordo com as instruções. Se tens por hábito preparar o cabelo para o calor, o [[ghd-bodyguard|ghd Bodyguard]] está no guia de protetores térmicos. Se o teu cabelo já cai como gostas, prende-o de um lado e guarda o tempo para o resto.</p>`
+<p>Se quiseres fazer ondas em casa, podes começar por duas madeixas junto ao rosto e ver se é suficiente. O [[babyliss-c332e-32|modelador BaByliss de 32 mm]] é uma das escolhas do nosso <a href="../melhor-modelador-de-cabelo/">guia dos modeladores</a> para ondas largas. Usa o aparelho de acordo com as instruções. Se tens por hábito preparar o cabelo para o calor, o [[ghd-bodyguard|ghd Bodyguard]] está no <a href="../melhor-protetor-termico/">guia de protetores térmicos</a>. Se o teu cabelo já cai como gostas, prende-o de um lado e guarda o tempo para o resto.</p>`
     },
     {
       id: "nuca",

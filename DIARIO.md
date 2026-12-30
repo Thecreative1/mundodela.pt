@@ -509,9 +509,17 @@ npm test
   - **O que se perdeu:** a escova «também para viajar» (a Remington tinha tensão universal). O guia passa a dizer para confirmar a voltagem na etiqueta.
   - **MultiWaves:** começa nos 180 °C. Para cabelo fino ou pintado, o teste responde com o Remington Pearl, desde os 130 °C.
   - **Erro nosso corrigido:** o guia das alternativas ao Airwrap dizia que a Air Wand funciona «sem trocar de cabeças»; tem três acessórios. Só saiu essa frase, porque o guia está em medição até 20/01.
-- **30/12, segundo «vamos expandir!»** (relatório em `radar/2026-12-30-expansao-2.md`). Preparado em disco, à espera do «sim» para publicar:
+- **30/12, segundo «vamos expandir!»** (relatório em `radar/2026-12-30-expansao-2.md`). Publicado no mesmo dia (`2dbde195`), com o «Publica e faz Kérastase»; 286 páginas no ar iguais às preparadas:
   - **Diretório: 90 salões em 12 cidades** (558 em 84, 454 com horário). Maia 22, Montijo 19, Mafra 8, Fátima 7, Trofa 6, Valongo 5, Lousada, Vila Verde, Paredes, Póvoa de Lanhoso e Paços de Ferreira 4, Marco de Canaveses 3. Vizela, Ponte da Barca, Tondela e Almeirim ficaram abaixo do mínimo de 3. Ficheiros `trabalho/*-r4*`.
   - **Dois passos novos no método do diretório.** (1) Críticas do Google Maps quando o nome não diz se atende mulheres (`expansao-2/genero.js`): apanhou um salão com a categoria certa e uma crítica a dizer que não fazem cortes femininos. (2) Código postal conferido pela rua (`expansao-2/cps.js` e `ruas.js`): o Google Maps dá por vezes o da rua ao lado.
   - **25 códigos postais corrigidos em fichas já publicadas.** Só quando a rua tem um único código naquela zona e fica a menos de 170 m do salão. Ficam 88 por conferir.
   - **Procura:** Kérastase tem 7,7 vezes a procura do Olaplex e poucas publicações portuguesas a responder. Proposto um só guia novo («Kérastase: qual escolher»), sem categoria de champôs para já.
   - **Telemóvel:** nenhuma falha comprovada em 6 aparelhos e 13 larguras.
+- **30/12, guia da Kérastase** (`revista/kerastase-qual-escolher/`; o utilizador: «Publica e faz Kérastase», depois a capa «B · Caracóis», «Publica quando pronto» e «Sim, nos dois» para as ligações).
+  - **Procura:** Trends PT 213 (secador de cabelo = 45). Sugestões do Google: qual escolher, qual a melhor linha, para cabelo seco, fino, oleoso, pintado, com caracóis, loiro, máscara, óleo, sérum, vale a pena, ou L'Oréal Professionnel. O guia responde por tipo de cabelo e traduz os nomes franceses (bain, fondant, masque).
+  - **Escolhas**, todas vendidas pela Amazon e em stock (Creators API): Masquintense e Elixir Ultime, que já estavam na loja, e cinco novas: Chroma Filler `B09QH1RSSS`, Curl Manifesto `B094R8CJH9`, Thérapiste `B01KNWQW3I`, Glaze Drops `B0DQV1FQ49` e 8H Magic Night `B0BZZJWGPQ`.
+  - **Fora:** Blonde Guard `B0GKPW6ZGB` (a ficha da Amazon descreve um champô de outra linha), Masque Ultra-Violet e Masque Densité (só revendedores), champôs (falta a categoria) e o sérum Genesis (antiqueda: só factos da marca, sem cartão, e médico ou dermatologista).
+  - **O que a marca diz e não repetimos:** a página da máscara de caracóis afirma que não tem parabenos nem silicone, mas a lista de ingredientes tem methylparaben e amodimethicone.
+  - **A saber:** as perguntas frequentes da Kérastase dizem que em Portugal só os salões da marca a revendem. O texto parece antigo, e os produtos são vendidos pela própria Amazon.es.
+  - **Ligações:** uma frase no guia da máscara de cabelo e outra no do Olaplex, com autorização, e uma no do protetor térmico. As datas desses três não mudaram.
+  - **Capa:** foto de Rosa Rafael (Unsplash, `acJTuAzH9RQ`), vista a 375 e a 1440 px nas quatro páginas onde aparece.

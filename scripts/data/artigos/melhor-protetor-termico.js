@@ -137,7 +137,7 @@ module.exports = {
       id: "formatos",
       titulo: "Spray, creme ou óleo?",
       html: `
-<p>O <strong>spray</strong> espalha-se com facilidade e costuma ser o formato mais leve; é o dos três desta lista. Os <strong>cremes</strong> e <strong>leave-in</strong> costumam condicionar mais e podem servir melhor cabelos grossos ou secos. Alguns <strong>óleos</strong> também dizem proteger do calor: confirma no rótulo, porque nem todos o fazem.</p>`
+<p>O <strong>spray</strong> espalha-se com facilidade e costuma ser o formato mais leve; é o dos três desta lista. Os <strong>cremes</strong> e <strong>leave-in</strong> costumam condicionar mais e podem servir melhor cabelos grossos ou secos. Alguns <strong>óleos</strong> também dizem proteger do calor: confirma no rótulo, porque nem todos o fazem. Um deles é o Elixir Ultime: vê quando usá-lo no guia da <a href="../kerastase-qual-escolher/">Kérastase</a>.</p>`
     }
   ],
   faq: [

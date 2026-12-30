@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Guia da Kérastase
+
+- **Revista:** guia novo, `revista/kerastase-qual-escolher/`: que linha serve a cada cabelo, qual é a máscara certa, óleo ou sérum, e quando a queda pede um médico.
+- **Loja:** cinco produtos novos (três máscaras, um óleo e um sérum de noite), em categorias que já existiam.
+- **Ligações:** os guias da máscara de cabelo, do Olaplex e do protetor térmico passam a ligar ao novo.
+
 ## 30/12/2026 · Doze cidades novas e códigos postais corrigidos
 
 - **Diretório:** 90 salões e 12 cidades novas (558 salões em 84 cidades): Maia, Montijo, Mafra, Fátima, Trofa, Valongo, Lousada, Vila Verde, Paredes, Póvoa de Lanhoso, Paços de Ferreira e Marco de Canaveses.

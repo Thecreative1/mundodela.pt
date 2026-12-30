@@ -172,21 +172,21 @@ const CATEGORIAS = {
     tema: "cabelo",
     titulo: "Óleos de cabelo",
     plural: "os óleos de cabelo",
-    lead: "Seis óleos de cabelo escolhidos a dedo: para todos os dias, para cabelo pintado, fino, seco ou para brilho.",
+    lead: "Sete óleos de cabelo escolhidos a dedo: para todos os dias, para cabelo pintado, fino, seco, com frizz ou para brilho.",
     guia: "melhor-oleo-de-cabelo"
   },
   "mascaras-de-cabelo": {
     tema: "cabelo",
     titulo: "Máscaras de cabelo",
     plural: "as máscaras de cabelo",
-    lead: "Cinco máscaras de cabelo escolhidas a dedo: para cabelo pintado, seco, que parte ou muito seco.",
+    lead: "Oito máscaras de cabelo escolhidas a dedo: para cabelo pintado, seco, que parte, muito danificado ou com caracóis.",
     guia: "melhor-mascara-de-cabelo"
   },
   "tratamentos-reparadores": {
     tema: "cabelo",
     titulo: "Tratamentos reparadores",
     plural: "os produtos Olaplex",
-    lead: "A rotina Olaplex número a número: o tratamento antes do champô, o champô, o condicionador, o creme contra o frizz e o sérum.",
+    lead: "A rotina Olaplex número a número: o tratamento antes do champô, o champô, o condicionador, o creme contra o frizz e o sérum. E um sérum de noite da Kérastase, para cabelo seco.",
     guia: "olaplex-como-usar"
   },
   modeladores: {
@@ -616,7 +616,8 @@ const FOCO_CAPA = {
   "imagens/revista/cabelo-liso-perfil.jpg": "78% 42%",
   "imagens/revista/cabelo-volume-sorriso.jpg": "58% 30%",
   "imagens/revista/cabelo-ao-vento.jpg": "50% 75%",
-  "imagens/revista/banho-tranquilo.jpg": "92% 50%"
+  "imagens/revista/banho-tranquilo.jpg": "92% 50%",
+  "imagens/revista/caracois-tons-quentes.jpg": "56% 40%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).

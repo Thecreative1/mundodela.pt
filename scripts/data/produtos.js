@@ -802,6 +802,25 @@ module.exports = [
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
+    // Kérastase (30/12): cinco produtos do guia kerastase-qual-escolher.js, vendidos pela Amazon e em stock a 30/12.
+    slug: "kerastase-gloss-absolu-glaze-drops",
+    asin: "B0DQV1FQ49",
+    nome: "Kérastase Gloss Absolu Glaze Drops",
+    categoria: "oleos-de-cabelo",
+    guia: "kerastase-qual-escolher",
+    papel: "Brilho leve, para cabelo comprido com frizz",
+    porque: "Um óleo leve, com conta-gotas, para dar brilho e assentar o frizz sem deixar o cabelo pesado. Usa-se com o cabelo seco ou ainda húmido, só nos comprimentos e nas pontas.",
+    factos: [
+      ["Volume", "45 ml"],
+      ["Para", "cabelo comprido com tendência ao frizz, segundo a Kérastase"],
+      ["Com", "óleo de rosa silvestre"],
+      ["Como se usa", "algumas gotas nos comprimentos e pontas, em cabelo seco ou seco com toalha"]
+    ],
+    compraSe: "tens cabelo comprido, com frizz, e os óleos costumam deixá-lo pesado.",
+    evitaSe: "queres um óleo para proteger do secador ou da prancha: para isso, a Kérastase tem o [[kerastase-elixir-ultime-huile-originale|Elixir Ultime]].",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.kerastase.pt/produtos/gloss-absolu/glaze-drops/" }
+  },
+  {
     slug: "ogx-argan-oil-of-morocco",
     asin: "B084TLVKNP",
     nome: "OGX Argan Oil of Morocco Penetrating Oil",
@@ -936,6 +955,61 @@ module.exports = [
     compraSe: "tens cabelo muito seco, fino a médio, e queres uma máscara de gama alta que não pese.",
     evitaSe: "tens cabelo grosso: a Kérastase indica esta para cabelo fino a médio. Se o orçamento conta, a [[pantene-repara-protege-mascara|Pantene]] ou a [[ziaja-mascara-cabelo-proteinas-leite|Ziaja]] fazem o básico.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
+  },
+  {
+    slug: "kerastase-chroma-absolu-mascara",
+    asin: "B09QH1RSSS",
+    nome: "Kérastase Chroma Absolu Masque Chroma Filler",
+    categoria: "mascaras-de-cabelo",
+    guia: "kerastase-qual-escolher",
+    papel: "Para cabelo pintado, médio a grosso",
+    porque: "A máscara da linha para cabelo pintado: rica, para fios que ficaram ásperos e porosos com a coloração. Fica cinco minutos e enxagua-se.",
+    factos: [
+      ["Volume", "200 ml"],
+      ["Para", "cabelo pintado, sensível ou danificado, sobretudo de fio médio a grosso, segundo a Kérastase"],
+      ["Com", "aminoácido e Centella asiatica"],
+      ["Como se usa", "depois do champô e da toalha, nos comprimentos e pontas, 5 minutos, e enxaguar"]
+    ],
+    compraSe: "pintas o cabelo, tens o fio médio ou grosso e sentes as pontas ásperas.",
+    evitaSe: "tens o fio fino: para cabelo pintado, a [[loreal-professionnel-vitamino-color-spectrum-mascara|Vitamino Color Spectrum]] é outra opção de salão.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.kerastase.pt/produtos/chroma-absolu/masque-chroma-filler/" }
+  },
+  {
+    slug: "kerastase-curl-manifesto-mascara",
+    asin: "B094R8CJH9",
+    nome: "Kérastase Curl Manifesto Masque Beurre Haute Nutrition",
+    categoria: "mascaras-de-cabelo",
+    guia: "kerastase-qual-escolher",
+    papel: "Para caracóis apertados e cabelo crespo",
+    porque: "Uma máscara muito rica, com mel de manuka e ceramida, para caracóis secos que partem com facilidade. Deixas cinco minutos num dia normal ou meia hora quando o cabelo pede mais.",
+    factos: [
+      ["Volume", "200 ml"],
+      ["Para", "cabelo muito encaracolado e crespo, segundo a Kérastase"],
+      ["Com", "mel de manuka e ceramida"],
+      ["Como se usa", "em cabelo lavado e molhado, a desembaraçar com os dedos ou com um pente largo; 5 minutos ou 30, e enxaguar"],
+      ["Frequência", "uma vez por semana ou depois de cada lavagem, segundo a Kérastase"]
+    ],
+    compraSe: "tens caracóis apertados ou cabelo crespo, seco, e queres uma máscara para lhes devolver a suavidade.",
+    evitaSe: "tens ondas largas ou o fio fino: é uma textura rica. A [[kerastase-nutritive-masquintense|Masquintense]] é indicada para fio fino a médio.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.kerastase.pt/produtos/curl-manifesto/masque-beurre-haute-nutrition/" }
+  },
+  {
+    slug: "kerastase-resistance-therapiste-mascara",
+    asin: "B01KNWQW3I",
+    nome: "Kérastase Résistance Masque Thérapiste",
+    categoria: "mascaras-de-cabelo",
+    guia: "kerastase-qual-escolher",
+    papel: "Para cabelo muito danificado",
+    porque: "Espessa e cremosa, para o cabelo que passou por demasiadas descolorações ou alisamentos e já perdeu a força. Fica cinco minutos e enxagua-se.",
+    factos: [
+      ["Volume", "200 ml"],
+      ["Para", "cabelo muito danificado, sujeito a demasiados processos químicos, segundo a Kérastase"],
+      ["Com", "aminoácidos e proteína de trigo hidrolisada"],
+      ["Como se usa", "depois do champô e da toalha, nos comprimentos e pontas, 5 minutos, e enxaguar"]
+    ],
+    compraSe: "o teu cabelo parte, ficou áspero depois de descolorares ou alisares e queres uma máscara de reparação.",
+    evitaSe: "o teu cabelo só está seco, sem química: a [[kerastase-nutritive-masquintense|Masquintense]] trata da secura.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.kerastase.pt/produtos/resistance/masque-therapiste/" }
   },
   {
     // 30/12: no lugar do Cecotec CurlClip 25 (envio em 1 a 3 meses).
@@ -2458,6 +2532,24 @@ module.exports = [
       ["Fórmula", "sem sulfatos nem parabenos"]
     ],
     fonte: { data: "2026-12-09", vendedor: "Amazon" }
+  },
+  {
+    slug: "kerastase-8h-magic-night-serum",
+    asin: "B0BZZJWGPQ",
+    nome: "Kérastase Nutritive 8H Magic Night Serum",
+    categoria: "tratamentos-reparadores",
+    guia: "kerastase-qual-escolher",
+    papel: "Sérum de noite, para cabelo seco",
+    porque: "Pões antes de te deitares e de manhã não precisas de enxaguar. Segundo a Kérastase, hidrata enquanto dormes, protege da fricção da almofada e não deixa sensação de óleo.",
+    factos: [
+      ["Volume", "90 ml"],
+      ["Para", "cabelo seco"],
+      ["Com", "niacinamida, glicerina e proteínas de origem vegetal"],
+      ["Como se usa", "uma dose nos comprimentos e pontas, em cabelo seco ou húmido, antes de dormir; não se enxagua"]
+    ],
+    compraSe: "tens o cabelo seco e não te apetece esperar pela máscara no duche.",
+    evitaSe: "queres um produto para antes do secador: o [[kerastase-elixir-ultime-huile-originale|Elixir Ultime]] é apresentado como protetor térmico.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.kerastase.pt/produtos/nutritive/8h-night-repair/" }
   },
   {
     // Depiladoras (30/12): categoria nova, com o guia melhor-depiladora.js. Vendidas pela Amazon e em stock a 30/12.

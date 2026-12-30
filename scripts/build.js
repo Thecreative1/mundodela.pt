@@ -621,6 +621,9 @@ const migalhas = (crumbs) => `<nav class="m-crumbs" aria-label="Caminho">${crumb
   : `<a href="${h}">${esc(l)}</a><span aria-hidden="true">›</span>`)).join("")}</nav>`;
 const SEP = '<span class="rv-sep" aria-hidden="true"> · </span>';
 const cssRevista = (root) => `  <link rel="stylesheet" href="${root}${versao("revista.css")}" />\n`;
+// O fim do guia de prendas aponta para a secção sazonal da loja; fora das datas dela, para a loja (`depois`).
+const fimLojaDe = (a) => (a.fimLoja && a.fimLoja.depois && !(TODAY >= LOJA.prendas.de && TODAY <= LOJA.prendas.ate) ? a.fimLoja.depois : a.fimLoja);
+
 function renderArtigo(a) {
   const pathRel = `revista/${a.slug}/`;
   const url = CONFIG.SITE_URL + pathRel;
@@ -720,8 +723,8 @@ ${a.faq.map(([q, r]) => `    <details><summary>${esc(q)}</summary><p>${textoLiga
 
   ${editorial ? "" : `<aside class="m-next">
 ${a.fimLoja
-    ? `    <p>${esc(a.fimLoja.texto)}</p>
-    <a class="btn btn-secondary" href="../../${a.fimLoja.href}">${esc(a.fimLoja.botao)}</a>`
+    ? `    <p>${esc(fimLojaDe(a).texto)}</p>
+    <a class="btn btn-secondary" href="../../${fimLojaDe(a).href}">${esc(fimLojaDe(a).botao)}</a>`
     : `    <p>Queres ver só ${esc(CATEGORIAS[escolhas[0].categoria].plural)}, lado a lado?</p>
     <a class="btn btn-secondary" href="../../loja/${escolhas[0].categoria}/">Ver ${esc(CATEGORIAS[escolhas[0].categoria].plural)} na loja</a>`}
   </aside>`}

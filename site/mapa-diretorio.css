@@ -119,6 +119,10 @@
 .m-mappop.leaflet-popup a.leaflet-popup-close-button:hover, .m-mapcard-close:hover { background: rgba(251, 246, 242, 0.16); color: var(--on-plum); }
 .m-mapdock { position: absolute; z-index: 1100; left: 10px; right: 10px; bottom: 10px; cursor: auto; border-radius: 20px; box-shadow: 0 18px 44px rgba(42, 28, 24, 0.36); }
 .m-mapdock[hidden] { display: none; }
+/* No telemóvel um dedo desliza a página e dois movem o mapa (30/12); a frase só aparece a quem tenta com um. */
+.m-maphint { position: absolute; inset: 0; z-index: 1050; display: grid; place-items: center; padding: 24px; text-align: center; text-wrap: balance; background: rgba(58, 34, 39, 0.62); color: var(--on-plum); font-size: 1.06rem; font-weight: 700; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
+.m-maphint.is-on { opacity: 1; }
+.m-explore-more { margin-top: 14px; }
 @media (prefers-reduced-motion: reduce) { .m-mappin svg, .m-mappin path, .m-mapgroup span { transition: none; } }
 
 @media (max-width: 760px) {
@@ -128,7 +132,8 @@
   .m-explore-panel > [data-explore-controls] { order: -2; }
   .m-explore-map { order: -1; margin-bottom: 22px; }
   [data-mapa-saloes] .m-map, .m-explore.m-explore .m-map { height: 500px; max-height: 78vh; min-height: 430px; }
-  .m-explore:has([data-explore-controls]:not([hidden])) .m-explore-list { max-height: 480px; }
+  /* A lista corre com a página: dentro de uma caixa de 480 px, prendia o dedo (30/12). */
+  .m-explore:has([data-explore-controls]:not([hidden])) .m-explore-list { max-height: none; overflow: visible; }
   .m-explore-search .btn { flex: 0 0 auto; width: auto; min-height: 44px; padding: 8px 20px; }
   .m-explore-regions { flex-wrap: nowrap; overflow-x: auto; margin: 10px -16px 16px; padding: 4px 16px; scrollbar-width: none; }
   .m-explore-regions::-webkit-scrollbar { display: none; }

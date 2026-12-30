@@ -476,6 +476,7 @@ function explorador(todos, cat) {
     <ul class="m-explore-list" data-lista-saloes>
       ${saloes.map((c) => `<li ${dadosMapa(c)}>${cartaoSalao(c, "../", { noMapa: true })}</li>`).join("")}
     </ul>
+    <button class="btn btn-secondary m-explore-more" type="button" data-more hidden>Mostrar mais salões</button>
   </div>
   <div class="m-explore-map">
     ${mapa(`Mapa de ${cat.plural}`)}

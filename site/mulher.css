@@ -781,7 +781,8 @@ body[data-page="store"] main { padding: 0 0 8px; }
 .m-shop-mosaic img:first-child { grid-row: span 2; }
 
 .m-shop { padding-bottom: 56px; }
-.m-shop-section, .m-shop-anchor, .m-tiles-group { scroll-margin-top: 90px; }
+/* .m-bq e .rv-sec (30/12): os links para um produto ou um tema abriam com o título debaixo do cabeçalho. */
+.m-shop-section, .m-shop-anchor, .m-tiles-group, .m-bq, .rv-sec { scroll-margin-top: 90px; }
 .m-shop-section { margin: 0 0 clamp(36px, 5vw, 56px); }
 .m-shop-head { max-width: 760px; margin: 0 0 16px; }
 .m-shop-eyebrow { margin: 0 0 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-main); }

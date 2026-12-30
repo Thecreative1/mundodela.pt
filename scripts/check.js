@@ -68,6 +68,8 @@ for (const f of files) {
 
 const MENS = /https?:\/\/(www\.)?ondecortar\.pt(\/|["'\s<])/i;
 const noindex = [];
+const ids = {}; // página → ids que tem
+const idsDe = (f) => ids[f] || (ids[f] = new Set([...fs.readFileSync(f, "utf8").matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])));
 
 // ── Linguagem (UX_WRITING_GUIDELINES.md) ────────────────────
 // Texto que a pessoa lê ou ouve: o da página, os atributos com texto e o que o Google mostra. A Privacidade nomeia
@@ -157,6 +159,16 @@ for (const f of html) {
     let target = u.startsWith("/") ? path.join(SITE, u) : path.join(path.dirname(f), u);
     if (u.endsWith("/")) target = path.join(target, "index.html");
     if (!fs.existsSync(target)) errors.push(`${name}: link interno partido → ${m[1]}`);
+  }
+
+  // Âncoras (30/12): o botão do guia de prendas apontava para uma secção que saiu da loja a 25/12.
+  for (const [, u] of h.matchAll(/<a\b[^>]*\shref="([^"]*#[^"]+)"/g)) {
+    if (/^(https?:|mailto:|tel:)/.test(u)) continue;
+    const [caminho, id] = u.split("#");
+    const limpo = caminho.split("?")[0];
+    let alvo = !limpo ? f : limpo.startsWith("/") ? path.join(SITE, limpo) : path.join(path.dirname(f), limpo);
+    if (limpo.endsWith("/")) alvo = path.join(alvo, "index.html");
+    if (fs.existsSync(alvo) && !idsDe(alvo).has(id)) errors.push(`${name}: âncora sem destino → ${u}`);
   }
 }
 

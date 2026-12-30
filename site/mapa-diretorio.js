@@ -185,7 +185,30 @@
 
   if (window.L) {
     mapElement.replaceChildren();
-    map = L.map(mapElement, { scrollWheelZoom: false, zoomControl: false });
+    // Com o dedo, o mapa ocupa quase todo o ecrã: um dedo desliza a página, dois movem e aproximam o mapa.
+    const touch = matchMedia("(pointer: coarse)").matches;
+    map = L.map(mapElement, { scrollWheelZoom: false, zoomControl: false, dragging: !touch });
+    if (touch) {
+      const hint = make("div", "m-maphint", "Usa dois dedos para mover o mapa");
+      hint.setAttribute("aria-hidden", "true");
+      mapElement.append(hint);
+      let from = null, timer = 0;
+      const hide = () => { clearTimeout(timer); hint.classList.remove("is-on"); };
+      mapElement.addEventListener("touchstart", (event) => {
+        from = event.touches.length === 1 && !event.target.closest(".m-mapdock") ? event.touches[0] : null;
+        if (!from) hide();
+      }, { passive: true });
+      mapElement.addEventListener("touchmove", (event) => {
+        if (!from || event.touches.length !== 1) return;
+        const { clientX, clientY } = event.touches[0];
+        // Quem desce a página passa pelo mapa na vertical; a frase é para quem o tenta mover para o lado.
+        if (Math.abs(clientX - from.clientX) < 24 || Math.abs(clientX - from.clientX) < Math.abs(clientY - from.clientY)) return;
+        from = null;
+        hint.classList.add("is-on");
+        clearTimeout(timer);
+        timer = setTimeout(hide, 1400);
+      }, { passive: true });
+    }
     L.control.zoom({ zoomInTitle: "Aproximar", zoomOutTitle: "Afastar" }).addTo(map);
     map.attributionControl.setPrefix(false);
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
@@ -253,6 +276,9 @@
   const count = root.querySelector("[data-result-count]");
   const message = root.querySelector("[data-result-message]");
   const filters = [...controls.querySelectorAll("[data-region]")];
+  const more = root.querySelector("[data-more]");
+  const STEP = 10;
+  let limit = STEP;
   let region = "";
   let position = null;
   let locationRequest = 0;
@@ -265,20 +291,45 @@
       words.every((word) => salon.search.includes(word)));
     if (position) matching.sort((a, b) => distance(position, a.coords) - distance(position, b.coords));
     for (const salon of salons) salon.element.hidden = true;
-    for (const salon of matching) {
-      salon.element.hidden = false;
-      list.append(salon.element);
-    }
+    for (const salon of matching) list.append(salon.element);
+    page();
     list.scrollTop = 0;
     count.textContent = "(" + matching.length + ")";
     message.textContent = locationMessage || (matching.length ? (position ? "Os salões mais perto de ti aparecem primeiro (distância em linha reta)." : "") : "Não encontrámos salões com essa pesquisa. Experimenta outra cidade, zona ou nome.");
     draw();
   }
 
+  // No telemóvel, a lista corre com a página e mostra 10 salões de cada vez; no computador rola na sua coluna.
+  function page() {
+    const max = small.matches ? limit : Infinity;
+    matching.forEach((salon, i) => { salon.element.hidden = i >= max; });
+    more.hidden = matching.length <= max;
+  }
+  more.addEventListener("click", () => {
+    const first = matching[limit];
+    limit += STEP;
+    page();
+    first.element.querySelector("h3 a").focus({ preventScroll: true });
+  });
+  small.addEventListener("change", page);
+
   function applyRegion(next) {
     region = next;
-    filters.forEach((filter) => filter.setAttribute("aria-pressed", String(filter.dataset.region === region)));
+    filters.forEach((filter) => {
+      const on = filter.dataset.region === region;
+      filter.setAttribute("aria-pressed", String(on));
+      if (!on) return;
+      // A fila de regiões desliza no telemóvel: a escolhida tem de ficar à vista.
+      const row = filter.parentElement, box = row.getBoundingClientRect(), chip = filter.getBoundingClientRect();
+      if (chip.left < box.left || chip.right > box.right) row.scrollLeft += chip.left - box.left - 16;
+    });
   }
+
+  // Ao voltar de um salão, a pesquisa fica como estava. Guarda-se só nesta entrada do histórico do separador.
+  function remember() {
+    try { history.replaceState({ ...history.state, explorar: { region, search: input.value, limit } }, ""); } catch { /* sem histórico, a lista abre completa */ }
+  }
+  root.addEventListener("click", (event) => { if (event.target.closest("a")) remember(); });
 
   function cancelNearby() {
     locationRequest++;
@@ -298,6 +349,7 @@
   controls.querySelector("form").addEventListener("submit", (event) => {
     event.preventDefault();
     cancelNearby();
+    limit = STEP;
     render();
     if (!input.value.trim()) return;
     input.blur(); // fecha o teclado do telemóvel
@@ -305,10 +357,12 @@
   });
   input.addEventListener("input", () => {
     cancelNearby();
+    limit = STEP;
     render();
   });
   for (const filter of filters) filter.addEventListener("click", () => {
     cancelNearby();
+    limit = STEP;
     applyRegion(filter.dataset.region);
     render();
   });
@@ -323,6 +377,7 @@
         if (request !== locationRequest) return;
         nearby.disabled = false;
         input.value = "";
+        limit = STEP;
         applyRegion("");
         position = [coords.latitude, coords.longitude];
         locationMessage = "";
@@ -339,7 +394,9 @@
   }
 
   controls.hidden = false;
-  const requestedRegion = new URLSearchParams(location.search).get("zona");
+  const before = history.state && history.state.explorar;
+  if (before) { input.value = before.search; limit = before.limit; }
+  const requestedRegion = before ? before.region : new URLSearchParams(location.search).get("zona");
   if (filters.some((filter) => filter.dataset.region === requestedRegion)) applyRegion(requestedRegion);
   render();
 })();

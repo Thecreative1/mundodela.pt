@@ -31,7 +31,9 @@ module.exports = {
   fimLoja: {
     texto: "Queres ver mais ideias, com os mais comprados e as coleções?",
     href: "loja/#prendas",
-    botao: "Ver as prendas na loja"
+    botao: "Ver as prendas na loja",
+    // Fora da campanha (LOJA.prendas) a secção das prendas não existe na loja.
+    depois: { texto: "Queres ver mais ideias, com os mais comprados e as coleções?", href: "loja/", botao: "Explorar a loja" }
   },
   escolhas: [
     "ghd-helios",

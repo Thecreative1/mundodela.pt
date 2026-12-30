@@ -14,7 +14,6 @@ module.exports = [
     description: CONTACTO.ATIVO
       ? "Quem faz o Mundo Dela, como escolhemos os temas e os produtos, como o site se financia e como nos contactas."
       : "Quem faz o Mundo Dela, como escolhemos os temas e os produtos e como o site se financia.",
-    eyebrow: "Sobre nós",
     h1: "Cabeleireiros, guias e produtos, escolhidos com critério",
     lead: "O Mundo Dela junta um diretório de cabeleireiros confirmados um a um, uma revista de guias práticos sobre cabelo, unhas e pele e uma loja de produtos escolhidos a dedo.",
     seccoes: [
@@ -42,7 +41,6 @@ module.exports = [
     page: "page",
     titulo: "Privacidade",
     description: "Quem trata os dados no Mundo Dela, que serviços externos o site usa, como funciona a medição sem cookies e como exercer os teus direitos.",
-    eyebrow: "Privacidade",
     h1: "Privacidade",
     lead: "Esta página explica quem trata os dados no Mundo Dela (mundodela.pt), que serviços externos o site usa e como pedir o acesso, a correção ou a remoção de dados.",
     atualizado: FORM ? "2026-12-13" : "2026-12-02",

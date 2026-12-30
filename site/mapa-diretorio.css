@@ -12,7 +12,7 @@
   min-width: 0;
   min-height: 44px;
   border: 1px solid var(--border-soft);
-  border-radius: 8px;
+  border-radius: var(--radius-ui);
   padding: 8px 12px;
   background: var(--bg-surface);
   color: inherit;
@@ -21,7 +21,7 @@
 .m-explore-regions { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 20px; }
 .m-explore button { cursor: pointer; }
 /* Regioes: so a escolhida fica cheia. */
-.m-explore-regions .m-chip { background: transparent; color: var(--green-primary) !important; border: 1px solid var(--border-strong); }
+.m-explore-regions .m-chip { background: transparent; color: var(--green-primary) !important; border: 1px solid var(--border-strong); text-decoration: none; padding-inline: 14px; }
 .m-explore-regions .m-chip[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: var(--on-plum) !important; }
 .m-explore-list {
   list-style: none;
@@ -41,8 +41,8 @@
   overflow-y: auto;
   scrollbar-gutter: stable;
 }
+main .m-explore-panel h2, main .m-explore-cities { font-size: 1.6rem; line-height: 1.25; margin: 28px 0 14px; }
 .m-explore-panel h2 { scroll-margin-top: 84px; } /* a pesquisa desce até aqui no telemóvel; não fica debaixo do cabeçalho */
-.m-explore-cities { margin-bottom: 16px; }
 .m-explore-city-group { border-top: 1px solid var(--border-soft); }
 .m-explore-city-group summary { padding: 14px 0; font-weight: 700; cursor: pointer; }
 .m-explore-city-group summary span { margin-inline-start: 8px; color: var(--muted-soft); font-weight: 400; }
@@ -50,7 +50,7 @@
 #explorar { scroll-margin-top: 96px; }
 .m-explore-list li { transition: background-color 0.2s ease; }
 .m-explore-list li.is-active { background: var(--bg-surface); box-shadow: inset 3px 0 0 var(--gold-soft); padding-inline: 14px 8px; }
-.m-salon.is-active { border-color: var(--gold-soft); box-shadow: 0 0 0 1px var(--gold-soft), 0 18px 40px rgba(42, 28, 24, 0.12); }
+.m-salon.is-active { border-color: var(--green-primary); box-shadow: inset 0 2px 0 var(--green-primary); }
 
 /* Mapa: mosaicos no creme da marca (tom 27, o fundo do site e 22), medido a 12/12. O sepia sozinho puxa para verde-azeitona. */
 [data-mapa-saloes] .m-map { position: relative; height: 480px; background: var(--bg-soft); font-family: inherit; }
@@ -58,7 +58,7 @@
 [data-mapa-saloes] .leaflet-tile-pane { filter: grayscale(0.8) brightness(0.94) sepia(0.2) hue-rotate(-22deg) contrast(1.04); }
 [data-mapa-saloes] .leaflet-control-attribution { background: rgba(253, 248, 245, 0.86); color: var(--text-secondary); }
 [data-mapa-saloes] .leaflet-control-attribution a { color: var(--green-primary); }
-[data-mapa-saloes] .leaflet-bar { border: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 18px rgba(42, 28, 24, 0.2); }
+[data-mapa-saloes] .leaflet-bar { border: 0; border-radius: var(--radius-ui); overflow: hidden; box-shadow: 0 6px 18px rgba(42, 28, 24, 0.2); }
 [data-mapa-saloes] .leaflet-bar a { width: 40px; height: 40px; line-height: 40px; color: var(--plum); background: var(--bg-surface); border-color: var(--border-soft); }
 [data-mapa-saloes] .leaflet-bar a:hover { background: var(--rose-soft); }
 
@@ -80,7 +80,7 @@
 .m-mapgroup:hover span, .m-mapgroup.is-hover span { transform: scale(1.1); }
 
 /* Cartao do salao: balao no computador, encaixado no fundo do mapa no telemovel. */
-.m-mapcard { font-family: inherit; color: var(--text-main); background: var(--bg-surface); border-radius: 20px; overflow: hidden; }
+.m-mapcard { font-family: inherit; color: var(--text-main); background: var(--bg-surface); overflow: hidden; }
 .m-mapcard p { margin: 0; }
 .m-mapcard-head { padding: 16px 48px 14px 18px; background: var(--plum); border-bottom: 2px solid var(--gold-soft); }
 .m-mapcard .m-mapcard-place { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold-on-plum); margin-bottom: 4px; }
@@ -98,7 +98,7 @@
 .m-mapcard-actions { display: flex; gap: 6px; }
 .m-mapcard-actions a {
   flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px 10px;
-  border: 1px solid var(--border-strong); border-radius: 999px; white-space: nowrap;
+  border: 1px solid var(--border-strong); border-radius: var(--radius-ui); white-space: nowrap;
   font-size: 0.82rem; font-weight: 700; text-decoration: none; color: var(--green-primary);
 }
 .m-mapcard-actions a:hover { background: var(--rose-soft); }
@@ -109,7 +109,7 @@
 .m-mapcard-nav button:hover { background: var(--rose-soft); }
 .m-mapcard a:focus-visible, .m-mapcard button:focus-visible, .m-mapcard-close:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
 
-.m-mappop .leaflet-popup-content-wrapper { padding: 0; border-radius: 20px; background: var(--bg-surface); box-shadow: 0 22px 50px rgba(42, 28, 24, 0.3); }
+.m-mappop .leaflet-popup-content-wrapper { padding: 0; border-radius: 0; background: var(--bg-surface); box-shadow: 0 22px 50px rgba(42, 28, 24, 0.3); }
 .m-mappop .leaflet-popup-content { margin: 0; font: inherit; line-height: 1.5; }
 .m-mappop .leaflet-popup-tip { background: var(--bg-surface); box-shadow: none; }
 .m-mappop.leaflet-popup a.leaflet-popup-close-button, .m-mapcard-close {
@@ -117,7 +117,7 @@
   display: grid; place-items: center; background: transparent; color: var(--on-plum); font: 400 1.5rem/1 Georgia, serif; cursor: pointer;
 }
 .m-mappop.leaflet-popup a.leaflet-popup-close-button:hover, .m-mapcard-close:hover { background: rgba(251, 246, 242, 0.16); color: var(--on-plum); }
-.m-mapdock { position: absolute; z-index: 1100; left: 10px; right: 10px; bottom: 10px; cursor: auto; border-radius: 20px; box-shadow: 0 18px 44px rgba(42, 28, 24, 0.36); }
+.m-mapdock { position: absolute; z-index: 1100; left: 10px; right: 10px; bottom: 10px; cursor: auto; box-shadow: 0 18px 44px rgba(42, 28, 24, 0.36); }
 .m-mapdock[hidden] { display: none; }
 /* No telemóvel um dedo desliza a página e dois movem o mapa (30/12); a frase só aparece a quem tenta com um. */
 .m-maphint { position: absolute; inset: 0; z-index: 1050; display: grid; place-items: center; padding: 24px; text-align: center; text-wrap: balance; background: rgba(58, 34, 39, 0.62); color: var(--on-plum); font-size: 1.06rem; font-weight: 700; opacity: 0; pointer-events: none; transition: opacity 0.2s ease; }
@@ -135,6 +135,7 @@
   /* A lista corre com a página: dentro de uma caixa de 480 px, prendia o dedo (30/12). */
   .m-explore:has([data-explore-controls]:not([hidden])) .m-explore-list { max-height: none; overflow: visible; }
   .m-explore-search .btn { flex: 0 0 auto; width: auto; min-height: 44px; padding: 8px 20px; }
+  .m-explore-search [data-nearby] { padding-left: 0; }
   .m-explore-regions { flex-wrap: nowrap; overflow-x: auto; margin: 10px -16px 16px; padding: 4px 16px; scrollbar-width: none; }
   .m-explore-regions::-webkit-scrollbar { display: none; }
   .m-explore-regions .m-chip { flex: 0 0 auto; min-height: 44px; }

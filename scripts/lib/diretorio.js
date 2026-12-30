@@ -401,7 +401,6 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
 
   const main = `${cabeca({
     crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [nome]],
-    eyebrow: `Diretório · ${nome}`,
     h1: `${rot} ${cid.em}`,
     lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}Descobre ${n} ${esc(cat.plural)} ${esc(cid.em)}, ${comQue}${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
   })}
@@ -501,7 +500,6 @@ function hub(porCidade, todos, catKey, CONFIG) {
   }).join("");
   const main = `${cabeca({
     crumbs: [["Início", root], [cat.nome]],
-    eyebrow: `Diretório · ${cat.nome}`,
     h1: cat.hubH1,
     lead: `${nomes.length > 3 ? `Do corte à cor, encontra o teu entre ${todos.length} ${esc(cat.plural)} em ${nomes.length} cidades. Escolhe no mapa e vê logo a morada, o horário e o contacto.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`,
     lado: CONTACTO.FORM ? `<aside class="m-pagehead-convite">

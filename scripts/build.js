@@ -1009,7 +1009,6 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
     navCurrent: "loja/",
     main: `${cabeca({
     crumbs: [["Início", "../../"], ["Loja", "../"], [info.vitrine || info.titulo]],
-    eyebrow: "Loja",
     h1: info.vitrine || info.titulo,
     lead: esc(info.lead),
     meta: guia ? `<a href="../../revista/${guia.slug}/">Não sabes qual escolher? Lê o guia →</a>` : ""
@@ -1096,7 +1095,6 @@ write("loja/index.html", page({
   <div class="container m-shop-hero-grid">
     <div>
       <nav class="m-crumbs" aria-label="Caminho"><a href="../">Início</a><span aria-hidden="true">›</span><span aria-current="page">Loja</span></nav>
-      <p class="m-shop-hero-eyebrow">${esc(heroLoja.eyebrow)}</p>
       <h1>${esc(heroLoja.titulo)}</h1>
       <p class="m-shop-hero-lead">${esc(heroLoja.texto)}</p>
       <div class="m-shop-hero-cta">
@@ -1208,7 +1206,6 @@ write("index.html", page({
   main: `<section class="m-home-hero" aria-labelledby="m-hero-title">
   <div class="container m-home-hero-grid">
     <div class="m-home-hero-copy">
-      <p class="m-home-eyebrow">Cabeleireiros, revista e loja</p>
       <h1 id="m-hero-title">Descobre, inspira-te e <em>cuida de ti</em></h1>
       <p class="m-home-lead">O cabeleireiro perto de ti, a rotina que te assenta bem e os produtos certos para o teu toucador.</p>
       <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
@@ -1398,7 +1395,6 @@ for (const p of require("./data/paginas.js")) {
     main: `${cabeca({
     largura: "texto",
     crumbs: [["Início", "../"], [p.titulo]],
-    eyebrow: p.eyebrow,
     h1: p.h1,
     lead: esc(p.lead),
     meta: p.atualizado ? `Última atualização: <time datetime="${p.atualizado}">${dataPt(p.atualizado)}</time>` : ""
@@ -1428,7 +1424,6 @@ if (CONTACTO.FORM) {
     main: `${cabeca({
     largura: "texto",
     crumbs: [["Início", "../"], ["Contacto"]],
-    eyebrow: "Contacto",
     h1: "Escreve-nos",
     lead: "Para corrigir a informação de um salão, sugerir uma cidade, fazer uma pergunta sobre a revista ou a loja, ou tratar de um assunto de privacidade. Respondemos para o email que indicares."
   })}
@@ -1486,7 +1481,6 @@ if (CONTACTO.FORM) {
     main: `${cabeca({
     largura: "ficha",
     crumbs: [["Início", "../"], ["Cabeleireiros", "../cabeleireiros/"], ["Adicionar salão"]],
-    eyebrow: "Para salões",
     h1: "Adiciona o teu salão",
     lead: "Apresenta o teu salão a quem procura cabeleireiro na tua cidade, com uma página própria no Mundo Dela. O diretório reúne salões de mulher e unissexo, e o registo é gratuito."
   })}
@@ -1566,7 +1560,6 @@ write("perguntas-frequentes/index.html", page({
   main: `${cabeca({
     largura: "texto",
     crumbs: [["Início", "../"], ["Perguntas frequentes"]],
-    eyebrow: "Ajuda",
     h1: "Perguntas frequentes",
     lead: "O que mais nos perguntam sobre os cabeleireiros, os guias e a loja." + (CONTACTO.ATIVO ? (CONTACTO.FORM ? " Não encontras a tua? <a href=\"../contacto/\">Escreve-nos</a>." : " Não encontras a tua? Escreve-nos.") : ""),
     meta: `Última atualização: <time datetime="${FAQ.atualizado}">${dataPt(FAQ.atualizado)}</time>`
@@ -1594,7 +1587,6 @@ write("404.html", page({
   title: "Página não encontrada | " + CONFIG.SITE_NAME,
   description: "Não encontrámos a página que procuras.",
   main: cabeca({
-    eyebrow: "Página não encontrada",
     h1: "Não encontrámos esta página",
     lead: "O endereço pode ter mudado ou a página já não estar disponível. Volta ao início ou procura um cabeleireiro na tua cidade.",
     extra: `<div class="m-ready-actions m-pagehead-cta"><a class="btn btn-primary" href="/">Ir para o início</a><a class="btn btn-secondary" href="/${PASTA_CAB}/">Ver cabeleireiros</a></div>`
@@ -1617,7 +1609,6 @@ write("autoras/index.html", page({
   description: `Quem assina os guias do ${CONFIG.SITE_NAME}: ${listaPt(AUTORAS.map((u) => u.nome + " (" + u.papel.toLowerCase() + ")"))}.`,
   main: `${cabeca({
     crumbs: [["Início", "../"], ["A redação"]],
-    eyebrow: "Revista",
     h1: "A redação",
     lead: esc("Cada área da revista tem a sua assinatura, com uma voz própria. De um guia para o outro, sabes quem te está a falar.")
   })}
@@ -1638,7 +1629,6 @@ for (const u of AUTORAS) {
     navCurrent: "revista/",
     main: `${cabeca({
     crumbs: [["Início", "../../"], ["A redação", "../"], [u.nome]],
-    eyebrow: "A redação",
     h1: u.nome,
     lead: esc(u.papel),
     extra: monograma(u, "xl")

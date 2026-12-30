@@ -2,6 +2,11 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Ano nos títulos dos guias
+
+- «de 2027» em seis guias (escova, máscara, óleo, prancha, protetor solar, retinol), com as escolhas confirmadas a 30/12; sem ano nos outros sete. Só muda o `<title>`: endereços, títulos das páginas e datas ficam iguais.
+- Campo `confirmado` nos guias, para a data em que se voltou a ver o stock.
+
 ## 30/12/2026 · Expansão
 
 - **Telemóvel:** um dedo desliza a página por cima do mapa e dois movem o mapa; lista de salões na própria página, 10 de cada vez; âncoras abaixo do cabeçalho; a pesquisa de salões mantém-se ao voltar atrás; o filtro de região escolhido fica à vista; botão do guia de prendas com destino depois do Natal.

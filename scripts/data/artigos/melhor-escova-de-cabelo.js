@@ -14,7 +14,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-secador-de-cabelo", "alternativas-dyson-airwrap", "melhor-protetor-termico"],
   tema: "cabelo",
-  titulo: "Escova de cabelo: qual escolher e as 5 melhores de 2026",
+  titulo: "Escova de cabelo: qual escolher e as 5 melhores de 2027",
   description: "Desembaraçadora, esqueleto, javali, raquete ou redonda: que escova de cabelo serve para o teu cabelo e 5 escovas vendidas pela Amazon.es, cada uma para um uso.",
   h1: "Que escova de cabelo escolher?",
   migalha: "Escova de cabelo",
@@ -22,6 +22,7 @@ module.exports = {
   lead: "Há escovas para desembaraçar, para caracóis, para dar brilho, para alisar com o secador e para o brushing, e usar a errada é meio caminho para cabelo partido ou sem forma. Explicamos para que serve cada tipo, qual combina com o teu cabelo e como escovar sem partir, com cinco escovas, uma para cada uso.",
   publicado: "2026-12-01",
   modificado: "2026-12-01",
+  confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "7 min",
   capa: {
     src: "imagens/revista/cerdas-escova-cabelo.jpg",

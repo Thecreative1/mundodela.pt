@@ -14,7 +14,7 @@ module.exports = {
   relacionados: ["melhor-protetor-termico", "melhor-escova-de-cabelo", "alternativas-dyson-airwrap"],
   tema: "cabelo",
   destaque: true, // o guia em destaque na homepage
-  titulo: "Os 7 melhores secadores de cabelo de 2026: leves, potentes e com difusor",
+  titulo: "Os 7 melhores secadores de cabelo: leves, potentes e com difusor",
   description: "Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.",
   h1: "Os 7 melhores secadores de cabelo: qual é o certo para ti?",
   migalha: "Secador de cabelo",

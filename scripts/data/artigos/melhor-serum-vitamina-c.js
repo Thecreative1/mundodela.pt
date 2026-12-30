@@ -9,7 +9,7 @@ module.exports = {
   slug: "melhor-serum-vitamina-c",
   relacionados: ["melhor-retinol", "melhor-protetor-solar-rosto", "melhor-creme-hidratante-rosto"],
   tema: "pele",
-  titulo: "Sérum de vitamina C: para que serve, como usar e os 5 melhores de 2026",
+  titulo: "Sérum de vitamina C: para que serve, como usar e os 5 melhores",
   description: "Para que serve a vitamina C no rosto, como a usar de manhã com protetor solar, os cuidados para pele sensível e 5 séruns vendidos pela Amazon.es, das manchas às peles maduras.",
   h1: "Sérum de vitamina C: para que serve e qual escolher?",
   migalha: "Sérum de vitamina C",

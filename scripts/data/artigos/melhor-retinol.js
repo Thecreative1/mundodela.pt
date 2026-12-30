@@ -12,7 +12,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-protetor-solar-rosto", "melhor-serum-vitamina-c", "melhor-creme-hidratante-rosto"],
   tema: "pele",
-  titulo: "Retinol: para que serve, como usar e os 4 melhores de 2026",
+  titulo: "Retinol: para que serve, como usar e os 4 melhores de 2027",
   description: "Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 séruns e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.",
   h1: "Retinol: para que serve e qual escolher?",
   migalha: "Retinol",
@@ -21,6 +21,7 @@ module.exports = {
   lead: "O retinol é dos ingredientes de pele mais procurados em Portugal, e também dos que mais irritam quando se começa mal. Explicamos para que serve, como o introduzir na rotina sem stress para a pele, os cuidados que não podes saltar e quatro opções, do primeiro retinol ao de quem já tem prática.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
+  confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "8 min",
   capa: {
     src: "imagens/revista/serum-conta-gotas-rosa.jpg",

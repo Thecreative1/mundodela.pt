@@ -9,7 +9,7 @@ module.exports = {
   slug: "melhor-creme-de-olhos",
   relacionados: ["melhor-creme-hidratante-rosto", "melhor-retinol", "melhor-protetor-solar-rosto"],
   tema: "pele",
-  titulo: "Creme de olhos (contorno de olhos): como escolher e os 6 melhores de 2026",
+  titulo: "Creme de olhos (contorno de olhos): como escolher e os 6 melhores",
   description: "Olheiras, papos, rugas ou pele sensível: o que um creme de olhos consegue fazer, como o escolher e aplicar, e 6 cremes e séruns de contorno de olhos vendidos pela Amazon.es.",
   h1: "Que creme de olhos escolher?",
   migalha: "Creme de olhos",

@@ -11,7 +11,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-oleo-de-cabelo", "melhor-protetor-termico", "olaplex-como-usar"],
   tema: "cabelo",
-  titulo: "As 5 melhores máscaras de cabelo de 2026: qual escolher e como usar",
+  titulo: "As 5 melhores máscaras de cabelo de 2027: qual escolher e como usar",
   description: "As 5 melhores máscaras de cabelo à venda na Amazon.es, de Pantene a Kérastase: para cabelo seco, pintado, fino ou que parte, e como usar para resultar.",
   h1: "As 5 melhores máscaras de cabelo: qual é a certa para ti?",
   migalha: "Máscara de cabelo",
@@ -20,6 +20,7 @@ module.exports = {
   lead: "Uma máscara é o tratamento mais fácil de fazer em casa, mas só resulta se for a certa para o teu cabelo e se a usares bem. Escolhemos a dedo cinco máscaras, uma para cada problema, e explicamos como e quando as usar.",
   publicado: "2026-11-30",
   modificado: "2026-12-12",
+  confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "6 min",
   capa: {
     src: "imagens/revista/tratamento-lavatorio-salao.jpg",

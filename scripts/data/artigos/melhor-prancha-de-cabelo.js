@@ -8,7 +8,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-protetor-termico", "melhor-secador-de-cabelo", "alternativas-dyson-airwrap"],
   tema: "cabelo", // assinado por Sofia Almeida (autora do tema); reescrito na voz dela a 02/12
-  titulo: "As 5 melhores pranchas de cabelo de 2026: qual escolher",
+  titulo: "As 5 melhores pranchas de cabelo de 2027: qual escolher",
   description: "As 5 melhores pranchas de cabelo à venda na Amazon.es: para que cabelo serve cada uma, o que não faz e como escolher (temperatura, placas, largura) sem estragar o cabelo.",
   h1: "As 5 melhores pranchas de cabelo: qual é a certa para ti?",
   migalha: "Prancha de cabelo",
@@ -17,6 +17,7 @@ module.exports = {
   lead: "Cabelo fino que pede pouco calor, cabelo grosso que não se rende à primeira, cabelo comprido que parece nunca mais acabar: cada um pede uma prancha diferente. Escolhemos a dedo cinco, uma para cada caso, e dizemos-te o que cada uma faz bem e onde fica aquém. Depois, as temperaturas, as placas e os gestos que poupam o teu cabelo.",
   publicado: "2026-11-30",
   modificado: "2026-12-02",
+  confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "9 min",
   capa: {
     src: "imagens/revista/prancha-alisar-salao.jpg",

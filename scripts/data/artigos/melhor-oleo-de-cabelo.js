@@ -12,7 +12,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-mascara-de-cabelo", "melhor-protetor-termico", "melhor-secador-de-cabelo"],
   tema: "cabelo",
-  titulo: "Os 6 melhores óleos de cabelo de 2026: qual escolher e como usar",
+  titulo: "Os 6 melhores óleos de cabelo de 2027: qual escolher e como usar",
   description: "Os 6 melhores óleos de cabelo na Amazon.es, do Elvive ao Kérastase: que óleo capilar para o cabelo seco, ondulado, fino ou pintado, e como se usa.",
   h1: "Os 6 melhores óleos de cabelo: qual é o certo para ti?",
   migalha: "Óleo de cabelo",
@@ -21,6 +21,7 @@ module.exports = {
   lead: "Um óleo bem escolhido dá brilho, disciplina o frizz e protege as pontas; mal escolhido, deixa o cabelo pesado. Escolhemos a dedo seis óleos, um para cada tipo de cabelo, e explicamos como se usa e o que um óleo não faz.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
+  confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "7 min",
   capa: {
     src: "imagens/revista/pente-cabelo-castanho.jpg",

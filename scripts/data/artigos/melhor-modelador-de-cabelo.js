@@ -13,7 +13,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-protetor-termico", "alternativas-dyson-airwrap", "melhor-prancha-de-cabelo"],
   tema: "cabelo",
-  titulo: "Os 6 melhores modeladores de cabelo para caracóis e ondas de 2026",
+  titulo: "Os 6 melhores modeladores de cabelo para caracóis e ondas",
   description: "Os 6 melhores modeladores de cabelo (o «babyliss») à venda na Amazon.es: de pinça, cónico, automático e de ondas, para cabelo curto ou comprido, e como fazer caracóis.",
   h1: "Os 6 melhores modeladores de cabelo: qual é o certo para ti?",
   migalha: "Modelador de cabelo",

@@ -13,7 +13,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-serum-vitamina-c", "melhor-creme-hidratante-rosto", "melhor-retinol"],
   tema: "pele",
-  titulo: "Protetor solar de rosto: como escolher e os 6 melhores de 2026",
+  titulo: "Protetor solar de rosto: como escolher e os 6 melhores de 2027",
   description: "SPF 30 ou 50, UVA, quanto pôr e quando reaplicar, e 6 protetores solares de rosto vendidos pela Amazon.es: hidratantes, para pele oleosa, para a praia e com cor.",
   h1: "Que protetor solar de rosto escolher?",
   migalha: "Protetor solar de rosto",
@@ -21,6 +21,7 @@ module.exports = {
   lead: "O protetor solar é o passo da rotina de pele que mais se salta fora do verão, e o que mais diferença faz. Explicamos o que dizem os rótulos (SPF, UVA, 50+), quanto pôr, quando reaplicar e qual escolher para o teu tipo de pele, com seis protetores, do hidratante de todos os dias ao de praia.",
   publicado: "2026-12-01",
   modificado: "2026-12-12",
+  confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "8 min",
   capa: {
     src: "imagens/revista/creme-rosto-fundo-claro.jpg",

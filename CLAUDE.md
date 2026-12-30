@@ -100,7 +100,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **14/12 (feita a 17/12, `DIARIO.md`):** nada mudado. **Títulos das páginas de cidade: ficam como estão** (12/12: o utilizador preferiu juntar salões e horários). Viseu está na 1.ª página (posição 10,5) com 0 cliques em 230 impressões: rever a 21/12 se o utilizador quiser voltar aos títulos. Ficaram por ler as consultas do modelador.
 - **Leitura de 21/12, feita a 30/12 (`DIARIO.md`):** Airwrap melhorou (CTR 2,8%, posição 7,3); secador e óleo mantêm a posição (18,5 e 17,2) com CTR mais baixo (0,8% e 1,6%); creme hidratante piorou (0,4%, 34,2). Falta: rever a lista «Os guias mais lidos», esvaziar `scripts/data/em-leitura.js` e passar estes 4 guias pelas regras de linguagem de 13/12 (notas das tabelas, "segundo a ficha técnica").
 - **A partir de 04/01:** reler os horários dos 34 salões novos que ficaram sem ele.
-- **Antes de 01/01/2027:** decidir o **"de 2026" nos títulos dos guias** (proposta: "2027" só nos guias com escolhas revistas, tirar o ano nos outros; mexe no `<title>`, fazer nos primeiros dias de janeiro).
+- **Ano nos títulos (30/12):** «2027» só em seis guias com procura com o ano e todas as escolhas em stock (escova, máscara, óleo, prancha, protetor solar, retinol); os outros não têm ano. Guia novo: sem ano, salvo com as duas condições. Rever em dezembro de 2027. Ao voltar a confirmar o stock das escolhas de um guia, atualizar `confirmado` (a data que a leitora vê), não `modificado`.
 
 ## Por fazer
 

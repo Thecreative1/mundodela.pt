@@ -684,7 +684,7 @@ ${testeHtml(a)}
 
   <section id="escolhas" class="m-section m-section--n">
     <h2>As ${escolhas.length} escolhas</h2>
-    <p>${a.lojasOficiais ? `Todas estão à venda na Amazon.es, vendidas pela loja oficial de cada marca, com envio da Amazon, ou pela própria Amazon (confirmado a ${dataPt(a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
+    <p>${a.lojasOficiais ? `Todas estão à venda na Amazon.es, vendidas pela loja oficial de cada marca, com envio da Amazon, ou pela própria Amazon (confirmado a ${dataPt(a.confirmado || a.modificado)}).` : `Todas estão à venda e são enviadas pela própria Amazon.es (confirmado a ${dataPt(a.confirmado || a.modificado)}).`} Cada uma resolve uma situação diferente: lê o "Compra este se" e o "Evita este se" antes de escolher.</p>
     <div class="m-picks">${escolhas.map((p, i) => cartaoEscolha(p, "h3", { numero: i + 1, ctx: ctxGuia })).join("\n")}</div>
   </section>
 

@@ -11,7 +11,7 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-secador-de-cabelo", "melhor-modelador-de-cabelo", "melhor-protetor-termico"],
   tema: "cabelo",
-  titulo: "Alternativas ao Dyson Airwrap: 5 modeladores e escovas tipo Dyson de 2026",
+  titulo: "Alternativas ao Dyson Airwrap: 5 modeladores e escovas tipo Dyson",
   description: "Modeladores e escovas tipo Dyson: 5 alternativas ao Airwrap na Amazon.es, do Shark FlexStyle à Cecotec com caracóis automáticos, e para que cabelo serve cada uma.",
   h1: "Alternativas ao Dyson Airwrap: qual escolher?",
   migalha: "Alternativas ao Airwrap",

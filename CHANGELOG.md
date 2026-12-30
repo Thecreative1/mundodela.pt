@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Guia das depiladoras
+
+- **Guia novo:** `revista/melhor-depiladora/`, com oito escolhas (três de arranque, três de luz pulsada e duas para o rosto), a diferença entre arrancar, cortar e usar luz, para quem a luz pulsada não serve, quantas sessões pede, como usar cada tipo e pelos encravados.
+- **Loja:** categoria nova `loja/depiladoras/`, com as oito (Braun, Philips e Cecotec).
+- **Ligações:** o guia dos cremes de corpo liga ao guia novo, no texto e no «Continua a ler».
+
 ## 30/12/2026 · Guia das alternativas ao secador Dyson
 
 - **Guia novo:** `revista/alternativas-secador-dyson/`, com seis alternativas e o Supersonic, o que contam os números das caixas, secar com menos calor, a diferença para o Airwrap, quando vale a pena o original e como limpar o filtro.

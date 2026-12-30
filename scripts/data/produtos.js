@@ -2450,5 +2450,168 @@ module.exports = [
       ["Fórmula", "sem sulfatos nem parabenos"]
     ],
     fonte: { data: "2026-12-09", vendedor: "Amazon" }
+  },
+  {
+    // Depiladoras (30/12): categoria nova, com o guia melhor-depiladora.js. Vendidas pela Amazon e em stock a 30/12.
+    slug: "braun-silk-epil-7",
+    asin: "B0G4CNQBVG",
+    nome: "Braun Silk·épil 7",
+    categoria: "depiladoras",
+    papel: "Arranca sem fio, até no duche",
+    porque: "A cabeça larga apanha mais pelo em cada passagem do que a da Silk·épil 5, segundo a Braun. Podes usá-la em seco, no banho ou no duche, e o rolo de massagem ajuda a suavizar a sensação de puxar.",
+    factos: [
+      ["Método", "arranca o pelo pela raiz"],
+      ["Pelo mais curto", "0,5 mm"],
+      ["Duração", "até 1 mês de pele lisa, segundo a Braun"],
+      ["Uso", "sem fio, em seco ou na água"],
+      ["Bateria", "até 40 minutos na gama Silk·épil 7, segundo a Braun"],
+      ["Na caixa", "cabeça larga com rolo de massagem e escova de limpeza"],
+      ["Modelo", "7-011"]
+    ],
+    compraSe: "queres depilar as pernas em casa, à tua hora, e gostas da ideia de o fazer no duche.",
+    evitaSe: "também queres rapar ou aparar com o mesmo aparelho: a [[braun-silk-epil-9|Silk·épil 9]] traz as peças para isso.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://uk.braun.com/en-gb/female-hair-removal/epilators/silk-epil-7" }
+  },
+  {
+    slug: "philips-depiladora-2000",
+    asin: "B0F5GV7BSQ",
+    nome: "Philips Série 2000 BRE229",
+    categoria: "depiladoras",
+    papel: "A primeira, só para as pernas",
+    porque: "Tem uma só velocidade: ligas e começas. É pequena, cabe na palma da mão e trabalha com cabo, por isso nunca fica sem bateria a meio de uma perna.",
+    factos: [
+      ["Método", "arranca o pelo pela raiz"],
+      ["Zonas", "pernas"],
+      ["Pelo mais curto", "0,5 mm"],
+      ["Duração", "até 4 semanas de pele lisa, segundo a Philips"],
+      ["Uso", "com cabo de 1,8 m"],
+      ["Peso", "cerca de 150 g"],
+      ["Na caixa", "escova de limpeza"],
+      ["Materiais", "pega com 50% de materiais reciclados, segundo a Philips"]
+    ],
+    compraSe: "nunca usaste uma depiladora de arranque e queres perceber se te dás bem com ela.",
+    evitaSe: "a queres para as axilas ou virilhas, ou para usar no duche: a [[braun-silk-epil-7|Braun Silk·épil 7]] funciona na água e sem fio.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.philips.pt/c-p/BRE229_00/epilator-series-2000-corded-epilator" }
+  },
+  {
+    slug: "braun-silk-epil-9",
+    asin: "B0FZW7VT6J",
+    nome: "Braun Silk·épil 9",
+    categoria: "depiladoras",
+    papel: "Arranca, rapa e apara",
+    porque: "A cabeça larga inclina-se e acompanha as curvas do corpo, como o joelho e o tornozelo. A pega foi desenhada para não te fugir da mão molhada, e as peças a mais servem para a linha do biquíni.",
+    factos: [
+      ["Método", "arranca o pelo pela raiz; também rapa e apara"],
+      ["Pelo mais curto", "0,5 mm"],
+      ["Duração", "até 1 mês de pele lisa, segundo a Braun"],
+      ["Uso", "sem fio, em seco ou na água"],
+      ["Bateria", "até 50 minutos na gama Silk·épil 9, segundo a Braun"],
+      ["Na caixa", "cabeça com rolo de massagem, aparador para a zona do biquíni, pente aparador e bolsa"],
+      ["Modelo", "9-041"]
+    ],
+    compraSe: "queres um só aparelho para as pernas e para as zonas mais pequenas, com a opção de aparar em vez de arrancar.",
+    evitaSe: "só vais depilar as pernas: a [[braun-silk-epil-7|Silk·épil 7]] tem a cabeça larga e menos peças para arrumar.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://uk.braun.com/en-gb/female-hair-removal/epilators/silk-epil-9" }
+  },
+  {
+    slug: "braun-silk-expert-pro-5",
+    asin: "B0CQRVCNMQ",
+    nome: "Braun Silk·expert Pro 5",
+    categoria: "depiladoras",
+    papel: "Luz pulsada que se ajusta sozinha",
+    porque: "O sensor lê o tom da pele e acerta a intensidade a cada disparo. Tens ainda três modos, do sensível ao potente. O plano da Braun é fácil de decorar: seis sessões, uma de duas em duas semanas, e depois retoques.",
+    factos: [
+      ["Método", "luz pulsada (IPL)"],
+      ["Para", "pelo escuro em pele clara a média; confirma a tabela de tons no manual"],
+      ["Modos", "sensível, equilibrado e potente"],
+      ["Disparos", "400 000, segundo a Braun"],
+      ["Plano", "6 sessões, uma de 2 em 2 semanas, e retoques"],
+      ["Uso", "com cabo"],
+      ["Na caixa", "2 cabeças, para corpo e rosto, e bolsa"],
+      ["Modelo", "PL5140"]
+    ],
+    compraSe: "queres reduzir o pelo aos poucos e preferes que o aparelho escolha a intensidade por ti.",
+    evitaSe: "tens o pelo louro-claro, ruivo, grisalho ou branco, a pele escura ou bronzeada, ou estás grávida ou a amamentar. Nesses casos, a luz pulsada não é para ti.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://uk.braun.com/en-gb/female-hair-removal/silk-expert-pro-ipl" }
+  },
+  {
+    slug: "philips-lumea-9000",
+    asin: "B08RB6C5GP",
+    nome: "Philips Lumea 9000",
+    categoria: "depiladoras",
+    papel: "Luz pulsada com ou sem fio",
+    porque: "Traz quatro cabeças curvas, para corpo, rosto, axilas e linha do biquíni, e cada uma muda o programa para a zona. O sensor diz-te que nível de luz podes usar e a aplicação guia-te de sessão em sessão.",
+    factos: [
+      ["Método", "luz pulsada (IPL)"],
+      ["Para", "pelo escuro em pele clara a média; confirma a tabela de tons no manual"],
+      ["Níveis", "5 níveis de luz, com sensor do tom da pele"],
+      ["Plano", "de 2 em 2 semanas nas primeiras 6 semanas e depois uma vez por mês, segundo a Philips"],
+      ["Tempo", "8,5 minutos para as duas meias-pernas, segundo a Philips"],
+      ["Uso", "com ou sem fio"],
+      ["Na caixa", "4 cabeças, bolsa, adaptador e pano de limpeza"],
+      ["Modelo", "BRI957"]
+    ],
+    compraSe: "queres tratar várias zonas, cada uma com a sua cabeça, e sentar-te onde te apetecer, sem procurar a tomada.",
+    evitaSe: "tens o pelo louro-claro, ruivo, grisalho ou branco, a pele escura ou bronzeada, ou estás grávida ou a amamentar. Nesses casos, a luz pulsada não é para ti.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.philips.pt/c-p/BRI957_00/dispositivo-para-remocao-de-pelos-atraves-de-ipl-com-senseiq-lumea-ipl-serie-9000" }
+  },
+  {
+    slug: "cecotec-ipl-quartz",
+    asin: "B08TX4KLCD",
+    nome: "Cecotec SkinCare IPL Quartz",
+    categoria: "depiladoras",
+    papel: "Luz pulsada simples, sem extras",
+    porque: "Uma cabeça só, para pernas, axilas, linha do biquíni e rosto, menos as sobrancelhas. Tem cinco níveis de luz e um sensor que lê o tom da pele. Quando os disparos acabam, trocas a cabeça e continuas.",
+    factos: [
+      ["Método", "luz pulsada (IPL)"],
+      ["Para", "pelo escuro em pele clara a média; confirma a tabela de tons no manual"],
+      ["Níveis", "5, com sensor do tom da pele e sensor de contacto"],
+      ["Disparos", "120 000 por cabeça, segundo a Cecotec"],
+      ["Modos", "disparo único ou seguido"],
+      ["Segurança", "desliga-se ao fim de 10 minutos sem uso"],
+      ["Peso", "cerca de 600 g"]
+    ],
+    compraSe: "queres experimentar a luz pulsada com um aparelho compacto e não fazes questão de aplicação nem de cabeças diferentes.",
+    evitaSe: "queres o ajuste mais automático e mais disparos: a [[braun-silk-expert-pro-5|Braun Silk·expert Pro 5]] tem mais do triplo. Como toda a luz pulsada, também não é para pelo claro ou branco, pele escura ou gravidez.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://cecotec.es/es/depiladoras-ipl/skincare-ipl-quartz" }
+  },
+  {
+    slug: "philips-facial-5000",
+    asin: "B0B9RQB3NQ",
+    nome: "Philips Série 5000 BRR454",
+    categoria: "depiladoras",
+    papel: "Rosto: corta, sem puxar",
+    porque: "Chama-se depiladora, mas não arranca: as lâminas cortam a penugem rente à pele, por isso não puxa. Tem espelho, uma luz à volta da cabeça e o tamanho certo para andar na bolsa.",
+    factos: [
+      ["Método", "corta o pelo rente à pele"],
+      ["Zonas", "buço, queixo, bochechas e linha do maxilar"],
+      ["Cabeça", "hipoalergénica, segundo a Philips"],
+      ["Extras", "espelho e luz LED"],
+      ["Alimentação", "1 pilha AA, incluída"],
+      ["Garantia", "2 anos, segundo a Philips"],
+      ["Na caixa", "escova de limpeza e pilha"]
+    ],
+    compraSe: "queres um retoque rápido e sem puxões, por exemplo antes da maquilhagem.",
+    evitaSe: "preferes ficar semanas sem pensar nisso: a [[braun-facespa-851|Braun FaceSpa]] arranca o pelo pela raiz.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.philips.pt/c-p/BRR454_00/removedor-pelos-faciais-serie-5000" }
+  },
+  {
+    slug: "braun-facespa-851",
+    asin: "B0H1Y9XVTF",
+    nome: "Braun FaceSpa 851V",
+    categoria: "depiladoras",
+    papel: "Rosto: arranca, para durar mais",
+    porque: "A cabeça é fina, feita para o buço e o queixo, e arranca pelos curtos demais para a cera. Trocas a peça e tens uma escova para lavar o rosto.",
+    factos: [
+      ["Método", "arranca o pelo pela raiz"],
+      ["Zonas", "rosto"],
+      ["Pelo mais curto", "0,2 mm"],
+      ["Duração", "até 4 semanas, segundo a Braun"],
+      ["Uso", "sem fio, pode ir ao duche"],
+      ["Na caixa", "cabeça de depilação, escova de limpeza do rosto e outros acessórios"]
+    ],
+    compraSe: "já arrancas o buço com cera ou linha e queres fazê-lo em casa.",
+    evitaSe: "a tua pele fica irritada com facilidade ou fazes um tratamento para o acne. Fala com o dermatologista ou fica pela [[philips-facial-5000|Philips Série 5000]], que só corta.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://au.braun.com/en-au/skin-care/facespa-pro/braun-facespa-851v-facial-epilator-cleansing-brush-skin-vitalizing-system" }
   }
 ];

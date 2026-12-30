@@ -252,6 +252,13 @@ const CATEGORIAS = {
     plural: "os séruns de vitamina C",
     lead: "Cinco séruns de vitamina C escolhidos a dedo: para manchas, para pele sensível, para mais luminosidade e para peles maduras.",
     guia: "melhor-serum-vitamina-c"
+  },
+  depiladoras: {
+    tema: "pele",
+    titulo: "Depiladoras",
+    plural: "as depiladoras",
+    lead: "Oito depiladoras escolhidas a dedo: três para arrancar, três de luz pulsada e duas pequenas, só para o rosto.",
+    guia: "melhor-depiladora"
   }
 };
 const produto = (slug) => {
@@ -367,7 +374,7 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 // A marca sai do início do nome (MARCAS: as compostas primeiro); um produto de uma marca nova faz falhar o build.
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
   "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "Taurus", "ghd", "Redken", "BaByliss", "Shark",
-  "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Bellissima", "Dyson", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
+  "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Bellissima", "Dyson", "Braun", "Philips", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
   "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "SKIN1004", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden",
   "Catrice", "Essence", "NYX Professional Makeup", "Urban Decay", "Revolution Beauty", "KIKO Milano", "Wet n Wild", "e.l.f."].sort((a, b) => b.length - a.length);
 function marcaDe(p) {
@@ -608,7 +615,8 @@ const FOCO_CAPA = {
   "imagens/revista/cabelo-molhado-olhos-fechados.jpg": "53% 38%",
   "imagens/revista/cabelo-liso-perfil.jpg": "78% 42%",
   "imagens/revista/cabelo-volume-sorriso.jpg": "58% 30%",
-  "imagens/revista/cabelo-ao-vento.jpg": "50% 75%"
+  "imagens/revista/cabelo-ao-vento.jpg": "50% 75%",
+  "imagens/revista/banho-tranquilo.jpg": "92% 50%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).

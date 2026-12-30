@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "ee5236c70e6ccfcc2acb73a0a242dbfceb97bfb2",
+    "hash": "3c636a6f4e605c32a780062b90614f815ff7d196",
     "date": "2026-12-25"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
@@ -388,7 +388,7 @@
     "date": "2026-12-12"
   },
   "revista/index.html": {
-    "hash": "0876e50742727c7f30a48a36c9ce960752d914d7",
+    "hash": "5b08ab11e3e4b1defdc1767e8def6ad6679dbd02",
     "date": "2026-12-30"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
@@ -564,7 +564,7 @@
     "date": "2026-12-01"
   },
   "loja/index.html": {
-    "hash": "93bb419dcd152ccb2b836dadea59015f1d6366bf",
+    "hash": "c47e4147dc0763b36a75bbc0ce31f0ae00d2bf08",
     "date": "2026-12-30"
   },
   "revista/prendas-de-natal-para-mulher/index.html": {
@@ -572,12 +572,12 @@
     "date": "2026-12-08"
   },
   "autoras/index.html": {
-    "hash": "7f520ac9a8e537905f4376d44bd2903baaa05351",
+    "hash": "7dcb85375fec034bf9484b2ef3eb514103a02c4a",
     "date": "2026-12-17"
   },
   "autoras/helena-valmont/index.html": {
-    "hash": "77032a694aa7cf2fb218e386e2e0b79dfbd5db1f",
-    "date": "2026-12-09"
+    "hash": "abcf4a9ac071cd3190c11e2b9b32e05814646e96",
+    "date": "2026-12-30"
   },
   "autoras/sofia-almeida/index.html": {
     "hash": "68a1c01f114dab70c99d99c18a353f660258f8fd",
@@ -1348,7 +1348,7 @@
     "date": "2026-12-06"
   },
   "revista/creme-de-corpo/index.html": {
-    "hash": "c72a6683f7b60fbfdf2bb940a3839e4c04ceea09",
+    "hash": "5507fc8aeab3804dd9043de39b8f6b6f4c57bd5b",
     "date": "2026-12-12"
   },
   "revista/penteado-para-festa-cabelo-solto-ou-apanhado/index.html": {
@@ -2353,6 +2353,10 @@
   },
   "revista/alternativas-secador-dyson/index.html": {
     "hash": "c6ec16f0300072ba32b7db77d103cedfde759229",
+    "date": "2026-12-30"
+  },
+  "revista/melhor-depiladora/index.html": {
+    "hash": "f7ee8d7dfecb52e89908c16dfab29244321d0ac8",
     "date": "2026-12-30"
   }
 }

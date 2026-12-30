@@ -6,7 +6,7 @@ module.exports = {
   relacionados: [
     "melhor-creme-hidratante-rosto",
     "melhor-protetor-solar-rosto",
-    "melhor-mascara-de-cabelo"
+    "melhor-depiladora"
   ],
   tema: "pele",
   titulo: "Que creme de corpo escolher? Cinco fórmulas para rotinas diferentes",
@@ -69,7 +69,7 @@ module.exports = {
     {
       id: "aplicar",
       titulo: "Quando aplicar o creme de corpo",
-      html: "<p>Experimenta pôr o creme no sítio onde penduras a toalha. Ao saíres do banho, seca a pele com leves toques e aplica o hidratante logo a seguir. A <a href=\"https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin\">Academia Americana de Dermatologia</a> recomenda aplicar o hidratante sobre a pele ainda ligeiramente húmida. É um hábito mais fácil de manter quando o produto está mesmo onde o vais usar.</p><p>Se tens comichão persistente, feridas ou irritação que volta apesar dos cuidados habituais, fala com o teu médico ou dermatologista. Um creme de corpo pode fazer parte da rotina, mas a causa desses sintomas merece avaliação.</p>",
+      html: "<p>Experimenta pôr o creme no sítio onde penduras a toalha. Ao saíres do banho, seca a pele com leves toques e aplica o hidratante logo a seguir. A <a href=\"https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin\">Academia Americana de Dermatologia</a> recomenda aplicar o hidratante sobre a pele ainda ligeiramente húmida. É um hábito mais fácil de manter quando o produto está mesmo onde o vais usar.</p><p>Depois de depilares as pernas, faz o mesmo: um creme simples, sem perfume forte, conforta a pele. Se ainda não sabes que método escolher, vê o guia das <a href=\"../melhor-depiladora/\">depiladoras</a>.</p><p>Se tens comichão persistente, feridas ou irritação que volta apesar dos cuidados habituais, fala com o teu médico ou dermatologista. Um creme de corpo pode fazer parte da rotina, mas a causa desses sintomas merece avaliação.</p>",
       estilo: "nota"
     },
     {

@@ -54,7 +54,7 @@ module.exports = {
       html: `
 <p>Os três secam com ar. O que muda é o que fazem ao cabelo pelo caminho.</p>
 <ul>
-<li><strong>O <a href="../melhor-secador-de-cabelo/">secador</a></strong> é o mais rápido a tirar a água. Também dá forma, se tiveres uma <a href="../melhor-escova-de-cabelo/">escova redonda</a> na outra mão e jeito para usar as duas.</li>
+<li><strong>O <a href="../melhor-secador-de-cabelo/">secador</a></strong> é o mais rápido a tirar a água. Também dá forma, se tiveres uma <a href="../melhor-escova-de-cabelo/">escova redonda</a> na outra mão e jeito para usar as duas. Se o queres pequeno e leve, vê os <a href="../alternativas-secador-dyson/">secadores tipo Dyson</a>.</li>
 <li><strong>A escova secadora</strong> faz esse trabalho com uma mão só. Demora mais a secar, mas quando acabas o cabelo já está penteado.</li>
 <li><strong>Os aparelhos tipo Airwrap</strong> enrolam a madeixa com o próprio ar e trazem várias cabeças. Se queres sobretudo caracóis, vê as <a href="../alternativas-dyson-airwrap/">alternativas ao Dyson Airwrap</a>.</li>
 </ul>

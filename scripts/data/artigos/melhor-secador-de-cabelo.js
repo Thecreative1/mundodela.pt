@@ -167,7 +167,7 @@ module.exports = {
       titulo: "Secador \"tipo Dyson\": o que estás a comprar",
       html: `
 <p>Quando se fala num secador «tipo Dyson», fala-se de um secador de <strong>alta velocidade</strong>, como o Dyson Supersonic: motor pequeno e sem escovas, a rodar muito depressa, que empurra muito ar com menos calor. Hoje há várias marcas com a mesma ideia a preços bem mais baixos, como o [[cecotec-drynova-3in1|Cecotec DryNova]] desta lista.</p>
-<p>O que ganhas: um secador mais leve e compacto, normalmente mais silencioso. O que não deves esperar: que seja igual a um Dyson. A comparação é pela tecnologia, não pelo resultado.</p>`
+<p>O que ganhas: um secador mais leve e compacto, normalmente mais silencioso. O que não deves esperar: que seja igual a um Dyson. A comparação é pela tecnologia, não pelo resultado. Se é esta a ideia que te atrai, vê as <a href="../alternativas-secador-dyson/">seis alternativas ao secador Dyson</a>.</p>`
     },
     {
       id: "profissional",

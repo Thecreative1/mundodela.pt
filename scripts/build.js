@@ -137,7 +137,7 @@ const CATEGORIAS = {
     tema: "cabelo",
     titulo: "Secadores de cabelo",
     plural: "os secadores",
-    lead: "Sete secadores escolhidos a dedo, cada um para uma situação: do mais simples ao de gama alta, com difusor ou de viagem.",
+    lead: "Treze secadores escolhidos a dedo: para todos os dias, para caracóis, para a mala, de alta velocidade ao estilo Dyson e de gama alta.",
     guia: "melhor-secador-de-cabelo"
   },
   "protetores-termicos": {
@@ -367,7 +367,7 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 // A marca sai do início do nome (MARCAS: as compostas primeiro); um produto de uma marca nova faz falhar o build.
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
   "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "Taurus", "ghd", "Redken", "BaByliss", "Shark",
-  "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
+  "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Bellissima", "Dyson", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
   "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "SKIN1004", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden",
   "Catrice", "Essence", "NYX Professional Makeup", "Urban Decay", "Revolution Beauty", "KIKO Milano", "Wet n Wild", "e.l.f."].sort((a, b) => b.length - a.length);
 function marcaDe(p) {
@@ -607,7 +607,8 @@ const FOCO_CAPA = {
   "imagens/revista/aplicar-mascara-pestanas.jpg": "38% 50%",
   "imagens/revista/cabelo-molhado-olhos-fechados.jpg": "53% 38%",
   "imagens/revista/cabelo-liso-perfil.jpg": "78% 42%",
-  "imagens/revista/cabelo-volume-sorriso.jpg": "58% 30%"
+  "imagens/revista/cabelo-volume-sorriso.jpg": "58% 30%",
+  "imagens/revista/cabelo-ao-vento.jpg": "50% 75%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).

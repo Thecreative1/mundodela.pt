@@ -110,7 +110,7 @@ module.exports = [
     nome: "Remington PROluxe",
     categoria: "secadores",
     papel: "Para muito cabelo, todos os dias",
-    porque: "Se secar o cabelo te rouba demasiado tempo de manhã, é este: o mais potente dos sete, com três acessórios e um cabo comprido para te mexeres à vontade em frente ao espelho.",
+    porque: "Se secar o cabelo te rouba demasiado tempo de manhã, é este: o mais potente da lista, com três acessórios e um cabo comprido para te mexeres à vontade em frente ao espelho.",
     factos: [
       ["Potência", "2400 W"],
       ["Motor", "AC"],
@@ -223,6 +223,126 @@ module.exports = [
     compraSe: "secas o cabelo liso com escova redonda quase todos os dias e queres um secador de marca profissional, preciso e mais silencioso.",
     evitaSe: "tens caracóis e secas com difusor: não é indicado para isso. É um secador de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no.",
     fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)" }
+  },
+  {
+    slug: "rowenta-blumia",
+    asin: "B0GSW2KHT2",
+    nome: "Rowenta Blumia",
+    categoria: "secadores",
+    guia: "alternativas-secador-dyson",
+    papel: "Leve, para o brushing de todos os dias",
+    porque: "O concentrador é estreito e prende com um íman: aponta o ar à madeixa enquanto a outra mão trabalha com a escova. O primeiro nível de temperatura fica nos 40 °C, para acabares com calma.",
+    factos: [
+      ["Potência", "1100 a 1300 W"],
+      ["Motor", "digital, sem escovas, 107 000 rpm"],
+      ["Ajustes", "2 velocidades e 3 temperaturas, com jato de ar frio"],
+      ["Acessórios", "concentrador magnético de 6 mm"],
+      ["Peso", "350 g, segundo a Rowenta"],
+      ["Voltagem", "220 a 240 V"],
+      ["Reparação", "a Rowenta anuncia 15 anos de reparabilidade"]
+    ],
+    compraSe: "secas o cabelo liso ou ondulado com escova quase todos os dias e um secador normal te cansa o braço.",
+    evitaSe: "usas difusor: este traz só o concentrador. Para caracóis, o [[babyliss-air-power-pro|BaByliss Air Power Pro]] ou o [[bellissima-ceramisonic|Bellissima Ceramisonic]].",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.rowenta.es/p/blumia-de-rowenta-secador-de-pelo-motor-digital-de-alta-velocidad-350-g-secado-rapido-compacto-rosa/1830009730" }
+  },
+  {
+    slug: "bellissima-ceramisonic",
+    asin: "B0GRWSNBVF",
+    nome: "Bellissima Ceramisonic 21014",
+    categoria: "secadores",
+    guia: "alternativas-secador-dyson",
+    papel: "Pequeno, com difusor e modo suave",
+    porque: "Traz concentrador e difusor, presos por íman, e um modo que alterna ar quente e frio para uma secagem mais delicada. Guarda o último ajuste que usaste: de manhã, é só ligar.",
+    factos: [
+      ["Potência", "1700 W"],
+      ["Motor", "digital, 110 000 rpm"],
+      ["Ajustes", "3 velocidades e 3 temperaturas, com jato de ar frio e modo Gentle Dry (ar quente e frio alternados)"],
+      ["Acessórios", "concentrador de 6 mm e difusor, magnéticos, e bolsa"],
+      ["Peso", "300 g, segundo a Bellissima"],
+      ["Filtro", "grelha de trás amovível, para limpar"]
+    ],
+    compraSe: "tanto secas liso como deixas os caracóis e queres um secador pequeno, que se lembre do teu ajuste.",
+    evitaSe: "queres só o essencial: o [[cecotec-drynova-3in1|Cecotec DryNova]] também traz difusor e concentrador e é mais simples de usar.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://es.bellissima.com/products/secador-digital-con-calor-suave-ceramisonic-r-21014" }
+  },
+  {
+    slug: "cecotec-dryglam-waves",
+    asin: "B0DYPJ9SHT",
+    nome: "Cecotec DryGlam Waves",
+    categoria: "secadores",
+    guia: "alternativas-secador-dyson",
+    papel: "Seca e, quando apetece, faz ondas",
+    porque: "É um secador com quatro cabeças: concentrador, difusor, uma escova para dar volume e um cilindro que enrola a madeixa com o ar. O ecrã mostra a temperatura e o aparelho lembra-se da última que escolheste.",
+    factos: [
+      ["Potência", "1600 W"],
+      ["Motor", "sem escovas (brushless), 110 000 rpm"],
+      ["Acessórios", "concentrador, difusor, cilindro para ondas (efeito Coanda) e escova"],
+      ["Ecrã", "digital, com memória da última temperatura e velocidade"],
+      ["Iões", "positivos e negativos, a que a Cecotec chama tecnologia de plasma"]
+    ],
+    compraSe: "queres um só aparelho para secar todos os dias e fazer ondas de vez em quando.",
+    evitaSe: "os caracóis são o teu penteado do dia a dia: traz um cilindro só. A [[cecotec-ceramiccare-14in1-airglisse|Cecotec CeramicCare 14 in1]] traz dois, um para cada lado.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://cecotec.es/es/secadores-de-pelo/dryglam-waves-champagne" }
+  },
+  {
+    slug: "babyliss-air-power-pro",
+    asin: "B0HGGDHMTQ",
+    nome: "BaByliss Air Power Pro",
+    categoria: "secadores",
+    guia: "alternativas-secador-dyson",
+    papel: "Para caracóis e para muito cabelo",
+    porque: "Traz um difusor grande, para caracóis e ondas, e dois concentradores: o largo para cabelo comprido e grosso, o estreito para a franja e os comprimentos curtos. Com 2,5 m de cabo, chegas à nuca sem ginástica.",
+    factos: [
+      ["Potência", "1700 W"],
+      ["Motor", "digital, de alta velocidade"],
+      ["Ajustes", "3 velocidades e 4 temperaturas"],
+      ["Acessórios", "difusor grande e 2 concentradores"],
+      ["Peso", "396 g, segundo a BaByliss"],
+      ["Cabo", "2,5 m"],
+      ["Filtro", "magnético, sai para limpar"]
+    ],
+    compraSe: "secas quase sempre com difusor, ou tens cabelo comprido e grosso e queres escolher o concentrador.",
+    evitaSe: "tens cabelo muito fino: a BaByliss diz que o ar é forte e aconselha começar pelos ajustes mais baixos. O [[rowenta-blumia|Rowenta Blumia]] é mais simples para isso.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.babyliss.com/uk-en/air-power-pro-D6555DU.html" }
+  },
+  {
+    slug: "ghd-speed",
+    asin: "B0GHSV4QGS",
+    nome: "ghd Speed",
+    categoria: "secadores",
+    guia: "alternativas-secador-dyson",
+    papel: "Gama alta, para volume na raiz",
+    porque: "Uma camada de ar frio envolve o ar quente. Segundo a ghd, é isso que deixa o corpo e o concentrador frescos ao toque: podes segurar o secador pelo corpo, como no cabeleireiro, e chegar mais perto da raiz.",
+    factos: [
+      ["Motor", "sem escovas, 118 000 rpm na velocidade máxima"],
+      ["Ar", "até 176 km/h, segundo a ghd"],
+      ["Ajustes", "4 temperaturas e jato de ar frio, com memória do último ajuste"],
+      ["Acessórios", "concentrador magnético; os outros vendem-se à parte"]
+    ],
+    compraSe: "fazes brushing quase todos os dias, gostas de volume na raiz e já estavas a pensar num secador de gama alta.",
+    evitaSe: "secas com difusor, que aqui se compra à parte, ou usas o secador uma ou duas vezes por semana: o [[rowenta-blumia|Rowenta Blumia]] chega para um bom brushing.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.ghdhair.com/ie/hair-dryers/ghd-speed-black-p-743" }
+  },
+  {
+    slug: "dyson-supersonic",
+    asin: "B0DT4XSTRW",
+    nome: "Dyson Supersonic, liso e ondulado",
+    categoria: "secadores",
+    guia: "alternativas-secador-dyson",
+    papel: "O original",
+    porque: "Esta edição traz três acessórios magnéticos para cabelo liso e ondulado: um concentrador fino, um para secar com suavidade e o Flyaway, que assenta os cabelos soltos no fim. A Dyson diz que mede a temperatura do ar mais de 40 vezes por segundo, para evitar calor a mais.",
+    factos: [
+      ["Potência", "1600 W"],
+      ["Motor", "digital Dyson V9, até 110 000 rpm"],
+      ["Ajustes", "3 velocidades e 4 ajustes de temperatura, incluindo ar frio"],
+      ["Acessórios", "concentrador fino, secagem suave e Flyaway"],
+      ["Peso", "650 g"],
+      ["Cabo", "2,62 m"],
+      ["Voltagem", "220 a 240 V"]
+    ],
+    compraSe: "é mesmo este que queres, secas o cabelo quase todos os dias e vais usar os acessórios.",
+    evitaSe: "procuras sobretudo um secador pequeno e rápido: há outros com a mesma ideia, do [[cecotec-drynova-3in1|Cecotec DryNova]] ao [[ghd-speed|ghd Speed]]. Se tens caracóis, procura a edição para cabelo encaracolado.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.dyson.pt/cuidado-do-cabelo/secador-de-cabelo/supersonic/liso-ondulado-azul-prussia-cobre" }
   },
   {
     slug: "revlon-uniqone-all-in-one",

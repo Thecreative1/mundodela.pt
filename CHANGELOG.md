@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Guia das alternativas ao secador Dyson
+
+- **Guia novo:** `revista/alternativas-secador-dyson/`, com seis alternativas e o Supersonic, o que contam os números das caixas, secar com menos calor, a diferença para o Airwrap, quando vale a pena o original e como limpar o filtro.
+- **Loja:** seis secadores novos em `loja/secadores/` (Rowenta Blumia, Bellissima Ceramisonic, Cecotec DryGlam Waves, BaByliss Air Power Pro, ghd Speed e Dyson Supersonic), ligados ao guia novo.
+- **Ligações:** os guias do secador e da escova secadora ligam ao guia novo.
+
 ## 30/12/2026 · Guia da escova secadora
 
 - **Guia novo:** `revista/melhor-escova-secadora/`, com seis escolhas (duas ovais, duas rotativas, uma para alisar e uma para cabelo curto), como usar, como limpar e o que o calor faz ao cabelo.

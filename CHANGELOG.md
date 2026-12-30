@@ -2,17 +2,21 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## Por publicar · Expansão de 30/12 (ramo local `direcao-b-3012`)
+
+- **Telemóvel:** um dedo desliza a página por cima do mapa e dois movem o mapa; lista de salões na própria página, 10 de cada vez; âncoras abaixo do cabeçalho; a pesquisa de salões mantém-se ao voltar atrás; o filtro de região escolhido fica à vista; botão do guia de prendas com destino depois do Natal.
+- **Tablet:** guias em duas colunas entre 641 e 860 px nas páginas de autora e na loja.
+- **Direção B:** a linguagem da revista em todo o site, refeita sobre o código atual. Fundo liso, cantos retos, filetes em vez de caixas, uma ação cheia por bloco, sem etiquetas nas aberturas (exceto nos perfis). Link da FAQ legível, título dos resultados, seis produtos em 3 + 3, rodapé no fundo nas páginas curtas.
+- **Diretório:** 126 salões e 19 cidades novas (468 salões em 72 cidades).
+- **Catálogo:** ghd Helios, ghd Bodyguard e Sally Hansen Miracle Gel Top Coat com fichas em stock vendidas pela Amazon.
+- **Revista:** cinco guias que nenhum outro recomendava passam a aparecer no «Continua a ler».
+- **Verificação:** o `check.js` recusa links para âncoras que não existem.
+
 ## 17/12/2026 · Guia da escova alisadora
 
 - **Guia novo:** `revista/melhor-escova-alisadora/` (Sofia Almeida), com 5 escovas vendidas pela Amazon (Rowenta Power Straight CF5820, Cecotec InstantCare Lisse IonTech, Remington Keratin Protect CB7480, ghd Glide+ e Glide+ Max) e a categoria da loja `escovas-alisadoras`. Sem ano no título.
 - O guia das escovas de cabelo passa a ligar a este guia quando fala de escovas alisadoras.
 - Gerado com `MANTER_DATAS=1`: só mudaram as datas do guia novo, da homepage, de `revista/`, de `loja/` e das páginas de autoras.
-
-## Por publicar · Direção B (ramo local `direcao-b`, para depois de 21/12)
-
-- **Direção B:** a linguagem da revista em todo o site. Fundo liso, cantos retos, filetes em vez de caixas, uma ação cheia por bloco, sem etiquetas nas aberturas (exceto nos perfis).
-- **Defeitos:** link da FAQ legível, título dos resultados, títulos dos artigos nas páginas de autora, seis produtos em 3 + 3, rodapé no fundo nas páginas curtas, espaços apertados.
-- Sem mudança em títulos, endereços, descrições e dados estruturados (comparadas as 474 páginas).
 
 ## 14/12/2026 · Pesquisa de salões e regras de design
 

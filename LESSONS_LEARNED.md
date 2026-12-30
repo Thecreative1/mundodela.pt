@@ -16,3 +16,7 @@ Erros que já custaram tempo ou confiança, e o que os impede de voltar. Uma li�
 | Corrigir pelo relatório de uma ferramenta | Alertas externos que eram de propósito | Confirmar no site publicado antes de mexer |
 | Fins de linha trocados | Página diferente no GitHub e neste computador (10/12) | Nunca `\r\n` nos dados; não converter ficheiros |
 | Horários do GitHub pouco fiáveis | 21 horas sem publicar (05/12) | Tentativa de hora a hora com decisão |
+| Ler horários em semana de feriado | O Google Maps mostra a semana corrente, com a véspera e o feriado alterados (08/12 e 30/12) | Só aceitar se quinta e sexta forem iguais aos outros dias; o resto fica sem horário e relê-se depois |
+| Tomar qualquer «cabeleireiro» por salão de mulheres | Uma barbearia integrada por ter a categoria certa no Maps (30/12, antes de publicar) | Ver `male`, `female` e `hairdresser` no OpenStreetMap (`trabalho/osm-antigos.js`) |
+| Testar só a 375 e a 1440 px | Página de autora com 12 800 px nos tablets e âncoras tapadas pelo cabeçalho (30/12) | Testes de `trabalho/movel/`: 13 larguras, gestos e todas as âncoras |
+| Listas que crescem com os dados | A lista de cidades no fim dos guias ganhou 500 px no telemóvel com o diretório maior (30/12) | Medir a altura dos blocos feitos de dados depois de cada alargamento |

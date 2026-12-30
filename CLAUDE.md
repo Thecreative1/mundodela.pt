@@ -86,6 +86,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Adicionar um salão (12/12):** página `adicionar-salao/` (noindex, mesmo Formspree `meakeywl`), com convites no diretório, nas cidades, na FAQ e no rodapé. Nada entra sozinho: confirmar sempre antes (regras dos dados do diretório).
 - **Mapa do diretório (12/12):** um só código para o hub e as cidades (`site/mapa-diretorio.js` e `.css`, dados nos `data-*` dos cartões, `dadosMapa` em `diretorio.js`). Cartão ameixa e dourado com o horário do momento, "Ver salão", "Ligar", "Como chegar" e setas para o salão mais próximo; no telemóvel encaixa no fundo do mapa. Desenho próprio, não copiado do site dos homens. Mosaicos filtrados para o creme da marca: não usar só `sepia`, que puxa para verde-azeitona.
 - **Guias no telemóvel primeiro (09/12):** no design, os guias vêm antes da homepage. "Resposta rápida" logo a seguir à foto.
+- **Cidades no fim dos guias de cabelo (30/12):** só as 12 com mais salões e «Todas as N cidades» (`MAX_CIDADES_GUIA` no build). As outras continuam ligadas na homepage e em `cabeleireiros/`: não tirar de lá.
 - **Homepage (09/12):** "Os guias mais lidos" logo a seguir ao topo (`MAIS_LIDOS` no build, rever a 21/12); Natal como acima.
 - **Template editorial e redesign da revista (02–03/12):** aberturas em papel claro, índice "Neste guia", cartões com número, "Compra / Evita", "Ver preço na Amazon.es" e ficha dobrada. CSS e JS próprios (`revista.css`, `revista.js`, `rv-`).
 - **Boutique na loja (02/12):** cartão `cartaoBoutique`, botão "Descobrir na Amazon.es", títulos "A Boutique Mundo Dela", "A Nossa Seleção", "Escolhas da Redação". `<title>`, menu e migalhas continuam "Loja".
@@ -109,7 +110,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 ## Por fazer
 
 - Sérum de vitamina C: teste e "lado a lado" (baixa prioridade; ver «Decisões em vigor»).
-- **Decisões pedidas a 30/12** (`radar/2026-12-30-expansao.md`): lista de cidades mais curta no fim dos guias, descrição da homepage, e os salões Talento (Porto) e Zé Nunes (Setúbal), marcados só para homens no OpenStreetMap.
+- **Decisões pedidas a 30/12** (`radar/2026-12-30-expansao.md`): descrição da homepage, e os salões Talento (Porto) e Zé Nunes (Setúbal), marcados só para homens no OpenStreetMap.
 - **Stock a vigiar (30/12):** Rowenta Power Straight CF582L (a Amazon é o vendedor, mas a API não diz se há stock) e o top coat da Sally Hansen, que esgotou duas vezes em dezembro. O ISDIN K-Ox, vendido por um revendedor, fica: o utilizador não quis a troca.
 - **Relatório semanal** (`scripts/relatorio-semanal.js`, feito a 10/12): falta o utilizador criar as duas chaves (conta de serviço da Google Cloud com a Search Console API, adicionada como utilizador restrito da propriedade; chave da API do GoatCounter) e pô-las em `trabalho/credenciais/`. Depois: primeiro relatório real e agendar para as segundas.
 - Logótipo e identidade visual definitivos (os de 27–29/11 são provisórios).

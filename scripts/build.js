@@ -809,6 +809,11 @@ for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
 // e cada página de cidade lista os guias de cabelo. Só links; os guias de prendas (fimLoja) ficam de fora.
 const GUIAS_CABELO = ARTIGOS.filter((a) => temaDe(a) === "cabelo" && !a.fimLoja && !a.editorial);
 const CIDADES_CAB = paginasDir.cabeleireiro;
+// 30/12 (aprovado pelo utilizador): com 84 cidades, a lista ocupava 1942 px no telemóvel. Ficam as 12 com mais salões,
+// pela ordem do diretório, e a ligação para todas. As outras continuam ligadas na homepage e em `cabeleireiros/`.
+const MAX_CIDADES_GUIA = 12;
+const CIDADES_GUIA = Object.keys(CIDADES_CAB).map((n, i) => [n, CIDADES_CAB[n].length, i])
+  .sort((a, b) => b[1] - a[1] || a[2] - b[2]).slice(0, MAX_CIDADES_GUIA).sort((a, b) => a[2] - b[2]).map((x) => x[0]);
 function cabeleireirosHtml(a) {
   if (!GUIAS_CABELO.includes(a)) return "";
   const nomes = Object.keys(CIDADES_CAB);
@@ -817,7 +822,7 @@ function cabeleireirosHtml(a) {
   return `  <aside class="m-also m-also--dir" aria-labelledby="encontra-cabeleireiro">
     <h2 id="encontra-cabeleireiro">Encontra um cabeleireiro</h2>
     <p>Para o corte, a cor ou o que não se resolve em casa: ${total} salões em ${nomes.length} cidades, confirmados um a um, com morada e mapa.</p>
-    <div class="m-also-links">${nomes.map((n) => `<a href="../../${DIR.DIRETORIO.cabeleireiro.pasta}/${DIR.CIDADES[n].slug}/">${esc(n)} <span>${CIDADES_CAB[n].length}</span></a>`).join("")}</div>
+    <div class="m-also-links">${CIDADES_GUIA.map((n) => `<a href="../../${DIR.DIRETORIO.cabeleireiro.pasta}/${DIR.CIDADES[n].slug}/">${esc(n)} <span>${CIDADES_CAB[n].length}</span></a>`).join("")}${nomes.length > CIDADES_GUIA.length ? `<a href="../../${DIR.DIRETORIO.cabeleireiro.pasta}/">Todas as ${nomes.length} cidades</a>` : ""}</div>
   </aside>
 `;
 }

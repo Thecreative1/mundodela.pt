@@ -2,6 +2,10 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Lista de cidades mais curta nos guias
+
+- **Guias de cabelo (14):** «Encontra um cabeleireiro» mostra as 12 cidades com mais salões e uma ligação para todas, em vez das 84. No telemóvel, o bloco passa de 2104 para 454 px.
+
 ## 30/12/2026 · Guia da Kérastase
 
 - **Revista:** guia novo, `revista/kerastase-qual-escolher/`: que linha serve a cada cabelo, qual é a máscara certa, óleo ou sérum, e quando a queda pede um médico.

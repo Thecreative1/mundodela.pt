@@ -2,6 +2,10 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Descrição da homepage para o Google
+
+- **Homepage:** a descrição passa de 1046 para 152 caracteres. Diz «84 cidades de Portugal» em vez de as enumerar.
+
 ## 30/12/2026 · Dois salões retirados e frase nova na homepage
 
 - **Diretório:** saíram dois salões só para homens, um no Porto e outro em Setúbal. Ficam 556 em 84 cidades.

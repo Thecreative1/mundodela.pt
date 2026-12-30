@@ -1222,7 +1222,7 @@ write("index.html", page({
   path: "",
   page: "home",
   title: "Mundo Dela: cabeleireiros e guias de cabelo, unhas e pele",
-  description: `${noDiretorio.length} cabeleireiros confirmados um a um em ${listaPt(nomesCidades)}, e guias práticos de ${listaPt(porTema(ARTIGOS).map(([t]) => TEMAS[t].nome.toLowerCase()))}.`,
+  description: `Encontra o teu cabeleireiro em ${nomesCidades.length} cidades de Portugal, com morada e mapa. Guias de ${listaPt(temasHome)} para escolheres os produtos certos.`, // 30/12: enumerava as cidades (1046 caracteres)
   jsonLd: [{ "@context": "https://schema.org", "@type": "WebSite", name: CONFIG.SITE_NAME, alternateName: ["MundoDela.pt", "mundodela.pt"], url: CONFIG.SITE_URL, inLanguage: "pt-PT" }],
   main: `<section class="m-home-hero" aria-labelledby="m-hero-title">
   <div class="container m-home-hero-grid">

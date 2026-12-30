@@ -14,15 +14,16 @@ module.exports = {
   relacionados: ["melhor-protetor-termico", "melhor-escova-de-cabelo", "alternativas-dyson-airwrap"],
   tema: "cabelo",
   destaque: true, // o guia em destaque na homepage
-  titulo: "Os 7 melhores secadores de cabelo: leves, potentes e com difusor",
-  description: "Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.",
+  titulo: "Os 7 melhores secadores de cabelo de 2027: leves, potentes e com difusor",
+  description: "Os 7 melhores secadores de cabelo na Amazon.es: leves a partir de 320 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.",
   h1: "Os 7 melhores secadores de cabelo: qual é o certo para ti?",
   migalha: "Secador de cabelo",
   botaoHome: "Ler o guia: os 7 melhores secadores",
   eyebrow: "Guia de compra · Aparelhos",
   lead: "Não há um secador melhor para toda a gente: há o que serve o teu cabelo e a forma como o secas. Escolhemos a dedo sete secadores, um para cada situação, com o que cada um faz bem e onde fica aquém. A seguir, o que olhar (potência, iões, difusor, motor) e as respostas às dúvidas que mais se pesquisam.",
   publicado: "2026-11-27",
-  modificado: "2026-12-07",
+  modificado: "2026-12-30", // 30/12: o Taurus Studio Glow 1500 no lugar do Remington D1500, esgotado
+  confirmado: "2026-12-30",
   leitura: "10 min",
   capa: {
     src: "imagens/revista/secador-escova-redonda.jpg",
@@ -38,7 +39,7 @@ module.exports = {
     "remington-professional-one",
     "ghd-helios",
     "cecotec-drynova-3in1",
-    "remington-secador-viagem-d1500"
+    "taurus-studio-glow-1500"
   ],
   respostaRapida: [
     ["Queres um para tudo, com difusor", "cecotec-bamba-ionicare-5200-aura"],
@@ -47,7 +48,7 @@ module.exports = {
     ["Tens caracóis e queres afinar o calor", "remington-professional-one"],
     ["Secas liso com escova e queres silêncio", "ghd-helios"],
     ["Queres leve e rápido, \"tipo Dyson\"", "cecotec-drynova-3in1"],
-    ["Vais viajar ou levar para o ginásio", "remington-secador-viagem-d1500"]
+    ["Vais viajar ou levar para o ginásio", "taurus-studio-glow-1500"]
   ],
   // Teste de 2 perguntas (03/12, pedido do utilizador, como no guia do óleo). Cada resposta sai do que o guia já
   // diz: "Compra este se" / "Evita este se", factos da ficha e as secções (difusor, watts, viagem). A primeira
@@ -72,11 +73,11 @@ module.exports = {
       ] }
     ],
     regras: [
-      // Viagem: o D1500; com muito cabelo, o aviso do "Evita este se" dele.
-      { se: { quero: "viagem", cabelo: "comprido" }, produto: "remington-secador-viagem-d1500",
-        porque: "Para a mala e o ginásio é este: dobra-se, pesa 0,43 kg e tem dupla voltagem para usares fora da Europa. Como secador único para cabelo comprido e grosso fica curto; em casa, o [[remington-proluxe|PROluxe]] faz mais sentido." },
-      { se: { quero: "viagem" }, produto: "remington-secador-viagem-d1500",
-        porque: "Dobra-se, quase não pesa (0,43 kg) e tem dupla voltagem para usares fora da Europa. Mesmo pequeno, traz difusor e concentrador." },
+      // Viagem: o Studio Glow; com muito cabelo, o aviso do "Evita este se" dele.
+      { se: { quero: "viagem", cabelo: "comprido" }, produto: "taurus-studio-glow-1500",
+        porque: "Para a mala e o ginásio é este: dobra-se, pesa 320 g segundo a Taurus e tem dupla voltagem para usares fora da Europa. Como secador único para cabelo comprido e grosso fica curto; em casa, o [[remington-proluxe|PROluxe]] faz mais sentido." },
+      { se: { quero: "viagem" }, produto: "taurus-studio-glow-1500",
+        porque: "Dobra-se, pesa 320 g segundo a Taurus e tem dupla voltagem para usares fora da Europa. Mesmo pequeno, traz difusor e concentrador." },
       // Brushing com escova redonda: o ghd Helios (o "Evita este se" dele é só para quem seca com difusor).
       { se: { quero: "escova" }, produto: "ghd-helios",
         porque: "Ar concentrado para trabalhar madeixa a madeixa com a escova redonda, num secador de marca profissional que a ghd diz ser mais silencioso. É de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no." },
@@ -103,7 +104,7 @@ module.exports = {
     ]
   },
   // Lado a lado (03/12): "Difusor na caixa" sai dos acessórios da ficha; nas outras colunas, um ponto é o nosso
-  // A coluna de leveza usa o DryNova Berry e o D1500. Potência da ficha.
+  // A coluna de leveza usa o DryNova Berry e o Studio Glow. Potência da ficha.
   comparar: {
     titulo: "Os sete lado a lado",
     intro: "O que vem na caixa e para que cabelo escolhemos cada secador. Toca no nome para ver a ficha.",
@@ -116,7 +117,7 @@ module.exports = {
       "remington-professional-one": ["difusor", "caracois"],
       "ghd-helios": ["liso"],
       "cecotec-drynova-3in1": ["difusor", "leve"],
-      "remington-secador-viagem-d1500": ["difusor", "leve"]
+      "taurus-studio-glow-1500": ["difusor", "leve"]
     },
     medida: { chave: "Potência", unidade: "W", fonte: "Potência da página de cada secador na Amazon.es" },
     nota: "O difusor é o que vem na caixa, segundo a marca; nas outras colunas, um ponto quer dizer que é para isso que o escolhemos. Mais watts não quer dizer secar melhor: o DryNova, de alta velocidade, aposta no ar e não no calor."
@@ -150,7 +151,7 @@ module.exports = {
 <p>Se a meio da secagem já mudas o secador de mão, começa pelo peso. Vê se a ficha inclui o cabo e os acessórios, sobretudo se costumas secar com difusor. Se puderes experimentar o aparelho numa loja, pega nele como quando secas a nuca. Aí percebes se a pega te assenta bem e se chegas aos botões sem trocar de mão.</p>
 <ul>
 <li><strong>Para usar em casa com acessórios:</strong> o [[cecotec-drynova-3in1|Cecotec DryNova 3in1 Berry]] tem <strong>430 g e 1600 W</strong> segundo a Cecotec. Traz difusor, concentrador e um acessório para dar volume à raiz.</li>
-<li><strong>Para guardar numa mala pequena:</strong> o [[remington-secador-viagem-d1500|Remington D1500]] tem <strong>2000 W</strong> e pega dobrável. Tem duas posições que combinam temperatura e velocidade. Vale a pena ter isso em conta se gostas de ajustar as duas separadamente.</li>
+<li><strong>Para guardar numa mala pequena:</strong> o [[taurus-studio-glow-1500|Taurus Studio Glow 1500]] tem <strong>320 g e 1400 W</strong> segundo a Taurus, e a pega dobra-se. A temperatura e a velocidade mudam no mesmo botão. Vale a pena ter isso em conta se gostas de ajustar as duas separadamente.</li>
 <li><strong>Para ajustar o calor e a velocidade separadamente:</strong> o [[remington-ionic-dry-2200|Remington Ionic Dry D3198]] tem <strong>2200 W</strong>, três temperaturas e duas velocidades. Se a leveza decidir a compra, confirma o peso na ficha da loja.</li>
 </ul>`
     },
@@ -158,7 +159,7 @@ module.exports = {
       id: "difusor-caracois",
       titulo: "Com difusor: para caracóis e ondas",
       html: `
-<p>O difusor é a peça larga, com "dedos", que se encaixa na ponta. Espalha o ar em vez de o concentrar, por isso seca os caracóis sem os desfazer e dá volume na raiz. Seis dos sete secadores desta lista trazem difusor na caixa (o [[remington-secador-viagem-d1500|de viagem]], um mais pequeno); o [[ghd-helios|ghd Helios]] não é indicado para secar com difusor. Para caracóis, o [[remington-professional-one|Remington Professional ONE]] é o que dá mais opções: traz dois difusores diferentes.</p>
+<p>O difusor é a peça larga, com "dedos", que se encaixa na ponta. Espalha o ar em vez de o concentrar, por isso seca os caracóis sem os desfazer e dá volume na raiz. Seis dos sete secadores desta lista trazem difusor na caixa, incluindo o [[taurus-studio-glow-1500|de viagem]]; o [[ghd-helios|ghd Helios]] não é indicado para secar com difusor. Para caracóis, o [[remington-professional-one|Remington Professional ONE]] é o que dá mais opções: traz dois difusores diferentes.</p>
 <p>Para usar: velocidade baixa, temperatura média, e aproxima o difusor da cabeça pousando os caracóis lá dentro em vez de mexeres no cabelo. Termina com ar frio.</p>`
     },
     {
@@ -178,7 +179,7 @@ module.exports = {
       id: "viagem",
       titulo: "Secador de viagem",
       html: `
-<p>Procura três coisas: <strong>pega dobrável</strong>, <strong>pouco peso</strong> e <strong>dupla voltagem</strong> se vais sair da Europa (nos Estados Unidos e no Canadá, por exemplo, a corrente é diferente). O [[remington-secador-viagem-d1500|Remington D1500]] tem as três.</p>
+<p>Procura três coisas: <strong>pega dobrável</strong>, <strong>pouco peso</strong> e <strong>dupla voltagem</strong> se vais sair da Europa (nos Estados Unidos e no Canadá, por exemplo, a corrente é diferente). O [[taurus-studio-glow-1500|Taurus Studio Glow 1500]] tem as três. A voltagem muda-se à mão, num seletor: põe-no na posição certa antes de o ligares à tomada e volta a mudá-lo quando chegares a casa.</p>
 <p>Na mala de mão, os secadores com fio podem, regra geral, ir na cabine, mas cada companhia aérea tem as suas regras: confirma antes de voar. Os secadores sem fio, com bateria de lítio, têm regras próprias.</p>`
     },
     {
@@ -204,7 +205,7 @@ module.exports = {
     }
   ],
   faq: [
-    ["Quantos watts deve ter um bom secador de cabelo?", "Neste guia há modelos de 1600 a 2400 W. Os watts indicam a potência elétrica. Para escolheres, compara também os ajustes de temperatura e velocidade, o acessório que vais usar e o peso que vais segurar."],
+    ["Quantos watts deve ter um bom secador de cabelo?", "Neste guia há modelos de 1400 a 2400 W. Os watts indicam a potência elétrica. Para escolheres, compara também os ajustes de temperatura e velocidade, o acessório que vais usar e o peso que vais segurar."],
     ["Um secador iónico é bom?", "As marcas dizem que os iões reduzem o frizz e dão brilho. Hoje quase todos os secadores são iónicos, por isso conta mais a potência, os ajustes de temperatura e velocidade e os acessórios do que o facto de ser iónico."],
     ["Para que serve o difusor do secador?", "Espalha o ar em vez de o concentrar. Serve para secar caracóis e ondas sem os desfazer e para dar volume na raiz. Usa-se com velocidade baixa e temperatura média."],
     ["Faz mal secar o cabelo com secador todos os dias?", "O calor em excesso estraga o cabelo. Se secas todos os dias, tira primeiro o excesso de água com a toalha, usa a temperatura média, mantém o secador afastado e em movimento e termina com ar frio."],

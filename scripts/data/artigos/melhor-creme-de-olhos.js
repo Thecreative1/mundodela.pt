@@ -17,7 +17,8 @@ module.exports = {
   eyebrow: "Guia de compra · Pele",
   lead: "A pele à volta dos olhos é a mais fina do rosto, e é a primeira a contar uma noite mal dormida. Um bom creme de olhos hidrata, descongestiona e suaviza; não apaga uma olheira de família nem um papo que sempre lá esteve. Explicamos a diferença, como escolher pelo que te preocupa e seis cremes e séruns, do mais simples ao mais completo.",
   publicado: "2026-12-02",
-  modificado: "2026-12-02",
+  modificado: "2026-12-30", // 30/12: ficha nova do Eucerin (SPF 20); a anterior só tinha revendedor
+  confirmado: "2026-12-02", // sem data nova: a 30/12 o ISDIN K-Ox estava com um revendedor
   leitura: "8 min",
   capa: {
     src: "imagens/revista/olheira-luz-quente.jpg",

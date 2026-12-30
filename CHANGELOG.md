@@ -2,6 +2,11 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Três produtos trocados
+
+- **Secador de viagem:** Taurus Studio Glow 1500 no lugar do Remington D1500, esgotado, em todo o guia (escolhas, resposta rápida, teste, «lado a lado», secções e FAQ) e na loja. O guia passa a «de 2027» e a descrição a «leves a partir de 320 g».
+- **Sérum de vitamina C da La Roche-Posay e creme de olhos da Eucerin:** fichas vendidas pela Amazon, com os factos que as marcas publicam hoje.
+
 ## 30/12/2026 · Ano nos títulos dos guias
 
 - «de 2027» em seis guias (escova, máscara, óleo, prancha, protetor solar, retinol), com as escolhas confirmadas a 30/12; sem ano nos outros sete. Só muda o `<title>`: endereços, títulos das páginas e datas ficam iguais.

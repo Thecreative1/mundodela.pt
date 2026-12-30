@@ -144,23 +144,27 @@ module.exports = [
     fonte: { data: "2026-11-27", vendedor: "Amazon" }
   },
   {
-    slug: "remington-secador-viagem-d1500",
-    asin: "B01N39SZ87",
-    nome: "Remington secador de viagem compacto (D1500)",
+    // 30/12: no lugar do Remington D1500 (esgotado). Factos de taurus-home.com/pt-pt e do manual da marca, que
+    // mostra o concentrador e o difusor, o seletor único de velocidade e temperatura e o de voltagem.
+    slug: "taurus-studio-glow-1500",
+    asin: "B0C82YH3DH",
+    nome: "Taurus Studio Glow 1500",
     categoria: "secadores",
     papel: "Para a mala e o ginásio",
-    porque: "Dobra-se e quase não pesa: cabe no saco do ginásio ou na mala de viagem e funciona fora da Europa. Mesmo pequeno, traz difusor e concentrador.",
+    porque: "Dobra-se e pesa 320 g, segundo a Taurus: cabe no saco do ginásio ou na mala de viagem e funciona fora da Europa. Mesmo pequeno, traz difusor e concentrador.",
     factos: [
-      ["Potência", "2000 W"],
-      ["Peso", "0,43 kg"],
-      ["Pega", "dobrável"],
-      ["Voltagem", "dupla (120 V e 220–240 V), para usar fora da Europa"],
-      ["Acessórios", "difusor compacto e concentrador"],
+      ["Potência", "1400 W"],
+      ["Motor", "DC"],
+      ["Peso", "320 g, segundo a Taurus"],
+      ["Tamanho", "15,3 × 6,3 × 20 cm, com pega dobrável"],
+      ["Voltagem", "dupla (110–240 V), num seletor que se muda à mão"],
+      ["Ajustes", "2 velocidades; a temperatura muda no mesmo botão"],
+      ["Acessórios", "difusor e concentrador"],
       ["Cabo", "1,8 m, com argola para pendurar"]
     ],
     compraSe: "viajas muito, vais ao ginásio ou tens pouco espaço na casa de banho e queres um segundo secador.",
-    evitaSe: "vai ser o teu único secador e tens cabelo comprido e grosso: é pequeno de propósito e tem poucos ajustes.",
-    fonte: { data: "2026-11-27", vendedor: "Amazon" }
+    evitaSe: "vai ser o teu único secador e tens cabelo comprido e grosso: é pequeno de propósito, com 1400 W. Para isso, o [[remington-proluxe|Remington PROluxe]], de 2400 W.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://taurus-home.com/pt-pt/products/studio-glow-1500" }
   },
   {
     slug: "remington-ionic-dry-2200",
@@ -1480,21 +1484,23 @@ module.exports = [
   },
   {
     slug: "eucerin-hyaluron-filler-elasticity-olhos",
-    asin: "B0812B24TR",
-    nome: "Eucerin Hyaluron-Filler + Elasticity contorno de olhos",
+    asin: "B0HC3NJWJY",
+    nome: "Eucerin Hyaluron-Filler + Elasticity contorno de olhos SPF 20",
     categoria: "contorno-de-olhos",
     papel: "Para rugas e firmeza, depois dos 50",
-    porque: "Um creme de olhos antienvelhecimento com ácido hialurónico, que a Eucerin apresenta para rugas profundas e para a perda de firmeza. Sem perfume e testado em quem usa lentes de contacto.",
+    porque: "Um creme de olhos antienvelhecimento com ácido hialurónico, que a Eucerin apresenta para rugas profundas e para a perda de firmeza. Não tem perfume e a marca indica-o também para quem usa lentes de contacto.",
     factos: [
-      ["Ingredientes", "ácido hialurónico, segundo a Eucerin"],
-      ["Para", "rugas profundas, linhas finas, firmeza e olheiras, segundo a marca"],
-      ["Pele", "todos os tipos, incluindo sensível; sem fragrância"],
+      ["Ingredientes", "ácido hialurónico de alto e baixo peso molecular e Arctiina, segundo a Eucerin"],
+      ["Para", "rugas profundas, elasticidade e olheiras, segundo a marca"],
+      ["Proteção", "SPF 20 e filtro UVA; de manhã, junta-lhe o protetor solar do rosto"],
+      ["Pele", "madura; sem perfume e não comedogénico, segundo a marca"],
       ["Testes", "dermatológico e oftalmológico; adequado a quem usa lentes de contacto, segundo a marca"],
+      ["Quando", "de dia e de noite, segundo a marca"],
       ["Volume", "15 ml"]
     ],
     compraSe: "passaste os 50, as rugas à volta dos olhos estão mais marcadas e queres um creme que trate também a firmeza.",
     evitaSe: "tens 20 e poucos anos e só queres hidratar: é mais do que precisas; o [[cerave-creme-reparador-olhos|CeraVe reparador]] chega.",
-    fonte: { data: "2026-12-02", vendedor: "Amazon" }
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.eucerin.pt/produtos/hyaluron-filler-elasticity/eye-care" }
   },
   {
     slug: "cerave-skin-renewing-olhos",
@@ -1569,21 +1575,22 @@ module.exports = [
   },
   {
     slug: "la-roche-posay-serum-vitamina-c",
-    asin: "B07PM79MSC",
-    nome: "La Roche-Posay Pure Vitamin C12 sérum antioxidante",
+    asin: "B0DHS9NX45",
+    nome: "La Roche-Posay Pure Vitamin C12 sérum antirrugas iluminador",
     categoria: "serum-vitamina-c",
-    papel: "Para peles maduras",
-    porque: "Para quando as linhas de expressão já se notam e a pele perdeu viço: usa-se de manhã ou à noite, no rosto, no pescoço e no decote.",
+    papel: "Vitamina C pura, para rugas e luz",
+    porque: "Para quando as rugas já se notam e a pele perdeu viço: duas a três gotas de manhã, no rosto, no pescoço e no decote.",
     factos: [
+      ["Concentração", "12% de vitamina C pura, segundo a La Roche-Posay"],
+      ["Também com", "ácido salicílico e neurosensina, segundo a marca"],
       ["Volume", "30 ml"],
-      ["Com", "vitamina C pura e ácido salicílico, segundo a La Roche-Posay"],
-      ["Para", "peles maduras, segundo a marca"],
-      ["O que a marca diz", "ilumina, suaviza as linhas de expressão e melhora a textura e o tom"],
-      ["Como se usa", "3 ou 4 gotas, de manhã ou à noite, no rosto, pescoço e decote, longe dos olhos"]
+      ["O que a marca diz", "corrige as rugas, dá luminosidade e uniformiza o tom"],
+      ["Para", "todos os tipos de pele, incluindo a sensível, segundo a marca"],
+      ["Como se usa", "2 a 3 gotas de manhã, no rosto, pescoço e decote limpos, antes do creme"]
     ],
-    compraSe: "tens pele madura e procuras um sérum de vitamina C de marca de farmácia, para usar também no pescoço e no decote.",
-    evitaSe: "tens pele jovem e o que procuras é sobretudo atenuar manchas: a [[garnier-vitamina-c-serum-antimanchas|Garnier]] é apresentada para isso.",
-    fonte: { data: "2026-12-05", vendedor: "Amazon" }
+    compraSe: "queres tratar as rugas e a falta de luz com o mesmo sérum, de uma marca de farmácia, e usá-lo também no pescoço e no decote.",
+    evitaSe: "o que procuras é sobretudo atenuar manchas: a [[garnier-vitamina-c-serum-antimanchas|Garnier]] é apresentada para isso.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.laroche-posay.es/vitamin-c/pure-vitamin-c12-serum" }
   },
   {
     slug: "cerave-skin-renewing-serum-vitamina-c",

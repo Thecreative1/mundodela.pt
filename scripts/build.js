@@ -363,7 +363,7 @@ function cartaoEscolha(p, nivelTitulo, opts = {}) {
 // o botão da Amazon, discreto, e a análise (Ideal para ti se… / O que deves considerar) com a ficha técnica dobrada.
 // A marca sai do início do nome (MARCAS: as compostas primeiro); um produto de uma marca nova faz falhar o build.
 const MARCAS = ["L'Oréal Paris", "L'Oréal Professionnel", "Revlon Professional", "Wella Professionals", "La Roche-Posay", "The Ordinary",
-  "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "ghd", "Redken", "BaByliss", "Shark",
+  "Tangle Teezer", "Olivia Garden", "Sally Hansen", "Pantene", "d'Alba", "Remington", "Cecotec", "Taurus", "ghd", "Redken", "BaByliss", "Shark",
   "Revlon", "Olaplex", "Kérastase", "OGX", "Moroccanoil", "Ziaja", "Rowenta", "Essie", "OPI", "Rimmel", "Olay", "CeraVe", "Beter",
   "Neutrogena", "ISDIN", "Eucerin", "Anua", "COSRX", "SKIN1004", "Garnier", "Babaria", "Maybelline", "H&S", "Vichy", "Sebamed", "Nivea", "Elizabeth Arden",
   "Catrice", "Essence", "NYX Professional Makeup", "Urban Decay", "Revolution Beauty", "KIKO Milano", "Wet n Wild", "e.l.f."].sort((a, b) => b.length - a.length);

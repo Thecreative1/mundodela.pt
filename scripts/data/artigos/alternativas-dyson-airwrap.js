@@ -82,7 +82,7 @@ module.exports = {
       { se: { quero: "volume", cabelo: "curto" }, produto: "babyliss-smooth-finish-1200",
         porque: "Para cabelo curto, escovas pequenas: esta traz de 20 e de 25 mm, além de uma térmica de 38 mm para dar volume, e 3 níveis de calor. A escova oval da [[revlon-salon-one-step|Revlon]] é grande para cabelo curto." },
       { se: { quero: "volume", cabelo: "medio" }, produto: "revlon-salon-one-step",
-        porque: "A escova oval que seca e dá volume num só passo, num brushing liso. Se preferes um aparelho leve, a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] pesa 426 g e traz quatro escovas de tamanhos diferentes." },
+        porque: "A escova oval que seca e dá volume num só passo, num brushing liso. Se preferes um aparelho leve, a [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] pesa 426 g e traz três escovas de tamanhos diferentes e um acessório para alisar." },
       { se: { quero: "volume" }, produto: "revlon-salon-one-step",
         porque: "Cabelo comprido e grosso pede uma escova grande, como esta oval: seca e dá volume num só passo, num brushing liso. Esta edição traz uma bolsa para a guardares." }
     ]

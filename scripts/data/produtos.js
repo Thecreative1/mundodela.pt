@@ -431,7 +431,7 @@ module.exports = [
     nome: "BaByliss Smooth Finish 1200",
     categoria: "escovas-secadoras",
     papel: "Brushing fácil, cabelo curto a médio",
-    porque: "Seca e dá forma ao mesmo tempo, com quatro escovas de tamanhos diferentes, da mais larga para volume à mais fina para cabelo curto. Leve e fácil de usar.",
+    porque: "Seca e dá forma ao mesmo tempo, com três escovas, da mais larga para volume à mais fina para cabelo curto, e um acessório para alisar. Leve e fácil de usar.",
     factos: [
       ["Potência", "1200 W"],
       ["Escovas", "térmica de 38 mm (volume), de 25 mm e de 20 mm (cabelo curto), e acessório para alisar"],

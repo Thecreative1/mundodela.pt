@@ -55,6 +55,7 @@ const CIDADES = {
   "Ovar": { slug: "ovar", centro: [40.859, -8.625], raioKm: 10, cp: ["388"], em: "em Ovar", distrito: "Aveiro", regiao: "Centro" },
   "São João da Madeira": { slug: "sao-joao-da-madeira", centro: [40.895, -8.491], raioKm: 10, cp: ["370"], em: "em São João da Madeira", distrito: "Aveiro", regiao: "Norte" },
   "Lousã": { slug: "lousa", centro: [40.112, -8.247], raioKm: 10, cp: ["320"], em: "na Lousã", distrito: "Coimbra", regiao: "Centro" },
+  "Santa Maria da Feira": { slug: "santa-maria-da-feira", centro: [40.925, -8.543], raioKm: 10, cp: ["452"], em: "em Santa Maria da Feira", distrito: "Aveiro", regiao: "Norte" },
   "Covilhã": { slug: "covilha", centro: [40.281, -7.505], raioKm: 10, cp: ["620"], em: "na Covilhã", distrito: "Castelo Branco", regiao: "Centro" },
   "Tomar": { slug: "tomar", centro: [39.604, -8.415], raioKm: 10, cp: ["230"], em: "em Tomar", distrito: "Santarém", regiao: "Centro" },
   "Chaves": { slug: "chaves", centro: [41.740, -7.471], raioKm: 10, cp: ["540"], em: "em Chaves", distrito: "Vila Real", regiao: "Norte" },

@@ -12638,34 +12638,6 @@ module.exports = [
     "mostrar_no_mapa": true
   },
   {
-    "nome": "Victor Zeca Studio",
-    "slug": "victor-zeca-studio-sao-joao-da-madeira",
-    "city": "São João da Madeira",
-    "zone": null,
-    "morada": "Rua Durbalino Laranjeira 73, piso 0, 3700-240 São João da Madeira",
-    "codigo_postal": "3700-240",
-    "telefone": "+351 926 568 380",
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "coords": [
-      40.8983323,
-      -8.4929666
-    ],
-    "horario": "Seg 13h-20h; Ter-Sex 9h-20h; Sáb 9h-17h",
-    "horario_fonte": {
-      "nome": "Google Maps",
-      "data": "2026-12-30"
-    },
-    "fontes": [
-      "Google Maps (confirmado a 2026-12-30)",
-      "OpenStreetMap node/12908235108"
-    ],
-    "ultima_validacao": "2026-12-30",
-    "status": "confirmado",
-    "mostrar_no_mapa": true
-  },
-  {
     "nome": "Esmeralda Cabeleireiros",
     "slug": "esmeralda-cabeleireiros-lousa",
     "city": "Lousã",
@@ -12736,6 +12708,388 @@ module.exports = [
     "fontes": [
       "Google Maps (confirmado a 2026-12-30)",
       "Opendi (telefone), consultado a 2026-12-30"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Feira Hair Spot by Teresa Mendes",
+    "slug": "feira-hair-spot-by-teresa-mendes-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Avenida 5 de Outubro 117, loja 36B, 4520-162 Santa Maria da Feira",
+    "codigo_postal": "4520-162",
+    "telefone": "+351 930 667 278",
+    "website": "http://www.feirahairspot.pt/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9397621,
+      -8.5389347
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 8h-19h; Dom 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/11267692232",
+      "site do salão (telefone), consultado a 2026-12-30"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cristian Cabeleireiros",
+    "slug": "cristian-cabeleireiros-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Antero Andrade e Silva 68, 4520-296 Santa Maria da Feira",
+    "codigo_postal": "4520-296",
+    "telefone": "+351 918 940 944",
+    "website": "http://cristian-cabeleireiros.com/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9290684,
+      -8.555402
+    ],
+    "horario": "Ter-Sáb 9h-13h e 14h30-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/11345939828",
+      "site do salão (telefone), consultado a 2026-12-30"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Hairstories",
+    "slug": "hairstories-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Dr. António Ferreira Soares 33, 4520-161 Santa Maria da Feira",
+    "codigo_postal": "4520-161",
+    "telefone": "+351 256 045 410",
+    "website": null,
+    "instagram": "https://www.instagram.com/hairstorieshair/",
+    "facebook": null,
+    "coords": [
+      40.926288,
+      -8.5442297
+    ],
+    "horario": "Ter-Sex 10h-19h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/5856769736"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Bibiana Ribeiro Hairstylist",
+    "slug": "bibiana-ribeiro-hairstylist-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua António Martins Soares Leite 30, fração J, 4520-150 Santa Maria da Feira",
+    "codigo_postal": "4520-150",
+    "telefone": "+351 913 884 324",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9411952,
+      -8.5364123
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/10892825746"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Beauty Vibes by Lu",
+    "slug": "beauty-vibes-by-lu-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Amigos da Feira 31, 4520-280 Santa Maria da Feira",
+    "codigo_postal": "4520-280",
+    "telefone": "+351 916 987 731",
+    "website": "https://www.beautyvibesbylu.pt/",
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9291258,
+      -8.5554538
+    ],
+    "horario": "Ter-Sex 9h-18h; Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "site do salão (telefone e morada), consultado a 2026-12-30"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Cátia Coval Cabeleireiros",
+    "slug": "catia-coval-cabeleireiros-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Comendador Sá Couto 108B, 4520-192 Santa Maria da Feira",
+    "codigo_postal": "4520-192",
+    "telefone": "+351 919 284 422",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9256483,
+      -8.5486372
+    ],
+    "horario": "Seg 9h30-18h; Qua-Sex 9h30-18h; Sáb 9h-13h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/10834371314"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Vanessa Tavares Cabeleireiros",
+    "slug": "vanessa-tavares-cabeleireiros-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Bispo Dom Florentino Andrade e Silva, 4520-176 Santa Maria da Feira",
+    "codigo_postal": "4520-176",
+    "telefone": "+351 912 731 457",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/Vanessa-Tavares-Cabeleireiros-1816794045116169/",
+    "coords": [
+      40.9305227,
+      -8.5544
+    ],
+    "horario": "Ter-Sáb 9h30-19h30",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/13157917586"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Joana Resende Cabeleireiros",
+    "slug": "joana-resende-cabeleireiros-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Travessa São Paulo da Cruz 2B, 4520-278 Santa Maria da Feira",
+    "codigo_postal": "4520-278",
+    "telefone": "+351 914 679 096",
+    "website": null,
+    "instagram": "https://www.instagram.com/jresende_cabeleireiros",
+    "facebook": null,
+    "coords": [
+      40.9251186,
+      -8.5617051
+    ],
+    "horario": "Seg 9h-19h; Qua-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/10966417411"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Espelho dos Sentidos",
+    "slug": "espelho-dos-sentidos-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Praça Prof. Leão 17, 4520-161 Santa Maria da Feira",
+    "codigo_postal": "4520-161",
+    "telefone": "+351 256 363 556",
+    "website": null,
+    "instagram": null,
+    "facebook": "https://www.facebook.com/espelho.sentidos",
+    "coords": [
+      40.9272468,
+      -8.5442947
+    ],
+    "horario": "Ter-Sex 9h-19h; Sáb 9h-16h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/12427925359"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Sandra Costa Cabeleireiros",
+    "slug": "sandra-costa-cabeleireiros-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "E.Leclerc, 4520-002 Santa Maria da Feira",
+    "codigo_postal": "4520-002",
+    "telefone": "+351 914 363 027",
+    "website": null,
+    "instagram": "https://www.instagram.com/sandracosta.cabeleireiros/",
+    "facebook": null,
+    "coords": [
+      40.9393063,
+      -8.5402547
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/10172374517"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Vanessa Viseu Cabeleireiro",
+    "slug": "vanessa-viseu-cabeleireiro-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Ferreira de Castro 57C, 4520-227 Santa Maria da Feira",
+    "codigo_postal": "4520-227",
+    "telefone": "+351 915 209 044",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9223422,
+      -8.5585502
+    ],
+    "horario": "Ter-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/11602119078"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Vitor Manoel Cabeleireiro",
+    "slug": "vitor-manoel-cabeleireiro-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Padre Manuel Soares dos Reis 6, 4520-208 Santa Maria da Feira",
+    "codigo_postal": "4520-208",
+    "telefone": "+351 256 363 004",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9226352,
+      -8.5607941
+    ],
+    "horario": "Ter 9h30-19h; Qua-Sáb 9h-19h",
+    "horario_fonte": {
+      "nome": "Google Maps",
+      "data": "2026-12-30"
+    },
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/11110268948"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "MadrePérola Cabeleireiro",
+    "slug": "madreperola-cabeleireiro-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua do Brasil 9A, 4520-203 Santa Maria da Feira",
+    "codigo_postal": "4520-203",
+    "telefone": "+351 915 389 420",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9261961,
+      -8.5569668
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/1898795018"
+    ],
+    "ultima_validacao": "2026-12-30",
+    "status": "confirmado",
+    "mostrar_no_mapa": true
+  },
+  {
+    "nome": "Joana Santos Cabeleireira",
+    "slug": "joana-santos-cabeleireira-santa-maria-da-feira",
+    "city": "Santa Maria da Feira",
+    "zone": null,
+    "morada": "Rua Padre Manuel Soares dos Reis, 4520-208 Santa Maria da Feira",
+    "codigo_postal": "4520-208",
+    "telefone": "+351 914 039 013",
+    "website": null,
+    "instagram": null,
+    "facebook": null,
+    "coords": [
+      40.9226535,
+      -8.560883
+    ],
+    "horario": null,
+    "horario_fonte": null,
+    "fontes": [
+      "Google Maps (confirmado a 2026-12-30)",
+      "OpenStreetMap node/9996846075"
     ],
     "ultima_validacao": "2026-12-30",
     "status": "confirmado",

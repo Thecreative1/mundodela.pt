@@ -527,23 +527,24 @@ module.exports = [
   },
   {
     slug: "babyliss-air-wand",
-    asin: "B0GMQLJ2K9",
-    nome: "BaByliss Air Wand (edição rosa com difusor)",
+    asin: "B0D9YGG9QY",
+    nome: "BaByliss Air Wand",
     categoria: "escovas-secadoras",
     guia: "alternativas-dyson-airwrap",
     papel: "Do banho ao liso, de uma vez",
-    porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Leve na mão, e esta edição traz um difusor e uma bolsa.",
+    porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo. Leve na mão, com três acessórios: placas para alisar, escova oval para dar volume e escova plana.",
     factos: [
       ["Ar", "até 123 km/h, segundo a BaByliss"],
       ["Iões", "sistema iónico duplo"],
       ["Modo Ultra Care", "alterna ar quente e frio para regular a temperatura"],
-      ["Extras", "difusor cerâmico e bolsa"],
-      ["Modelo", "AS6556E"],
+      ["Ajustes", "3 velocidades e 4 temperaturas"],
+      ["Acessórios", "placas para alisar, escova oval de volume e escova plana"],
+      ["Modelo", "AS6553E"],
       ["Peso", "442 g"]
     ],
-    compraSe: "queres sair do banho e secar e alisar de uma vez, com um aparelho leve e sem uma caixa de cabeças.",
+    compraSe: "queres sair do banho e secar e alisar de uma vez, com um aparelho leve e poucas peças para arrumar.",
     evitaSe: "queres caracóis automáticos como no Airwrap: esta não promete enrolar o cabelo sozinha.",
-    fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.babyliss.com/uk-en/air-wand-with-smoothing-brush-AS6553U.html" }
   },
   {
     slug: "babyliss-smooth-finish-1200",
@@ -659,21 +660,21 @@ module.exports = [
     fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.rowenta.pt/p/powerstraight-air/1830009154" }
   },
   {
-    slug: "rowenta-power-straight-cf5820",
-    asin: "B07C7FMN5X",
-    nome: "Rowenta Power Straight CF5820",
+    slug: "rowenta-power-straight-karl-lagerfeld",
+    asin: "B0B9HPWBVP",
+    nome: "Rowenta Power Straight Karl Lagerfeld (CF582L)",
     categoria: "escovas-alisadoras",
-    papel: "Para cabelo muito encaracolado",
-    porque: "Três filas que trabalham por ordem: púas que seguram desde a raiz, uma malha que estica e cerdas aquecidas que alisam até às pontas. A Rowenta pensou-a para cabelo muito encaracolado ou rebelde.",
+    papel: "Para cabelo difícil de alisar",
+    porque: "Três filas que trabalham por ordem: púas que seguram desde a raiz, uma malha que estica e cerdas aquecidas que alisam até às pontas. É a Power Straight na edição preta e vermelha da Karl Lagerfeld, e a Rowenta apresenta-a mesmo para cabelos difíceis de alisar.",
     factos: [
-      ["Temperatura", "de 160 a 200 °C, com sensor"],
-      ["Cerdas", "40 púas, uma malha de cerdas e 100 cerdas aquecidas"],
+      ["Temperatura", "160, 180 ou 200 °C, com sensor"],
+      ["Cerdas", "40 púas, uma malha com dois tipos de cerdas e 101 cerdas aquecidas"],
       ["Revestimento", "cerâmica"],
       ["Iões", "gerador de iões, contra o frizz e a eletricidade estática, segundo a Rowenta"]
     ],
     compraSe: "tens cabelo encaracolado, grosso ou rebelde e queres alisá-lo com o gesto de quem penteia, sem as madeixas finas que a prancha pede.",
-    evitaSe: "o teu cabelo é muito fino ou pintado e alisa com pouco calor: esta começa nos 160 °C, e a [[cecotec-instantcare-lisse-iontech|Cecotec]] desce aos 130 °C.",
-    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+    evitaSe: "o teu cabelo é muito fino ou pintado e alisa com pouco calor: esta começa nos 160 °C, e a [[cecotec-instantcare-lisse-iontech|Cecotec IonTech]] desce aos 130 °C.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.rowenta.pt/p/power-straight-karl-lagerfeld/1830008713" }
   },
   {
     slug: "cecotec-instantcare-lisse-iontech",
@@ -690,26 +691,27 @@ module.exports = [
       ["Extras", "luva térmica e 2 molas para separar o cabelo"]
     ],
     compraSe: "o teu cabelo é fino, pintado ou com madeixas e precisas de começar com pouco calor, ou queres uma primeira escova alisadora para perceberes se o gesto é para ti.",
-    evitaSe: "tens cabelo muito encaracolado e grosso: a [[rowenta-power-straight-cf5820|Rowenta Power Straight]] foi pensada para esse cabelo, com três filas que seguram, esticam e alisam.",
+    evitaSe: "tens cabelo muito encaracolado e grosso: a [[rowenta-power-straight-karl-lagerfeld|Rowenta Power Straight]] é apresentada para cabelos difíceis de alisar, com três filas que seguram, esticam e alisam.",
     fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
-    slug: "remington-keratin-protect-cb7480",
-    asin: "B073ZDGXYV",
-    nome: "Remington Keratin Protect Straight Brush CB7480",
+    // 30/12: no lugar da Remington CB7480 (só com revendedor). A Philips BHH880 ficou de fora: a marca deixou de a produzir.
+    slug: "cecotec-instantcare-lisse-isphere",
+    asin: "B0GGRK7KPT",
+    nome: "Cecotec InstantCare Lisse iSphere",
     categoria: "escovas-alisadoras",
-    papel: "Cabeça larga, também para viajar",
-    porque: "Uma cabeça larga, que apanha secções maiores, e três temperaturas fáceis de escolher. Tem tensão universal e cabo giratório de 3 metros, por isso também vai de férias contigo.",
+    papel: "Lembra-se da tua temperatura",
+    porque: "Escolhes entre três temperaturas e, da próxima vez, a escova lembra-se da tua. Podes bloqueá-la para não a mudares sem querer a meio, e desliga-se sozinha se a deixares esquecida.",
     factos: [
-      ["Temperatura", "3 níveis: 150, 190 e 230 °C"],
-      ["Cerdas", "cerâmica com queratina e óleo de amêndoa, segundo a Remington"],
-      ["Iões", "gerador iónico, contra o frizz"],
-      ["Aquecimento", "30 segundos, segundo a Remington"],
-      ["Cabo e viagem", "giratório, de 3 m; tensão universal"]
+      ["Temperatura", "3 níveis: 140, 170 e 200 °C, com luzes que mostram o escolhido"],
+      ["Memória", "guarda a temperatura que preferes, e podes bloqueá-la"],
+      ["Tecnologia", "infravermelhos e iões, contra o frizz, segundo a Cecotec"],
+      ["Segurança", "desliga-se sozinha depois de algum tempo sem uso"],
+      ["Peso", "300 g"]
     ],
-    compraSe: "queres uma escova simples, de três níveis, com cabeça larga para cabelo médio a comprido, e que funcione em viagens fora da Europa.",
-    evitaSe: "gostas de afinar o calor ao pormenor: entre os 150 e os 190 °C não há meio-termo, e a [[cecotec-instantcare-lisse-iontech|Cecotec]] tem nove níveis.",
-    fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
+    compraSe: "usas sempre a mesma temperatura e queres pegar na escova e começar, sem voltar a escolher.",
+    evitaSe: "gostas de afinar o calor ao pormenor ou precisas de menos de 140 °C: a [[cecotec-instantcare-lisse-iontech|IonTech]], da mesma marca, tem nove níveis, a partir dos 130 °C.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://cecotec.es/es/cepillos-alisadores/instantcare-lisse-isphere" }
   },
   {
     slug: "ghd-glide-plus",
@@ -727,7 +729,7 @@ module.exports = [
       ["Garantia", "3 anos, segundo a ghd"]
     ],
     compraSe: "queres retocar o liso de manhã sem pensar em níveis e o teu cabelo é curto a médio.",
-    evitaSe: "o teu cabelo é muito fino ou pintado e pede menos calor: aqui a temperatura não se escolhe. É de gama alta: se a vais usar de vez em quando, a [[cecotec-instantcare-lisse-iontech|Cecotec]] faz o essencial.",
+    evitaSe: "o teu cabelo é muito fino ou pintado e pede menos calor: aqui a temperatura não se escolhe. É de gama alta: se a vais usar de vez em quando, a [[cecotec-instantcare-lisse-iontech|Cecotec IonTech]] faz o essencial.",
     fonte: { data: "2026-12-17", vendedor: "Amazon (título e características lidos pela Creators API)" }
   },
   {
@@ -936,22 +938,25 @@ module.exports = [
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
-    slug: "cecotec-surfcare-curlclip-25",
-    asin: "B0FKT93XWL",
-    nome: "Cecotec SurfCare CurlClip 25 mm",
+    // 30/12: no lugar do Cecotec CurlClip 25 (envio em 1 a 3 meses).
+    slug: "rowenta-precious-curls-25",
+    asin: "B01K9O1B2M",
+    nome: "Rowenta Precious Curls 25 mm (CF3460)",
     categoria: "modeladores",
     papel: "O primeiro modelador",
-    porque: "O modelador de pinça clássico, no tamanho que dá caracóis médios na maioria dos cabelos. Traz luva para não te queimares e bolsa para levar.",
+    porque: "Escolhes o programa para cabelo fino, normal ou grosso, enrolas a madeixa e ele avisa com um som quando o caracol está pronto. É de pinça, no tamanho que dá caracóis médios na maioria dos cabelos.",
     factos: [
-      ["Diâmetro", "25 mm, com pinça"],
-      ["Temperatura", "5 níveis, de 120 a 200 °C"],
-      ["Revestimento", "cerâmica com queratina, segundo a Cecotec"],
-      ["Extras", "luva protetora, bolsa de viagem e cabo giratório 360°"],
-      ["Peso", "340 g"]
+      ["Diâmetro", "25 mm, com pinça"],
+      ["Temperatura", "8 níveis, de 130 a 200 °C, com ecrã"],
+      ["Programas", "3, para cabelo fino, normal ou grosso"],
+      ["Temporizador", "5, 8 ou 10 segundos, com aviso sonoro"],
+      ["Aquecimento", "45 segundos, segundo a Rowenta"],
+      ["Segurança", "ponta fria, suporte para pousar e desliga-se sozinho"],
+      ["Cabo e viagem", "giratório 360°; 110–240 V, para usar também fora da Europa"]
     ],
-    compraSe: "queres o teu primeiro \"babyliss\": um modelador de pinça simples, para caracóis médios, com luva para não te queimares.",
-    evitaSe: "queres caracóis muito largos e soltos em cabelo comprido: o [[babyliss-c332e-32|de 32 mm da BaByliss]] é mais indicado.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    compraSe: "queres o teu primeiro \"babyliss\": um modelador de pinça, para caracóis médios, que te diz quanto tempo esperar.",
+    evitaSe: "queres caracóis muito largos e soltos em cabelo comprido: o [[babyliss-c332e-32|de 32 mm da BaByliss]] é mais indicado.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.rowenta.pt/p/premium-care-precious-curls/1830006015" }
   },
   {
     slug: "babyliss-c332e-32",
@@ -987,7 +992,7 @@ module.exports = [
       ["Peso", "395 g"]
     ],
     compraSe: "queres ondas e caracóis com aspeto mais natural (a Remington indica-o para caracóis em espiral e ondas de praia) e já tens alguma prática.",
-    evitaSe: "é o teu primeiro modelador e queres facilidade: os modeladores cónicos pedem mais jeito do que os de pinça. Aí, o [[cecotec-surfcare-curlclip-25|CurlClip]] ou o [[babyliss-curl-secret-lite|automático da BaByliss]].",
+    evitaSe: "é o teu primeiro modelador e queres facilidade: os modeladores cónicos pedem mais jeito do que os de pinça. Aí, o [[rowenta-precious-curls-25|Rowenta de 25 mm]] ou o [[babyliss-curl-secret-lite|automático da BaByliss]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -1010,22 +1015,24 @@ module.exports = [
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
-    slug: "cecotec-ritualcare-2000-summer-waves",
-    asin: "B09HS7W8V6",
-    nome: "Cecotec RitualCare 2000 Summer Waves",
+    // 30/12: no lugar do Cecotec Summer Waves (esgotado). Começa nos 180 °C: não se recomenda para cabelo fino ou pintado.
+    slug: "cecotec-surfcare-multiwaves-5in1",
+    asin: "B0HCVNMJQW",
+    nome: "Cecotec SurfCare MultiWaves 5in1",
     categoria: "modeladores",
-    papel: "Ondas de praia, depressa",
-    porque: "Não faz caracóis, faz ondas: fecha-se sobre a madeixa como uma prancha e deixa o cabelo com ondas largas e descontraídas. Apanha muito cabelo de cada vez, por isso serve bem para cabelo comprido.",
+    papel: "Ondas de praia, e caracóis quando quiseres",
+    porque: "A cabeça de três barris deixa o cabelo em ondas de praia, descontraídas e com movimento. E há mais quatro cabeças para os outros dias: de 19, 25 e 32 mm e uma cónica, dos caracóis marcados às ondas largas.",
     factos: [
-      ["Tipo", "ondulador de 2 barris de 25 mm"],
-      ["Temperatura", "regulável, até 200 °C"],
-      ["Revestimento", "cerâmica com turmalina e função iónica, segundo a Cecotec"],
-      ["Segurança", "ponta fria, bloqueio das placas e desliga sozinho após 30 minutos"],
-      ["Extras", "argola para pendurar e bolsa de viagem resistente ao calor"]
+      ["Diâmetro", "cabeças de 9 a 32 mm"],
+      ["Cabeças", "três barris, 19 mm, 25 mm, 32 mm e uma cónica, de 19 a 9 mm"],
+      ["Temperatura", "2 níveis: 180 e 210 °C"],
+      ["Revestimento", "cerâmica"],
+      ["Segurança", "ponta fria"],
+      ["Cabo", "giratório 360°"]
     ],
-    compraSe: "queres ondas largas e descontraídas em cabelo médio a comprido, depressa e sem técnica.",
-    evitaSe: "queres caracóis definidos: aqui o resultado é ondulado, não encaracolado.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    compraSe: "queres ondas de praia em cabelo médio a comprido e gostas da ideia de mudar de caracol sem comprar outro aparelho.",
+    evitaSe: "o teu cabelo é fino, pintado ou descolorado: começa nos 180 °C. O [[remington-pearl-conico-13-25|Remington Pearl]] desce aos 130 °C e a marca também o indica para ondas de praia.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://cecotec.es/es/rizadores-de-pelo" }
   },
   {
     slug: "rowenta-cf2133-16",
@@ -1065,8 +1072,8 @@ module.exports = [
   },
   {
     slug: "sally-hansen-miracle-gel-top-coat",
-    asin: "B01ALSSV2E",
-    nome: "Sally Hansen Miracle Gel Top Coat",
+    asin: "B0F2B3J4LW",
+    nome: "Sally Hansen Miracle Gel Super Shiny Shield (top coat)",
     categoria: "vernizes",
     papel: "O clássico do efeito gel",
     porque: "Um dos efeitos gel sem lâmpada mais conhecidos: a cor Miracle Gel e este top coat, e tira-se com o removedor que já tens em casa.",
@@ -1075,11 +1082,12 @@ module.exports = [
       ["Sistema", "2 passos: cor Miracle Gel e este top coat"],
       ["Lâmpada", "não precisa"],
       ["Duração", "a Sally Hansen diz que dura até 14 dias"],
+      ["Reforço", "a marca aconselha outra camada de top coat por volta do 7.º dia"],
       ["Tirar", "com removedor de verniz comum"]
     ],
     compraSe: "queres um sistema de efeito gel conhecido, que se tira com o removedor que já tens em casa.",
     evitaSe: "contas com os 14 dias: a duração depende muito das tuas mãos e do que fazes com elas.",
-    fonte: { data: "2026-12-08", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)" }
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)" }
   },
   {
     slug: "opi-infinite-shine-base-top-coat",
@@ -2233,16 +2241,16 @@ module.exports = [
     fonte: {"data":"2026-12-07","vendedor":"Amazon","marca":"https://www.elfcosmetics.com/products/camo-liquid-blush?Color=Suave+Mauve+-+Mauve"}
   },
   {
-    slug: "loreal-accord-parfait-base-2n",
-    asin: "B015GYQFQW",
-    nome: "L'Oréal Paris Accord Parfait Base 2N",
+    slug: "loreal-accord-parfait-base-3n",
+    asin: "B07XNM2SWL",
+    nome: "L'Oréal Paris Accord Parfait Base 3N",
     categoria: "bases-de-maquilhagem",
     papel: "Para começar por um acabamento natural",
-    porque: "Se preferes que a base acompanhe o aspeto da tua pele, a Accord Parfait é uma opção de acabamento natural. O 2N é o tom desta referência e é apenas um ponto de partida. Na loja, passa uma risca fina junto ao maxilar e observa a transição para o pescoço à luz do dia. Espera que assente antes de comparar. Mesmo dentro de uma gama com muitos tons, compra só depois de escolheres o teu.",
-    compraSe: "queres uma base líquida de acabamento natural e o 2N é o teu tom.",
-    evitaSe: "procuras um acabamento assumidamente mate ou ainda não sabes como o 2N assenta junto ao pescoço.",
-    factos: [["Tom","2N"],["Volume","30 ml"]],
-    fonte: {"data":"2026-12-07","vendedor":"Amazon","marca":"https://www.lorealparis.pt/maquilhagem-rosto/accord-parfait"}
+    porque: "Se preferes que a base acompanhe o aspeto da tua pele, a Accord Parfait é uma opção de acabamento natural. O 3N é o tom desta referência e é apenas um ponto de partida. Na loja, passa uma risca fina junto ao maxilar e observa a transição para o pescoço à luz do dia. Espera que assente antes de comparar. Mesmo dentro de uma gama com muitos tons, compra só depois de escolheres o teu.",
+    compraSe: "queres uma base líquida de acabamento natural e o 3N é o teu tom.",
+    evitaSe: "procuras um acabamento assumidamente mate ou ainda não sabes como o 3N assenta junto ao pescoço.",
+    factos: [["Tom","3N, neutro"],["Cobertura","média, que se constrói, segundo a L'Oréal"],["Volume","30 ml"]],
+    fonte: {"data":"2026-12-30","vendedor":"Amazon (Creators API)","marca":"https://www.lorealparis.pt/maquilhagem-rosto/accord-parfait"}
   },
   {
     slug: "loreal-accord-parfait-serum-light",

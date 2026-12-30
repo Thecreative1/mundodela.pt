@@ -75,9 +75,9 @@ module.exports = {
         porque: "Seca o cabelo todo como um secador normal quando tens pressa e passa a modelador quando tens tempo, com dois cilindros de caracóis automáticos (Coanda), escova redonda e concentrador. Se queres muitas cabeças diferentes, a [[cecotec-ceramiccare-14in1-airglisse|Cecotec]] traz 14." },
       // Do banho ao liso: a Air Wand, pensada para começar no molhado.
       { se: { quero: "molhado", cabelo: "curto" }, produto: "babyliss-air-wand",
-        porque: "Usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Em cabelo curto ou fino, usa pouco calor: o modo Ultra Care alterna ar quente e frio para regular a temperatura." },
+        porque: "Usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo. Em cabelo curto ou fino, usa pouco calor: o modo Ultra Care alterna ar quente e frio para regular a temperatura." },
       { se: { quero: "molhado" }, produto: "babyliss-air-wand",
-        porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Leve na mão (442 g), com um modo que alterna ar quente e frio para regular a temperatura." },
+        porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo. Leve na mão (442 g), com um modo que alterna ar quente e frio para regular a temperatura." },
       // Brushing com volume: cabelo curto → escovas pequenas da Smooth Finish; médio a comprido → a oval da Revlon.
       { se: { quero: "volume", cabelo: "curto" }, produto: "babyliss-smooth-finish-1200",
         porque: "Para cabelo curto, escovas pequenas: esta traz de 20 e de 25 mm, além de uma térmica de 38 mm para dar volume, e 3 níveis de calor. A escova oval da [[revlon-salon-one-step|Revlon]] é grande para cabelo curto." },

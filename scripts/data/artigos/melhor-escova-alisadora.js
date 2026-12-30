@@ -18,7 +18,7 @@ module.exports = {
   eyebrow: "Guia de compra · Aparelhos",
   lead: "Alisa enquanto penteia: é essa a promessa de uma escova alisadora, e é por isso que tanta gente a põe ao lado da prancha. O liso sai mais solto, com movimento, e o gesto é o de todos os dias ao espelho. Cinco escovas, uma para cada cabelo, e o que convém saber antes de a ligares.",
   publicado: "2026-12-17",
-  modificado: "2026-12-17",
+  modificado: "2026-12-30", // 30/12: Rowenta CF582L e Cecotec iSphere no lugar da CF5820 e da Remington CB7480
   leitura: "7 min",
   capa: {
     src: "imagens/revista/cabelo-liso-perfil.jpg",
@@ -28,16 +28,16 @@ module.exports = {
     credito: "Foto: Alvin Matthews / Unsplash" // https://unsplash.com/photos/YqzjfL9tMEE, licença Unsplash confirmada a 17/12
   },
   escolhas: [
-    "rowenta-power-straight-cf5820",
+    "rowenta-power-straight-karl-lagerfeld",
     "cecotec-instantcare-lisse-iontech",
-    "remington-keratin-protect-cb7480",
+    "cecotec-instantcare-lisse-isphere",
     "ghd-glide-plus",
     "ghd-glide-plus-max"
   ],
   respostaRapida: [
-    ["O teu cabelo é encaracolado, grosso ou rebelde", "rowenta-power-straight-cf5820"],
+    ["O teu cabelo é encaracolado, grosso ou rebelde", "rowenta-power-straight-karl-lagerfeld"],
     ["O teu cabelo é fino ou pintado e pede pouco calor", "cecotec-instantcare-lisse-iontech"],
-    ["Queres uma simples, que também vá de viagem", "remington-keratin-protect-cb7480"],
+    ["Queres uma que se lembre da tua temperatura", "cecotec-instantcare-lisse-isphere"],
     ["Queres ligar e alisar, sem escolher temperaturas", "ghd-glide-plus"],
     ["Tens cabelo comprido e muito", "ghd-glide-plus-max"]
   ],
@@ -59,13 +59,13 @@ module.exports = {
       titulo: "Como escolher uma escova alisadora",
       html: `
 <h3>A temperatura, primeiro</h3>
-<p>Cabelo fino, pintado ou com madeixas alisa com pouco calor; cabelo grosso e encaracolado pede mais. Vale a pena poderes escolher e começares em baixo. A [[cecotec-instantcare-lisse-iontech|Cecotec Lisse IonTech]] tem nove níveis, a partir dos 130 °C; a [[rowenta-power-straight-cf5820|Rowenta Power Straight]] vai dos 160 aos 200 °C; a [[remington-keratin-protect-cb7480|Remington]] tem três (150, 190 e 230 °C). As duas ghd fazem o contrário: trabalham sempre a 185 °C e não há nada para regular, tal como a prancha ghd Gold.</p>
+<p>Cabelo fino, pintado ou com madeixas alisa com pouco calor; cabelo grosso e encaracolado pede mais. Vale a pena poderes escolher e começares em baixo. A [[cecotec-instantcare-lisse-iontech|Cecotec Lisse IonTech]] tem nove níveis, a partir dos 130 °C; a [[cecotec-instantcare-lisse-isphere|Lisse iSphere]], da mesma marca, tem três (140, 170 e 200 °C) e lembra-se da tua; a [[rowenta-power-straight-karl-lagerfeld|Rowenta Power Straight]] vai dos 160 aos 200 °C. As duas ghd fazem o contrário: trabalham sempre a 185 °C e não há nada para regular, tal como a prancha ghd Gold.</p>
 <h3>A largura da cabeça, a seguir</h3>
-<p>Quanto mais larga a escova, mais cabelo apanha de cada vez. Em cabelo comprido e abundante, isso conta mais do que qualquer outra característica, porque são menos passagens: é a razão de ser da [[ghd-glide-plus-max|ghd Glide+ Max]], a versão de pala extragrande da [[ghd-glide-plus|ghd Glide+]]. A Remington também tem cabeça larga. Para cabelo curto ou pelos ombros, uma escova mais pequena chega e manobra-se melhor perto da cara.</p>
+<p>Quanto mais larga a escova, mais cabelo apanha de cada vez. Em cabelo comprido e abundante, isso conta mais do que qualquer outra característica, porque são menos passagens: é a razão de ser da [[ghd-glide-plus-max|ghd Glide+ Max]], a versão de pala extragrande da [[ghd-glide-plus|ghd Glide+]]. Para cabelo curto ou pelos ombros, uma escova mais pequena chega e manobra-se melhor perto da cara.</p>
 <h3>As cerdas e os iões</h3>
 <p>Cada marca arruma as cerdas à sua maneira. A Rowenta usa três filas, uma que segura, outra que estica e outra que alisa; a ghd mistura púas de duas alturas, para alisar junto à raiz e desembaraçar ao mesmo tempo. As cinco anunciam iões contra o frizz e a eletricidade estática. São características das marcas; no dia a dia, pesam mais a temperatura e a forma como passas a escova.</p>
 <h3>Os pormenores que fazem diferença</h3>
-<p>Um <strong>cabo comprido e giratório</strong> deixa-te pentear a parte de trás sem lutar com o fio: o da Remington tem 3 metros, o das ghd 2,7. As ghd desligam-se sozinhas ao fim de 60 minutos sem uso. E, se viajas para fora da Europa, a Remington tem <strong>tensão universal</strong>.</p>`
+<p>Um <strong>cabo comprido e giratório</strong> deixa-te pentear a parte de trás sem lutar com o fio: o das ghd tem 2,7 metros. Se és de sair a correr, procura uma que se <strong>desligue sozinha</strong>: as ghd fazem-no ao fim de 60 minutos sem uso, e a Cecotec iSphere também se desliga se ficar esquecida. E, se viajas para fora da Europa, confirma a <strong>voltagem</strong> na etiqueta antes de a pôr na mala.</p>`
     },
     {
       id: "como-usar",
@@ -86,7 +86,7 @@ module.exports = {
       titulo: "Vale a pena uma ghd?",
       html: `
 <p>Depende de quantas manhãs por semana a vais usar. As duas ghd são de gama alta: trabalham sempre a 185 °C, desligam-se sozinhas, têm garantia de 3 anos, segundo a ghd, e a Max resolve o problema do cabelo comprido e abundante, que noutras escovas pede muitas passagens.</p>
-<p>Se a escova vai sair da gaveta de vez em quando, ou se o teu cabelo é fino e prefere menos calor do que os 185 °C, a [[cecotec-instantcare-lisse-iontech|Cecotec]] faz o essencial e deixa-te escolher. E se o teu cabelo é muito encaracolado, a [[rowenta-power-straight-cf5820|Rowenta Power Straight]] foi desenhada a pensar nele.</p>`
+<p>Se a escova vai sair da gaveta de vez em quando, ou se o teu cabelo é fino e prefere menos calor do que os 185 °C, a [[cecotec-instantcare-lisse-iontech|Cecotec IonTech]] faz o essencial e deixa-te escolher. E se o teu cabelo é muito encaracolado, vê primeiro a [[rowenta-power-straight-karl-lagerfeld|Rowenta Power Straight]], que a marca apresenta para cabelos difíceis de alisar.</p>`
     },
     {
       id: "vapor",
@@ -108,6 +108,6 @@ module.exports = {
     ["Posso usar a escova alisadora no cabelo molhado?", "Não, a não ser que o manual da tua escova diga o contrário. A ghd Glide+ e a Glide+ Max são para cabelo seco. Para secar e alisar ao mesmo tempo, o aparelho certo é uma escova secadora."],
     ["Que temperatura devo usar na escova alisadora?", "A mais baixa que alise o teu cabelo. Em cabelo fino ou pintado, começa no nível mais baixo e sobe aos poucos; cabelo grosso e encaracolado costuma pedir os níveis mais altos."],
     ["Escova alisadora ou escova secadora?", "A escova alisadora aquece as cerdas e usa-se no cabelo já seco. A escova secadora sopra ar quente e usa-se no cabelo húmido, para secar e dar forma ao mesmo tempo."],
-    ["A escova alisadora funciona em cabelo encaracolado?", "Sim, mas escolhe uma pensada para isso, com temperaturas mais altas e cerdas que seguram bem a madeixa, como a Rowenta Power Straight, que a marca indica para cabelo muito encaracolado e rebelde. Trabalha por secções e desembaraça antes."]
+    ["A escova alisadora funciona em cabelo encaracolado?", "Sim, mas escolhe uma pensada para isso, com temperaturas mais altas e cerdas que seguram bem a madeixa, como a [[rowenta-power-straight-karl-lagerfeld|Rowenta Power Straight]], que a marca apresenta para cabelos difíceis de alisar. Trabalha por secções e desembaraça antes."]
   ]
 };

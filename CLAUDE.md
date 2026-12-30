@@ -108,7 +108,8 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 ## Por fazer
 
 - Sérum de vitamina C: teste e "lado a lado" (baixa prioridade; ver «Decisões em vigor»).
-- **Decisões pedidas a 30/12** (`radar/2026-12-30-expansao.md`): esgotados ainda sem troca (BaByliss Air Wand, Rowenta CF5820, Remington CB7480, Cecotec CurlClip 25, Summer Waves, L'Oréal 2N) e o ISDIN K-Ox, que passou para um revendedor (proposta: o conjunto `B0DF2W28PR`, vendido pela Amazon), lista de cidades mais curta no fim dos guias, descrição da homepage, e os salões Talento (Porto) e Zé Nunes (Setúbal), marcados só para homens no OpenStreetMap.
+- **Decisões pedidas a 30/12** (`radar/2026-12-30-expansao.md`): lista de cidades mais curta no fim dos guias, descrição da homepage, e os salões Talento (Porto) e Zé Nunes (Setúbal), marcados só para homens no OpenStreetMap.
+- **Stock a vigiar (30/12):** Rowenta Power Straight CF582L (a Amazon é o vendedor, mas a API não diz se há stock) e o top coat da Sally Hansen, que esgotou duas vezes em dezembro. O ISDIN K-Ox, vendido por um revendedor, fica: o utilizador não quis a troca.
 - **Relatório semanal** (`scripts/relatorio-semanal.js`, feito a 10/12): falta o utilizador criar as duas chaves (conta de serviço da Google Cloud com a Search Console API, adicionada como utilizador restrito da propriedade; chave da API do GoatCounter) e pô-las em `trabalho/credenciais/`. Depois: primeiro relatório real e agendar para as segundas.
 - Logótipo e identidade visual definitivos (os de 27–29/11 são provisórios).
 - Revisão de design de 03/12, pontos em aberto: filtros nas páginas de cidade; limpeza do `commerce.css` (muda o `?v=` de todas as páginas).

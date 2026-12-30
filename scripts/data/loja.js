@@ -38,7 +38,7 @@ module.exports = {
     "cecotec-ceramiccare-14in1-airglisse",
     "revlon-uniqone-all-in-one",
     "loreal-elvive-oleo-extraordinario",
-    "cecotec-surfcare-curlclip-25",
+    "cecotec-surfcare-multiwaves-5in1",
     "beter-escova-esqueleto-fibras-trigo",
     "essie-gel-couture-top-coat"
   ],
@@ -79,7 +79,7 @@ module.exports = {
       id: "caracois-e-ondas",
       titulo: "Caracóis e ondas",
       texto: "Para quem tem caracóis e quer defini-los, ou quer fazê-los: secar com difusor e modelar, de caracóis largos a ondas de praia.",
-      produtos: ["remington-professional-one", "babyliss-c332e-32", "cecotec-ritualcare-2000-summer-waves", "remington-pearl-conico-13-25"]
+      produtos: ["remington-professional-one", "babyliss-c332e-32", "rowenta-precious-curls-25", "remington-pearl-conico-13-25"]
     },
     {
       id: "rotina-de-pele",

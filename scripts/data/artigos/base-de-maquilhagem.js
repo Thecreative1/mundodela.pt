@@ -17,7 +17,7 @@ module.exports = {
   eyebrow: "Guia de compra · Maquilhagem",
   lead: "Há bases que parecem certas no dorso da mão e ficam de outra cor assim que chegam ao maxilar. A decisão faz-se nesse encontro com o pescoço, à luz em que costumas sair de casa. Depois de acertares no tom, escolhe quanta pele queres continuar a ver e onde queres mais cobertura.",
   publicado: "2026-12-07",
-  modificado: "2026-12-07",
+  modificado: "2026-12-30", // 30/12: Accord Parfait 3N no lugar do 2N, que só tinha revendedor
   leitura: "6 min",
   capa: {
     src: "imagens/revista/pinceis-para-base.jpg",
@@ -27,7 +27,7 @@ module.exports = {
     credito: "Foto: Anna Evans / Unsplash"
   },
   escolhas: [
-    "loreal-accord-parfait-base-2n",
+    "loreal-accord-parfait-base-3n",
     "loreal-accord-parfait-serum-light",
     "rimmel-lasting-finish-soft-beige",
     "isdin-coverage-spf50-base",
@@ -36,7 +36,7 @@ module.exports = {
   respostaRapida: [
     [
       "Para começar por um acabamento natural",
-      "loreal-accord-parfait-base-2n"
+      "loreal-accord-parfait-base-3n"
     ],
     [
       "Para uniformizar e continuar a ver a pele",
@@ -59,7 +59,7 @@ module.exports = {
     {
       id: "subtom",
       titulo: "O teste faz-se junto ao maxilar",
-      html: "<p>Em vez de comparares as bases no pulso, faz duas ou três riscas pequenas desde a face até perto do maxilar. Deixa assentar e vê à luz natural qual se liga melhor ao pescoço. O subtom diz respeito à tendência da cor, que pode ser mais quente, fria ou neutra. Uma letra como N ajuda a navegar dentro da gama, mas a mesma numeração noutra marca pode dar um resultado diferente.</p><p>A [[loreal-accord-parfait-base-2n|Accord Parfait 2N]] é uma referência concreta, útil para comparar se já conheces esse tom. O importante é escolheres, no momento da encomenda, a variante que combina com a tua pele.</p>"
+      html: "<p>Em vez de comparares as bases no pulso, faz duas ou três riscas pequenas desde a face até perto do maxilar. Deixa assentar e vê à luz natural qual se liga melhor ao pescoço. O subtom diz respeito à tendência da cor, que pode ser mais quente, fria ou neutra. Uma letra como N ajuda a navegar dentro da gama, mas a mesma numeração noutra marca pode dar um resultado diferente.</p><p>A [[loreal-accord-parfait-base-3n|Accord Parfait 3N]] é uma referência concreta, útil para comparar se já conheces esse tom. O importante é escolheres, no momento da encomenda, a variante que combina com a tua pele.</p>"
     },
     {
       id: "cobertura",
@@ -74,8 +74,8 @@ module.exports = {
   ],
   faq: [
     [
-      "O que quer dizer 2N numa base?",
-      "Na gama Accord Parfait, identifica uma variante neutra. Experimenta-a junto ao maxilar para verificar a correspondência com o teu tom."
+      "O que quer dizer 3N numa base?",
+      "Na gama Accord Parfait, o número vai de 1, o mais claro, a 10, o mais escuro. A letra é o subtom: R para rosado, N para neutro e D para dourado. O 3N é um tom claro e neutro. Noutras marcas a numeração muda, por isso experimenta sempre junto ao maxilar."
     ],
     [
       "Qual é a opção mais leve?",

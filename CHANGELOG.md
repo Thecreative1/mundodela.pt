@@ -2,6 +2,13 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Sete produtos esgotados trocados
+
+- **Modeladores:** Rowenta Precious Curls 25 mm e Cecotec MultiWaves 5in1 no lugar do Cecotec CurlClip e do Summer Waves. O teste deixa de sugerir o ondulador a quem tem cabelo fino ou pintado, porque o novo começa nos 180 °C.
+- **Escovas alisadoras:** Rowenta Power Straight Karl Lagerfeld e Cecotec Lisse iSphere no lugar da Rowenta CF5820 e da Remington CB7480.
+- **Bases:** Accord Parfait 3N no lugar do 2N, com a explicação dos números e das letras da gama.
+- **Mesmo produto, outra edição:** BaByliss Air Wand (azul) e o top coat Miracle Gel da Sally Hansen. Corrigido: a Air Wand tem três acessórios, ao contrário do que se lia no guia das alternativas ao Airwrap.
+
 ## 30/12/2026 · Guia das depiladoras
 
 - **Guia novo:** `revista/melhor-depiladora/`, com oito escolhas (três de arranque, três de luz pulsada e duas para o rosto), a diferença entre arrancar, cortar e usar luz, para quem a luz pulsada não serve, quantas sessões pede, como usar cada tipo e pelos encravados.

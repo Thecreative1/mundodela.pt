@@ -483,3 +483,4 @@ npm test
   - **Título com «de 2027»:** há procura com o ano (as sugestões misturam pesquisas do Brasil) e as seis estão em stock.
   - **Por resolver:** o cartão da BaByliss Smooth Finish diz «quatro escovas de tamanhos diferentes», mas são três escovas e um acessório para alisar. O mesmo está no teste do guia do Airwrap: corrigir quando esse guia for revisto.
   - **Medir:** posição para «escova secadora» e cliques do guia do Airwrap, a comparar com a base de 01 a 28/12 (38 cliques, posição 7,3).
+  - **Publicado a 30/12** (`761eaf9f`): 618 páginas no ar iguais às preparadas, as 18 fotos de produto a abrir. **Indexação:** cinco pedidos aceites (guia novo, `revista/`, escova alisadora, escova de cabelo, corte Rachel); o sexto, Santa Maria da Feira, foi recusado por quota. Mapa do site reenviado na Search Console (588 páginas; a última leitura, de 26/12, tinha 442). IndexNow recebido. Relatório: `radar/2026-12-30-guia-escova-secadora.md`.

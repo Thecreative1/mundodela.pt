@@ -2,7 +2,7 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
-## Por publicar · Expansão de 30/12 (ramo local `direcao-b-3012`)
+## 30/12/2026 · Expansão
 
 - **Telemóvel:** um dedo desliza a página por cima do mapa e dois movem o mapa; lista de salões na própria página, 10 de cada vez; âncoras abaixo do cabeçalho; a pesquisa de salões mantém-se ao voltar atrás; o filtro de região escolhido fica à vista; botão do guia de prendas com destino depois do Natal.
 - **Tablet:** guias em duas colunas entre 641 e 860 px nas páginas de autora e na loja.

@@ -1228,7 +1228,7 @@ write("index.html", page({
   <div class="container m-home-hero-grid">
     <div class="m-home-hero-copy">
       <h1 id="m-hero-title">Descobre, inspira-te e <em>cuida de ti</em></h1>
-      <p class="m-home-lead">O cabeleireiro perto de ti, a rotina que te assenta bem e os produtos certos para o teu toucador.</p>
+      <p class="m-home-lead">Encontra o teu cabeleireiro, descobre novas rotinas de beleza e escolhe os produtos certos para ti.</p>
       <form class="m-search" action="${PASTA_CAB}/" method="get" role="search" data-m-search>
         <label class="sr-only" for="m-q">Procura uma cidade, um salão, um produto ou um guia</label>
         <span class="m-search-icon">${ICONE_LUPA}</span>

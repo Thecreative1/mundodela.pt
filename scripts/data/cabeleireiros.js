@@ -1202,32 +1202,6 @@ module.exports = [
     "nome_osm": "Ana Raquel"
   },
   {
-    "nome": "Talento Cabeleireiros",
-    "slug": "talento-cabeleireiros",
-    "city": "Porto",
-    "zone": null,
-    "morada": "Rua da Natária 134, 4250-347 Porto",
-    "codigo_postal": "4250-347",
-    "telefone": "+351 914 037 310",
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "coords": [
-      41.1673646,
-      -8.6235546
-    ],
-    "horario": null,
-    "horario_fonte": null,
-    "fontes": [
-      "OpenStreetMap node/10007408820",
-      "Google Maps (confirmado a 2026-11-27)"
-    ],
-    "ultima_validacao": "2026-11-27",
-    "status": "confirmado",
-    "mostrar_no_mapa": true,
-    "nome_osm": "Talento Cabeleireiros"
-  },
-  {
     "nome": "Cabeleireiro Arte D'Ouro",
     "slug": "cabeleireiro-arte-douro",
     "city": "Porto",
@@ -1745,35 +1719,6 @@ module.exports = [
     "status": "confirmado",
     "mostrar_no_mapa": true,
     "nome_osm": "Dolores Diogo Cabeleireiros"
-  },
-  {
-    "nome": "Zé Nunes Cabeleireiros",
-    "slug": "ze-nunes-cabeleireiros",
-    "city": "Setúbal",
-    "zone": null,
-    "morada": "Avenida Dom Manuel I 47, 2910-640 Setúbal",
-    "codigo_postal": "2910-640",
-    "telefone": "+351 965 747 297",
-    "website": null,
-    "instagram": null,
-    "facebook": null,
-    "coords": [
-      38.5245872,
-      -8.8751358
-    ],
-    "horario": "Seg-Sex 9h-13h e 15h-19h; Sáb 8h30-13h",
-    "horario_fonte": {
-      "nome": "Google Maps",
-      "data": "2026-12-17"
-    },
-    "fontes": [
-      "OpenStreetMap node/11042601192",
-      "Google Maps (confirmado a 2026-11-27)"
-    ],
-    "ultima_validacao": "2026-11-27",
-    "status": "confirmado",
-    "mostrar_no_mapa": true,
-    "nome_osm": "Zé Nunes Cabeleireiros"
   },
   {
     "nome": "Salão de Vanicelos",

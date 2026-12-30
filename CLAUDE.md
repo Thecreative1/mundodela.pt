@@ -71,7 +71,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Revista:** 38 artigos (cabelo 17, maquilhagem 10, pele 9, unhas 2), incluindo a rubrica Estilo das Estrelas e o guia de prendas de Natal. Todos revistos um a um (05–08/12; o Olaplex a 10/12). Teste e "lado a lado" em 9 guias (os de cabelo e o verniz gel).
 - **Loja:** 163 produtos em 31 categorias. O campo opcional `guia` de um produto diz em que guia está o cartão dele quando não é o da categoria (escovas secadoras: o do brushing e o das alternativas ao Airwrap; secadores: o do secador e o das alternativas ao secador Dyson; óleos, máscaras e tratamentos: também o da Kérastase). `loja/` é indexável; as categorias são noindex. Cada produto aparece uma só vez na montra (o build falha se não).
-- **Diretório:** 558 salões em 84 cidades, 454 com horário (31 cidades novas a 30/12, em duas rondas). Os 64 novos sem horário releem-se a partir de 04/01. Piloto de marcação nos 4 perfis de Albufeira (05/12).
+- **Diretório:** 556 salões em 84 cidades, 453 com horário (31 cidades novas a 30/12, em duas rondas). Os 64 novos sem horário releem-se a partir de 04/01. Piloto de marcação nos 4 perfis de Albufeira (05/12).
 - **Contas:** domínio `mundodela.pt` no dominios.pt (TXT da Search Console e CNAME do Bing: **não apagar**); Search Console (propriedade de domínio); Bing Webmaster; IndexNow (chave em `site/6b788ee2….txt`, não apagar); GoatCounter `mundodela`; Amazon `mundodela-21` e Creators API (segredos no repositório); **Formspree `meakeywl`** (contacto, 50 envios/mês no plano grátis).
 - **Contacto:** **só o formulário `contacto/` (decisão do utilizador, 10/12)**, testado nesse dia. A caixa `contacto@mundodela.pt` fica para quando falarmos com salões ou marcas (MX + SMTP; `EMAIL_ATIVO: true`).
 - **Natal:** saiu sozinho a 25/12 (`build-agendado.yml`). De 01 a 24/12 a homepage tem o "Guia de Natal" no destaque e uma fila de prendas, e a loja tem a campanha.
@@ -110,7 +110,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 ## Por fazer
 
 - Sérum de vitamina C: teste e "lado a lado" (baixa prioridade; ver «Decisões em vigor»).
-- **Decisões pedidas a 30/12** (`radar/2026-12-30-expansao.md`): descrição da homepage, e os salões Talento (Porto) e Zé Nunes (Setúbal), marcados só para homens no OpenStreetMap.
+- **Decisões pedidas a 30/12** (`radar/2026-12-30-expansao.md`): descrição da homepage para o Google.
 - **Stock a vigiar (30/12):** Rowenta Power Straight CF582L (a Amazon é o vendedor, mas a API não diz se há stock) e o top coat da Sally Hansen, que esgotou duas vezes em dezembro. O ISDIN K-Ox, vendido por um revendedor, fica: o utilizador não quis a troca.
 - **Relatório semanal** (`scripts/relatorio-semanal.js`, feito a 10/12): falta o utilizador criar as duas chaves (conta de serviço da Google Cloud com a Search Console API, adicionada como utilizador restrito da propriedade; chave da API do GoatCounter) e pô-las em `trabalho/credenciais/`. Depois: primeiro relatório real e agendar para as segundas.
 - Logótipo e identidade visual definitivos (os de 27–29/11 são provisórios).

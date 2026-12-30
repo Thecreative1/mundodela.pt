@@ -2,6 +2,11 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Dois salões retirados e frase nova na homepage
+
+- **Diretório:** saíram dois salões só para homens, um no Porto e outro em Setúbal. Ficam 556 em 84 cidades.
+- **Homepage:** frase de abertura nova, «Encontra o teu cabeleireiro, descobre novas rotinas de beleza e escolhe os produtos certos para ti.»
+
 ## 30/12/2026 · Lista de cidades mais curta nos guias
 
 - **Guias de cabelo (14):** «Encontra um cabeleireiro» mostra as 12 cidades com mais salões e uma ligação para todas, em vez das 84. No telemóvel, o bloco passa de 2104 para 454 px.

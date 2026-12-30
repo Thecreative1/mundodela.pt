@@ -43,7 +43,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo na Amazon.es: leves de 430 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 342 salões em 53 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 455 salões em 71 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 15 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 14 salões
@@ -71,6 +71,24 @@
 - [Cabeleireiros em Barcelos](https://mundodela.pt/cabeleireiros/barcelos/): 3 salões
 - [Cabeleireiros nas Caldas da Rainha](https://mundodela.pt/cabeleireiros/caldas-da-rainha/): 4 salões
 - [Cabeleireiros na Figueira da Foz](https://mundodela.pt/cabeleireiros/figueira-da-foz/): 3 salões
+- [Cabeleireiros em Penafiel](https://mundodela.pt/cabeleireiros/penafiel/): 3 salões
+- [Cabeleireiros em Fafe](https://mundodela.pt/cabeleireiros/fafe/): 6 salões
+- [Cabeleireiros em Felgueiras](https://mundodela.pt/cabeleireiros/felgueiras/): 3 salões
+- [Cabeleireiros em Vila do Conde](https://mundodela.pt/cabeleireiros/vila-do-conde/): 6 salões
+- [Cabeleireiros em Esposende](https://mundodela.pt/cabeleireiros/esposende/): 5 salões
+- [Cabeleireiros em Torres Novas](https://mundodela.pt/cabeleireiros/torres-novas/): 6 salões
+- [Cabeleireiros em Pombal](https://mundodela.pt/cabeleireiros/pombal/): 5 salões
+- [Cabeleireiros em Amarante](https://mundodela.pt/cabeleireiros/amarante/): 6 salões
+- [Cabeleireiros em Santo Tirso](https://mundodela.pt/cabeleireiros/santo-tirso/): 9 salões
+- [Cabeleireiros na Póvoa de Varzim](https://mundodela.pt/cabeleireiros/povoa-de-varzim/): 7 salões
+- [Cabeleireiros em Oliveira do Hospital](https://mundodela.pt/cabeleireiros/oliveira-do-hospital/): 3 salões
+- [Cabeleireiros em Ponte de Lima](https://mundodela.pt/cabeleireiros/ponte-de-lima/): 5 salões
+- [Cabeleireiros no Entroncamento](https://mundodela.pt/cabeleireiros/entroncamento/): 6 salões
+- [Cabeleireiros na Marinha Grande](https://mundodela.pt/cabeleireiros/marinha-grande/): 10 salões
+- [Cabeleireiros em Peniche](https://mundodela.pt/cabeleireiros/peniche/): 10 salões
+- [Cabeleireiros em Ovar](https://mundodela.pt/cabeleireiros/ovar/): 9 salões
+- [Cabeleireiros em São João da Madeira](https://mundodela.pt/cabeleireiros/sao-joao-da-madeira/): 11 salões
+- [Cabeleireiros na Lousã](https://mundodela.pt/cabeleireiros/lousa/): 3 salões
 - [Cabeleireiros na Covilhã](https://mundodela.pt/cabeleireiros/covilha/): 8 salões
 - [Cabeleireiros em Tomar](https://mundodela.pt/cabeleireiros/tomar/): 5 salões
 - [Cabeleireiros em Chaves](https://mundodela.pt/cabeleireiros/chaves/): 5 salões

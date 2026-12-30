@@ -1,10 +1,10 @@
 {
   "index.html": {
-    "hash": "86b1261f7e4ca196af7c1a8fba0652e3bcee1057",
+    "hash": "c78dfb17cee61fee7d2329ce61315b182b32e7b0",
     "date": "2026-12-25"
   },
   "revista/melhor-secador-de-cabelo/index.html": {
-    "hash": "32492147f8470c8f928265439d01917297487515",
+    "hash": "2b16ce29d855f98ca897155186919bf77c508568",
     "date": "2026-12-09"
   },
   "sobre/index.html": {
@@ -376,15 +376,15 @@
     "date": "2026-12-07"
   },
   "cabeleireiros/index.html": {
-    "hash": "2d4d0482f4a56a37095e6c978af1a85864ee4271",
-    "date": "2026-12-17"
+    "hash": "274dddd337e34db1045c607d4a4d5ba020b51d3a",
+    "date": "2026-12-30"
   },
   "revista/melhor-prancha-de-cabelo/index.html": {
-    "hash": "107ebaae90de8c8716ecfeda518dce891ea196f6",
+    "hash": "564530caa634426d74c4f25473d8db4c8ffbc24b",
     "date": "2026-12-08"
   },
   "revista/melhor-protetor-termico/index.html": {
-    "hash": "f17c4115b54696c4031838681f96cc6120022252",
+    "hash": "dbe4b18e5abfb16f77882e23ad1b9bee4a2f1dee",
     "date": "2026-12-12"
   },
   "revista/index.html": {
@@ -392,19 +392,19 @@
     "date": "2026-12-25"
   },
   "revista/alternativas-dyson-airwrap/index.html": {
-    "hash": "6196aca85f3129b2769e2bbc5857df1361acdec5",
+    "hash": "f170cd76f642614de4e17dac0b184c0b7f0e10b8",
     "date": "2026-12-09"
   },
   "revista/melhor-oleo-de-cabelo/index.html": {
-    "hash": "1b2ef304edb4df17d10bf9cd31f101d797e7499f",
+    "hash": "98acce47ce7408cfc7a77f9082c2ba3a8c6ab4cb",
     "date": "2026-12-09"
   },
   "revista/melhor-mascara-de-cabelo/index.html": {
-    "hash": "48fd433d41bf2853336d8873efdfd6f8602d8466",
+    "hash": "b35b83798dc7f1063e93ac2dfef031600d300d6f",
     "date": "2026-12-12"
   },
   "revista/melhor-modelador-de-cabelo/index.html": {
-    "hash": "a87a9cf3e737fd9afd0d3e8c151f7196e15ed164",
+    "hash": "e6a09d6e13b8e72f0ab4fb3cbdf3eb8aad1383ec",
     "date": "2026-12-08"
   },
   "revista/verniz-gel-em-casa/index.html": {
@@ -532,7 +532,7 @@
     "date": "2026-12-07"
   },
   "revista/melhor-escova-de-cabelo/index.html": {
-    "hash": "fa25e6f299f4760e63248753bcaa891e4dee791f",
+    "hash": "49c4bc3c563abe13938bb1fc0d70a2c7b00b0e00",
     "date": "2026-12-08"
   },
   "revista/melhor-protetor-solar-rosto/index.html": {
@@ -600,7 +600,7 @@
     "date": "2026-12-08"
   },
   "revista/champo-anticaspa/index.html": {
-    "hash": "da1cb3332796226e239026af8f3d6cb330465943",
+    "hash": "3940218eef1adab65facc5d05f958347416c240f",
     "date": "2026-12-07"
   },
   "revista/mascara-de-pestanas/index.html": {
@@ -1420,7 +1420,7 @@
     "date": "2026-12-08"
   },
   "revista/olaplex-como-usar/index.html": {
-    "hash": "a15369fe90eb47b4540df12d908c677340f68841",
+    "hash": "76f647789d29a0e34fd225f6e97d12e60e651840",
     "date": "2026-12-10"
   },
   "contacto/index.html": {
@@ -1764,7 +1764,531 @@
     "date": "2026-12-12"
   },
   "revista/melhor-escova-alisadora/index.html": {
-    "hash": "cd67d03b40bf3ef53e1ef68a79d35e778599fc71",
+    "hash": "76a58e28afe878e6a2dce04a6daaf4e400f1e732",
     "date": "2026-12-17"
+  },
+  "cabeleireiros/elle-cabeleireiros-penafiel/index.html": {
+    "hash": "afa63b0c0e306d72d9c0fc3ad019ca105cc8ec0c",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireira-milena-penafiel/index.html": {
+    "hash": "1917fc715aa9308f20fb8e413ea6bd6298548045",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/angela-castro-hair-beauty-penafiel/index.html": {
+    "hash": "6e45543f67ccddb050f0897d625e9efbf221b81c",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/milena-vieira-hair-beauty-studio-fafe/index.html": {
+    "hash": "a1a576c817eeab9ab588104b4297ee5573406bf3",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/manuela-novais-cabeleireiro-fafe/index.html": {
+    "hash": "8aade9cd8ab3a414d9557c338aa6ebf4af9408a8",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/carlos-peixoto-cabeleireiro-fafe/index.html": {
+    "hash": "a1e57fdca97e881dbafd70b2df2dd31db857fa62",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/mar-dulce-cabeleireiros-fafe/index.html": {
+    "hash": "5bb0f4d2a7cb51ce83037fb0f7f8de3a9c9b37cd",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/gil-cabeleireiros-e-estetica-fafe/index.html": {
+    "hash": "6d78958af13bf3e2a01e4540b99ef43fe9295b71",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/fatima-cabeleireiros-fafe/index.html": {
+    "hash": "9c5fff19cc75b2aaf18dc3ee3abd1da3f5565fb2",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ela-e-eles-cabeleireiros-felgueiras/index.html": {
+    "hash": "4076dabdb927d16388436e43b4baf0d4b31886ea",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/celeste-pinto-cabeleireiros-felgueiras/index.html": {
+    "hash": "a1b434148458aa117dbc9128f4601d40bd8eee83",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireiros-salao-2000-felgueiras/index.html": {
+    "hash": "f68f142ec8b8e633ba6b162d5cb4d537f2b7d248",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/vip-coiffeur-vila-do-conde/index.html": {
+    "hash": "569be00510b8b6ad324aec3628dececd9ffa388d",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/in-vogue-vila-do-conde/index.html": {
+    "hash": "223382ade7577b275b62b3490a5409bd57acbebc",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/vilart-beauty-center-vila-do-conde/index.html": {
+    "hash": "66bf8aa6f9c7c919a87d713400f301453d906ace",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/betty-cabeleireiro-e-estetica-vila-do-conde/index.html": {
+    "hash": "d1e01723e4a8486151b01a691b99252c20f89b18",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/claudia-marques-hairdesign-vila-do-conde/index.html": {
+    "hash": "80016d36966e68a7b65bb52eb8a1fdd6f4277fca",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/expression-cabeleireiros-vila-do-conde/index.html": {
+    "hash": "e7e8504cab7f24c0e5bdac36e01bed211a8bc507",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-h-by-sidonio-esposende/index.html": {
+    "hash": "2ca0826b98771d27311d902c1bf4c83f824dc06d",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/luciana-loureiro-cabeleireiros-esposende/index.html": {
+    "hash": "ffe0aa43bdf4ed351120f259a0e3ee9c6982b32f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/helia-dias-cabeleireiros-esposende/index.html": {
+    "hash": "70da528ff3fac84a1d758329e5e06c5f2acd4706",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-luka-esposende/index.html": {
+    "hash": "1f76d8ee3c5a21a7af8409b11bbdfc62b75381e4",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/celeste-azevedo-cabeleireiros-esposende/index.html": {
+    "hash": "43abd5d9efec55083d2d813f360005a990912434",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/fatima-narciso-cabeleireiro-torres-novas/index.html": {
+    "hash": "e7d46ac1332d55415df730f3452a9266e3e3f655",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ana-alipio-cabeleireiro-torres-novas/index.html": {
+    "hash": "4236e7f9be9174e345275c53cb2bf08c9b33b44b",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/rita-alexandra-cabeleireiros-torres-novas/index.html": {
+    "hash": "2dd1bcda7654979506abddd1369ad407b19ab858",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/genius-class-teresa-cabeleireiro-torres-novas/index.html": {
+    "hash": "547222f1035e7dc17f7b8fa893e6fe1729128ecb",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cristina-e-filipa-cabeleireiro-torres-novas/index.html": {
+    "hash": "a8954ea262ce4abc654cfad1122f997ced413113",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/modeline-hair-stylist-torres-novas/index.html": {
+    "hash": "9b23d2a5b73bcb99e3f00a0b623eb5974b5b49f8",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/camila-gomes-alisamento-pombal/index.html": {
+    "hash": "5f34cc5320cf7c134fcc58443ab6e94ec09d54af",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireiro-adelia-junqueira-pombal/index.html": {
+    "hash": "e7a14fd623665edf92c71e135001ad1df7527e8b",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/rafelli-cabeleireiros-pombal/index.html": {
+    "hash": "46089f9efba868f2950c4995156883931613e343",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/kontrasts-pombal/index.html": {
+    "hash": "a660dd00ada12fa438b4769813a83cfdf57f3bef",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/krisbel-cabeleireiros-pombal/index.html": {
+    "hash": "3f3a2effcfb22948ca0fe7e3174cc0245fb530f4",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ana-beleza-cabeleireiros-amarante/index.html": {
+    "hash": "bf34734ca9c440f6d65853295192a8efbf235299",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/aura-hairstylist-wellness-amarante/index.html": {
+    "hash": "2614974bb2b69feba5be2fac207a963b8b4947d9",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/carmen-costa-cabeleireira-amarante/index.html": {
+    "hash": "1eb30c8f5f9270a3c2cce39eaf1835951235eea4",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/r5o-hairstyles-cabeleireiras-amarante/index.html": {
+    "hash": "6d0705d9ecd31f2094768a98e65d8acc258ce43f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/paula-cabeleireira-e-esteticista-amarante/index.html": {
+    "hash": "256d4e768ff9d80bd180ced21d82e345a6e1391a",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireiro-bouca-do-pombal-amarante/index.html": {
+    "hash": "c16b7e706ba314aa0b34134e36fbe9e804582847",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/sao-manuela-santo-tirso/index.html": {
+    "hash": "b3c5ec883c15319833351847c528b4017442f013",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/urban-edition-santo-tirso/index.html": {
+    "hash": "108ddc953233c4a8d84fecd467857abe1c49faed",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireiro-lino-macedo-santo-tirso/index.html": {
+    "hash": "b835a6f83f814423406c849cbe839781d47a356f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/maria-de-lurdes-cabeleireiros-santo-tirso/index.html": {
+    "hash": "7b66895ae1d1124b4cf31a043d1d78e7724262d6",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/excentrico-cabeleireiros-santo-tirso/index.html": {
+    "hash": "0c1cc4200690b7d732efb62b23647040285b123e",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-ladys-santo-tirso/index.html": {
+    "hash": "0662f1193b6451fa8bea03cd56756c96a1d46fcf",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/elisabete-costa-cabeleireiros-santo-tirso/index.html": {
+    "hash": "2e4b1cc203dd5977058f418d2c5563a8d4c510c6",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/carla-mota-cabeleireiro-santo-tirso/index.html": {
+    "hash": "0feb47de685647bb889a7a8be9f65e83d5df75ca",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/maria-jose-cabeleireiros-santo-tirso/index.html": {
+    "hash": "4f889e50fde68f1271f898795a13c770fcd1c49f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/julysamy-cabeleireiros-povoa-de-varzim/index.html": {
+    "hash": "3003dc56bc6549c03a1d5715cd0e810b8067f2ea",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireiro-mariana-nogueira-povoa-de-varzim/index.html": {
+    "hash": "680ea8592b2f556c1ba134502f5281735ae36054",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/fashion-look-by-debora-lopes-povoa-de-varzim/index.html": {
+    "hash": "ad3282334fd8b9a9e57e13e452b6b28341d24b5d",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/nova-imagem-povoa-de-varzim/index.html": {
+    "hash": "5cb560425ccc39a459767122dca6f5df575927de",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/naif-cabeleireiros-povoa-de-varzim/index.html": {
+    "hash": "833240721dd3b8e1f7c64ac802640f2b372f9e48",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/tom-miranda-cabeleireiro-estetica-povoa-de-varzim/index.html": {
+    "hash": "9c266ac3ff9fc298e68b92e6475c0ef95ab955dc",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/livia-bueno-beauty-studio-povoa-de-varzim/index.html": {
+    "hash": "2ecbcd72b2c9c4849f5ca608b1a242e49bf561b2",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/milu-cabeleireiro-oliveira-do-hospital/index.html": {
+    "hash": "bac92cd9a1b6d78a52e59cd6e7151cd0c0bdbd05",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/mariana-veloso-cabeleireiro-oliveira-do-hospital/index.html": {
+    "hash": "cbb55fadcf6c2ce82f8aae5b6bbcdadd9e100f38",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cristina-cabeleireiro-oliveira-do-hospital/index.html": {
+    "hash": "14f45407a152aa7ac19e757e7994bbf4b5d70e2d",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/pente-e-arte-ponte-de-lima/index.html": {
+    "hash": "ffe618abd4e3e1013c24c061bfa02abea7c8ab91",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cabeleireiro-maria-do-carmo-ponte-de-lima/index.html": {
+    "hash": "6aca9931e665347d643d2cb4fb3b2516f0614670",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/rosa-maria-cabeleireiros-ponte-de-lima/index.html": {
+    "hash": "c4accd5225401699f62114657074f3ab4b9e6bf6",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-ultimoda-ponte-de-lima/index.html": {
+    "hash": "0a158528532fbd4805534eceb67ba940d96aa29c",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/sara-alves-beauty-salon-ponte-de-lima/index.html": {
+    "hash": "18292ca5bc5961b84bf4d371101c97271bcbffd8",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/d-style-cabeleireiro-estetica-entroncamento/index.html": {
+    "hash": "b3062b44b02dfedc0bd226b71adda25e8f23c3fc",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/paula-santos-cabeleireiros-entroncamento/index.html": {
+    "hash": "b53df451dd56417920c772cb006737671732702a",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/xl-garcia-cabeleireiros-entroncamento/index.html": {
+    "hash": "5af51f76a272f6c2489cc78eba836deb3ec8b75c",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-realce-entroncamento/index.html": {
+    "hash": "c73280b562e217eefb580e06593f02c237cffdfc",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/dilaras-studios-entroncamento/index.html": {
+    "hash": "0e900134a0135a09ab6e5e66786f3c145ee2d2a6",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/anabela-cabeleireiro-entroncamento/index.html": {
+    "hash": "7e9acc127e968e8f62de2e370136012295e8a6fe",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/magui-cabeleireiros-marinha-grande/index.html": {
+    "hash": "b5dee3e5e7cdb661d20e87b895902695e35e7ce8",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/celia-cabeleireiros-marinha-grande/index.html": {
+    "hash": "35397a7b6e1034ddc3663c3d4a819b18a7f723bc",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/dina-cabeleireiro-marinha-grande/index.html": {
+    "hash": "1f664d79ce9185a34b1af6ef0acf440aba131b88",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ana-sampaio-hair-marinha-grande/index.html": {
+    "hash": "3a23770b2f6840c2996d747cacb97479e6eda42a",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/kamilly-hair-marinha-grande/index.html": {
+    "hash": "b840d7ffe61d9dd75141de6e0c81d65958311bd4",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ceu-cabeleireiros-marinha-grande/index.html": {
+    "hash": "b4cda07727b77210236010cb707ffb430ad1e8b6",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/studio-lyss-marinha-grande/index.html": {
+    "hash": "9af981cd9576de27895f979b5f59805e953a7807",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/cris-studio-cabeleireiro-estetica-marinha-grande/index.html": {
+    "hash": "16d213d97c8a76e1103b9680871530b743f7bf5a",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/graca-cabeleireiros-marinha-grande/index.html": {
+    "hash": "7e363b6460a1ccc2facd3e0357b5f6e19f450bd9",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/meire-oliveira-academy-marinha-grande/index.html": {
+    "hash": "d405c4147a626e262c59c11762ea547e0477b26f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ilda-sales-peniche/index.html": {
+    "hash": "d04145ba71e757a49919c5950d26aa45ce644ae1",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-ligia-peniche/index.html": {
+    "hash": "274a50b4df8ab92569a6d6d5da9e6ee2d3a15f35",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ludiany-sampaio-beauty-salon-peniche/index.html": {
+    "hash": "9da1f4307e4a862280d458d0d2ac07c188ab3782",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/elisabete-leal-cabeleireiros-peniche/index.html": {
+    "hash": "25c5aa9c8035941cc1982c630a0c91fd41d068c8",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/industria-cabeleireiro-peniche/index.html": {
+    "hash": "cab352907e8f734802646947040d2a54a439a28f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/leidinha-cabeleireiros-peniche/index.html": {
+    "hash": "1571a4667956ecf06a163b4621c1b87607b35d1e",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/medieval-salao-peniche/index.html": {
+    "hash": "7a803ea84886fb5d52cc00298f20fcd5ffa56f39",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/vivace-beauty-peniche/index.html": {
+    "hash": "5845621f9173d99688e0c31908c40f6de09d74d1",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/dida-cabeleireiro-peniche/index.html": {
+    "hash": "f1bd0bff75e3bc6094d7465360464bc9775c9a67",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/isa-cabeleireiro-peniche/index.html": {
+    "hash": "28f0e7b4a0e5b62c69167120bebe4cb5f0a5f65e",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/mendes-cabeleireiro-ovar/index.html": {
+    "hash": "0ec212eca5d7b3d60ac904a1762b496e4b461da0",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/mary-jo-cabeleireiros-ovar/index.html": {
+    "hash": "6bd08f92371257edd82c5078b9dc3aafc2d6b77a",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/sylvie-cabeleireiros-ovar/index.html": {
+    "hash": "3d356c94c57a03bcea09de797e9a1fc428a14b94",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/li-pires-hair-salon-ovar/index.html": {
+    "hash": "da55b085ac160d3f39517bef55b8b9425182f497",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/natalia-moreira-cabeleireiros-ovar/index.html": {
+    "hash": "37b338d213ba2e01dfd0d9c8dff3c8948d487cf8",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/mauricio-pinto-cabeleireiros-ovar/index.html": {
+    "hash": "a597c7107cf63154b0840ec8aede5c17f444c467",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/rachao-cabeleireiro-ovar/index.html": {
+    "hash": "706179415730ddf1ffa715c4fb49ee7a7062a8dd",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/o-cantinho-da-lili-ovar/index.html": {
+    "hash": "8ba13b75b48b909db58a4f7f5a17f03e83a9d805",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/salao-veneza-ovar/index.html": {
+    "hash": "e92109e3b0c3102380aecfbbd4eb9ab4fff871a2",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/anna-santos-cabeleireiros-sao-joao-da-madeira/index.html": {
+    "hash": "75627aa7e3f0a54521c7a35a25e0831d449038da",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/aurora-ferreira-sao-joao-da-madeira/index.html": {
+    "hash": "f8279416a70e457a83edc383858645d95e18dcdf",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/paulo-barreira-madalena-dias-sao-joao-da-madeira/index.html": {
+    "hash": "7c8699899ac002159c3c0249868d12bc38d93c48",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/marcia-costa-cabeleireiros-sao-joao-da-madeira/index.html": {
+    "hash": "7dec3580f42892fe24d6095e298196c7dfeb5796",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/sonia-correia-cabeleireiros-sao-joao-da-madeira/index.html": {
+    "hash": "2119f303e1365b7827b0784f4f657938af715933",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/patricia-cabeleireiros-sao-joao-da-madeira/index.html": {
+    "hash": "9f3bca1865bc71e51e2963728ad93b46a1661b54",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/maria-jose-castro-hairstyle-spa-sao-joao-da-madeira/index.html": {
+    "hash": "4760a979650ada301e6e0f5df82d94b593124d9b",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/sandra-silva-hairstylist-sao-joao-da-madeira/index.html": {
+    "hash": "85ecd811c6b70792d24eaac93412c7d8a4c5634d",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/carla-bastos-cabeleireiros-sao-joao-da-madeira/index.html": {
+    "hash": "97048fc5134fa7121452891204f3d35c2c8b8a67",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/maria-luisa-cabeleireiro-sao-joao-da-madeira/index.html": {
+    "hash": "f4b9fdc45371d8014591c896139e0e3a31e41f74",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/victor-zeca-studio-sao-joao-da-madeira/index.html": {
+    "hash": "a93219b3592d3a9a3c02652776efc9ea7d1d6ad4",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/esmeralda-cabeleireiros-lousa/index.html": {
+    "hash": "5417c7235a38af0a4849fb2637bc1498f799c634",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/novo-style-lousa/index.html": {
+    "hash": "ec3afa3a1f1c864833fcc882f86d9a6368b5a6e6",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/kataflor-cabeleireiros-e-estetica-lousa/index.html": {
+    "hash": "e7a9011c16049a95b0fe5c88d2e1715e2d4dd5a1",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/penafiel/index.html": {
+    "hash": "c4bcac55aef7551b09b93dc6a9e65a5fd76837d1",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/fafe/index.html": {
+    "hash": "d7d1efadbe6a17973070dca78a3dd25c66a64bc4",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/felgueiras/index.html": {
+    "hash": "bd5449c63678c7bbc2dda4de6cb6dd095d742612",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/vila-do-conde/index.html": {
+    "hash": "febb5d7023916fab0b278b7fcc74fd6098562795",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/esposende/index.html": {
+    "hash": "b175d3523c1a563d0d78bba6f97bd8afe09c748e",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/torres-novas/index.html": {
+    "hash": "449f8808367def64451af85c8829d20c04c7be01",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/pombal/index.html": {
+    "hash": "6bce5bc381e804476028a0c584e739e32e4a7dfc",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/amarante/index.html": {
+    "hash": "17f47de3bfd10e993708939c5e94e1f036005a25",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/santo-tirso/index.html": {
+    "hash": "f0958e084d51df00ccfc3552c41c8480161b2cc7",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/povoa-de-varzim/index.html": {
+    "hash": "8a21b4ce32508493c48b89552b0fd8326657d274",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/oliveira-do-hospital/index.html": {
+    "hash": "a21d39288cdb7aa25da6e29fef4478d60ed21d73",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ponte-de-lima/index.html": {
+    "hash": "a1280fe9dcefeca43d469e76a60305cd199d415f",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/entroncamento/index.html": {
+    "hash": "3c26deea2676a0d649af194c03bc8da12cf130e7",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/marinha-grande/index.html": {
+    "hash": "ee502448dcd4383eae6f089f0d728c2bc2523925",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/peniche/index.html": {
+    "hash": "55d49fcd817757e28d1c22fbd251e90806231d3b",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/ovar/index.html": {
+    "hash": "ba5edf78e1e2c8a21f824318d0e5aa8ea1b15aa2",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/sao-joao-da-madeira/index.html": {
+    "hash": "2cf7ee5879b4336c8f2ffe5dbb4d4789a35f246d",
+    "date": "2026-12-30"
+  },
+  "cabeleireiros/lousa/index.html": {
+    "hash": "2b1f55d795b4178fe7f3ac7510402379e23a955c",
+    "date": "2026-12-30"
   }
 }

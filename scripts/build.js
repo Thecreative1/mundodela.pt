@@ -158,8 +158,8 @@ const CATEGORIAS = {
     tema: "cabelo",
     titulo: "Escovas secadoras e modeladores de ar",
     plural: "as escovas secadoras",
-    lead: "Cinco alternativas ao Dyson Airwrap: modeladores com caracóis automáticos e escovas secadoras simples, cada uma para um tipo de cabelo.",
-    guia: "alternativas-dyson-airwrap"
+    lead: "Escovas secadoras para o brushing em casa, ovais, rotativas ou para alisar, e modeladores de ar que fazem caracóis, ao estilo do Dyson Airwrap.",
+    guia: "melhor-escova-secadora"
   },
   "escovas-alisadoras": {
     tema: "cabelo",
@@ -292,8 +292,11 @@ function write(rel, content) {
 // ── Peças ───────────────────────────────────────────────────
 // Link do produto para o seu lugar no guia (como na loja do OndeCortar): é nos guias que se vende.
 const guiaDaCategoria = (cat) => ARTIGOS.find((a) => a.slug === (CATEGORIAS[cat] || {}).guia);
+// Guia onde está o cartão principal do produto: o da categoria, ou o que o próprio produto indicar em `guia`
+// (30/12: a categoria das escovas secadoras tem dois guias, o do brushing e o das alternativas ao Airwrap).
+const guiaDoProduto = (p) => p.guia ? ARTIGOS.find((a) => a.slug === p.guia) || (() => { throw new Error(`${p.slug}: o guia "${p.guia}" não existe`); })() : guiaDaCategoria(p.categoria);
 const linkGuiaProduto = (p, root) => {
-  const g = guiaDaCategoria(p.categoria);
+  const g = guiaDoProduto(p);
   return g ? `<a class="m-shop-guide" href="${root}revista/${g.slug}/#${p.slug}">Guia: ${esc(CATEGORIAS[p.categoria].titulo.toLowerCase())} →</a>` : "";
 };
 // Menções a outros produtos (02/12, pedido do utilizador: "quando falamos de outros produtos temos que linkar
@@ -307,8 +310,8 @@ function ligarProdutos(html, ctx) {
     const p = PRODUTOS.find((x) => x.slug === slug);
     if (!p) throw new Error(`Menção a um produto que não existe: [[${slug}|${txt}]]`);
     if ((ctx.naPagina || []).includes(slug)) return `<a href="#${slug}">${txt}</a>`;
-    const g = guiaDaCategoria(p.categoria);
-    if (!g || !(g.escolhas?.includes(slug) || (g.editorial && g.seccoes.some((s) => s.produto === slug)))) throw new Error(`Menção a "${slug}": o produto não está no guia da categoria dele`);
+    const g = guiaDoProduto(p);
+    if (!g || !(g.escolhas?.includes(slug) || (g.editorial && g.seccoes.some((s) => s.produto === slug)))) throw new Error(`Menção a "${slug}": o produto não está no guia dele`);
     return `<a href="${ctx.root}revista/${g.slug}/#${slug}">${txt}</a>`;
   });
 }
@@ -382,7 +385,7 @@ function cartaoBoutique(p, h, opts = {}) {
   const ctx = opts.ctx || { root };
   const t = (s) => textoLigado(s, ctx);
   const [marca, nome] = marcaDe(p);
-  const g = guiaDaCategoria(p.categoria);
+  const g = guiaDoProduto(p);
   const u = g ? autoraDe(g) : null;
   const factos = p.factos.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${t(v)}</dd></div>`).join("");
   const assinatura = g ? `<a class="m-bq-sign" href="${root}revista/${g.slug}/#${p.slug}">${opts.assinatura && u ? `${monograma(u, "xs")}<span>Escolha da ${esc(u.nome.split(" ")[0])}<span class="m-bq-sign-sep" aria-hidden="true"> · </span><em>ler no guia</em></span>` : `<span><em>Ler a análise no guia</em></span>`}</a>` : "";
@@ -603,7 +606,8 @@ const FOCO_CAPA = {
   "imagens/revista/aplicar-gloss-labios.jpg": "30% 50%",
   "imagens/revista/aplicar-mascara-pestanas.jpg": "38% 50%",
   "imagens/revista/cabelo-molhado-olhos-fechados.jpg": "53% 38%",
-  "imagens/revista/cabelo-liso-perfil.jpg": "78% 42%"
+  "imagens/revista/cabelo-liso-perfil.jpg": "78% 42%",
+  "imagens/revista/cabelo-volume-sorriso.jpg": "58% 30%"
 };
 // Atributo style com o foco da capa: usar em TODAS as <img> de capas (guia, revista, homepage, loja). Sem ele, uma
 // foto vertical cortada a 3:2 ou 16:9 perde a cabeça (homepage, 08/12: a capa da Hailey Bieber só mostrava o vestido).
@@ -998,6 +1002,8 @@ function maisNaLoja(cat, info) {
 for (const [cat, info] of Object.entries(CATEGORIAS)) {
   const itens = PRODUTOS.filter((p) => p.categoria === cat);
   const guia = ARTIGOS.find((a) => a.slug === info.guia);
+  // Outros guias com produtos desta categoria (campo `guia` do produto).
+  const outrosGuias = [...new Set(itens.map((p) => p.guia).filter(Boolean))].map((s) => ARTIGOS.find((a) => a.slug === s));
   write(`loja/${cat}/index.html`, page({
     path: `loja/${cat}/`,
     page: "category",
@@ -1018,7 +1024,7 @@ for (const [cat, info] of Object.entries(CATEGORIAS)) {
     <div class="m-bq-intro">
       <p class="m-shop-eyebrow">${itens.length} ${itens.length === 1 ? "produto" : "produtos"}</p>
       <h2 id="escolhas-titulo">Escolhas da Redação</h2>
-      ${guia ? `<p class="m-bq-by">${monograma(autoraDe(guia), "s")}<span>Selecionados por <a href="../../autoras/${autoraDe(guia).slug}/">${esc(autoraDe(guia).nome)}</a> para o <a href="../../revista/${guia.slug}/">guia ${esc(info.plural.replace(/^(os|as) /, "d$1 "))}</a>.</span></p>` : ""}
+      ${guia ? `<p class="m-bq-by">${monograma(autoraDe(guia), "s")}<span>Selecionados por <a href="../../autoras/${autoraDe(guia).slug}/">${esc(autoraDe(guia).nome)}</a> para o <a href="../../revista/${guia.slug}/">guia ${esc(info.plural.replace(/^(os|as) /, "d$1 "))}</a>${outrosGuias.map((g) => ` e para o guia <a href="../../revista/${g.slug}/">${esc(g.migalha || g.h1)}</a>`).join("")}.</span></p>` : ""}
     </div>
     <div class="m-bq-grid">
     ${itens.map((p) => cartaoBoutique(p, "h3", { root: "../../", id: true, ctx: { naPagina: itens.map((x) => x.slug), root: "../../" } })).join("\n    ")}
@@ -1169,7 +1175,7 @@ const opcoesPesquisa = [
   ...ARTIGOS.map((a) => ["guia", a.migalha || a.h1, `Guia · ${TEMAS[a.tema || "cabelo"].nome}`, `revista/${a.slug}/`, `${a.h1} ${a.eyebrow || ""} ${a.description || ""}`]),
   ...Object.entries(CATEGORIAS).filter(([c]) => PRODUTOS.some((p) => p.categoria === c))
     .map(([c, cat]) => ["categoria", cat.titulo, "Loja", `loja/${c}/`, cat.vitrine || ""]),
-  ...PRODUTOS.map((p) => [p, guiaDaCategoria(p.categoria)]).filter(([, g]) => g)
+  ...PRODUTOS.map((p) => [p, guiaDoProduto(p)]).filter(([, g]) => g)
     .map(([p, g]) => ["produto", p.nome, `Produto · ${CATEGORIAS[p.categoria].titulo}`, `revista/${g.slug}/#${p.slug}`, p.papel || ""]),
   ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => ["salao", c.nome, `Salão · ${c.city}`, DIR.urlPerfil(c), c.city])
 ];

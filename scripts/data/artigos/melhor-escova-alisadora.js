@@ -8,7 +8,7 @@
 // Sem ano no título (decisão pendente sobre "de 2026" nos títulos, CLAUDE.md, agenda).
 module.exports = {
   slug: "melhor-escova-alisadora",
-  relacionados: ["melhor-prancha-de-cabelo", "alternativas-dyson-airwrap", "melhor-protetor-termico"],
+  relacionados: ["melhor-escova-secadora", "melhor-prancha-de-cabelo", "melhor-protetor-termico"],
   tema: "cabelo",
   titulo: "Escova alisadora: qual a melhor para o teu cabelo",
   description: "Escova alisadora ou prancha? O que faz uma escova alisadora, para que cabelo serve, como escolher a temperatura e as 5 melhores à venda na Amazon.es, da Rowenta à ghd.",
@@ -50,7 +50,7 @@ module.exports = {
 <ul>
 <li><strong>A escova alisadora</strong> tem cerdas ou púas aquecidas. Usa-se no cabelo <strong>já seco</strong> e passa-se como uma escova normal, da raiz às pontas. O resultado é um liso natural, solto, com algum volume na raiz.</li>
 <li><strong>A <a href="../melhor-prancha-de-cabelo/">prancha</a></strong> aperta a madeixa entre duas placas. Costuma dar o liso mais polido, mas pede madeixas finas e mais tempo.</li>
-<li><strong>A escova secadora</strong>, como as <a href="../alternativas-dyson-airwrap/">alternativas ao Dyson Airwrap</a>, sopra ar quente: seca e dá forma ao mesmo tempo, a partir do cabelo húmido.</li>
+<li><strong>A <a href="../melhor-escova-secadora/">escova secadora</a></strong> sopra ar quente: seca e dá forma ao mesmo tempo, a partir do cabelo húmido. Os aparelhos <a href="../alternativas-dyson-airwrap/">tipo Airwrap</a> também fazem caracóis.</li>
 </ul>
 <p>Na prática, a escova alisadora serve sobretudo para duas manhãs: a de quem quer domar o frizz e o volume sem ficar com o cabelo colado à cara, e a do segundo dia, quando o brushing de ontem só precisa de um retoque.</p>`
     },
@@ -107,7 +107,7 @@ module.exports = {
     ["A escova alisadora estraga o cabelo?", "Aquece como uma prancha, por isso o calor a mais estraga. Usa-a no cabelo bem seco, com protetor térmico, na temperatura mais baixa que resulte e com uma passagem lenta. E dá ao cabelo dias de folga."],
     ["Posso usar a escova alisadora no cabelo molhado?", "Não, a não ser que o manual da tua escova diga o contrário. A ghd Glide+ e a Glide+ Max são para cabelo seco. Para secar e alisar ao mesmo tempo, o aparelho certo é uma escova secadora."],
     ["Que temperatura devo usar na escova alisadora?", "A mais baixa que alise o teu cabelo. Em cabelo fino ou pintado, começa no nível mais baixo e sobe aos poucos; cabelo grosso e encaracolado costuma pedir os níveis mais altos."],
-    ["Escova alisadora ou escova secadora?", "A escova alisadora aquece as cerdas e usa-se no cabelo já seco. A escova secadora sopra ar quente e usa-se no cabelo húmido, para secar e dar forma ao mesmo tempo, como as alternativas ao Dyson Airwrap."],
+    ["Escova alisadora ou escova secadora?", "A escova alisadora aquece as cerdas e usa-se no cabelo já seco. A escova secadora sopra ar quente e usa-se no cabelo húmido, para secar e dar forma ao mesmo tempo."],
     ["A escova alisadora funciona em cabelo encaracolado?", "Sim, mas escolhe uma pensada para isso, com temperaturas mais altas e cerdas que seguram bem a madeixa, como a Rowenta Power Straight, que a marca indica para cabelo muito encaracolado e rebelde. Trabalha por secções e desembaraça antes."]
   ]
 };

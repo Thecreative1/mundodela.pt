@@ -27,7 +27,7 @@ module.exports = {
       estado: "verificada", verificadaEm: "2026-12-08", alteracoes: "Fotografia redimensionada."
     }
   },
-  relacionados: ["melhor-escova-de-cabelo", "alternativas-dyson-airwrap", "penteado-para-festa-cabelo-solto-ou-apanhado"],
+  relacionados: ["melhor-escova-de-cabelo", "melhor-escova-secadora", "penteado-para-festa-cabelo-solto-ou-apanhado"],
   seccoes: [
     {
       id: "original", titulo: "O que dá movimento ao corte Rachel",
@@ -65,7 +65,7 @@ module.exports = {
     },
     {
       id: "alternativa", titulo: "Se preferires secar e pentear com uma só mão",
-      html: `<p>Se te atrapalhas a segurar o secador e a escova ao mesmo tempo, uma escova secadora é uma alternativa. Começa com o cabelo ligeiramente húmido e trabalha em pequenas secções. Nas madeixas da frente, roda só o suficiente para curvar a ponta. Se enrolares toda a madeixa, o resultado aproxima-se de uma onda.</p>
+      html: `<p>Se te atrapalhas a segurar o secador e a escova ao mesmo tempo, uma <a href="../melhor-escova-secadora/">escova secadora</a> é uma alternativa. Começa com o cabelo ligeiramente húmido e trabalha em pequenas secções. Nas madeixas da frente, roda só o suficiente para curvar a ponta. Se enrolares toda a madeixa, o resultado aproxima-se de uma onda.</p>
 <p>A [[babyliss-smooth-finish-1200|BaByliss Smooth Finish 1200]] é uma das escolhas da loja para quem prefere essa abordagem. Se já tens uma escova secadora, ou preferes o secador com a escova redonda, usa o que te der mais jeito. Vê as <a href="../../loja/escovas/">escovas da loja</a> se preferires continuar com o teu secador.</p>`,
       produto: "babyliss-smooth-finish-1200"
     }

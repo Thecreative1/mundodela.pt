@@ -372,6 +372,7 @@ module.exports = [
     asin: "B0D79G6RDY",
     nome: "Cecotec CeramicCare 14 in1 AirGlisse",
     categoria: "escovas-secadoras",
+    guia: "alternativas-dyson-airwrap",
     papel: "A mais completa, ao estilo Airwrap",
     porque: "A que mais se aproxima da ideia do Airwrap: dois cilindros que, segundo a Cecotec, enrolam o cabelo sozinhos, e 14 cabeças para secar, alisar, dar volume e fazer caracóis.",
     factos: [
@@ -390,6 +391,7 @@ module.exports = [
     asin: "B0DKP4JS8N",
     nome: "Shark FlexStyle 3 em 1",
     categoria: "escovas-secadoras",
+    guia: "alternativas-dyson-airwrap",
     papel: "Secador e modelador num só",
     porque: "Um aparelho que faz duas coisas: secador normal quando tens pressa, modelador com caracóis automáticos quando tens tempo. Menos aparelhos na gaveta da casa de banho.",
     factos: [
@@ -408,6 +410,7 @@ module.exports = [
     asin: "B0GMQLJ2K9",
     nome: "BaByliss Air Wand (edição rosa com difusor)",
     categoria: "escovas-secadoras",
+    guia: "alternativas-dyson-airwrap",
     papel: "Do banho ao liso, de uma vez",
     porque: "Sais do banho e usas logo com o cabelo molhado: seca, alisa e dá volume ao mesmo tempo, sem trocar de cabeças. Leve na mão, e esta edição traz um difusor e uma bolsa.",
     factos: [
@@ -456,6 +459,84 @@ module.exports = [
     compraSe: "tens cabelo médio a comprido e queres um brushing com volume em casa, com um só formato de escova.",
     evitaSe: "tens cabelo curto (a escova oval é grande para isso) ou queres caracóis: é para liso com volume.",
     fonte: { data: "2026-12-08", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  // 2026-12-30: guia da escova secadora (melhor-escova-secadora.js). `guia` diz em que guia está o cartão principal do
+  // produto quando não é o da categoria: estes três são os modeladores do guia das alternativas ao Airwrap.
+  {
+    slug: "cecotec-bamba-ceramiccare-unique",
+    asin: "B0BPZT9BLL",
+    nome: "Cecotec Bamba CeramicCare Unique",
+    categoria: "escovas-secadoras",
+    papel: "Para o brushing de todos os dias",
+    porque: "Uma peça só, sem cabeças para trocar: ligas, escovas e o cabelo vai secando com volume na raiz e as pontas viradas. A ponta não aquece, por isso podes segurá-la com a outra mão para a guiares.",
+    factos: [
+      ["Potência", "1200 W"],
+      ["Escova", "oval, com revestimento de cerâmica e ponta fria"],
+      ["Ajustes", "3 temperaturas, 2 velocidades e ar frio"],
+      ["Segurança", "proteção contra sobreaquecimento"],
+      ["Cabo", "1,65 m, giratório, com argola para pendurar"]
+    ],
+    compraSe: "queres uma escova secadora simples para usar muitas vezes, com calor para escolher e ar frio para acabar.",
+    evitaSe: "tens cabelo curto: a cabeça é uma só e é grande. A [[babyliss-smooth-finish-1200|BaByliss Smooth Finish]] traz escovas mais finas.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://cecotec.es/es/cepillos-de-aire/bamba-ceramiccare-unique" }
+  },
+  {
+    slug: "cecotec-ceramiccare-2in1-gyro",
+    asin: "B0FKT43T1G",
+    nome: "Cecotec CeramicCare 2in1 Gyro",
+    categoria: "escovas-secadoras",
+    papel: "Rotativa, com duas escovas",
+    porque: "Encostas a madeixa e a escova enrola-a por ti, sem torceres o pulso. Traz duas cabeças: a de 50 mm para dar volume e a de 38 mm para uma curva mais marcada nas pontas.",
+    factos: [
+      ["Potência", "1000 W"],
+      ["Escovas", "redondas, de 38 e 50 mm, com revestimento de cerâmica"],
+      ["Rotação", "nos dois sentidos"],
+      ["Ajustes", "3 modos de temperatura e velocidade, com visor"],
+      ["Iões", "tecnologia iónica contra o frizz, segundo a Cecotec"],
+      ["Cabo", "giratório"]
+    ],
+    compraSe: "o brushing te cansa o braço, ou nunca apanhaste o jeito de rodar a escova, e queres volume ou pontas viradas.",
+    evitaSe: "queres o cabelo liso, sem curva: para isso, a [[rowenta-powerstraight-air|Rowenta Powerstraight Air]].",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://cecotec.es/es/cepillos-de-aire/ceramiccare-2in1-gyro" }
+  },
+  {
+    slug: "babyliss-dry-straighten-style",
+    asin: "B0743BR42Y",
+    nome: "BaByliss Dry, Straighten & Style",
+    categoria: "escovas-secadoras",
+    papel: "Rotativa e completa, do secar ao alisar",
+    porque: "Quatro peças para um penteado inteiro: o bocal tira a água, a escova rotativa dá volume, a mais fina chega à franja e às pontas e o acessório para alisar faz o resto. No fim, arruma-se tudo no estojo.",
+    factos: [
+      ["Potência", "1000 W"],
+      ["Escovas", "rotativa de 50 mm, que gira nos dois sentidos, e fixa de 20 mm"],
+      ["Outras peças", "acessório para alisar e bocal de secagem"],
+      ["Ajustes", "2 temperaturas, 2 velocidades e ar frio"],
+      ["Filtro", "amovível, para limpar"],
+      ["Extras", "estojo"],
+      ["Modelo", "AS200E"]
+    ],
+    compraSe: "queres uma rotativa que também seque e alise, e gostas de ter uma peça para cada coisa.",
+    evitaSe: "não queres trocar de peças a meio do penteado. Para uma rotativa mais simples, a [[cecotec-ceramiccare-2in1-gyro|Cecotec Gyro]].",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (título e características lidos pela Creators API)" }
+  },
+  {
+    slug: "rowenta-powerstraight-air",
+    asin: "B0DF2XSTVR",
+    nome: "Rowenta Powerstraight Air",
+    categoria: "escovas-secadoras",
+    papel: "Seca e alisa com o gesto de escovar",
+    porque: "Escovas da raiz às pontas, como sempre fizeste, e o cabelo vai ficando seco e liso. Tem uma regulação para o cabelo molhado, outra para o húmido e uma terceira, só com as cerdas quentes, para retocar o cabelo seco no dia seguinte.",
+    factos: [
+      ["Potência", "500 W"],
+      ["Ajustes", "para cabelo molhado, para cabelo ligeiramente húmido e, sem ar, para retoques em cabelo seco"],
+      ["Revestimento", "cerâmica"],
+      ["Iões", "menos eletricidade estática e menos frizz, segundo a Rowenta"],
+      ["Cabo", "giratório"],
+      ["Modelo", "UB5920F0"]
+    ],
+    compraSe: "queres um liso solto, com um só aparelho que também sirva para os retoques do segundo dia.",
+    evitaSe: "queres ondas, caracóis ou pontas bem viradas: a própria Rowenta não a indica para modelar.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.rowenta.pt/p/powerstraight-air/1830009154" }
   },
   {
     slug: "rowenta-power-straight-cf5820",
@@ -1089,7 +1170,7 @@ module.exports = [
       ["Cabelo", "húmido ou seco, com secador"]
     ],
     compraSe: "queres fazer brushing em casa, com volume na raiz e pontas para dentro, em cabelo médio ou comprido.",
-    evitaSe: "tens cabelo muito curto (43 mm é grande para cabelo acima do queixo) ou nunca fizeste brushing: pede prática com as duas mãos, e uma escova secadora é mais fácil.",
+    evitaSe: "tens cabelo muito curto (43 mm é grande para cabelo acima do queixo) ou nunca fizeste brushing: pede prática com as duas mãos, e uma [[cecotec-bamba-ceramiccare-unique|escova secadora]] é mais fácil.",
     fonte: { data: "2026-12-01", vendedor: "Amazon" }
   },
   // 2026-12-01: entram 6 protetores solares de rosto (2.º guia de pele), verificados a 01/12: em stock, vendidos e

@@ -2,6 +2,13 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Guia da escova secadora
+
+- **Guia novo:** `revista/melhor-escova-secadora/`, com seis escolhas (duas ovais, duas rotativas, uma para alisar e uma para cabelo curto), como usar, como limpar e o que o calor faz ao cabelo.
+- **Loja:** quatro produtos novos em `loja/escovas-secadoras/` (Cecotec Unique, Cecotec Gyro, BaByliss Dry, Straighten & Style e Rowenta Powerstraight Air). O endereço da categoria mantém-se; passa a apontar para o guia novo.
+- **Produtos com guia próprio:** campo opcional `guia` em `produtos.js`, para uma categoria poder ter mais do que um guia. Os modeladores tipo Airwrap continuam ligados ao guia deles.
+- **Ligações:** escova alisadora, escova de cabelo e corte Rachel ligam ao guia novo.
+
 ## 30/12/2026 · Três produtos trocados
 
 - **Secador de viagem:** Taurus Studio Glow 1500 no lugar do Remington D1500, esgotado, em todo o guia (escolhas, resposta rápida, teste, «lado a lado», secções e FAQ) e na loja. O guia passa a «de 2027» e a descrição a «leves a partir de 320 g».

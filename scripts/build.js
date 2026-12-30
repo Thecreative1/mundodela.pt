@@ -109,7 +109,7 @@ const CATEGORIAS = {
     tema: "pele",
     titulo: "Cremes de corpo",
     plural: "os cremes de corpo",
-    lead: "Cinco cuidados corporais escolhidos a dedo, da loção leve para depois do banho ao bálsamo para pele muito seca.",
+    lead: "Cinco cuidados corporais escolhidos a dedo, da loção leve para depois do banho ao creme rico e perfumado.",
     guia: "creme-de-corpo"
   },
   "agua-micelar": {
@@ -165,7 +165,7 @@ const CATEGORIAS = {
     tema: "cabelo",
     titulo: "Escovas alisadoras",
     plural: "as escovas alisadoras",
-    lead: "Cinco escovas alisadoras escolhidas a dedo: para cabelo encaracolado, com mais temperaturas, de cabeça larga para viajar e duas que trabalham sempre a 185 °C.",
+    lead: "Cinco escovas alisadoras escolhidas a dedo: para cabelo difícil de alisar, com mais temperaturas, com memória da tua e duas que trabalham sempre a 185 °C.",
     guia: "melhor-escova-alisadora"
   },
   "oleos-de-cabelo": {
@@ -207,7 +207,7 @@ const CATEGORIAS = {
     tema: "unhas",
     titulo: "Vernizes efeito gel",
     plural: "os vernizes efeito gel",
-    lead: "Cinco vernizes efeito gel, sem lâmpada, escolhidos a dedo: de dois ou três passos, para todos os orçamentos.",
+    lead: "Cinco top coats de efeito gel, sem lâmpada, escolhidos a dedo: a última camada, por cima da cor, em dois ou três passos.",
     guia: "verniz-gel-em-casa"
   },
   "protetores-solares": {
@@ -221,7 +221,7 @@ const CATEGORIAS = {
     tema: "pele",
     titulo: "Retinol",
     plural: "os séruns e cremes de retinol",
-    lead: "Quatro séruns e cremes de retinol vendidos pela Amazon.es, do primeiro retinol (0,2%) ao de quem já tem prática (1%).",
+    lead: "Quatro séruns e cremes de retinol vendidos pela Amazon.es, dos 0,2% para começar aos 0,3%, o máximo permitido no rosto.",
     guia: "melhor-retinol"
   },
   "cosmetica-coreana": {
@@ -810,7 +810,7 @@ for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
 const GUIAS_CABELO = ARTIGOS.filter((a) => temaDe(a) === "cabelo" && !a.fimLoja && !a.editorial);
 const CIDADES_CAB = paginasDir.cabeleireiro;
 // 30/12 (aprovado pelo utilizador): com 84 cidades, a lista ocupava 1942 px no telemóvel. Ficam as 12 com mais salões,
-// pela ordem do diretório, e a ligação para todas. As outras continuam ligadas na homepage e em `cabeleireiros/`.
+// pela ordem do diretório, e a ligação para todas. As outras continuam ligadas em `cabeleireiros/`.
 const MAX_CIDADES_GUIA = 12;
 const CIDADES_GUIA = Object.keys(CIDADES_CAB).map((n, i) => [n, CIDADES_CAB[n].length, i])
   .sort((a, b) => b[1] - a[1] || a[2] - b[2]).slice(0, MAX_CIDADES_GUIA).sort((a, b) => a[2] - b[2]).map((x) => x[0]);
@@ -1124,7 +1124,7 @@ write("loja/index.html", page({
       </div>
       <nav class="m-shop-chips" aria-label="Atalhos da loja">
         ${prendasAtivas ? `<a class="m-home-chip" href="#prendas">Prendas de Natal</a>` : ""}
-        <a class="m-home-chip" href="#mais-comprados">Os mais comprados</a>
+        <a class="m-home-chip" href="#mais-comprados">Muito comprados</a>
         ${temasLoja.map(([t]) => `<a class="m-home-chip" href="#tema-${t}">${esc(TEMAS[t].nome)}</a>`).join("\n        ")}
         <a class="m-home-chip" href="#colecoes">Coleções</a>
       </nav>
@@ -1135,8 +1135,8 @@ write("loja/index.html", page({
 <div class="container m-shop">
 ${prendasAtivas ? secaoLoja("prendas", "Natal", LOJA.prendas.titulo, esc(LOJA.prendas.texto), filaProdutos(produtosDe(LOJA.prendas.produtos)),
     LOJA.prendas.guia && ARTIGOS.some((a) => a.slug === LOJA.prendas.guia) ? `    <p class="m-shop-more"><a class="m-card-link" href="../revista/${LOJA.prendas.guia}/">Lê o guia das prendas de Natal →</a></p>` : "") : ""}
-${secaoLoja("mais-comprados", `Na Amazon.es, de ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Os mais comprados de cada categoria",
-    "O produto mais comprado em cada categoria, entre os vendidos e enviados pela própria Amazon.", filaProdutos(produtosDe(LOJA.maisComprados)))}
+${secaoLoja("mais-comprados", `De ${periodoPt(datasMaisComprados[0], datasMaisComprados[datasMaisComprados.length - 1])}`, "Muito comprados na Amazon.es",
+    "Um de cada categoria, entre os que mais gente escolhe.", filaProdutos(produtosDe(LOJA.maisComprados)))}
 ${secaoLoja("categorias", "Por categoria", "A Nossa Seleção", "Cada categoria reúne as escolhas de um guia da revista.", temasLoja.map(([t, xs]) => `    <div class="m-tiles-group" id="tema-${t}">
       <h3>${esc(TEMAS[t].nome)}</h3>
       <div class="m-tiles">${xs.map((i) => tileCategoria(i.cat, i)).join("")}</div>
@@ -1207,13 +1207,13 @@ const HERO_FOTO = { src: "imagens/home/hero-perfil-caracois.jpg", src600: "image
 const temasHome = porTema(ARTIGOS).map(([t]) => TEMAS[t].nome.toLowerCase());
 const sabTardeHome = noDiretorio.filter(DIR.abreSabadoTarde).length;
 const textoPilarRevista = porTema(ARTIGOS).length > 1
-  ? `${ARTIGOS.length} guias de ${listaPt(temasHome)}, do secador ao protetor solar: o que muda entre os produtos, qual serve para ti e como tirar partido dele, com as dúvidas mais comuns respondidas.`
+  ? "Compara produtos e aprende a usá-los na tua rotina."
   : "Secadores, pranchas, escovas secadoras e tratamentos: o que muda entre eles e qual serve para o teu cabelo.";
 // "Os guias mais lidos" (09/12, pedido do utilizador; antes "Últimos guias"): 3, sem repetir o guia em destaque do
-// hero, logo a seguir ao hero. Ordem pelas visitas no GoatCounter de 30/11 a 09/12 (Airwrap 11, secador 9, óleo 4,
-// escova 2): os guias trazem todos os cliques para a Amazon, e quem passa pela homepage vai para os que já vendem.
+// hero, logo a seguir ao hero. Ordem pelas visitas no GoatCounter de 30/11 a 30/12 (Airwrap 52, secador 25, óleo 16,
+// prancha 13, escova 10): os guias trazem todos os cliques para a Amazon, e quem passa pela homepage vai para os que já vendem.
 // Rever com os números (ex.: na leitura de 21/12).
-const MAIS_LIDOS = ["alternativas-dyson-airwrap", "melhor-secador-de-cabelo", "melhor-oleo-de-cabelo", "melhor-escova-de-cabelo"];
+const MAIS_LIDOS = ["alternativas-dyson-airwrap", "melhor-secador-de-cabelo", "melhor-oleo-de-cabelo", "melhor-prancha-de-cabelo"];
 const maisLidos = MAIS_LIDOS.map((slug) => ARTIGOS.find((a) => a.slug === slug) || (() => { throw new Error(`MAIS_LIDOS: guia "${slug}" não existe`); })())
   .filter((a) => a !== guiaDestaque).slice(0, 3);
 const ICONE_ALVO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>';
@@ -1251,7 +1251,7 @@ write("index.html", page({
         <span class="m-home-feature-body">
           <span class="m-home-feature-tag">${guiaNatal ? "Guia de Natal" : "Guia em destaque"}</span>
           <strong>${esc(guiaDestaque.h1)}</strong>
-          <span>${guiaNatal ? `${guiaDestaque.escolhas.length} presentes de beleza para surpreender quem gosta de se cuidar.` : `${guiaDestaque.escolhas.length} escolhas para encontrares a tua.`}</span>
+          <span>${guiaNatal ? `${guiaDestaque.escolhas.length} presentes de beleza para surpreender quem gosta de se cuidar.` : esc(guiaDestaque.resumo || guiaDestaque.description)}</span>
         </span>
       </a>` : ""}
     </div>
@@ -1268,7 +1268,7 @@ ${maisLidos.map((a) => `    <article class="m-story">
       ${a.capa ? `<img src="${a.capa.src.replace(/.jpg$/, "-480.jpg")}" srcset="${a.capa.src.replace(/.jpg$/, "-480.jpg")} 480w, ${a.capa.src} ${a.capa.largura}w" sizes="(max-width: 640px) 104px, 400px" width="${a.capa.largura}" height="${a.capa.altura}" alt="" loading="lazy" decoding="async"${focoCapa(a.capa.src)} />` : ""}
       <span class="m-tag">${esc(a.eyebrow)}</span>
       <h3><a href="revista/${a.slug}/">${esc(a.h1)}</a></h3>
-      <p>${esc(a.description)}</p>
+      <p>${esc(a.resumo || a.description)}</p>
     </article>`).join("\n")}
     </div>
   </section>
@@ -1288,7 +1288,7 @@ ${maisLidos.map((a) => `    <article class="m-story">
     <article class="m-pillar">
       <p class="m-pillar-head"><span class="m-pillar-n" aria-hidden="true">03</span><span class="m-tag">Loja</span></p>
       <h2>Escolhidos a dedo</h2>
-      <p>${PRODUTOS.length} produtos de ${listaPt(temasHome)}, cada um com um papel claro: para quem é, quando o evitar e o guia que o explica.${prendasAtivas ? " E, até ao Natal, ideias de prendas para quem gosta de cuidar de si." : ""}</p>
+      <p>Vê para quem é indicado cada produto e em que casos vale a pena escolher outro.${prendasAtivas ? " E, até ao Natal, ideias de prendas para quem gosta de cuidar de si." : ""}</p>
       <a class="btn btn-secondary" href="loja/">${prendasAtivas ? "Ver a loja e as prendas" : "Ver a loja"}</a>
     </article>
   </div>
@@ -1446,7 +1446,7 @@ if (CONTACTO.FORM) {
     largura: "texto",
     crumbs: [["Início", "../"], ["Contacto"]],
     h1: "Escreve-nos",
-    lead: "Para corrigir a informação de um salão, sugerir uma cidade, fazer uma pergunta sobre a revista ou a loja, ou tratar de um assunto de privacidade. Respondemos para o email que indicares."
+    lead: "Queres corrigir a página de um salão, sugerir uma cidade ou falar connosco sobre a revista, a loja ou a tua privacidade? Preenche o formulário e respondemos por email."
   })}
 <div class="container m-article-wrap">
 <article class="m-article m-prose">
@@ -1531,7 +1531,7 @@ if (CONTACTO.FORM) {
     <div class="m-form-par">
     ${campo("email", "O teu email", "", 'type="email" required maxlength="200" autocomplete="email" data-falta="Indica o teu email para te podermos responder." data-invalido="Confirma o teu email: deve ter o formato nome@exemplo.pt."')}
     <p class="m-form-field"><label for="s-ligacao">A tua relação com o salão</label>
-      <select id="s-ligacao" name="ligacao"><option>Trabalho no salão</option><option>Sou cliente</option></select></p>
+      <select id="s-ligacao" name="ligacao"><option>Sou responsável pelo salão</option><option>Trabalho no salão</option><option>Sou cliente</option></select></p>
     </div>
   </fieldset>
   <p class="m-form-hp" aria-hidden="true"><label for="s-gotcha">Não preenchas este campo</label><input id="s-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></p>

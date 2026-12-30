@@ -18,9 +18,9 @@ module.exports = {
   migalha: "Retinol",
   botaoHome: "Ler o guia: retinol",
   eyebrow: "Guia de compra · Pele",
-  lead: "O retinol é dos ingredientes de pele mais procurados em Portugal, e também dos que mais irritam quando se começa mal. Explicamos para que serve, como o introduzir na rotina sem stress para a pele, os cuidados que não podes saltar e quatro opções, do primeiro retinol ao de quem já tem prática.",
+  lead: "O retinol é dos ingredientes de pele mais procurados em Portugal, e também dos que mais irritam quando se começa mal. Explicamos para que serve, como o introduzir na rotina sem stress para a pele, os cuidados que não podes saltar e quatro opções, dos 0,2% para começar aos 0,3%, o máximo permitido no rosto na União Europeia.",
   publicado: "2026-11-30",
-  modificado: "2026-11-30",
+  modificado: "2026-12-30",
   confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
   leitura: "8 min",
   capa: {
@@ -32,13 +32,13 @@ module.exports = {
   },
   escolhas: [
     "loreal-revitalift-laser-retinol-puro",
-    "the-ordinary-retinol-1-esqualano",
+    "the-ordinary-retinol-03-emulsao",
     "olay-retinol-24-creme-noite",
     "cerave-serum-retinol"
   ],
   respostaRapida: [
     ["É o teu primeiro retinol", "loreal-revitalift-laser-retinol-puro"],
-    ["Já usas e queres subir de concentração", "the-ordinary-retinol-1-esqualano"],
+    ["Queres 0,3%, o máximo permitido no rosto", "the-ordinary-retinol-03-emulsao"],
     ["Preferes um creme de noite a um sérum", "olay-retinol-24-creme-noite"],
     ["Incomodam-te os poros e as marcas de borbulhas", "cerave-serum-retinol"]
   ],
@@ -48,7 +48,8 @@ module.exports = {
       titulo: "Para que serve o retinol",
       html: `
 <p>O retinol é uma forma de vitamina A usada em cosmética. As marcas apresentam-no para suavizar linhas finas, uniformizar a textura e o tom da pele e dar luminosidade. Não é instantâneo: as próprias marcas falam em resultados ao fim de semanas a meses de uso regular.</p>
-<p>Na pele, o retinol é transformado noutras formas de vitamina A. É por isso que se fala também em <strong>retinal</strong> (outra forma, usada por algumas marcas coreanas) e em <strong>tretinoína</strong> ou ácido retinoico, que já é um <strong>medicamento</strong>: só com receita e acompanhamento médico.</p>`
+<p>Na pele, o retinol é transformado noutras formas de vitamina A. É por isso que se fala também em <strong>retinal</strong> (outra forma, usada por algumas marcas coreanas) e em <strong>tretinoína</strong> ou ácido retinoico, que já é um <strong>medicamento</strong>: só com receita e acompanhamento médico.</p>
+<p><strong>Que concentração procurar?</strong> Na União Europeia, os cosméticos de rosto podem ter, no máximo, <a href="https://eur-lex.europa.eu/eli/reg/2024/996/oj" target="_blank" rel="noopener noreferrer">0,3% de retinol</a>. Os séruns mais fortes que ainda encontras à venda, como os de 0,5% ou 1%, deixam de poder ser vendidos a partir de 1 de maio de 2027.</p>`
     },
     {
       id: "como-usar",
@@ -68,7 +69,7 @@ module.exports = {
       titulo: "Gravidez, pele sensível e outros cuidados",
       html: `
 <ul>
-<li><strong>Gravidez e amamentação</strong>: se estás grávida, a tentar engravidar ou a amamentar, fala com o teu médico antes de usar qualquer produto com retinol.</li>
+<li><strong>Gravidez e amamentação</strong>: evita o retinol. A <a href="https://theordinary.com/en-pt/retinol-03-emulsion-100751.html" target="_blank" rel="noopener noreferrer">The Ordinary</a> recomenda evitar qualquer produto com retinoides nestas fases. Se estás a tentar engravidar, ou se já o usaste, fala com o teu médico.</li>
 <li><strong>Pele sensível</strong>: começa ainda mais devagar, com concentração baixa, e experimenta primeiro numa zona pequena.</li>
 <li><strong>Não mistures retinoides</strong>: usa um produto com retinol de cada vez (é o que recomenda a The Ordinary).</li>
 <li><strong>Acne ativa, rosácea, eczema ou medicação para a pele</strong>: fala primeiro com um dermatologista.</li>
@@ -91,7 +92,8 @@ module.exports = {
   faq: [
     ["Para que serve o retinol?", "É uma forma de vitamina A usada em cosmética para suavizar linhas finas e melhorar a textura e o tom da pele. Os resultados, segundo as marcas, aparecem ao fim de semanas a meses de uso regular."],
     ["Como se usa o retinol?", "À noite, em pouca quantidade, no rosto limpo e seco, começando com poucas noites por semana e concentração baixa. De manhã, protetor solar sempre."],
-    ["Posso usar retinol na gravidez?", "Se estás grávida, a tentar engravidar ou a amamentar, fala com o teu médico antes de usar qualquer produto com retinol."],
+    ["Posso usar retinol na gravidez?", "Evita-o. A The Ordinary recomenda evitar qualquer produto com retinoides durante a gravidez e a amamentação. Se estás a tentar engravidar, ou se já o usaste, fala com o teu médico."],
+    ["Qual é a concentração máxima de retinol?", "Nos cosméticos de rosto vendidos na União Europeia, 0,3%. Os produtos com mais do que isso deixam de poder ser vendidos a partir de 1 de maio de 2027."],
     ["Qual é o melhor retinol para iniciantes?", "Um de concentração baixa e com instruções claras para começar devagar, como o [[loreal-revitalift-laser-retinol-puro|L'Oréal Revitalift Laser]] com 0,2% de retinol puro."],
     ["Qual é a diferença entre retinol e retinal?", "São duas formas de vitamina A usadas em cosmética. O retinal é usado por algumas marcas, sobretudo coreanas. A tretinoína (ácido retinoico) é diferente: é um medicamento e só se usa com receita médica."],
     ["Posso usar retinol e vitamina C juntos?", "Uma forma simples é vitamina C de manhã, com protetor solar, e retinol à noite. Se a pele reagir, usa um de cada vez."],

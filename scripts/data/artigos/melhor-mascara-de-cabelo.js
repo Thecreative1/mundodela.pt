@@ -108,7 +108,7 @@ module.exports = {
       titulo: "Para cada tipo de cabelo",
       html: `
 <h3>Fino</h3>
-<p>Procura máscaras que a marca indique para cabelo fino (como a [[kerastase-nutritive-masquintense|Kérastase Nutritive]], para fino a médio), usa pouca quantidade e enxagua bem. Se fica pesado, usa só nas pontas.</p>
+<p>Procura máscaras que a marca indique para cabelo fino (como a [[kerastase-nutritive-masquintense|Kérastase Nutritive]], se além de fino for muito seco), usa pouca quantidade e enxagua bem. Se fica pesado, usa só nas pontas.</p>
 <h3>Seco ou sem brilho</h3>
 <p>Uma máscara nutritiva simples, como a [[pantene-repara-protege-mascara|Pantene]] ou a [[ziaja-mascara-cabelo-proteinas-leite|Ziaja]], uma ou duas vezes por semana.</p>
 <h3>Pintado, descolorado ou com madeixas</h3>
@@ -138,7 +138,7 @@ module.exports = {
     ["Como se usa a máscara de cabelo?", "Depois do champô, tira o excesso de água com a toalha, aplica de meios a pontas, penteia, deixa atuar o tempo do rótulo (normalmente 2 a 5 minutos) e enxagua bem."],
     ["Quantas vezes por semana se deve usar máscara?", "Na maioria dos cabelos, uma a duas vezes por semana. Cabelo muito seco ou pintado pode precisar de mais; segue o que o rótulo indica."],
     ["A máscara substitui o amaciador?", "Nos dias em que usas máscara, podes dispensar o amaciador, a não ser que o rótulo diga o contrário. Nos outros dias, usa o amaciador."],
-    ["Qual é a melhor máscara para cabelo fino?", "Uma que a marca indique para cabelo fino, em pouca quantidade e bem enxaguada. Nesta lista, a [[kerastase-nutritive-masquintense|Kérastase Nutritive]] é indicada para cabelo fino a médio."],
+    ["Qual é a melhor máscara para cabelo fino?", "Uma que a marca indique para cabelo fino, em pouca quantidade e bem enxaguada. Nesta lista, a [[kerastase-nutritive-masquintense|Kérastase Nutritive]] é indicada para cabelo muito seco, de fino a médio."],
     ["Qual é a melhor máscara para cabelo pintado?", "Uma pensada para cabelo com cor, como a [[loreal-professionnel-vitamino-color-spectrum-mascara|L'Oréal Professionnel Vitamino Color Spectrum]], que, segundo a marca, amacia e prolonga a cor."],
     ["Deixar a máscara mais tempo resulta melhor?", "Não. Segue o tempo indicado no rótulo: mais tempo não faz a máscara resultar mais e pode deixar o cabelo pesado."],
     ["Qual é a máscara de cabelo mais vendida?", "Nas pesquisas de máscaras de cabelo da Amazon.es, a 30 de novembro de 2026, a mais comprada no último mês era a L'Oréal Professionnel Metal Detox, com mais de 6 mil compras. Da mesma marca, escolhemos para cabelo pintado a [[loreal-professionnel-vitamino-color-spectrum-mascara|Vitamino Color Spectrum]]."]

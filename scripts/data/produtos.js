@@ -1084,7 +1084,7 @@ module.exports = [
       ["Viagem", "voltagem para usar em todo o mundo, cabo rotativo de 1,8 m e tapete resistente ao calor"],
       ["Peso", "210 g"]
     ],
-    compraSe: "nunca te entendeste com o modelador de pinça e queres caracóis certinhos sem jeito nem queimaduras.",
+    compraSe: "nunca te entendeste com o modelador de pinça e queres caracóis certinhos sem teres de enrolar as madeixas à mão.",
     evitaSe: "queres caracóis muito largos: o barril é de 19 mm. Segue o manual na quantidade de cabelo de cada madeixa.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
@@ -1230,26 +1230,28 @@ module.exports = [
       ["Evitar", "o contorno dos olhos"]
     ],
     compraSe: "nunca usaste retinol e queres um sérum de concentração baixa, com instruções claras para a pele se habituar.",
-    evitaSe: "já usas retinol há muito tempo e a tua pele tolera concentrações mais altas: aí faz mais sentido o [[the-ordinary-retinol-1-esqualano|The Ordinary 1%]].",
+    evitaSe: "já usas retinol sem irritação e queres chegar aos 0,3%, o máximo permitido no rosto: aí faz mais sentido o [[the-ordinary-retinol-03-emulsao|The Ordinary 0,3%]].",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
-    slug: "the-ordinary-retinol-1-esqualano",
-    asin: "B0779YGB2G",
-    nome: "The Ordinary Retinol 1% em Esqualano",
+    // 30/12: no lugar do Retinol 1% em Esqualano. O Regulamento (UE) 2024/996 limita o retinol a 0,3% nos cosméticos de
+    // rosto: acima disso não se vende a partir de 01/05/2027. Nada acima de 0,3% nesta categoria.
+    slug: "the-ordinary-retinol-03-emulsao",
+    asin: "B0GZXBLNPW",
+    nome: "The Ordinary Retinol 0,3% (emulsão)",
     categoria: "retinol",
-    papel: "Para quem já usa retinol",
-    porque: "Retinol a 1% num óleo leve de esqualano. A própria The Ordinary diz que é para quem já usa retinol sem irritação: não é por onde começar.",
+    papel: "O máximo permitido no rosto",
+    porque: "Um sérum cremoso com 0,3% de retinol encapsulado, que se liberta aos poucos na pele, segundo a marca. A The Ordinary descreve-o como de força moderada, para todos os tipos de pele e também para quem começa.",
     factos: [
-      ["Concentração", "1% de retinol"],
-      ["Base", "esqualano, para ajudar com a secura, segundo a marca"],
-      ["Para", "quem já tolera retinol de baixa concentração (indicação da marca)"],
-      ["Quando", "à noite, algumas gotas no rosto"],
-      ["Avisos da marca", "usar proteção solar de dia; não usar com outros retinoides; guardar no frigorífico depois de aberto"]
+      ["Concentração", "0,3% de retinol encapsulado"],
+      ["Volume", "30 ml"],
+      ["Textura", "emulsão cremosa, segundo a marca"],
+      ["Quando", "à noite, uma quantidade do tamanho de uma ervilha no rosto"],
+      ["Avisos da marca", "usar proteção solar de dia; não usar com outros retinoides; evitar na gravidez e na amamentação"]
     ],
-    compraSe: "já usas retinol há algum tempo sem irritação e queres subir de concentração.",
-    evitaSe: "é o teu primeiro retinol ou tens pele sensível: 1% é forte para começar.",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    compraSe: "queres saber exatamente a concentração que estás a usar e preferes uma textura cremosa a umas gotas.",
+    evitaSe: "tens a pele sensível e nunca usaste retinol: os 0,2% do [[loreal-revitalift-laser-retinol-puro|Revitalift Laser]] são um começo mais suave.",
+    fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://theordinary.com/en-pt/retinol-03-emulsion-100751.html" }
   },
   {
     slug: "olay-retinol-24-creme-noite",
@@ -2038,7 +2040,7 @@ module.exports = [
     nome: "Elizabeth Arden Green Tea Honey Drops 500 ml",
     categoria: "cremes-de-corpo",
     papel: "Para quem também escolhe pelo aroma",
-    porque: "Há quem queira que o creme desapareça logo depois de o aplicar e há quem goste de continuar a sentir o aroma na pele. Este boião da Elizabeth Arden destina-se ao segundo grupo. A marca descreve uma textura rica com mel e extrato aromático de chá verde. Pensa na ocasião em que o usarias. Ao fim do dia, com tempo para espalhar o creme, o boião pode assentar bem na rotina. De manhã, se já usas um perfume cujo cheiro queres preservar, o aroma do creme pode competir com ele. O boião de 500 ml também pede mais espaço do que um frasco pequeno. A razão editorial para o escolher é a combinação de textura e fragrância que procuras de propósito.",
+    porque: "Há quem queira que o creme desapareça logo depois de o aplicar e há quem goste de continuar a sentir o aroma na pele. Este boião da Elizabeth Arden destina-se ao segundo grupo. A marca descreve uma textura rica com mel e extrato aromático de chá verde. Pensa na ocasião em que o usarias. Ao fim do dia, com tempo para espalhar o creme, o boião pode assentar bem na rotina. De manhã, se já usas um perfume cujo cheiro queres preservar, o aroma do creme pode competir com ele. O boião de 500 ml também pede mais espaço do que um frasco pequeno. Escolhe-o se é mesmo essa combinação de textura rica e fragrância que procuras.",
     factos: [["Formato","boião de 500 ml"],["Textura","creme rico"],["Com","mel e extrato de chá verde, segundo a marca"]],
     compraSe: "gostas do aroma Green Tea e procuras um creme rico que também faça parte do teu ritual de perfume.",
     evitaSe: "preferes cuidados corporais sem fragrância. Nesse caso, vê a [[cerave-locao-hidratante-corpo|loção sem perfume da CeraVe]].",
@@ -2050,7 +2052,7 @@ module.exports = [
     nome: "Nivea Body Milk Nutritivo 625 ml",
     categoria: "cremes-de-corpo",
     papel: "Para a pele seca de todos os dias",
-    porque: "O Body Milk Nutritivo faz sentido quando a secura não se limita a um cotovelo ou a uma canela e preferes uma loção para aplicar nos braços e nas pernas todos os dias. A Nivea indica esta versão para pele seca a muito seca e destaca o óleo de amêndoas e o ácido hialurónico. O frasco de 625 ml é uma escolha prática se fazes a aplicação de corpo inteiro com regularidade. Se alternas produtos consoante a estação ou viajaste só com bagagem de mão, é um volume menos conveniente. A decisão aqui é simples. Escolhe pelo conforto que pretendes ao longo da rotina e pela facilidade de acabar o frasco, sem te deixares guiar pelo tamanho apenas.",
+    porque: "O Body Milk Nutritivo faz sentido quando a secura não se limita a um cotovelo ou a uma canela e preferes uma loção para aplicar nos braços e nas pernas todos os dias. A Nivea indica esta versão para pele seca a muito seca e destaca o óleo de amêndoas e o ácido hialurónico. O frasco de 625 ml é uma escolha prática se fazes a aplicação de corpo inteiro com regularidade. Se alternas produtos consoante a estação ou viajas só com bagagem de mão, é um volume menos conveniente. A decisão aqui é simples. Escolhe pelo conforto que pretendes ao longo da rotina e pela facilidade de acabar o frasco, sem te deixares guiar pelo tamanho apenas.",
     factos: [["Volume","625 ml"],["Indicação","pele seca a muito seca"],["Com","óleo de amêndoas e ácido hialurónico, segundo a marca"]],
     compraSe: "costumas hidratar braços e pernas depois do banho e queres um frasco individual de maior capacidade.",
     evitaSe: "precisas de um formato pequeno ou preferes uma textura declaradamente ultraleve para te vestires depressa.",
@@ -2418,7 +2420,7 @@ module.exports = [
     papel: "Para pôr brilho sobre o batom que já tens",
     porque: "O Crystal Clear é a escolha para quem gosta da cor que já tem nos lábios e quer só acrescentar brilho. Por cima de um batom, começa com uma pequena quantidade no centro e espalha-a com cuidado para preservar o contorno. Se preferes usar a mesma embalagem com várias cores, podes pousar um pouco no dorso da mão para evitar manchar o aplicador com o batom de baixo.",
     compraSe: "queres um gloss transparente para usar sozinho ou por cima de vários batons.",
-    evitaSe: "procuras um gloss que, sozinho, acrescente cor ao rosto.",
+    evitaSe: "procuras um gloss que, sozinho, acrescente cor aos lábios.",
     factos: [["Tom","800 Crystal Clear"],["Volume","6,5 ml"]],
     fonte: {"data":"2026-12-07","vendedor":"Amazon","marca":"https://www.rimmellondon.com/en-au/lips/lip-gloss/oh-my-gloss"}
   },

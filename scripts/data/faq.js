@@ -11,13 +11,13 @@ const txt = () => "E" + CONTACTO.escreveNosTexto().slice(1);
 const html = (tema, sobre) => "E" + CONTACTO.escreveNos("../", tema, sobre).slice(1);
 
 module.exports = {
-  atualizado: "2026-12-13",
+  atualizado: "2026-12-30",
   grupos: [
     {
       titulo: "O site",
       perguntas: [
         ["O que é o Mundo Dela?",
-          "É uma publicação digital de beleza para mulheres em Portugal. Reúne um diretório de cabeleireiros confirmados um a um, uma revista de guias práticos sobre cabelo, unhas e pele e uma loja com os produtos desses guias."],
+          "É uma publicação digital de beleza para mulheres em Portugal. Reúne um diretório de cabeleireiros confirmados um a um, uma revista de guias práticos de cabelo, pele, unhas e maquilhagem e uma loja com os produtos desses guias."],
         ["Quem faz o Mundo Dela?",
           "É uma publicação independente, feita em Portugal. Sabe mais na página Sobre.",
           `É uma publicação independente, feita em Portugal. Sabe mais na página <a href="../sobre/">Sobre</a>.`],
@@ -54,9 +54,9 @@ module.exports = {
       titulo: "Revista e loja",
       perguntas: [
         ["Como escolhem os produtos?",
-          "Começamos pelo que as pessoas procuram em Portugal e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica, confirmamos que o produto está à venda e é enviado pela própria Amazon e dizemos para quem serve e onde fica aquém, no «Compra este se» e no «Evita este se»."],
+          "Começamos pelo que as pessoas procuram em Portugal e pelo que mais se compra na Amazon.es. Depois lemos o que cada marca publica, confirmamos que o produto está à venda e quem o vende (quase sempre a própria Amazon; na cosmética coreana, também a loja oficial da marca) e dizemos para quem serve e onde fica aquém, no «Compra este se» e no «Evita este se»."],
         ["Onde vejo o preço?",
-          "No botão «Ver preço na Amazon.es» de cada produto: abre a página da Amazon.es com o preço e a disponibilidade do momento."],
+          "No botão «Ver preço na Amazon.es», nos guias, ou «Descobrir na Amazon.es», na loja: abrem a página do produto com o preço e a disponibilidade do momento."],
         ["Os guias de pele e de cabelo substituem um médico?",
           "Não. Nos temas de saúde (pele, couro cabeludo, queda, alergias) damos só os factos publicados pelas marcas e dizemos quando deves falar com um médico ou dermatologista."],
         ["De quanto em quanto tempo reveem os guias?",

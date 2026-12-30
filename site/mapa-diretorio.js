@@ -26,6 +26,7 @@
       approximate: approximate === "true",
       onlyAddress: morada === "true",
       phone: phone ? phone.getAttribute("href") : "",
+      noContact: element.hasAttribute("data-sem-contacto"),
       week: HorarioSalao.parse(semana)
     };
   });
@@ -45,7 +46,7 @@
   }
 
   // O horário e o "Aberto até…" vêm de horario-salao.js, o mesmo cálculo do perfil.
-  const status = (salon) => HorarioSalao.status({ week: salon.week, azores: salon.region === "Açores", phone: salon.phone });
+  const status = (salon) => HorarioSalao.status({ week: salon.week, azores: salon.region === "Açores", phone: salon.phone, noContact: salon.noContact });
 
   // Percurso dentro da cidade: começa a oeste e segue sempre para o salão mais próximo.
   function route(city) {

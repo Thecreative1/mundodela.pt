@@ -11,6 +11,13 @@
 
   for (const field of form.querySelectorAll("[data-falta]")) {
     field.addEventListener("invalid", () => {
+      // O Safari leva a página ao campo em falta e deixa-o debaixo do cabeçalho: pô-lo à vista antes disso (30/12).
+      if (field === [...form.elements].find((el) => el.willValidate && !el.validity.valid)) {
+        const label = form.querySelector(`label[for="${field.id}"]`) || field;
+        const header = document.querySelector("header");
+        const hidden = label.getBoundingClientRect().top < (header ? header.getBoundingClientRect().bottom : 0);
+        if (hidden || field.getBoundingClientRect().bottom > innerHeight) field.scrollIntoView({ block: "center", behavior: "instant" });
+      }
       field.setCustomValidity(field.validity.valueMissing ? field.dataset.falta : field.dataset.invalido || "");
     });
     field.addEventListener("input", () => field.setCustomValidity(""));

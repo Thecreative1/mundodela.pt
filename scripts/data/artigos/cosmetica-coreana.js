@@ -75,7 +75,7 @@ module.exports = {
       titulo: "Para cada tipo de pele",
       html: `
 <h3>Pele oleosa</h3>
-<p>É uma das perguntas mais frequentes sobre protetor solar coreano, e por boa razão: as texturas leves são o ponto forte destas marcas. Um protetor fluido como o da COSRX e um creme em gel em vez de um creme rico costumam ser suficientes. A pele oleosa também precisa de hidratação; o erro comum é cortá-la.</p>
+<p>É uma das perguntas mais frequentes sobre protetor solar coreano, e por boa razão: as texturas leves são o ponto forte destas marcas. Um protetor em sérum, como o [[skin1004-hyalu-cica-sun-serum-spf50|SKIN1004 Hyalu-Cica]], e um creme em gel em vez de um creme rico costumam ser suficientes. A pele oleosa também precisa de hidratação; o erro comum é cortá-la.</p>
 <h3>Pele seca</h3>
 <p>Aqui as camadas fazem sentido: essência, depois creme. Se o [[cosrx-snail-92-creme|Snail 92]] te souber a pouco, é sinal de que a tua pele pede um creme mais rico, e não de que precisas de mais passos.</p>
 <h3>Pele madura</h3>

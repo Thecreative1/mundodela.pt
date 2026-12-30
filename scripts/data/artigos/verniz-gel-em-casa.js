@@ -20,9 +20,9 @@ module.exports = {
   migalha: "Verniz gel em casa",
   botaoHome: "Ler o guia: verniz gel em casa",
   eyebrow: "Guia de compra · Unhas",
-  lead: "Há duas formas de ter unhas \"de gel\" em casa: o verniz gel a sério, que endurece numa lâmpada, e os vernizes efeito gel, que secam ao ar. Explicamos as duas, como tirar o gel sem estragar a unha e escolhemos a dedo cinco vernizes efeito gel.",
+  lead: "Há duas formas de ter unhas \"de gel\" em casa: o verniz gel a sério, que endurece numa lâmpada, e os vernizes efeito gel, que secam ao ar. Explicamos as duas, como tirar o gel sem estragar a unha e escolhemos a dedo cinco top coats que dão o efeito gel ao ar, sem lâmpada.",
   publicado: "2026-11-30",
-  modificado: "2026-11-30",
+  modificado: "2026-12-30",
   leitura: "8 min",
   capa: {
     src: "imagens/revista/pintar-unhas-casa.jpg",
@@ -49,7 +49,7 @@ module.exports = {
   // ficha em produtos.js (o que é dito pela marca leva "segundo a <marca>").
   quiz: {
     kicker: "Teste rápido · 2 perguntas",
-    titulo: "Descobre o teu verniz efeito gel",
+    titulo: "Descobre o teu top coat de efeito gel",
     resultado: "A nossa sugestão",
     perguntas: [
       { id: "tirar", texto: "Como queres tirar o verniz?", opcoes: [
@@ -77,7 +77,7 @@ module.exports = {
   comparar: {
     titulo: "Os cinco lado a lado",
     intro: "O essencial de cada sistema numa só tabela. Nenhum precisa de lâmpada.",
-    cabecalho: "Verniz",
+    cabecalho: "Top coat",
     colunas: [["dois", "Sem base (2 passos)"], ["comum", "Tira-se como um verniz normal"], ["duracao", "Duração indicada pela marca"], ["rapida", "Secagem rápida"]],
     marcas: {
       "essie-gel-couture-top-coat": ["dois", "comum"],
@@ -105,7 +105,8 @@ module.exports = {
       titulo: "E os kits com lâmpada?",
       html: `
 <p>As marcas de verniz gel mais procuradas em Portugal (Andreia, Inocos, Wells) vendem-se sobretudo em lojas portuguesas. Na Amazon.es, os kits e as lâmpadas mais comprados são de marcas genéricas e de vendedores terceiros, não da própria Amazon.</p>
-<p>Aqui só recomendamos produtos vendidos e enviados pela Amazon, para que a devolução e a garantia sejam simples. As lâmpadas são aparelhos elétricos: se comprares uma, confirma a marcação CE, as instruções em português e a política de devolução de quem vende.</p>`
+<p>Aqui só recomendamos produtos vendidos e enviados pela Amazon, para que a devolução e a garantia sejam simples. As lâmpadas são aparelhos elétricos: se comprares uma, confirma a marcação CE, as instruções em português e a política de devolução de quem vende.</p>
+<p><strong>Nos vernizes de lâmpada, lê a lista de ingredientes.</strong> O TPO, que aparece como «Trimethylbenzoyl Diphenylphosphine Oxide», está <a href="https://single-market-economy.ec.europa.eu/sectors/cosmetics/tpo-nail-products-questions-answers_en" target="_blank" rel="noopener noreferrer">proibido nos cosméticos na União Europeia</a> desde 1 de setembro de 2025. Se o encontrares num kit antigo ou comprado fora da Europa, não o uses.</p>`
     },
     {
       id: "como-aplicar",
@@ -118,7 +119,7 @@ module.exports = {
 <li>Uma camada de top coat, a cobrir também a ponta da unha.</li>
 <li>Deixa secar bem antes de mexer nas mãos.</li>
 </ol>
-<p>Camadas grossas demoram a secar e marcam com facilidade. Usa sempre a cor e o top coat da mesma linha: os sistemas são pensados para funcionar juntos.</p>`
+<p>A cor compra-se à parte: as cinco escolhas são o top coat, a última camada, que dá o brilho de gel. Camadas grossas demoram a secar e marcam com facilidade. Usa sempre a cor e o top coat da mesma linha: os sistemas são pensados para funcionar juntos.</p>`
     },
     {
       id: "como-tirar",
@@ -144,7 +145,7 @@ module.exports = {
   ],
   faq: [
     ["Qual é a diferença entre verniz gel e verniz efeito gel?", "O verniz gel endurece numa lâmpada UV ou LED e dura mais. O efeito gel seca ao ar, sem lâmpada: lembra o gel no brilho, mas dura menos e tira-se com removedor."],
-    ["Preciso de lâmpada para o verniz efeito gel?", "Não. Segundo as marcas, nenhum dos cinco vernizes desta lista precisa de lâmpada UV."],
+    ["Preciso de lâmpada para o verniz efeito gel?", "Não. Segundo as marcas, nenhum dos cinco top coats desta lista precisa de lâmpada UV."],
     ["Quanto tempo dura o verniz efeito gel?", "Depende das tuas mãos e do que fazes com elas. As marcas falam em até 11 dias ([[opi-infinite-shine-base-top-coat|OPI]]) ou até 14 dias ([[sally-hansen-miracle-gel-top-coat|Sally Hansen]])."],
     ["Como tiro o verniz gel em casa sem estragar a unha?", "Lima só o brilho de cima, põe algodão com acetona embrulhado em alumínio, espera o tempo indicado e retira com cuidado. Nunca arranques o gel à força."],
     ["Posso usar o top coat de efeito gel com qualquer verniz?", "Os sistemas são pensados para funcionar com a cor da mesma linha. Com outros vernizes pode resultar, mas sem a duração prometida."],

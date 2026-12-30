@@ -13,6 +13,7 @@ module.exports = {
   relacionados: ["melhor-mascara-de-cabelo", "melhor-protetor-termico", "melhor-secador-de-cabelo"],
   tema: "cabelo",
   titulo: "Os 6 melhores óleos de cabelo de 2027: qual escolher e como usar",
+  resumo: "Descobre que óleo usar no cabelo fino, seco, ondulado ou pintado e como aplicá-lo sem deixar o cabelo pesado.", // só na homepage
   description: "Os 6 melhores óleos de cabelo na Amazon.es, do Elvive ao Kérastase: que óleo capilar para o cabelo seco, ondulado, fino ou pintado, e como se usa.",
   h1: "Os 6 melhores óleos de cabelo: qual é o certo para ti?",
   migalha: "Óleo de cabelo",
@@ -165,7 +166,7 @@ module.exports = {
 <div class="m-type"><h3>Fino ou claro</h3>
 <p>Óleos leves e muito pouca quantidade. O <a href="#moroccanoil-treatment-light">Moroccanoil Light</a> é pensado para isto.</p></div>
 <div class="m-type"><h3>Seco, ondulado ou com frizz</h3>
-<p>Aqui um óleo mais rico faz sentido, como o <a href="#ogx-argan-oil-of-morocco">OGX de argão</a> ou o <a href="#loreal-elvive-oleo-extraordinario">Elvive</a>. Em caracóis, aplica no cabelo húmido e amarrota em vez de pentear.</p></div>
+<p>Aqui um óleo mais rico faz sentido, como o <a href="#ogx-argan-oil-of-morocco">OGX de argão</a>. O <a href="#loreal-elvive-oleo-extraordinario">Elvive</a> também é para cabelo seco, segundo a L'Oréal, com uma fórmula mais leve. Em caracóis, aplica no cabelo húmido e amarrota em vez de pentear.</p></div>
 <div class="m-type"><h3>Pintado, descolorado ou com madeixas</h3>
 <p>Cabelo que passou por químicos costuma ficar mais seco e baço. A <a href="#olaplex-n7-bonding-oil">Olaplex</a> e a <a href="#kerastase-elixir-ultime-huile-originale">Kérastase</a> têm óleos pensados para cabelo danificado. Para cuidados de cor específicos, pergunta ao teu cabeleireiro.</p></div>
 <div class="m-type"><h3>Oleoso</h3>
@@ -196,7 +197,7 @@ module.exports = {
     ["Para que serve o Olaplex Nº 7?", "A Olaplex apresenta-o como óleo reparador de ligações, para cabelo danificado, pintado ou descolorado. Confirma no rótulo como usar."],
     ["Qual é o óleo de cabelo mais vendido?", "Nas pesquisas de óleos de cabelo da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o [[loreal-elvive-oleo-extraordinario|L'Oréal Elvive Óleo Extraordinário]], com mais de 6 mil compras, seguido do [[olaplex-n7-bonding-oil|Olaplex Nº 7]]."],
     // 09/12: consultas do Search Console ("melhor óleo para cabelo ondulado", "óleo para cabelo seco", "óleos para cabelo oleoso").
-    ["Qual é o melhor óleo para cabelo ondulado ou seco?", "Um óleo mais rico, como o [[ogx-argan-oil-of-morocco|OGX de argão]], que a OGX indica para cabelo seco e danificado, ou o [[loreal-elvive-oleo-extraordinario|Elvive]], que a L'Oréal indica para cabelo seco. Em caracóis e ondas, aplica-o no cabelo húmido e amarrota em vez de pentear."],
+    ["Qual é o melhor óleo para cabelo ondulado ou seco?", "Um óleo mais rico, como o [[ogx-argan-oil-of-morocco|OGX de argão]], que a OGX indica para cabelo seco e danificado. Se preferes uma fórmula mais leve, o [[loreal-elvive-oleo-extraordinario|Elvive]] também é para cabelo seco, segundo a L'Oréal. Em caracóis e ondas, aplica-o no cabelo húmido e amarrota em vez de pentear."],
     ["Que óleo usar se o cabelo é oleoso?", "Um óleo leve, como o [[moroccanoil-treatment-light|Moroccanoil Light]], em muito pouca quantidade e só nas pontas, longe da raiz. Se o cabelo fica oleoso logo no dia seguinte, usa menos."]
   ]
 };

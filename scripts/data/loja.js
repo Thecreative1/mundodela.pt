@@ -84,7 +84,7 @@ module.exports = {
     {
       id: "rotina-de-pele",
       titulo: "Uma rotina de pele para começar",
-      texto: "Protetor solar todas as manhãs e, se quiseres começar o retinol, devagar e à noite. Grávida, a amamentar ou com pele muito sensível? Fala primeiro com um médico ou dermatologista.",
+      texto: "Protetor solar todas as manhãs e, se quiseres começar o retinol, devagar e à noite. Na gravidez e a amamentar, evita o retinol; se tens a pele muito sensível, fala primeiro com um dermatologista.",
       produtos: ["cerave-locao-hidratante-rosto-spf50", "isdin-fusion-water-magic-spf50", "loreal-revitalift-laser-retinol-puro", "cerave-serum-retinol"]
     },
     {

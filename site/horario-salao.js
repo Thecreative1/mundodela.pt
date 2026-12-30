@@ -30,8 +30,8 @@
     ? value.split("|").map((day) => (day ? day.split(",").map((range) => range.split("-")) : []))
     : null);
 
-  function status({ week, azores, phone }) {
-    const check = phone ? "Liga antes de ir." : "Confirma antes de ir.";
+  function status({ week, azores, phone, noContact }) {
+    const check = phone ? "Liga antes de ir." : noContact ? "" : "Confirma antes de ir.";
     if (!week) return { text: "Horário por confirmar", detail: check, today: check, state: "unknown" };
     const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {
       year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
@@ -61,7 +61,7 @@
   // Cartão do perfil: ao abrir, de minuto a minuto e quando se volta à página.
   const box = document.querySelector("[data-horario-salao]");
   if (!box) return;
-  const salon = { week: parse(box.dataset.horarioSalao), azores: box.hasAttribute("data-acores"), phone: box.hasAttribute("data-telefone") };
+  const salon = { week: parse(box.dataset.horarioSalao), azores: box.hasAttribute("data-acores"), phone: box.hasAttribute("data-telefone"), noContact: box.hasAttribute("data-sem-contacto") };
   const [text, today] = [box.querySelector("strong"), box.querySelector("span")];
   function update() {
     const now = status(salon);

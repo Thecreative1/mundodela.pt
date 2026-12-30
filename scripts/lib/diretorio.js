@@ -172,7 +172,7 @@ function cartaoLocal(c) {
         <p class="m-local-attr">© Esri · © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></p>
       </div>
       <div class="m-local-info">
-        <p class="m-local-state is-unknown"${sem ? ` data-horario-salao="${semanaTexto(sem)}"${regiaoMapa(c.city) === "Açores" ? " data-acores" : ""}${c.telefone ? " data-telefone" : ""}` : ""}><strong>${sem ? "Horário habitual" : "Horário por confirmar"}</strong><span>${sem ? "Vê os dias mais abaixo." : c.telefone ? "Liga antes de ir." : "Confirma antes de ir."}</span></p>
+        <p class="m-local-state is-unknown"${sem ? ` data-horario-salao="${semanaTexto(sem)}"${regiaoMapa(c.city) === "Açores" ? " data-acores" : ""}${c.telefone ? " data-telefone" : ""}${semContacto(c) ? " data-sem-contacto" : ""}` : ""}><strong>${sem ? "Horário habitual" : "Horário por confirmar"}</strong><span>${sem ? "Vê os dias mais abaixo." : c.telefone ? "Liga antes de ir." : semContacto(c) ? "" : "Confirma antes de ir."}</span></p>
         <a class="m-local-link" href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa-topo">Ver no mapa ↗</a>
       </div>
     </section>`;
@@ -181,7 +181,7 @@ function cartaoLocal(c) {
 // O que o mapa precisa de saber de cada salão.
 function dadosMapa(c) {
   const sem = semana(c);
-  return `data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-em="${esc(CIDADES[c.city].em)}" data-zone="${esc(c.zone || "")}" data-salon-region="${esc(regiaoMapa(c.city))}" data-coords="${c.coords.join(",")}" data-approximate="${aproximado(c)}"${c.sem_maps ? ' data-morada="true"' : ""}${sem ? ` data-semana="${semanaTexto(sem)}"` : ""}`;
+  return `data-salao="${esc(c.nome)}" data-city="${esc(c.city)}" data-em="${esc(CIDADES[c.city].em)}" data-zone="${esc(c.zone || "")}" data-salon-region="${esc(regiaoMapa(c.city))}" data-coords="${c.coords.join(",")}" data-approximate="${aproximado(c)}"${c.sem_maps ? ' data-morada="true"' : ""}${semContacto(c) ? " data-sem-contacto" : ""}${sem ? ` data-semana="${semanaTexto(sem)}"` : ""}`;
 }
 
 // ── Peças ───────────────────────────────────────────────────────────
@@ -200,6 +200,8 @@ function linksDoSalao(c) {
   if (c.website) out.push({ tipo: "website", label: "Site", href: c.website });
   return out;
 }
+// Sem telefone nem ligações: não se manda confirmar com um salão que não dá como o contactar (30/12).
+const semContacto = (c) => !c.telefone && !linksDoSalao(c).length;
 // Salões sem ficha no Google Maps (confirmados pelas redes sociais, `sem_maps: true`): procurar só a morada,
 // senão o Maps mostrava outro sítio com nome parecido.
 const mapsUrl = (c) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(c.sem_maps ? c.morada : `${c.nome}, ${c.morada}`);
@@ -294,7 +296,7 @@ function perfil(c, comPerfil, CONFIG) {
     ? `<table class="m-hours"><tbody>${sem.map((ivs, d) => `<tr data-d="${d}"><th scope="row">${DIAS[d]}</th><td>${ivs.length ? ivs.map((i) => `${hh(i[0])}–${hh(i[1])}`).join(" e ") : "Fechado"}</td></tr>`).join("")}</tbody></table>
 <p class="m-source">${c.horario_fonte.url ? `Fonte do horário: <a href="${esc(c.horario_fonte.url)}" rel="noopener">${esc(c.horario_fonte.nome)}</a>` : `Fonte do horário: ${esc(c.horario_fonte.nome)}`}, consultada a ${dataPt(c.horario_fonte.data)}. Confirma com o salão antes de ir.</p>
 <script>(function () { var d = (new Date().getDay() + 6) % 7, r = document.querySelector('.m-hours tr[data-d="' + d + '"]'); if (!r) return; r.classList.add("is-today"); var th = r.querySelector("th"), s = document.createElement("span"); s.className = "m-today"; s.textContent = "hoje"; th.appendChild(s); })();</script>`
-    : `<p>O horário ainda não está confirmado. ${c.telefone ? "Liga antes de ir" : links.length ? `Confirma na página do ${cat.casa} antes de ir` : "Confirma antes de ir"}.</p>`;
+    : `<p>O horário ainda não está confirmado.${c.telefone ? " Liga antes de ir." : links.length ? ` Confirma na página do ${cat.casa} antes de ir.` : ""}</p>`;
 
   const contactos = [
     `<div><dt>Morada</dt><dd>${esc(c.morada)}<br /><a href="${mapsUrl(c)}" rel="noopener" target="_blank" data-oc-click="mapa">Abrir no Google Maps ↗</a></dd></div>`,
@@ -403,7 +405,19 @@ ${apresenta}  <div class="m-profile-grid">
 }
 
 // ── Página de cidade ────────────────────────────────────────────────
-function abreSabadoTarde(c) { const s = semana(c); return !!(s && s[5].some(([, fecha]) => fecha > "13:30")); }
+function abreSabadoTarde(c) { const s = semana(c); return !!(s && s[5].some(([, fecha]) => fecha >= "15:00")); } // 30/12: 13:30 contava salões que fecham às 14h
+// "Destes, 5 abrem ao sábado à tarde e 2 fecham à segunda-feira"; quando são todos, "Os três salões abrem…" (30/12).
+const POR_EXTENSO = ["zero", "um", "dois", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez"];
+function factosCidade(n, sabTarde, segunda, curto) {
+  const sab = (x) => `${x === 1 ? "abre" : "abrem"} ao sábado à tarde`;
+  const seg = (x) => `${x === 1 ? "fecha" : "fecham"} à segunda-feira`;
+  const ext = (x) => POR_EXTENSO[x] || x;
+  if (sabTarde === n && segunda === n) return `Os ${ext(n)} ${curto} ${sab(n)} e ${seg(n)}`;
+  if (sabTarde === n) return `Os ${ext(n)} ${curto} ${sab(n)}${segunda ? ` e ${ext(segunda)} ${seg(segunda)}` : ""}`;
+  if (segunda === n) return `Os ${ext(n)} ${curto} ${seg(n)}${sabTarde ? ` e ${ext(sabTarde)} ${sab(sabTarde)}` : ""}`;
+  const factos = [sabTarde ? `${sabTarde} ${sab(sabTarde)}` : "", segunda ? `${segunda} ${seg(segunda)}` : ""].filter(Boolean);
+  return factos.length ? `Destes, ${factos.join(" e ")}` : "";
+}
 function fechaSegunda(c) { const s = semana(c); return !!(s && !s[0].length); }
 
 // outros: [{ nome, url, n }] dos outros tipos com página nesta cidade (url relativa à raiz do site).
@@ -420,10 +434,7 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
   const sabTarde = lista.filter(abreSabadoTarde).length;
   const segunda = lista.filter(fechaSegunda).length;
   const ultima = lista.map((c) => c.ultima_validacao).sort().pop();
-  const factos = [
-    sabTarde ? `${sabTarde} ${sabTarde === 1 ? "abre" : "abrem"} ao sábado à tarde` : "",
-    segunda ? `${segunda} ${segunda === 1 ? "fecha" : "fecham"} à segunda-feira` : ""
-  ].filter(Boolean);
+  const factos = factosCidade(n, sabTarde, segunda, esc(cat.curto));
   const ordenada = lista.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
   // Nem todas as páginas têm telefone ou horário confirmado: prometer só o que existe em todas (01/12; texto de 13/12).
   const comQue = lista.every((c) => c.telefone && c.horario)
@@ -433,7 +444,7 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
   const main = `${cabeca({
     crumbs: [["Início", root], [cat.nome, `${root}${cat.pasta}/`], [nome]],
     h1: `${rot} ${cid.em}`,
-    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}Descobre ${n} ${esc(cat.plural)} ${esc(cid.em)}, ${comQue}${factos.length ? `. Destes, ${factos.length > 1 ? factos.slice(0, -1).join(", ") + " e " + factos[factos.length - 1] : factos[0]}` : ""}.`
+    lead: `${fem ? `Procuras ${cat.procuraNorte} ${esc(cid.em)}? ` : ""}Descobre ${n} ${esc(cat.plural)} ${esc(cid.em)}, ${comQue}${factos ? `. ${factos}` : ""}.`
   })}
 <div class="container m-hub" data-mapa-saloes>
   <div class="m-map-shell">${mapa(`Mapa: ${rot} ${cid.em}`)}</div>
@@ -532,7 +543,7 @@ function hub(porCidade, todos, catKey, CONFIG) {
   const main = `${cabeca({
     crumbs: [["Início", root], [cat.nome]],
     h1: cat.hubH1,
-    lead: `${nomes.length > 3 ? `Do corte à cor, encontra o teu entre ${todos.length} ${esc(cat.plural)} em ${nomes.length} cidades. Escolhe no mapa e vê logo a morada, o horário e o contacto.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`,
+    lead: `${nomes.length > 3 ? `Encontra um ${esc(cat.casa)} perto de ti. Consulta a morada no mapa e, quando disponíveis, o horário e os contactos.` : `Estamos a começar por ${esc(listaCidades)}: ${todos.length} ${esc(cat.curto)} até agora.`}`,
     lado: CONTACTO.FORM ? `<aside class="m-pagehead-convite">
       <h2>Tens um salão?</h2>
       <p>Apresenta-o no Mundo Dela a quem procura cabeleireiro na tua cidade. O registo é gratuito.</p>

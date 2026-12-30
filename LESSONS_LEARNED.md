@@ -22,3 +22,6 @@ Erros que já custaram tempo ou confiança, e o que os impede de voltar. Uma li�
 | Listas que crescem com os dados | A lista de cidades no fim dos guias ganhou 500 px no telemóvel com o diretório maior (30/12) | Medir a altura dos blocos feitos de dados depois de cada alargamento |
 | Confiar no código postal do Google Maps | 25 fichas publicadas com o código da rua ao lado (corrigidas a 30/12) | Conferir a rua numa lista de códigos postais e a distância no mapa |
 | Aceitar um salão só pela categoria | Um «Salão de cabeleireiro» onde uma cliente escreve que não fazem cortes femininos (30/12, antes de publicar) | Ler as críticas quando o nome não esclarece |
+| Mudar `modificado` num guia sem `confirmado` | O guia do verniz gel passou a dizer «confirmado a 30 de dezembro» sem ninguém ter visto o stock (30/12, apanhado antes de publicar) | Correr `titulos-amazon.yml` com as escolhas do guia antes de mudar a data |
+| Recomendar cosméticos sem ver a lei | O guia do retinol aconselhava 1%, acima do limite da UE (corrigido a 30/12) | Ver o limite europeu do ingrediente antes de o recomendar |
+| Confiar em `scroll-margin` nos formulários | No Safari, o campo em falta continuava debaixo do cabeçalho (30/12) | Testar o envio vazio no motor do Safari |

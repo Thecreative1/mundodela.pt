@@ -74,8 +74,8 @@ module.exports = {
     },
     {
       id: "embalagem",
-      titulo: "Antes de escolher o conjunto de dois",
-      html: "<p>Um conjunto de 2 × 750 ml é uma decisão sobre 1,5 litros de produto. Se já usas a fórmula e acabas o frasco até à última dose, há uma lógica em comprar a reposição de uma vez. Se ainda estás a perceber se te agrada o cheiro, a textura ou a sensação na pele depois de te vestires, começa por uma embalagem individual. As cinco desta lista são todas individuais, do frasco de 236 ml da [[cerave-locao-hidratante-corpo|CeraVe]] ao de 625 ml do [[nivea-body-milk-corpo|Body Milk]].</p>"
+      titulo: "Frasco grande ou pequeno?",
+      html: "<p>As cinco desta lista vão do frasco de 236 ml da [[cerave-locao-hidratante-corpo|CeraVe]] ao de 625 ml do [[nivea-body-milk-corpo|Body Milk]]. Se ainda estás a perceber se te agrada o cheiro, a textura ou a sensação na pele depois de te vestires, começa por um frasco mais pequeno. Se já usas a fórmula e a acabas sempre até à última dose, o maior dura-te mais tempo.</p>"
     }
   ],
   faq: [

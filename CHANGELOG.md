@@ -2,6 +2,15 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Correções da auditoria (textos, segurança e dados)
+
+- **Retinol:** sai o The Ordinary 1% e entra o de 0,3%, o máximo permitido no rosto na UE. Na gravidez e na amamentação, o guia diz «evita-o».
+- **Verniz gel:** aviso sobre o TPO, proibido na UE, e texto claro sobre as escolhas, que são top coats.
+- **Formulários:** no iPhone, o campo em falta deixa de ficar atrás do cabeçalho. Opção nova: «Sou responsável pelo salão».
+- **Diretório:** a abertura já não promete horário e contacto em todos os salões. «Abre ao sábado à tarde» só a partir das 15h (367 salões, eram 376). Seis moradas e dois nomes corrigidos.
+- **Homepage e loja:** textos mais curtos nos cartões, «Os guias mais lidos» com os números de dezembro e «Muito comprados na Amazon.es» em vez de «Os mais comprados de cada categoria».
+- **Textos:** erros corrigidos em oito guias e fichas, na Sobre, na FAQ, na Privacidade e no Contacto.
+
 ## 30/12/2026 · Descrição da homepage para o Google
 
 - **Homepage:** a descrição passa de 1046 para 152 caracteres. Diz «84 cidades de Portugal» em vez de as enumerar.

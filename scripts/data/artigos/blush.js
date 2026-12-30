@@ -6,7 +6,7 @@ module.exports = {
   relacionados: [
     "base-de-maquilhagem",
     "gloss-de-labios",
-    "spray-fixador-de-maquilhagem"
+    "blush-sabrina-carpenter"
   ],
   tema: "maquilhagem",
   titulo: "Que blush escolher?",

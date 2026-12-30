@@ -10,7 +10,7 @@
 module.exports = {
   slug: "cosmetica-coreana",
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
-  relacionados: ["melhor-protetor-solar-rosto", "melhor-retinol", "verniz-gel-em-casa"],
+  relacionados: ["melhor-protetor-solar-rosto", "melhor-retinol", "melhor-serum-vitamina-c"],
   tema: "pele",
   lojasOficiais: true,
   titulo: "Cosmética coreana: por onde começar e 7 produtos que valem a pena",

@@ -203,7 +203,7 @@ module.exports = [
   },
   {
     slug: "ghd-helios",
-    asin: "B084QXHHKZ",
+    asin: "B084QXY478",
     nome: "ghd Helios",
     categoria: "secadores",
     papel: "Para um brushing liso, de cabeleireiro",
@@ -218,7 +218,7 @@ module.exports = [
     ],
     compraSe: "secas o cabelo liso com escova redonda quase todos os dias e queres um secador de marca profissional, preciso e mais silencioso.",
     evitaSe: "tens caracóis e secas com difusor: não é indicado para isso. É um secador de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no.",
-    fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 12/12, vendedor e stock pela Creators API)" }
+    fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)" }
   },
   {
     slug: "revlon-uniqone-all-in-one",
@@ -256,7 +256,7 @@ module.exports = [
   },
   {
     slug: "ghd-bodyguard",
-    asin: "B017NHI25M",
+    asin: "B0CYQ32KBN",
     nome: "ghd Bodyguard",
     categoria: "protetores-termicos",
     papel: "Leve, para cabelo fino",
@@ -269,7 +269,7 @@ module.exports = [
     ],
     compraSe: "tens cabelo fino ou que pesa com facilidade e usas prancha ou secador quase todos os dias.",
     evitaSe: "queres um produto que também trate o frizz ou desembarace bem: este foca-se na proteção.",
-    fonte: { data: "2026-11-29", vendedor: "Amazon" }
+    fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)" }
   },
   {
     slug: "remington-s8593-ecra-digital",
@@ -860,7 +860,7 @@ module.exports = [
   },
   {
     slug: "sally-hansen-miracle-gel-top-coat",
-    asin: "B0716Y3Z8D",
+    asin: "B01ALSSV2E",
     nome: "Sally Hansen Miracle Gel Top Coat",
     categoria: "vernizes",
     papel: "O clássico do efeito gel",
@@ -874,7 +874,7 @@ module.exports = [
     ],
     compraSe: "queres um sistema de efeito gel conhecido, que se tira com o removedor que já tens em casa.",
     evitaSe: "contas com os 14 dias: a duração depende muito das tuas mãos e do que fazes com elas.",
-    fonte: { data: "2026-12-08", vendedor: "Amazon (título lido pela Creators API)" }
+    fonte: { data: "2026-12-08", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)" }
   },
   {
     slug: "opi-infinite-shine-base-top-coat",

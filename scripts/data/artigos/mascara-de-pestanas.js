@@ -6,7 +6,7 @@ module.exports = {
   relacionados: [
     "melhor-creme-de-olhos",
     "cosmetica-coreana",
-    "verniz-gel-em-casa"
+    "delineado-adele"
   ],
   tema: "maquilhagem",
   titulo: "Que máscara de pestanas escolher? Cinco fórmulas e escovas",

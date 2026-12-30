@@ -11,7 +11,7 @@
 module.exports = {
   slug: "melhor-protetor-solar-rosto",
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
-  relacionados: ["melhor-retinol", "verniz-gel-em-casa", "melhor-oleo-de-cabelo"],
+  relacionados: ["melhor-serum-vitamina-c", "melhor-creme-hidratante-rosto", "melhor-retinol"],
   tema: "pele",
   titulo: "Protetor solar de rosto: como escolher e os 6 melhores de 2026",
   description: "SPF 30 ou 50, UVA, quanto pôr e quando reaplicar, e 6 protetores solares de rosto vendidos pela Amazon.es: hidratantes, para pele oleosa, para a praia e com cor.",

@@ -5,7 +5,7 @@ module.exports = {
   editorial: true,
   autora: "duarte-vale",
   tema: "cabelo",
-  relacionados: ["melhor-modelador-de-cabelo", "melhor-escova-de-cabelo", "melhor-protetor-termico"],
+  relacionados: ["melhor-modelador-de-cabelo", "melhor-escova-de-cabelo", "corte-rachel-jennifer-aniston"],
   titulo: "Cabelo solto ou apanhado? Como escolher um penteado para festa",
   description: "Escolhe entre cabelo solto, semiapanhado e apanhado baixo conforme o vestido, os brincos e a ocasião. Ideias para festas e casamentos em Portugal.",
   h1: "Cabelo solto ou apanhado?",

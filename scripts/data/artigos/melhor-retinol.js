@@ -10,7 +10,7 @@
 module.exports = {
   slug: "melhor-retinol",
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
-  relacionados: ["melhor-protetor-solar-rosto", "verniz-gel-em-casa", "melhor-mascara-de-cabelo"],
+  relacionados: ["melhor-protetor-solar-rosto", "melhor-serum-vitamina-c", "melhor-creme-hidratante-rosto"],
   tema: "pele",
   titulo: "Retinol: para que serve, como usar e os 4 melhores de 2026",
   description: "Para que serve o retinol, como começar sem irritar a pele, os cuidados (sol, gravidez) e 4 séruns e cremes de retinol vendidos pela Amazon.es, do iniciante ao experiente.",

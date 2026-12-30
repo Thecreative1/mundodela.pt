@@ -14,8 +14,8 @@ module.exports = {
   // Guias no fim do artigo ("Continua a ler"), por esta ordem.
   relacionados: ["melhor-retinol", "melhor-protetor-solar-rosto", "melhor-oleo-de-cabelo"],
   tema: "unhas",
-  titulo: "Verniz gel em casa: com lâmpada ou efeito gel, e os 5 melhores vernizes",
-  description: "Verniz gel em casa: a diferença entre o gel com lâmpada (gelinho) e o efeito gel, como tirar sem estragar a unha e os 5 melhores vernizes efeito gel da Amazon.es.",
+  titulo: "Verniz gel em casa: com lâmpada ou efeito gel, e os 5 melhores top coats",
+  description: "Verniz gel em casa: a diferença entre o gel com lâmpada (gelinho) e o efeito gel, como tirar sem estragar a unha e os 5 melhores top coats de efeito gel.",
   h1: "Verniz gel em casa: com lâmpada ou efeito gel?",
   migalha: "Verniz gel em casa",
   botaoHome: "Ler o guia: verniz gel em casa",

@@ -1221,7 +1221,7 @@ const ICONE_ALVO = '<svg class="m-ico" viewBox="0 0 24 24" width="16" height="16
 write("index.html", page({
   path: "",
   page: "home",
-  title: "Mundo Dela: cabeleireiros e guias de cabelo, unhas e pele",
+  title: "Mundo Dela: cabeleireiros e guias de beleza em Portugal",
   description: `Encontra o teu cabeleireiro em ${nomesCidades.length} cidades de Portugal, com morada e mapa. Guias de ${listaPt(temasHome)} para escolheres os produtos certos.`, // 30/12: enumerava as cidades (1046 caracteres)
   jsonLd: [{ "@context": "https://schema.org", "@type": "WebSite", name: CONFIG.SITE_NAME, alternateName: ["MundoDela.pt", "mundodela.pt"], url: CONFIG.SITE_URL, inLanguage: "pt-PT" }],
   main: `<section class="m-home-hero" aria-labelledby="m-hero-title">

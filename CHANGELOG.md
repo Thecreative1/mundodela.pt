@@ -2,6 +2,11 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Títulos da homepage e do verniz gel
+
+- **Homepage:** o título passa a «Mundo Dela: cabeleireiros e guias de beleza em Portugal», que inclui a maquilhagem.
+- **Verniz gel:** o título e a descrição dizem «os 5 melhores top coats», que é o que o guia recomenda.
+
 ## 30/12/2026 · Correções da auditoria (textos, segurança e dados)
 
 - **Retinol:** sai o The Ordinary 1% e entra o de 0,3%, o máximo permitido no rosto na UE. Na gravidez e na amamentação, o guia diz «evita-o».

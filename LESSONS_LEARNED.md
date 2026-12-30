@@ -25,3 +25,5 @@ Erros que já custaram tempo ou confiança, e o que os impede de voltar. Uma li�
 | Mudar `modificado` num guia sem `confirmado` | O guia do verniz gel passou a dizer «confirmado a 30 de dezembro» sem ninguém ter visto o stock (30/12, apanhado antes de publicar) | Correr `titulos-amazon.yml` com as escolhas do guia antes de mudar a data |
 | Recomendar cosméticos sem ver a lei | O guia do retinol aconselhava 1%, acima do limite da UE (corrigido a 30/12) | Ver o limite europeu do ingrediente antes de o recomendar |
 | Confiar em `scroll-margin` nos formulários | No Safari, o campo em falta continuava debaixo do cabeçalho (30/12) | Testar o envio vazio no motor do Safari |
+| Afirmar sem contar | Foi dito ao utilizador que a homepage ligava às 84 cidades, e os nomes eram só sugestões da pesquisa (30/12) | Contar as ligações no HTML gerado antes de o dizer |
+| Propor uma correção técnica sem a testar | O relatório da auditoria dava como solução uma linha de CSS que não resolve no Safari (30/12) | Experimentar primeiro; no relatório, separar «testado» de «hipótese» |

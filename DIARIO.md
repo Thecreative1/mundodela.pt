@@ -537,4 +537,37 @@ npm test
   - **Salões:** Ana Carvalho (Vila Real) passa a 5000-603, o único código da rua. Kamilly (Marinha Grande) passa a 2430-249, o código que está no site do salão e no do salão da mesma porta; 2430-262 é de outra rua.
   - **Formulários:** `scroll-margin` não tem efeito na validação do Safari; resolvido em `site/formulario.js`. Com o telemóvel deitado, a etiqueta da caixa «Mensagem» ainda fica tapada, mas o campo e o aviso veem-se.
   - **Não se mexeu:** aberturas do Airwrap e do secador (em medição), botão «Submeter pedido de registo» (glossário do utilizador), pseudónimos, títulos das cidades.
-  - **Dois títulos por decidir**, porque mexem com o Google: o da homepage («cabelo, unhas e pele», sem maquilhagem) e o do verniz gel («os 5 melhores vernizes», que são top coats).
+  - **Dois títulos mudados no mesmo dia** (o utilizador: «Sim, muda»), avisado de que a posição no Google pode oscilar: homepage, de «…guias de cabelo, unhas e pele» para «Mundo Dela: cabeleireiros e guias de beleza em Portugal» (cabe a maquilhagem e não muda a cada tema); verniz gel, de «…os 5 melhores vernizes» para «…os 5 melhores top coats», e a descrição também. Comparar a posição das duas páginas a 20/01.
+- **30/12, balanço do dia: o que aprendemos** (o utilizador: «actualiza o diario com tudo que aprendemos hoje»). Os factos de cada trabalho estão nas entradas acima; aqui ficam as conclusões que servem para a próxima vez. Num dia, o site passou de 342 para 556 salões, de 53 para 84 cidades, de 34 para 38 artigos, de 140 para 163 produtos e de 475 para 725 páginas.
+  - **Google e procura**
+    - Metade dos cliques vem de poucos guias e a outra metade de cidades pequenas. O que limita o crescimento é a falta de ligações de outros sites, não a falta de páginas.
+    - Os pedidos de indexação acabam depressa: hoje foram aceites cinco. Com vários guias no mesmo dia, pedir primeiro os novos; o resto vai pelo mapa do site e pelo IndexNow.
+    - Antes de escrever um guia, decidir o que fica nele e o que fica nos vizinhos, para não competirem pela mesma pesquisa.
+    - O ano no título só com procura provada e todas as escolhas em stock.
+    - Uma marca pode ter muito mais procura do que respostas em português: foi assim que apareceu o guia da Kérastase.
+  - **Produtos**
+    - O stock muda no próprio dia: o top coat trocado de manhã estava à tarde com meses de espera. Confirmar no dia da publicação, com a API, e só depois escrever «confirmado a…».
+    - A marca e a Amazon discordam muitas vezes (peso, velocidades, temperaturas, SPF). Diz-se com «segundo a <marca>» ou não se diz. A própria marca também se contradiz: ler a lista de ingredientes.
+    - O nome da categoria engana. As «depiladoras faciais» mais vendidas cortam, não arrancam; os nossos «melhores vernizes» eram top coats. Explicar logo no início do guia.
+    - Nos cosméticos, ver a lei antes de recomendar: limite de 0,3% de retinol no rosto e TPO proibido nos vernizes. Na gravidez, a resposta é «evita», não só «fala com o médico».
+  - **Diretório**
+    - O Google Maps não chega sozinho: pode trazer o código postal da rua ao lado, o horário alterado pelo feriado e salões que só atendem homens. Cruzar com a rua, com uma segunda fonte e com as críticas.
+    - A marca «só homens» do OpenStreetMap também não chega sozinha: dois salões marcados assim atendem mulheres.
+    - As frases calculadas a partir dos dados têm de ser lidas nos casos extremos: «Destes, 3 abrem» quando são os três, «abre ao sábado à tarde» em quem fecha às 14h, «Confirma antes de ir» num salão sem contacto.
+    - Não prometer o que falta: em 48 das 84 cidades há pelo menos um salão sem horário, e o título diz «com morada e horário».
+  - **Telemóvel**
+    - O Safari não é o Chrome. O campo por preencher ficava atrás do cabeçalho só no iPhone, e `scroll-margin` não resolve. Testar sempre nos dois motores, com o telemóvel ao alto e deitado.
+    - O que cresce com os dados (listas de cidades, de salões, cartões) tem de ser medido depois de cada alargamento.
+    - Um mapa ou uma lista com deslocação própria prende o dedo. No telemóvel, um dedo tem de mover sempre a página.
+  - **Textos**
+    - «Mais comprado», «mais lido» e «melhor» precisam de dados e de data. Sem isso, dizer menos: «Muito comprados na Amazon.es».
+    - As frases dos cartões não são as descrições do Google. O campo `resumo` serve para isso.
+    - Um título com a lista dos temas fica desatualizado quando nasce outro tema: a homepage esquecia a maquilhagem.
+  - **Método, com os erros que cometi**
+    - Disse que a homepage ligava às 84 cidades e não ligava. Contar as ligações no HTML antes de o afirmar.
+    - Propus no relatório uma linha de CSS para o formulário sem a testar no Safari, e não funcionava. Uma proposta técnica só se escreve como solução depois de testada.
+    - Mudei a data do guia do verniz sem ter visto o stock. Foi apanhado antes de publicar.
+    - Quando um teste falha, ver primeiro se o erro é do teste: aconteceu no «Perto de mim», no menu com teclado e na página de um salão.
+    - Comparar o site inteiro antes e depois de cada mudança, e o site publicado a seguir. Mostra exatamente que páginas, títulos e descrições mudaram.
+    - Uma auditoria externa ajuda, mas confere-se ponto por ponto: em 15, 9 eram verdade, 3 em parte e 3 de estilo. Não viu o retinol, a gravidez, o TPO nem o formulário no iPhone.
+  - **Por decidir com o utilizador:** títulos das 48 cidades com horários em falta; «Cidades perto» no fim das páginas de cidade; pesquisa da homepage (9 de 23 pesquisas normais sem resultado, como «gaia» ou «shampoo»); pseudónimos nas páginas das autoras e Duarte Vale na Sobre; 17 concelhos grandes sem página, a começar por Vila Nova de Gaia, Sintra e Cascais; reescrita dos guias mais vagos (base, blush, corretor, gloss, spray fixador, água micelar, creme de corpo e champô anticaspa).

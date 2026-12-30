@@ -87,7 +87,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Mapa do diretório (12/12):** um só código para o hub e as cidades (`site/mapa-diretorio.js` e `.css`, dados nos `data-*` dos cartões, `dadosMapa` em `diretorio.js`). Cartão ameixa e dourado com o horário do momento, "Ver salão", "Ligar", "Como chegar" e setas para o salão mais próximo; no telemóvel encaixa no fundo do mapa. Desenho próprio, não copiado do site dos homens. Mosaicos filtrados para o creme da marca: não usar só `sepia`, que puxa para verde-azeitona.
 - **Guias no telemóvel primeiro (09/12):** no design, os guias vêm antes da homepage. "Resposta rápida" logo a seguir à foto.
 - **Cidades no fim dos guias de cabelo (30/12):** só as 12 com mais salões e «Todas as N cidades» (`MAX_CIDADES_GUIA` no build). As outras têm ligação só em `cabeleireiros/` (não tirar de lá) e nos perfis dos seus salões; na homepage os nomes são só sugestões da pesquisa, não são links.
-- **Descrição da homepage para o Google (30/12):** até 160 caracteres, sem enumerar cidades.
+- **Título e descrição da homepage para o Google (30/12):** «Mundo Dela: cabeleireiros e guias de beleza em Portugal», que não muda a cada tema novo; descrição até 160 caracteres, sem enumerar cidades. A 20/01, comparar a posição da homepage e do guia do verniz gel, que mudaram de título a 30/12.
 - **Homepage (09/12):** "Os guias mais lidos" logo a seguir ao topo (`MAIS_LIDOS` no build, pelas visitas do GoatCounter; revista a 30/12: Airwrap 52, secador 25, óleo 16, prancha 13). As frases curtas dos cartões da homepage vêm do campo `resumo` de cada artigo; Natal como acima.
 - **Template editorial e redesign da revista (02–03/12):** aberturas em papel claro, índice "Neste guia", cartões com número, "Compra / Evita", "Ver preço na Amazon.es" e ficha dobrada. CSS e JS próprios (`revista.css`, `revista.js`, `rv-`).
 - **Boutique na loja (02/12):** cartão `cartaoBoutique`, botão "Descobrir na Amazon.es", títulos "A Boutique Mundo Dela", "A Nossa Seleção", "Escolhas da Redação". `<title>`, menu e migalhas continuam "Loja".
@@ -117,6 +117,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - Revisão de design de 03/12, pontos em aberto: filtros nas páginas de cidade; limpeza do `commerce.css` (muda o `?v=` de todas as páginas).
 - Diretório: 88 salões antigos com o código postal por conferir (`radar/2026-12-30-expansao-2.md`).
 - Diretório: 111 candidatos de Ponta Delgada, Setúbal e Évora sem segunda fonte (`trabalho/cruzados2-1212.json`); outros por confirmar (Coimbra e Braga, Jean Louis David) e mais páginas de resultados do Instagram (`DIARIO.md`).
+- **Da auditoria de 30/12, à espera de decisão dele** (`DIARIO.md`, «balanço do dia»): títulos das 48 cidades com horários em falta, «Cidades perto», pesquisa da homepage, pseudónimos em `autoras/`, 17 concelhos grandes sem página.
 - Depois do Natal: rever o guia de prendas para o Natal seguinte (o título não tem ano).
 
 ## Estrutura

@@ -6,7 +6,6 @@
   const root = document.querySelector("[data-mapa-saloes]");
   if (!root) return;
 
-  const normalize = (value) => value.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
   const mapElement = root.querySelector("#mapa");
   const controls = root.querySelector("[data-explore-controls]");
   const list = root.querySelector("[data-lista-saloes]");
@@ -22,7 +21,6 @@
       element, city, zone, address, inCity: em, name: salao, region: salonRegion, href: link.href,
       slug: link.pathname.split("/").filter(Boolean).pop(),
       coords: coords.split(",").map(Number),
-      search: normalize([salao, city, zone, address].join(" ")),
       approximate: approximate === "true",
       onlyAddress: morada === "true",
       phone: phone ? phone.getAttribute("href") : "",
@@ -31,6 +29,7 @@
     };
   });
   let matching = salons;
+  let centre = null; // os salões que o mapa enquadra, quando a lista tem outros a seguir
 
   // ── Peças ──────────────────────────────────────────────────────────
   function make(tag, className, text) {
@@ -178,8 +177,9 @@
   function fit() {
     if (!map) return;
     // Portugal inteiro: abre no continente. As ilhas têm botão próprio; com elas, o mapa abria no meio do mar.
-    const mainland = matching.filter((salon) => salon.region !== "Açores" && salon.region !== "Madeira");
-    const shown = mainland.length ? mainland : matching;
+    const wanted = centre || matching;
+    const mainland = wanted.filter((salon) => salon.region !== "Açores" && salon.region !== "Madeira");
+    const shown = mainland.length ? mainland : wanted;
     if (shown.length) map.fitBounds(shown.map((salon) => salon.coords), { padding: [34, 34], maxZoom: 15, animate: false });
     else map.setView([39.6, -8], 6, { animate: false });
   }
@@ -285,18 +285,129 @@
   let locationRequest = 0;
   let locationMessage = "";
 
-  function render() {
-    const query = normalize(input.value);
-    const words = query ? query.split(/\s+/) : [];
-    matching = salons.filter((salon) => (!region || salon.region === region) &&
-      words.every((word) => salon.search.includes(word)));
+  // ── O que se escreve → salões e uma frase. As regras das palavras são as da homepage (pesquisa.js) ──
+  const { norm, VAZIAS, SALAO, semSalao, postal, corrige } = window.Pesquisa;
+  const data = JSON.parse(root.querySelector("[data-saloes-dados]").textContent);
+  const key = (name) => norm(name.replace(/ \(.*\)$/, "")).split(" ").filter((word) => !VAZIAS.has(word));
+  const whole = (words, all) => words.every((word) => all.includes(word));
+  for (const salon of salons) {
+    salon.text = norm([salon.name, salon.city, salon.zone, salon.address].join(" "));
+    salon.main = norm([salon.name, salon.city, salon.zone].join(" ")).split(" ");
+    salon.code = (salon.address.match(/\b(\d{4})-\d{3}\b/) || [])[1];
+  }
+  const cities = data.cidades.map(([name, slug]) => {
+    const own = salons.filter((salon) => salon.city === name);
+    return { name, key: key(name), salons: own, inPlace: own[0].inCity, href: slug + "/" };
+  });
+  const regions = data.regioes.map(([name, inPlace]) => ({ name, key: key(name), inPlace, salons: salons.filter((salon) => salon.region === name) }));
+  // Terras sem página: os salões da cidade mais perto (em linha reta) e a distância.
+  const missing = data.terras.map(([name, i, km]) => ({ name, key: key(name), km, near: cities[i], salons: cities[i] ? cities[i].salons : [] }));
+
+  const NOTHING = "Não encontrámos salões com essa pesquisa. ";
+  const pageOf = (city) => ({ text: "página dos salões " + city.inPlace, href: city.href });
+
+  // A terra que se escreveu vem primeiro; a seguir, os salões de outros sítios com essa palavra no nome («Fátima»).
+  function here(place, words) {
+    const others = salons.filter((salon) => !place.salons.includes(salon) && whole(words, salon.main));
+    const note = others.length ? ["Os salões " + place.inPlace + " aparecem primeiro. "] : [];
+    if (place.href) note.push("Vê também a ", pageOf(place), ".");
+    return { list: place.salons.concat(others), centre: place.salons, note };
+  }
+  function nearest(found) {
+    const name = found[0].name.replace(/ \(.*\)$/, ""), near = found.filter((place) => place.near);
+    const one = found.length === 1 ? found[0].name : name;
+    if (!near.length) return { list: [], note: [one + " ainda não está no diretório. Experimenta outra cidade ou escolhe uma região."] };
+    const links = near.map((place) => ({ text: place.near.name + " (a " + place.km + " km)", href: place.near.href }));
+    return {
+      list: [...new Set(near.flatMap((place) => place.salons))],
+      note: [one + " ainda não está no diretório. " + (links[1] ? "As cidades mais perto onde já estamos são " : "A cidade mais perto onde já estamos é "),
+        links[0], ...(links[1] ? [" e ", links[1]] : []), "."]
+    };
+  }
+  // Uma parte do nome («feira», «gaia») só conta quando aponta para uma cidade, ou para uma ou duas terras.
+  function partOf(words) {
+    if (words.join(" ").length < 4) return null;
+    const inCities = cities.filter((place) => whole(words, place.key));
+    if (inCities.length) return inCities.length === 1 ? { city: inCities[0] } : null;
+    const found = missing.filter((place) => whole(words, place.key));
+    return found.length && found.length < 3 ? { found } : null;
+  }
+
+  function search(q, corrected) {
+    if (!q) return { list: salons };
+    const code = postal(q);
+    if (code) {
+      const list = salons.filter((salon) => salon.code === code);
+      if (list.length) return { list };
+      const hit = data.postais.filter(([start]) => code.startsWith(start)).sort((a, b) => b[0].length - a[0].length)[0];
+      const none = "Não encontrámos salões com esse código postal. ";
+      if (!hit) return { list, note: [none + "Experimenta o nome da cidade."] };
+      return { list: cities[hit[1]].salons, note: [none + "Estes são os salões " + cities[hit[1]].inPlace + "."] };
+    }
+    const asked = q.split(" "), words = semSalao(q);
+    if (!words.length && asked.some((word) => SALAO.test(word) || word === "perto")) {
+      return { list: salons, note: asked.includes("perto") && !nearby.hidden ? ["Usa o botão «Perto de mim» para veres primeiro os salões mais próximos."] : [] };
+    }
+    const name = words.join(" "), same = (place) => place.key.join(" ") === name;
+    const place = name && (cities.find(same) || regions.find(same));
+    if (place) return here(place, words);
+    const exact = name ? missing.filter(same) : [];
+    if (exact.length) return nearest(exact);
+
+    const plain = asked.filter((word) => !VAZIAS.has(word));
+    const terms = words.length ? words : plain.length ? plain : asked;
+    const score = (salon) => whole(plain, salon.main) ? 0 : whole(terms, salon.main) ? 1 : terms.every((word) => salon.main.some((x) => x.startsWith(word))) ? 2 : 3;
+    const list = salons.filter((salon) => terms.every((word) => salon.text.includes(word)))
+      .map((salon) => [score(salon), salon]).sort((a, b) => a[0] - b[0]);
+    const part = partOf(terms);
+    if (part && part.city && !list.some(([level, salon]) => level < 2 && salon.city !== part.city.name)) return here(part.city, terms);
+    if (part && part.found && !list.some(([level]) => level < 3)) return nearest(part.found);
+    if (list.length) return { list: list.map(([, salon]) => salon) };
+
+    // Ainda a escrever o nome de uma terra («matosin»).
+    const started = name.length > 2 ? missing.filter((x) => x.key.join(" ").startsWith(name)) : [];
+    if (started.length && started.length < 3) return nearest(started);
+    // «madeixas porto»: não há salões com tudo, mas a terra está lá.
+    const inside = (all) => all.filter((x) => whole(x.key, words)).sort((a, b) => b.key.length - a.key.length)[0];
+    const single = words.length > 1 ? words.map((word) => partOf([word])).find(Boolean) || {} : {};
+    const city = inside(cities) || inside(regions) || !inside(missing) && single.city;
+    if (city) return { list: city.salons, note: [NOTHING + "Estes são os salões " + city.inPlace + "."] };
+    const town = inside(missing) ? [inside(missing)] : single.found;
+    if (town) return nearest(town);
+    // Uma letra trocada («coinbra»), só quando não se encontra mais nada.
+    if (!corrected) {
+      const names = [...cities, ...regions, ...missing].flatMap((x) => x.key).concat(salons.flatMap((salon) => salon.main));
+      const other = corrige(q, names, (word) => SALAO.test(word) || names.some((x) => x.startsWith(word)));
+      if (other !== q) return search(other, true);
+    }
+    return { list: [] };
+  }
+  // «S. João da Madeira», «V. N. de Gaia», «Sta. Maria da Feira»
+  const typed = () => norm(input.value).replace(/\bs (?=[a-z])/g, "sao ").replace(/\bsta\b/g, "santa").replace(/\bsto\b/g, "santo").replace(/\bv ?n\b/g, "vila nova");
+
+  function render(byRegion) {
+    const inRegion = (salon) => !region || salon.region === region;
+    let found = search(typed());
+    // Vale o último gesto: quem escreve «Faro» com o Norte escolhido quer Faro; quem escolhe o Norte com «Faro» escrito quer o Norte.
+    if (region && found.list.length && !found.list.some(inRegion)) {
+      if (byRegion) { input.value = ""; found = search(""); } else applyRegion("");
+    }
+    matching = found.list.filter(inRegion);
+    centre = found.centre && found.centre.some(inRegion) ? found.centre.filter(inRegion) : null;
     if (position) matching.sort((a, b) => distance(position, a.coords) - distance(position, b.coords));
     for (const salon of salons) salon.element.hidden = true;
     for (const salon of matching) list.append(salon.element);
     page();
     list.scrollTop = 0;
     count.textContent = "(" + matching.length + ")";
-    message.textContent = locationMessage || (matching.length ? (position ? "Os salões mais perto de ti aparecem primeiro (distância em linha reta)." : "") : "Não encontrámos salões com essa pesquisa. Experimenta outra cidade, zona ou nome.");
+    const note = locationMessage ? [locationMessage] : position && matching.length ? ["Os salões mais perto de ti aparecem primeiro (distância em linha reta)."]
+      : found.note || (matching.length ? [] : [NOTHING + "Experimenta outra cidade, zona ou nome."]);
+    message.replaceChildren(...note.map((part) => {
+      if (typeof part === "string") return part;
+      const link = make("a", "", part.text);
+      link.href = part.href;
+      return link;
+    }));
     draw();
   }
 
@@ -365,7 +476,7 @@
     cancelNearby();
     limit = STEP;
     applyRegion(filter.dataset.region);
-    render();
+    render(true);
   });
 
   if (navigator.geolocation) {

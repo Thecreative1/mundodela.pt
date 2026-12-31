@@ -1,7 +1,28 @@
 // Pesquisa da homepage: sugestões ao escrever, Enter e "Perto de mim".
 // Os dados vêm da página ([data-m-search-dados]) e as palavras a mais de scripts/data/pesquisa.js.
+// O topo (window.Pesquisa) serve também a pesquisa do diretório, em mapa-diretorio.js.
 (() => {
   "use strict";
+
+  // ── Comum às duas pesquisas ─────────────────────────────────────────
+  // «L'Oréal» → "loreal", «La Roche-Posay» → "la roche posay": o que se escreve e o que se procura ficam iguais.
+  const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f'’´`]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const VAZIAS = new Set("a o as os e de da do das dos em no na nos nas um uma para por com que me mim ao aos perto melhor melhores".split(" "));
+  const SALAO = /^(cabel[a-z]{0,5}eir[oa]s?|salao|saloes)$/; // também «cabeleleiro» e «cabelereiro»
+  // «cabeleireiro porto», «salões de beleza em Braga»: o que sobra sem as palavras que só dizem «salão».
+  const semSalao = (q) => q.split(" ").filter((x) => x && !SALAO.test(x) && !VAZIAS.has(x) && !/^(beleza|mulher(es)?|senhoras?|feminin[oa]s?)$/.test(x));
+  const postal = (q) => (/^\d{4}( \d{0,3})?$/.test(q) ? q.slice(0, 4) : "");
+  // Uma letra trocada, a mais ou a menos: «coinbra», «secadro». Só quando não se encontra nada.
+  function quaseIgual(a, b) {
+    if (Math.abs(a.length - b.length) > 1) return false;
+    let i = 0, x = a.length, y = b.length;
+    while (i < x && i < y && a[i] === b[i]) i++;
+    while (x > i && y > i && a[x - 1] === b[y - 1]) { x--; y--; }
+    return x - i <= 1 && y - i <= 1 || x - i === 2 && y - i === 2 && a[i] === b[i + 1] && a[i + 1] === b[i];
+  }
+  const corrige = (q, vocabulario, conhece) => q.split(" ").map((p) => (p.length < 5 || /\d/.test(p) || conhece(p) ? p : vocabulario.find((v) => v.length > 4 && quaseIgual(p, v)) || p)).join(" ");
+  window.Pesquisa = { norm, VAZIAS, SALAO, semSalao, postal, corrige };
+
   const form = document.querySelector("[data-m-search]");
   const msg = document.querySelector("[data-m-search-msg]");
   const fonte = document.querySelector("[data-m-search-dados]");
@@ -10,13 +31,9 @@
   const lista = document.getElementById("m-q-sug");
   const dados = JSON.parse(fonte.textContent);
 
-  // «L'Oréal» → "loreal", «La Roche-Posay» → "la roche posay": o que se escreve e o que se procura ficam iguais.
-  const norm = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f'’´`]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-  const VAZIAS = new Set("a o as os e de da do das dos em no na nos nas um uma para por com que me mim ao aos perto melhor melhores".split(" "));
   // Singular e plural contam como a mesma palavra: «secadores» e «secador», «unhas» e «unha».
   const raiz = (p) => (p.length < 4 ? p : p.replace(/([rz])es$/, "$1").replace(/s$/, ""));
   const raizes = (q) => q.split(" ").map(raiz);
-  const SALAO = /^(cabeleireir[oa]s?|salao|saloes)$/;
 
   // ── O que se pode encontrar ─────────────────────────────────────────
   const ORDEM = { cidade: 0, regiao: 1, terra: 2, guia: 3, categoria: 4, produto: 5, salao: 6, pagina: 7 };
@@ -61,7 +78,7 @@
   function encontra(q) {
     const formas = [...new Set([q, troca(q)])].map((f) => ({ q: f, p: uteis(f) }));
     // «cabeleireiro porto», «salões em Braga»: conta a terra; sem terra, abre-se o diretório.
-    const resto = q.split(" ").filter((x) => !SALAO.test(x) && !VAZIAS.has(x) && x !== "beleza").join(" ");
+    const resto = semSalao(q).join(" ");
     const pedeSalao = q.split(" ").some((x) => SALAO.test(x));
     const achados = [];
     for (const o of opcoes) {
@@ -77,21 +94,12 @@
     return achados.sort((a, b) => a.nivel - b.nivel || ORDEM[a.o.tipo] - ORDEM[b.o.tipo] || a.o.i - b.o.i);
   }
 
-  // Uma letra trocada, a mais ou a menos: «coinbra», «secadro». Só quando não se encontra nada.
   let vocabulario = null;
-  function quaseIgual(a, b) {
-    if (Math.abs(a.length - b.length) > 1) return false;
-    let i = 0, x = a.length, y = b.length;
-    while (i < x && i < y && a[i] === b[i]) i++;
-    while (x > i && y > i && a[x - 1] === b[y - 1]) { x--; y--; }
-    return x - i <= 1 && y - i <= 1 || x - i === 2 && y - i === 2 && a[i] === b[i + 1] && a[i + 1] === b[i];
-  }
-  function corrige(q) {
+  function outraForma(q) {
     if (!vocabulario) vocabulario = [...new Set(opcoes.slice().sort((a, b) => ORDEM[a.tipo] - ORDEM[b.tipo]).flatMap((o) => o.palavras))].filter((p) => p.length > 4);
-    return q.split(" ").map((p) => (p.length < 5 || /\d/.test(p) || vocabulario.some((v) => v.startsWith(p)) ? p : vocabulario.find((v) => quaseIgual(p, v)) || p)).join(" ");
+    return corrige(q, vocabulario, (p) => vocabulario.some((v) => v.startsWith(p)));
   }
 
-  const postal = (q) => (/^\d{4}( \d{0,3})?$/.test(q) ? q.slice(0, 4) : "");
   function procura(q) {
     if (!q) return [];
     const cp = postal(q);
@@ -102,7 +110,7 @@
     }
     const achados = encontra(q);
     if (achados.length) return achados;
-    const outra = corrige(q);
+    const outra = outraForma(q);
     return outra === q ? [] : encontra(outra);
   }
 

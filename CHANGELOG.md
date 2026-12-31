@@ -2,6 +2,14 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 31/12/2026 · Pesquisa do diretório
+
+- **Percebe a frase:** «cabeleireiros no porto», «salão lisboa» e «algarve» mostram os salões desse sítio, com ligação à página da cidade.
+- **Terras sem página e códigos postais:** mostra os salões da cidade mais perto e diz a distância.
+- **Cidade em primeiro lugar:** as ruas com o mesmo nome noutras terras deixam de aparecer.
+- **Região e pesquisa:** quando não combinam, vale a última escolha, em vez de zero resultados.
+- As regras das palavras são comuns às duas pesquisas (`site/pesquisa.js`).
+
 ## 30/12/2026 · Pesquisa da homepage
 
 - **Encontra mais:** cidades com «cabeleireiro», «salão» ou código postal, regiões, palavras do dia a dia («shampoo», «rímel», «depilação»), singular e plural e uma letra trocada.

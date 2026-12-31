@@ -128,7 +128,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `site/commerce.css`, `site/mulher.css` | CSS base (copiado dos homens a 27/11, não partilhado) e o tema deste site, carregado depois |
 | `site/revista.css`, `site/revista.js`, `site/guia.js` | Só nas páginas da revista; `guia.js` só nos guias com teste |
 | `site/horario-salao.js` | "Aberto até às…", "Fechado · abre…": um só cálculo para o perfil e o mapa, com feriados nacionais e a hora dos Açores |
-| `site/pesquisa.js` | Pesquisa da homepage e «Perto de mim»; palavras do dia a dia em `scripts/data/pesquisa.js`, concelhos sem página em `scripts/data/concelhos.js` |
+| `site/pesquisa.js` | Pesquisa da homepage e «Perto de mim»; o topo (`window.Pesquisa`) serve também a pesquisa do diretório, que está em `mapa-diretorio.js`; palavras do dia a dia em `scripts/data/pesquisa.js`, concelhos sem página em `scripts/data/concelhos.js` |
 | `site/formulario.js` | Validação, envio e mensagens dos dois formulários (`contacto/`, `adicionar-salao/`); os textos vêm dos `data-*` do HTML |
 | `scripts/data/em-leitura.js` | Guias que não mudam enquanto se mede o resultado (vazia depois de 21/12) |
 | `site.config.js` | URL, nome, email (`EMAIL_ATIVO`), `FORMSPREE_ID`, GoatCounter e tracking ID da Amazon |

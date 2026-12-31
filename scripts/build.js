@@ -1156,6 +1156,32 @@ ${guiasLoja.map((a) => `      <article class="m-card m-card--article">
 </div>`
 }));
 
+// A homepage e a pesquisa mostram, por agora, os cabeleireiros.
+const PASTA_CAB = DIR.DIRETORIO.cabeleireiro.pasta;
+const cidadesComPagina = paginasDir.cabeleireiro;
+const noDiretorio = Object.values(cidadesComPagina).flat();
+const nomesCidades = Object.keys(cidadesComPagina);
+const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
+// "Perto de mim": a localização fica no browser; só se compara com o centro de cada cidade.
+const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c: DIR.CIDADES[n].centro }));
+// Concelhos sem página: o índice da cidade mais perto (em linha reta) e a distância. Numa ilha sem nenhuma página, -1.
+const kmEntre = (a, b) => {
+  const r = Math.PI / 180, h = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+};
+const zonaDoMapa = ([lat, lon]) => (lon < -20 ? "Açores" : lat < 34 ? "Madeira" : "Continente");
+const terrasSemPagina = CONCELHOS.filter(([n, lat, lon]) => !nomesCidades.includes(n) || kmEntre([lat, lon], DIR.CIDADES[n].centro) > 30)
+  .map(([n, lat, lon, longe, rotulo]) => {
+    const perto = longe ? [] : centrosCidades.map((c, i) => [i, kmEntre([lat, lon], c.c)])
+      .filter(([i]) => zonaDoMapa(centrosCidades[i].c) === zonaDoMapa([lat, lon])).sort((a, b) => a[1] - b[1]);
+    return perto.length ? [rotulo || n, perto[0][0], Math.max(1, Math.round(perto[0][1]))] : [rotulo || n, -1];
+  });
+// Código postal → cidade: os códigos dos salões, os prefixos de 3 ou 4 algarismos do diretório e os de data/pesquisa.js.
+const postaisCidades = nomesCidades.flatMap((n, i) => [...new Set([
+  ...noDiretorio.filter((c) => c.city === n).map((c) => c.codigo_postal.slice(0, 4)),
+  ...DIR.CIDADES[n].cp.filter((p) => p.length > 2), ...(PESQUISA.postais[n] || [])
+])].filter((p, _, todos) => !todos.some((x) => x !== p && p.startsWith(x))).map((p) => [p, i]));
+
 // ── Diretório: os perfis (as contas por cidade estão antes dos guias, que as usam) ──
 for (const c of comPerfil) write(`${DIR.urlPerfil(c)}index.html`, page(DIR.perfil(c, comPerfil, CONFIG)));
 for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
@@ -1167,12 +1193,9 @@ for (const [tipo, cat] of Object.entries(DIR.DIRETORIO)) {
     const guias = tipo === "cabeleireiro" ? GUIAS_CABELO.map((a) => ({ nome: a.migalha || a.h1, url: `revista/${a.slug}/` })) : [];
     write(`${cat.pasta}/${DIR.CIDADES[nome].slug}/index.html`, page(DIR.paginaCidade(nome, lista, tipo, CONFIG, outros, guias)));
   }
-  write(`${cat.pasta}/index.html`, page(DIR.hub(cidades, [...new Set(Object.values(cidades).flat())], tipo, CONFIG)));
+  write(`${cat.pasta}/index.html`, page(DIR.hub(cidades, [...new Set(Object.values(cidades).flat())], tipo, CONFIG,
+    { cidades: nomesCidades.map((n) => [n, DIR.CIDADES[n].slug]), terras: terrasSemPagina, postais: postaisCidades })));
 }
-// A homepage e a pesquisa mostram, por agora, os cabeleireiros.
-const PASTA_CAB = DIR.DIRETORIO.cabeleireiro.pasta;
-const cidadesComPagina = paginasDir.cabeleireiro;
-const noDiretorio = Object.values(cidadesComPagina).flat();
 
 // ── Homepage (direção aprovada a 29/11: hero ameixa com pesquisa, cidades, três pilares) ──
 // 09/12 (pedido do utilizador: "faz a homepage para o Natal"): na janela das prendas (LOJA.prendas, 1 a 24/12), o
@@ -1181,9 +1204,7 @@ const noDiretorio = Object.values(cidadesComPagina).flat();
 const guiaNatal = prendasAtivas ? ARTIGOS.find((a) => a.slug === LOJA.prendas.guia) : null;
 const guiaDestaque = guiaNatal || ARTIGOS.find((a) => a.destaque) || ARTIGOS[0];
 const prendasHome = prendasAtivas ? produtosDe(LOJA.prendas.produtos).slice(0, 4) : [];
-const nomesCidades = Object.keys(cidadesComPagina);
 const REGIOES_ATALHO = DIR.REGIOES_MAPA.filter((r) => nomesCidades.some((n) => DIR.regiaoMapa(n) === r));
-const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
 // Pesquisa (08/12, pedido do utilizador: "faz a pesquisa de produtos na homepage"; refeita a 30/12): cidades, salões,
 // guias da revista, categorias da loja e produtos. O código está em site/pesquisa.js e as palavras a mais em
 // data/pesquisa.js. Cada opção é [tipo, nome, linha de baixo, url, palavras extra, descrição, palavra que o abre
@@ -1209,25 +1230,6 @@ const opcoesPesquisa = [
   ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => ["salao", c.nome, `Salão · ${c.city}`, DIR.urlPerfil(c)])
 ];
 const ICONE_LUPA = '<svg class="m-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 16l4.5 4.5"/></svg>';
-// "Perto de mim": a localização fica no browser; só se compara com o centro de cada cidade.
-const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c: DIR.CIDADES[n].centro }));
-// Concelhos sem página: o índice da cidade mais perto (em linha reta) e a distância. Numa ilha sem nenhuma página, -1.
-const kmEntre = (a, b) => {
-  const r = Math.PI / 180, h = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2;
-  return 12742 * Math.asin(Math.sqrt(h));
-};
-const zonaDoMapa = ([lat, lon]) => (lon < -20 ? "Açores" : lat < 34 ? "Madeira" : "Continente");
-const terrasSemPagina = CONCELHOS.filter(([n, lat, lon]) => !nomesCidades.includes(n) || kmEntre([lat, lon], DIR.CIDADES[n].centro) > 30)
-  .map(([n, lat, lon, longe, rotulo]) => {
-    const perto = longe ? [] : centrosCidades.map((c, i) => [i, kmEntre([lat, lon], c.c)])
-      .filter(([i]) => zonaDoMapa(centrosCidades[i].c) === zonaDoMapa([lat, lon])).sort((a, b) => a[1] - b[1]);
-    return perto.length ? [rotulo || n, perto[0][0], Math.max(1, Math.round(perto[0][1]))] : [rotulo || n, -1];
-  });
-// Código postal → cidade: os códigos dos salões, os prefixos de 3 ou 4 algarismos do diretório e os de data/pesquisa.js.
-const postaisCidades = nomesCidades.flatMap((n, i) => [...new Set([
-  ...noDiretorio.filter((c) => c.city === n).map((c) => c.codigo_postal.slice(0, 4)),
-  ...DIR.CIDADES[n].cp.filter((p) => p.length > 2), ...(PESQUISA.postais[n] || [])
-])].filter((p, _, todos) => !todos.some((x) => x !== p && p.startsWith(x))).map((p) => [p, i]));
 const dadosPesquisa = { diretorio: `${PASTA_CAB}/`, opcoes: opcoesPesquisa, terras: terrasSemPagina, postais: postaisCidades, sinonimos: PESQUISA.sinonimos, centros: centrosCidades };
 // Foto do hero: opção B escolhida pelo utilizador a 29/11 entre 3 do Unsplash. Licença confirmada na página da
 // foto ("Free to use under the Unsplash License") a 29/11; https://unsplash.com/photos/lxsduAdWXy4 (ALMA).

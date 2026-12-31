@@ -109,6 +109,8 @@ const regiaoMapa = (nome) => {
   return cidade.regiao === "Ilhas" ? cidade.distrito : cidade.regiao;
 };
 
+const EM_REGIAO = { Norte: "no Norte", Centro: "no Centro", Lisboa: "em Lisboa", Alentejo: "no Alentejo", Algarve: "no Algarve", Madeira: "na Madeira", "Açores": "nos Açores" };
+
 // Tipos de cada ficha: `categorias` (o 1.º é o principal e decide a pasta da ficha). Sem o campo, é cabeleireiro.
 const categoriasDe = (c) => (Array.isArray(c.categorias) && c.categorias.length ? c.categorias : ["cabeleireiro"]);
 const principal = (c) => DIRETORIO[categoriasDe(c)[0]];
@@ -495,7 +497,7 @@ function paginaCidade(nome, lista, catKey, CONFIG, outros = [], guias = []) {
 }
 
 // ── Hub de um tipo ({pasta}/): todas as cidades com página, com mapa ──────────────
-function explorador(todos, cat) {
+function explorador(todos, cat, pesquisa) {
   const regiao = (c) => regiaoMapa(c.city);
   const saloes = todos.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
   return `<section id="explorar" class="m-explore" data-mapa-saloes data-lista-rola aria-label="Pesquisa e mapa de ${esc(cat.plural)}">
@@ -522,10 +524,12 @@ function explorador(todos, cat) {
   <div class="m-explore-map">
     ${mapa(`Mapa de ${cat.plural}`)}
   </div>
+  <script type="application/json" data-saloes-dados>${JSON.stringify({ ...pesquisa, regioes: REGIOES_MAPA.filter((r) => todos.some((c) => regiao(c) === r)).map((r) => [r, EM_REGIAO[r]]) }).replace(/</g, "\\u003c")}</script>
 </section>`;
 }
 
-function hub(porCidade, todos, catKey, CONFIG) {
+// `pesquisa`: cidades [nome, pasta], terras sem página [nome, cidade mais perto, km] e códigos postais [início, cidade].
+function hub(porCidade, todos, catKey, CONFIG, pesquisa) {
   const cat = DIRETORIO[catKey];
   const root = "../";
   const nomes = Object.keys(porCidade);
@@ -551,7 +555,7 @@ function hub(porCidade, todos, catKey, CONFIG) {
     </aside>` : ""
   })}
 <div class="container m-hub">
-  ${explorador(todos, cat)}
+  ${explorador(todos, cat, pesquisa)}
   ${CONTACTO.FORM ? `<aside class="m-owner m-owner--movel">
     <h2>Tens um salão?</h2>
     <p>${CONTACTO.juntarSalao(root, "Adiciona o teu salão")} e apresenta-o a quem procura cabeleireiro na tua cidade. O registo é gratuito.</p>
@@ -569,7 +573,7 @@ function hub(porCidade, todos, catKey, CONFIG) {
     title: `${cat.nome} por cidade | ${CONFIG.SITE_NAME}`,
     description: `${maiuscula(cat.plural)} confirmados um a um em ${nomes.length > 4 ? `${nomes.length} cidades, entre elas ${nomes.slice(0, 3).join(", ")} e ${nomes[3]}` : listaCidades}, com morada, telefone e horário. Vê no mapa e encontra o teu.`,
     navCurrent: `${cat.pasta}/`,
-    extraHead: mapaHead(root),
+    extraHead: mapaHead(root).replace(/( *<script defer src="[^"]*mapa-diretorio\.js)/, `  <script defer src="${root}${versao("pesquisa.js")}"></script>\n$1`),
     main
   };
 }

@@ -2,6 +2,13 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 30/12/2026 · Pesquisa da homepage
+
+- **Encontra mais:** cidades com «cabeleireiro», «salão» ou código postal, regiões, palavras do dia a dia («shampoo», «rímel», «depilação»), singular e plural e uma letra trocada.
+- **Terras sem página:** diz a cidade mais perto e a distância.
+- **Vários resultados iguais:** o Enter mostra a lista em vez de abrir o primeiro. Sem resultados, aparece um aviso enquanto se escreve.
+- O código passou da homepage para `site/pesquisa.js`.
+
 ## 30/12/2026 · Títulos da homepage e do verniz gel
 
 - **Homepage:** o título passa a «Mundo Dela: cabeleireiros e guias de beleza em Portugal», que inclui a maquilhagem.

@@ -12,6 +12,8 @@ const CONTACTO = require("./lib/contacto.js");
 // Fichas do diretório (hoje só cabeleireiros; o tipo de cada uma vem de `categorias`, ver data/categorias.js).
 const FICHAS = require("./data/cabeleireiros.js").filter((c) => c.mostrar_no_mapa !== false && c.status === "confirmado");
 const { TEMAS } = require("./data/categorias.js");
+const PESQUISA = require("./data/pesquisa.js"); // sinónimos e palavras a mais da pesquisa da homepage
+const CONCELHOS = require("./data/concelhos.js");
 const EM_LEITURA = require("./data/em-leitura.js"); // guias que não mudam até à leitura de 21/12
 const { validarImagemEditorial } = require("./lib/imagens-editoriais.js");
 const RUBRICAS = {
@@ -1182,21 +1184,51 @@ const prendasHome = prendasAtivas ? produtosDe(LOJA.prendas.produtos).slice(0, 4
 const nomesCidades = Object.keys(cidadesComPagina);
 const REGIOES_ATALHO = DIR.REGIOES_MAPA.filter((r) => nomesCidades.some((n) => DIR.regiaoMapa(n) === r));
 const urlCidade = (n) => `${PASTA_CAB}/${DIR.CIDADES[n].slug}/`;
-// Pesquisa (08/12, pedido do utilizador: "faz a pesquisa de produtos na homepage"): cidades, salões, guias da
-// revista, categorias da loja e produtos. Cada opção é [tipo, nome, linha de baixo, url, palavras extra]; o produto
-// leva ao cartão dele no guia (o link da Amazon, o "Compra / Evita" e a frase de afiliado estão lá).
+// Pesquisa (08/12, pedido do utilizador: "faz a pesquisa de produtos na homepage"; refeita a 30/12): cidades, salões,
+// guias da revista, categorias da loja e produtos. O código está em site/pesquisa.js e as palavras a mais em
+// data/pesquisa.js. Cada opção é [tipo, nome, linha de baixo, url, palavras extra, descrição, palavra que o abre
+// diretamente]; o produto leva ao cartão dele no guia (o link da Amazon, o "Compra / Evita" e a frase de afiliado estão lá).
+for (const [onde, slugs, existe] of [
+  ["guias", [...Object.keys(PESQUISA.guias), ...Object.keys(PESQUISA.exatos)], (s) => ARTIGOS.some((a) => a.slug === s)],
+  ["categorias", Object.keys(PESQUISA.categorias), (s) => CATEGORIAS[s]],
+  ["secções", PESQUISA.seccoes.map(([g, id]) => `${g}#${id}`), (s) => ARTIGOS.some((a) => (a.seccoes || []).some((x) => `${a.slug}#${x.id}` === s))]
+]) for (const s of slugs) if (!existe(s)) throw new Error(`data/pesquisa.js: "${s}" não existe (${onde})`);
+const semCheiro = (t) => String(t || "").replace(/\bsem perfume\b/gi, "semcheiro"); // «perfume» não encontra os «sem perfume»
 const opcoesPesquisa = [
-  ...nomesCidades.map((n) => ["cidade", n, "Cidade", urlCidade(n), ""]),
-  ...ARTIGOS.map((a) => ["guia", a.migalha || a.h1, `Guia · ${TEMAS[a.tema || "cabelo"].nome}`, `revista/${a.slug}/`, `${a.h1} ${a.eyebrow || ""} ${a.description || ""}`]),
+  ...PESQUISA.paginas.map(([nome, sub, url, extra]) => ["pagina", nome, sub, url, extra]),
+  ...nomesCidades.map((n) => ["cidade", n, "Cidade", urlCidade(n)]),
+  ...REGIOES_ATALHO.filter((r) => !nomesCidades.includes(r)).map((r) => ["regiao", r, "Região", `${PASTA_CAB}/?zona=${encodeURIComponent(r)}#explorar`]),
+  // Do nome mais curto para o mais comprido: «Secador de cabelo» antes de «Secador tipo Dyson».
+  ...ARTIGOS.slice().sort((a, b) => (a.migalha || a.h1).length - (b.migalha || b.h1).length)
+    .map((a) => ["guia", a.migalha || a.h1, `Guia · ${TEMAS[a.tema || "cabelo"].nome}`, `revista/${a.slug}/`, PESQUISA.guias[a.slug] || "", `${a.h1} ${a.eyebrow || ""} ${a.description || ""}`, ...(PESQUISA.exatos[a.slug] ? [PESQUISA.exatos[a.slug]] : [])]),
+  ...PESQUISA.seccoes.map(([g, id, nome, extra]) => ["guia", nome, `Guia · ${ARTIGOS.find((a) => a.slug === g).migalha}`, `revista/${g}/#${id}`, extra]),
   ...Object.entries(CATEGORIAS).filter(([c]) => PRODUTOS.some((p) => p.categoria === c))
-    .map(([c, cat]) => ["categoria", cat.titulo, "Loja", `loja/${c}/`, cat.vitrine || ""]),
+    .map(([c, cat]) => ["categoria", cat.titulo, "Loja", `loja/${c}/`, PESQUISA.categorias[c] || "", cat.vitrine || ""]),
   ...PRODUTOS.map((p) => [p, guiaDoProduto(p)]).filter(([, g]) => g)
-    .map(([p, g]) => ["produto", p.nome, `Produto · ${CATEGORIAS[p.categoria].titulo}`, `revista/${g.slug}/#${p.slug}`, p.papel || ""]),
-  ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => ["salao", c.nome, `Salão · ${c.city}`, DIR.urlPerfil(c), c.city])
+    .map(([p, g]) => ["produto", p.nome, `Produto · ${CATEGORIAS[p.categoria].titulo}`, `revista/${g.slug}/#${p.slug}`, "", semCheiro(p.papel)]),
+  ...noDiretorio.slice().sort((a, b) => a.nome.localeCompare(b.nome, "pt")).map((c) => ["salao", c.nome, `Salão · ${c.city}`, DIR.urlPerfil(c)])
 ];
 const ICONE_LUPA = '<svg class="m-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M16 16l4.5 4.5"/></svg>';
 // "Perto de mim": a localização fica no browser; só se compara com o centro de cada cidade.
 const centrosCidades = nomesCidades.map((n) => ({ nome: n, url: urlCidade(n), c: DIR.CIDADES[n].centro }));
+// Concelhos sem página: o índice da cidade mais perto (em linha reta) e a distância. Numa ilha sem nenhuma página, -1.
+const kmEntre = (a, b) => {
+  const r = Math.PI / 180, h = Math.sin((b[0] - a[0]) * r / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin((b[1] - a[1]) * r / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+};
+const zonaDoMapa = ([lat, lon]) => (lon < -20 ? "Açores" : lat < 34 ? "Madeira" : "Continente");
+const terrasSemPagina = CONCELHOS.filter(([n, lat, lon]) => !nomesCidades.includes(n) || kmEntre([lat, lon], DIR.CIDADES[n].centro) > 30)
+  .map(([n, lat, lon, longe, rotulo]) => {
+    const perto = longe ? [] : centrosCidades.map((c, i) => [i, kmEntre([lat, lon], c.c)])
+      .filter(([i]) => zonaDoMapa(centrosCidades[i].c) === zonaDoMapa([lat, lon])).sort((a, b) => a[1] - b[1]);
+    return perto.length ? [rotulo || n, perto[0][0], Math.max(1, Math.round(perto[0][1]))] : [rotulo || n, -1];
+  });
+// Código postal → cidade: os códigos dos salões, os prefixos de 3 ou 4 algarismos do diretório e os de data/pesquisa.js.
+const postaisCidades = nomesCidades.flatMap((n, i) => [...new Set([
+  ...noDiretorio.filter((c) => c.city === n).map((c) => c.codigo_postal.slice(0, 4)),
+  ...DIR.CIDADES[n].cp.filter((p) => p.length > 2), ...(PESQUISA.postais[n] || [])
+])].filter((p, _, todos) => !todos.some((x) => x !== p && p.startsWith(x))).map((p) => [p, i]));
+const dadosPesquisa = { diretorio: `${PASTA_CAB}/`, opcoes: opcoesPesquisa, terras: terrasSemPagina, postais: postaisCidades, sinonimos: PESQUISA.sinonimos, centros: centrosCidades };
 // Foto do hero: opção B escolhida pelo utilizador a 29/11 entre 3 do Unsplash. Licença confirmada na página da
 // foto ("Free to use under the Unsplash License") a 29/11; https://unsplash.com/photos/lxsduAdWXy4 (ALMA).
 // Decorativa (alt vazio): o texto do hero já diz tudo. A de 600 px é a mesma foto reduzida, para telemóveis.
@@ -1222,6 +1254,7 @@ write("index.html", page({
   path: "",
   page: "home",
   title: "Mundo Dela: cabeleireiros e guias de beleza em Portugal",
+  extraHead: `  <script defer src="${versao("pesquisa.js")}"></script>\n`,
   description: `Encontra o teu cabeleireiro em ${nomesCidades.length} cidades de Portugal, com morada e mapa. Guias de ${listaPt(temasHome)} para escolheres os produtos certos.`, // 30/12: enumerava as cidades (1046 caracteres)
   jsonLd: [{ "@context": "https://schema.org", "@type": "WebSite", name: CONFIG.SITE_NAME, alternateName: ["MundoDela.pt", "mundodela.pt"], url: CONFIG.SITE_URL, inLanguage: "pt-PT" }],
   main: `<section class="m-home-hero" aria-labelledby="m-hero-title">
@@ -1308,102 +1341,7 @@ ${prendasHome.length ? `  <section class="m-home-latest m-home-gifts" id="prenda
   </section>
 ` : ""}
 </div>
-<script>
-(function () {
-  var form = document.querySelector("[data-m-search]");
-  var msg = document.querySelector("[data-m-search-msg]");
-  if (!form || !msg) return;
-  var input = form.querySelector("input");
-  function norm(s) { return String(s || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/\\s+/g, " ").trim(); }
-  var opcoes = ${JSON.stringify(opcoesPesquisa).replace(/</g, "\\u003c")}.map(function (o) {
-    return { tipo: o[0], nome: o[1], sub: o[2], url: o[3], n: norm(o[1]), v: norm(o[1] + " " + o[2] + " " + o[4]) };
-  });
-  // Sugestões próprias (02/12; com guias, loja e produtos desde 08/12): só depois de escrever, no máximo 8.
-  // Primeiro o que começa pelo que se escreveu, depois o que tem todas as palavras no nome, depois no resto
-  // (tema, categoria, cidade); em cada nível, cidades, guias, categorias da loja, produtos e salões, por esta ordem.
-  var ORDEM = { cidade: 0, guia: 1, categoria: 2, produto: 3, salao: 4 };
-  var lista = document.getElementById("m-q-sug"), vistas = [], ativa = -1;
-  function sugestoes(q) {
-    if (!q) return [];
-    var palavras = q.split(" "), achados = [];
-    opcoes.forEach(function (o) {
-      var nivel = o.n.indexOf(q) === 0 ? 0
-        : palavras.every(function (p) { return o.n.indexOf(p) !== -1; }) ? 1
-        : palavras.every(function (p) { return o.v.indexOf(p) !== -1; }) ? 2 : -1;
-      if (nivel >= 0) achados.push([nivel, ORDEM[o.tipo], o]);
-    });
-    achados.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
-    return achados.slice(0, 8).map(function (x) { return x[2]; });
-  }
-  function fecha() { lista.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); ativa = -1; }
-  function marca(i) {
-    ativa = i;
-    Array.prototype.forEach.call(lista.children, function (li, j) { li.setAttribute("aria-selected", j === i ? "true" : "false"); });
-    if (i >= 0) input.setAttribute("aria-activedescendant", "m-sug-" + i); else input.removeAttribute("aria-activedescendant");
-  }
-  function mostra() {
-    vistas = sugestoes(norm(input.value));
-    lista.textContent = "";
-    if (!vistas.length) { fecha(); return; }
-    vistas.forEach(function (o, i) {
-      var li = document.createElement("li");
-      li.id = "m-sug-" + i; li.setAttribute("role", "option"); li.setAttribute("aria-selected", "false");
-      var nome = document.createElement("span"); nome.className = "m-suggest-nome"; nome.textContent = o.nome; li.appendChild(nome);
-      var tipo = document.createElement("span"); tipo.className = "m-suggest-tipo"; tipo.textContent = o.sub; li.appendChild(tipo);
-      li.addEventListener("mousedown", function (e) { e.preventDefault(); location.href = o.url; });
-      lista.appendChild(li);
-    });
-    lista.hidden = false; input.setAttribute("aria-expanded", "true"); marca(-1);
-  }
-  input.addEventListener("input", function () { msg.textContent = ""; mostra(); });
-  input.addEventListener("focus", function () { if (input.value) mostra(); });
-  input.addEventListener("blur", function () { setTimeout(fecha, 150); });
-  input.addEventListener("keydown", function (e) {
-    if (lista.hidden) return;
-    if (e.key === "ArrowDown") { e.preventDefault(); marca(ativa < vistas.length - 1 ? ativa + 1 : 0); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); marca(ativa > 0 ? ativa - 1 : vistas.length - 1); }
-    else if (e.key === "Escape") { e.preventDefault(); fecha(); }
-    else if (e.key === "Enter" && ativa >= 0) { e.preventDefault(); location.href = vistas[ativa].url; }
-  });
-  function procura(q) {
-    for (var i = 0; i < opcoes.length; i++) if (opcoes[i].n === q) return opcoes[i];
-    return sugestoes(q)[0] || null;
-  }
-  function aviso(texto, nome, url) {
-    msg.textContent = texto;
-    if (url) { var a = document.createElement("a"); a.href = url; a.textContent = nome; msg.appendChild(a); msg.appendChild(document.createTextNode(".")); }
-  }
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var q = norm(input.value);
-    if (!q) { msg.textContent = "Escreve uma cidade, um salão, um produto ou um guia."; input.focus(); return; }
-    var hit = procura(q);
-    if (hit) { location.href = hit.url; return; }
-    aviso("Não encontrámos resultados para \\u201c" + input.value.trim() + "\\u201d. Experimenta outra palavra ou vê ", "todos os guias da revista", "revista/");
-  });
-
-  var perto = document.querySelector("[data-m-perto]");
-  var CIDADES = ${JSON.stringify(centrosCidades)};
-  if (!perto || !("geolocation" in navigator)) return;
-  perto.hidden = false;
-  function km(a, b) {
-    var r = Math.PI / 180, dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
-    var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
-    return 12742 * Math.asin(Math.sqrt(h));
-  }
-  perto.addEventListener("click", function () {
-    msg.textContent = "A procurar a cidade mais perto de ti\\u2026";
-    navigator.geolocation.getCurrentPosition(function (pos) {
-      var aqui = [pos.coords.latitude, pos.coords.longitude], melhor = null;
-      CIDADES.forEach(function (c) { var d = km(aqui, c.c); if (!melhor || d < melhor.d) melhor = { d: d, nome: c.nome, url: c.url }; });
-      if (melhor && melhor.d <= 25) { location.href = melhor.url; return; }
-      if (melhor) aviso("Ainda não temos salões perto de ti. A cidade mais perto onde já estamos é ", melhor.nome + " (a " + Math.round(melhor.d) + " km)", melhor.url);
-    }, function () {
-      msg.textContent = "Não conseguimos saber onde estás. Escreve o nome da tua cidade ou escolhe a tua região.";
-    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
-  });
-})();
-</script>`
+<script type="application/json" data-m-search-dados>${JSON.stringify(dadosPesquisa).replace(/</g, "\\u003c")}</script>`
 }));
 
 // ── Páginas institucionais (Sobre, Privacidade) ─────────────

@@ -117,7 +117,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - Revisão de design de 03/12, pontos em aberto: filtros nas páginas de cidade; limpeza do `commerce.css` (muda o `?v=` de todas as páginas).
 - Diretório: 88 salões antigos com o código postal por conferir (`radar/2026-12-30-expansao-2.md`).
 - Diretório: 111 candidatos de Ponta Delgada, Setúbal e Évora sem segunda fonte (`trabalho/cruzados2-1212.json`); outros por confirmar (Coimbra e Braga, Jean Louis David) e mais páginas de resultados do Instagram (`DIARIO.md`).
-- **Da auditoria de 30/12, à espera de decisão dele** (`DIARIO.md`, «balanço do dia»): títulos das 48 cidades com horários em falta, «Cidades perto», pesquisa da homepage, pseudónimos em `autoras/`, 17 concelhos grandes sem página.
+- **Da auditoria de 30/12, à espera de decisão dele** (`DIARIO.md`, «balanço do dia»): títulos das 48 cidades com horários em falta, «Cidades perto», pseudónimos em `autoras/`, 17 concelhos grandes sem página.
 - Depois do Natal: rever o guia de prendas para o Natal seguinte (o título não tem ano).
 
 ## Estrutura
@@ -128,6 +128,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `site/commerce.css`, `site/mulher.css` | CSS base (copiado dos homens a 27/11, não partilhado) e o tema deste site, carregado depois |
 | `site/revista.css`, `site/revista.js`, `site/guia.js` | Só nas páginas da revista; `guia.js` só nos guias com teste |
 | `site/horario-salao.js` | "Aberto até às…", "Fechado · abre…": um só cálculo para o perfil e o mapa, com feriados nacionais e a hora dos Açores |
+| `site/pesquisa.js` | Pesquisa da homepage e «Perto de mim»; palavras do dia a dia em `scripts/data/pesquisa.js`, concelhos sem página em `scripts/data/concelhos.js` |
 | `site/formulario.js` | Validação, envio e mensagens dos dois formulários (`contacto/`, `adicionar-salao/`); os textos vêm dos `data-*` do HTML |
 | `scripts/data/em-leitura.js` | Guias que não mudam enquanto se mede o resultado (vazia depois de 21/12) |
 | `site.config.js` | URL, nome, email (`EMAIL_ATIVO`), `FORMSPREE_ID`, GoatCounter e tracking ID da Amazon |

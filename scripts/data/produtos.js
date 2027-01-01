@@ -129,7 +129,7 @@ module.exports = [
     nome: "Cecotec DryNova 3in1",
     categoria: "secadores",
     papel: "Pequeno e leve, ao estilo Dyson",
-    porque: "A Cecotec indica 430 g para a versão Berry. É compacto e traz difusor, concentrador e uma escova para dar volume à raiz.",
+    porque: "Compacto e leve na mão: a versão Berry pesa 430 g, segundo a Cecotec. Traz difusor, concentrador e uma escova para dar volume à raiz.",
     factos: [
       ["Potência", "1600 W"],
       ["Motor", "sem escovas (brushless), 110 000 rpm"],
@@ -198,11 +198,11 @@ module.exports = [
       ["Ajustes", "8 combinações de temperatura e velocidade, com jato de ar frio"],
       ["Acessórios", "entre eles um difusor de secagem suave, um difusor para definir caracóis e um concentrador estreito"],
       ["Iões", "sistema iónico duplo"],
-      ["Peso", "930 g, segundo a ficha técnica"],
+      ["Peso", "930 g"],
       ["Extras", "cabo giratório 360°, argola para pendurar e bolsa para guardar"]
     ],
     compraSe: "tens caracóis ou ondas, usas difusor quase sempre e queres afinar o calor e a velocidade em vez de secar no máximo.",
-    evitaSe: "queres um secador leve: a ficha técnica indica 930 g. Se costumas usar só um difusor, confirma se vais aproveitar os acessórios adicionais.",
+    evitaSe: "queres um secador leve: este pesa 930 g. E se usas só um difusor, ficas com acessórios a mais na gaveta.",
     fonte: { data: "2026-11-29", vendedor: "Amazon" }
   },
   {
@@ -217,12 +217,12 @@ module.exports = [
       ["Tecnologia", "Aeroprecis (fluxo de ar concentrado) e iónico"],
       ["Ajustes", "3 temperaturas e velocidade variável, com ar frio"],
       ["Ruído", "a ghd diz que reduz o ruído durante o uso"],
-      ["Peso", "750 g, segundo a ficha técnica"],
+      ["Peso", "780 g, segundo a ghd"],
       ["Cabo", "3 m"]
     ],
     compraSe: "secas o cabelo liso com escova redonda quase todos os dias e queres um secador de marca profissional, preciso e mais silencioso.",
     evitaSe: "tens caracóis e secas com difusor: não é indicado para isso. É um secador de gama alta: se só precisas do essencial, o [[cecotec-bamba-ionicare-5200-aura|IoniCare 5200]] ou o [[remington-ionic-dry-2200|Ionic Dry 2200]] fazem-no.",
-    fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)" }
+    fonte: { data: "2026-11-29", vendedor: "Amazon (ASIN trocado a 30/12, vendedor e stock pela Creators API)", marca: "https://www.ghdhair.com/ie/helios-hair-dryers/plum-helios" }
   },
   {
     slug: "rowenta-blumia",
@@ -522,7 +522,7 @@ module.exports = [
       ["Peso", "700 g"]
     ],
     compraSe: "queres trocar o secador e o modelador por um só aparelho, que também seque o cabelo todo de forma normal.",
-    evitaSe: "queres muitas cabeças diferentes: traz quatro acessórios. Vende pouco na Amazon.es, por isso há menos experiência de quem o comprou cá.",
+    evitaSe: "queres muitas cabeças diferentes: traz quatro acessórios. Pesa 700 g, e isso nota-se se demoras a modelar o cabelo.",
     fonte: { data: "2026-11-30", vendedor: "Amazon" }
   },
   {
@@ -778,11 +778,12 @@ module.exports = [
     factos: [
       ["Volume", "30 ml"],
       ["O que a marca diz", "óleo reparador de ligações capilares, que protege e cuida"],
-      ["Com", "aloé, segundo o título da página"]
+      ["Proteção do calor", "até 232 °C, segundo a Olaplex"],
+      ["Com", "vitamina E e óleo de semente de girassol, segundo a marca"]
     ],
     compraSe: "já usas a rotina Olaplex ou tens cabelo pintado, descolorado ou com madeixas e queres acabar com um óleo da mesma marca.",
-    evitaSe: "não pintas nem descoloras o cabelo: a Olaplex pensa-o para cabelo danificado, pintado ou descolorado. O frasco é pequeno (30 ml).",
-    fonte: { data: "2026-11-30", vendedor: "Amazon" }
+    evitaSe: "queres um frasco grande para todos os dias: este traz 30 ml, para usar às gotas. Para brilho e frizz no dia a dia, o [[loreal-elvive-oleo-extraordinario|Elvive]] tem 100 ml.",
+    fonte: { data: "2026-11-30", vendedor: "Amazon", marca: "https://fr.olaplex.com/en/products/olaplex-n-7-bonding-oil-eu" }
   },
   {
     slug: "kerastase-elixir-ultime-huile-originale",
@@ -846,7 +847,7 @@ module.exports = [
     porque: "A versão leve do óleo da Moroccanoil, para cabelo fino ou claro: amacia e desembaraça sem deixar o cabelo pesado nem com aspeto oleoso.",
     factos: [
       ["Volume", "25 ml"],
-      ["Para", "cabelo fino ou claro, segundo a ficha"],
+      ["Para", "cabelo fino ou claro, segundo a Moroccanoil"],
       ["Com", "óleo e manteiga de argão"],
       ["O que a marca diz", "condiciona, desembaraça e suaviza o cabelo rebelde"]
     ],

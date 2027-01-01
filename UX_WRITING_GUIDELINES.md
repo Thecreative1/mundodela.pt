@@ -73,7 +73,7 @@ Dizer o que não encontrámos e dar um próximo passo: «Não encontrámos salõ
 - **Privacidade:** a lei obriga a dizer quem trata os dados, por isso nomeia os fornecedores, sempre com a finalidade em palavras simples.
 - **Atribuições obrigatórias:** «contribuidores do OpenStreetMap (ODbL)» e Esri nos mapas, créditos das fotografias, e a frase «Como Afiliado da Amazon, recebemos por compras qualificadas.»
 - **Termos que a leitora conhece e usa:** Instagram, Facebook, Google Maps, Amazon.es, email, cookies.
-- **Guias em leitura** (`scripts/data/em-leitura.js`): não mudam enquanto se mede o resultado. Quando a lista ficar vazia, passam a cumprir estas regras.
+- **Guias em leitura** (`scripts/data/em-leitura.js`): não mudam enquanto se mede o resultado e cumprem estas regras assim que saem da lista. Vazia desde 01/01/2027.
 
 ## Antes de publicar
 

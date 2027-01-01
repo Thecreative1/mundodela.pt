@@ -45,7 +45,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Quando se fala de outro produto, liga-se a ele** (02/12): `[[slug|texto]]` nos dados; o build liga (`ligarProdutos`) e falha com slug inexistente.
 - Links Amazon com `rel="sponsored nofollow noopener noreferrer"` e `tag=mundodela-21`; em cada página com links `amazon.es/dp`, a frase **"Como Afiliado da Amazon, recebemos por compras qualificadas."**
 - Loja ↔ revista nos dois sentidos: artigo que recomenda um tipo de produto tem esse produto na loja; produto novo liga a pelo menos um artigo.
-- **Artigo que já traz cliques ou vendas não se mexe** (só gralhas, links partidos, esgotados e erros de facto). Procura nova → artigo novo. Exceções dadas pelo utilizador a 09/12: Airwrap, secador, óleo e creme hidratante (revistos; **não voltar a mexer antes da leitura de 21/12**).
+- **Artigo que já traz cliques ou vendas não se mexe** (só gralhas, links partidos, esgotados e erros de facto). Procura nova → artigo novo. Exceções dadas pelo utilizador a 09/12: Airwrap, secador, óleo e creme hidratante (revistos a 09/12 e, só na linguagem e em três factos, a 01/01/2027).
 - Sem `dateModified`/`lastmod` novos sem mudança real de conteúdo.
 - **Pseudónimos** (02/12): Helena Valmont (pele, unhas), Sofia Almeida (cabelo, maquilhagem), Inês Laurent (bem-estar, prendas), Amália Belmonte (rubrica Estilo das Estrelas) e Duarte Vale (convidado). Que são pseudónimos diz-se **só** na frase do fim de `sobre/#redacao`. Proibido inventar-lhes cursos, carreiras, experiências ou testes; nada de retratos (monogramas). Assinaturas novas: autorização de 06/12 para a redação as criar quando houver função editorial (regras de transparência no `EDITORIAL.md`, secção 13).
 
@@ -100,7 +100,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 
 - **Piloto de Albufeira:** a revisão de 12/12 ficou **sem amostra** (0 visitas aos 4 perfis de 01 a 10/12; `DIARIO.md`, «Registo desde 10/12»). Próxima leitura a **04/01/2027** (secção do relatório semanal; método no `DIARIO.md`, «Piloto de marcação»).
 - **14/12 (feita a 17/12, `DIARIO.md`):** nada mudado. **Títulos das páginas de cidade: ficam como estão** (12/12: o utilizador preferiu juntar salões e horários). Viseu está na 1.ª página (posição 10,5) com 0 cliques em 230 impressões: rever a 21/12 se o utilizador quiser voltar aos títulos. Ficaram por ler as consultas do modelador.
-- **Leitura de 21/12, feita a 30/12 (`DIARIO.md`):** Airwrap melhorou (CTR 2,8%, posição 7,3); secador e óleo mantêm a posição (18,5 e 17,2) com CTR mais baixo (0,8% e 1,6%); creme hidratante piorou (0,4%, 34,2). Falta: esvaziar `scripts/data/em-leitura.js` e passar estes 4 guias pelas regras de linguagem de 13/12 (notas das tabelas, "segundo a ficha técnica").
+- **Leitura de 21/12, feita a 30/12 (`DIARIO.md`):** Airwrap melhorou (CTR 2,8%, posição 7,3); secador e óleo mantêm a posição (18,5 e 17,2) com CTR mais baixo (0,8% e 1,6%); creme hidratante piorou (0,4%, 34,2). Revistos na linguagem a 01/01/2027, com a lista `scripts/data/em-leitura.js` vazia.
 - **A partir de 31/12:** pedir a indexação de `revista/alternativas-secador-dyson/`, `revista/melhor-depiladora/` e `revista/kerastase-qual-escolher/` (a quota de 30/12 acabou antes) e, se sobrar, de Santa Maria da Feira.
 - **A partir de 04/01:** reler os horários dos 64 salões novos que ficaram sem ele e ver na Search Console se as 31 cidades de 30/12 já foram descobertas (o mapa do site foi reenviado; os pedidos individuais acabaram na quota).
 - **20/01:** guia da escova secadora (posição para «escova secadora») e guia do Airwrap contra a base de 01 a 28/12 (38 cliques, CTR 2,8%, posição 7,3): se este descer sem o novo subir, estão a competir. O mesmo para o guia das alternativas ao secador Dyson: «secador tipo dyson» estava entre as posições 9,5 e 11,4 com 0 cliques, através do guia do secador.
@@ -130,7 +130,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 | `site/horario-salao.js` | "Aberto até às…", "Fechado · abre…": um só cálculo para o perfil e o mapa, com feriados nacionais e a hora dos Açores |
 | `site/pesquisa.js` | Pesquisa da homepage e «Perto de mim»; o topo (`window.Pesquisa`) serve também a pesquisa do diretório, que está em `mapa-diretorio.js`; palavras do dia a dia em `scripts/data/pesquisa.js`, concelhos sem página em `scripts/data/concelhos.js` |
 | `site/formulario.js` | Validação, envio e mensagens dos dois formulários (`contacto/`, `adicionar-salao/`); os textos vêm dos `data-*` do HTML |
-| `scripts/data/em-leitura.js` | Guias que não mudam enquanto se mede o resultado (vazia depois de 21/12) |
+| `scripts/data/em-leitura.js` | Guias que não mudam enquanto se mede o resultado (vazia desde 01/01/2027) |
 | `site.config.js` | URL, nome, email (`EMAIL_ATIVO`), `FORMSPREE_ID`, GoatCounter e tracking ID da Amazon |
 | `scripts/build.js` | Build do site inteiro (idempotente). Dados em `scripts/data/` |
 | `scripts/data/artigos/*.js` | Um ficheiro por artigo (texto, secções, FAQ, escolhas, `quiz`, `comparar`) |

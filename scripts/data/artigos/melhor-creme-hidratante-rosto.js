@@ -86,7 +86,7 @@ module.exports = {
       id: "coreanos",
       titulo: "E os cremes coreanos?",
       html: `
-<p>"Creme hidratante coreano" é uma das pesquisas mais feitas, e há bons cremes coreanos. O que muda é sobretudo a textura (mais leve, muitas vezes em gel) e a forma de os usar, em camadas. Fizemos um <a href="../cosmetica-coreana/">guia só da cosmética coreana</a>, com produtos das lojas oficiais das marcas.</p>`
+<p>Há bons cremes coreanos. O que muda é sobretudo a textura (mais leve, muitas vezes em gel) e a forma de os usar, em camadas. Fizemos um <a href="../cosmetica-coreana/">guia só da cosmética coreana</a>, com produtos das lojas oficiais das marcas.</p>`
     },
     {
       id: "deco",

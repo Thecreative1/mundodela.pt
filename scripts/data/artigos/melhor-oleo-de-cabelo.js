@@ -19,7 +19,7 @@ module.exports = {
   migalha: "Óleo de cabelo",
   botaoHome: "Ler o guia: os 6 melhores óleos",
   eyebrow: "Guia de compra · Cuidados",
-  lead: "Um óleo bem escolhido dá brilho, disciplina o frizz e protege as pontas; mal escolhido, deixa o cabelo pesado. Escolhemos a dedo seis óleos, um para cada tipo de cabelo, e explicamos como se usa e o que um óleo não faz.",
+  lead: "Um óleo bem escolhido dá brilho, disciplina o frizz e deixa as pontas mais macias; mal escolhido, deixa o cabelo pesado. Escolhemos a dedo seis óleos, um para cada tipo de cabelo, e explicamos como se usa e o que um óleo não faz.",
   publicado: "2026-11-30",
   modificado: "2026-11-30",
   confirmado: "2026-12-30", // vendedor e stock de todas as escolhas, pela Creators API
@@ -69,15 +69,15 @@ module.exports = {
       ] }
     ],
     regras: [
-      // Só a Kérastase diz que protege do calor (ver "Para que serve" e os factos).
+      // Dizem que protegem do calor a Kérastase (Elixir Ultime) e a Olaplex (Nº 7, até 232 °C; site da marca, 01/01/2027).
       { se: { quero: "calor" }, produto: "kerastase-elixir-ultime-huile-originale",
-        porque: "É o único dos seis que a marca descreve como termoprotetor: usa-se no cabelo húmido, antes de secar, e no seco, como acabamento." },
+        porque: "Usa-se no cabelo húmido, antes de secar, e no seco, como acabamento, e a Kérastase descreve-o como termoprotetor. Se tens o cabelo pintado ou descolorado, o [[olaplex-n7-bonding-oil|Olaplex Nº 7]] também protege do calor, segundo a marca." },
       { se: { cabelo: "fino" }, produto: "moroccanoil-treatment-light",
         porque: "É a versão leve do óleo da Moroccanoil, pensada para cabelo fino ou claro, sem o peso da versão original. Usa muito pouco." },
       { se: { cabelo: "oleoso" }, produto: "moroccanoil-treatment-light",
         porque: "Um óleo leve, em pouca quantidade e só nas pontas. Se o cabelo fica oleoso logo no dia seguinte, usa menos." },
       { se: { cabelo: "pintado" }, produto: "olaplex-n7-bonding-oil",
-        porque: "É o óleo da Olaplex, a marca conhecida pelos tratamentos de cabelo pintado e descolorado, que o apresenta como reparador de ligações." },
+        porque: "Dá brilho e controla o frizz, e a Olaplex diz que é adequado a cabelo pintado ou com tratamentos químicos. Bastam duas ou três gotas, no cabelo húmido ou seco." },
       { se: { cabelo: "seco", quero: "simples" }, produto: "loreal-elvive-oleo-extraordinario",
         porque: "Um óleo leve e fácil de encontrar, que a L'Oréal indica para cabelo seco: serve para brilho e frizz no dia a dia." },
       { se: { cabelo: "seco" }, produto: "ogx-argan-oil-of-morocco",
@@ -91,19 +91,19 @@ module.exports = {
   // Lado a lado (02/12): só se marca o que a marca indica ou o que diz o nosso "Compra este se" de cada óleo.
   comparar: {
     titulo: "Os seis lado a lado",
-    intro: "Para que cabelo é cada óleo, segundo a marca e o nosso \"Compra este se\". Toca no nome para ver a ficha.",
+    intro: "O cabelo para que recomendamos cada óleo e os que podes usar antes do secador. Toca no nome para saberes mais.",
     cabecalho: "Óleo",
     colunas: [["fino", "Fino ou claro"], ["seco", "Seco ou com frizz"], ["danificado", "Pintado ou danificado"], ["brilho", "Sobretudo brilho"], ["calor", "Antes do secador"]],
     marcas: {
       "loreal-elvive-oleo-extraordinario": ["seco", "brilho"],
-      "olaplex-n7-bonding-oil": ["danificado"],
+      "olaplex-n7-bonding-oil": ["danificado", "calor"],
       "kerastase-elixir-ultime-huile-originale": ["danificado", "calor"],
       "ogx-argan-oil-of-morocco": ["seco", "danificado"],
       "moroccanoil-treatment-light": ["fino"],
       "wella-oil-reflections": ["brilho"]
     },
-    medida: { chave: "Volume", unidade: "ml", fonte: "Volumes da página de cada produto na Amazon.es" },
-    nota: "Um ponto quer dizer que a marca o indica para esse caso ou que é para isso que o escolhemos."
+    medida: { chave: "Volume", unidade: "ml", fonte: "Volumes indicados na página de cada óleo na Amazon.es" },
+    nota: "O ponto assinala os usos indicados pela marca ou aqueles para que recomendamos cada óleo."
   },
   seccoes: [
     {
@@ -125,7 +125,7 @@ module.exports = {
 <ul class="m-list-no">
 <li><strong>Colar pontas espigadas.</strong> Uma ponta aberta não volta a fechar: o óleo disfarça, mas só o corte resolve.</li>
 <li><strong>Fazer crescer o cabelo.</strong> Nenhum dos óleos desta lista o promete (ver mais abaixo, sobre o alecrim).</li>
-<li><strong>Substituir um protetor térmico</strong>, a não ser que a marca diga que protege do calor, como a Kérastase no [[kerastase-elixir-ultime-huile-originale|Elixir Ultime]].</li>
+<li><strong>Substituir um protetor térmico</strong>, a não ser que a marca diga que protege do calor, como a Kérastase no [[kerastase-elixir-ultime-huile-originale|Elixir Ultime]] e a Olaplex no [[olaplex-n7-bonding-oil|Nº 7]].</li>
 </ul>`,
       // Frase do próprio texto, repetida em grande (02/12).
       destaque: "Uma ponta aberta não volta a fechar: o óleo disfarça, mas só o corte resolve."
@@ -178,7 +178,7 @@ module.exports = {
       estilo: "nota",
       titulo: "Óleo para o cabelo crescer? E o alecrim?",
       html: `
-<p>Muita gente pesquisa óleo de alecrim ou de rícino para o cabelo crescer. Nenhum dos óleos desta lista o promete, e não temos forma de confirmar esse efeito. Um óleo melhora o aspeto do cabelo que já tens; não é um tratamento.</p>
+<p>O óleo de alecrim e o de rícino têm fama de fazer crescer o cabelo. Nenhum dos óleos desta lista o promete: um óleo melhora o aspeto do cabelo que já tens, não é um tratamento.</p>
 <p>Se notas queda de cabelo fora do normal, zonas com menos cabelo ou o couro cabeludo irritado, fala com um dermatologista: pode haver uma causa que se trata.</p>`
     },
     {
@@ -193,8 +193,8 @@ module.exports = {
     ["Como se aplica o óleo no cabelo?", "Uma ou duas gotas, esfregadas nas mãos, de meios a pontas e longe da raiz. No cabelo húmido antes de secar, ou no seco como acabamento."],
     ["O óleo põe-se no cabelo molhado ou seco?", "Nos dois. No húmido ajuda a desembaraçar e a controlar o frizz antes de secar; no seco dá brilho no fim. Confirma no rótulo do teu."],
     ["O óleo deixa o cabelo oleoso?", "Em excesso, sim. Usa pouco, só nas pontas, e escolhe um óleo leve se tens cabelo fino ou oleoso."],
-    ["O óleo de alecrim faz crescer o cabelo?", "Não temos forma de o confirmar e nenhum óleo desta lista o promete. Se te preocupa a queda de cabelo, fala com um dermatologista."],
-    ["Para que serve o Olaplex Nº 7?", "A Olaplex apresenta-o como óleo reparador de ligações, para cabelo danificado, pintado ou descolorado. Confirma no rótulo como usar."],
+    ["O óleo de alecrim faz crescer o cabelo?", "Nenhum óleo desta lista o promete: um óleo melhora o aspeto do cabelo que já tens, não é um tratamento. Se te preocupa a queda de cabelo, fala com um dermatologista."],
+    ["Para que serve o Olaplex Nº 7?", "Para dar brilho e controlar o frizz. A Olaplex diz que serve todos os tipos de cabelo, incluindo o pintado, e que protege do calor até 232 °C. Usam-se duas ou três gotas no cabelo húmido ou seco, antes do secador ou no fim."],
     ["Qual é o óleo de cabelo mais vendido?", "Nas pesquisas de óleos de cabelo da Amazon.es, a 30 de novembro de 2026, o mais comprado no último mês era o [[loreal-elvive-oleo-extraordinario|L'Oréal Elvive Óleo Extraordinário]], com mais de 6 mil compras, seguido do [[olaplex-n7-bonding-oil|Olaplex Nº 7]]."],
     // 09/12: consultas do Search Console ("melhor óleo para cabelo ondulado", "óleo para cabelo seco", "óleos para cabelo oleoso").
     ["Qual é o melhor óleo para cabelo ondulado ou seco?", "Um óleo mais rico, como o [[ogx-argan-oil-of-morocco|OGX de argão]], que a OGX indica para cabelo seco e danificado. Se preferes uma fórmula mais leve, o [[loreal-elvive-oleo-extraordinario|Elvive]] também é para cabelo seco, segundo a L'Oréal. Em caracóis e ondas, aplica-o no cabelo húmido e amarrota em vez de pentear."],

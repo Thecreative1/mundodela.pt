@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 01/01/2027 · Os quatro guias que estavam em leitura
+
+- **Linguagem:** Airwrap, secador, óleo e creme hidratante passam a cumprir as regras de 13/12 (aberturas, notas das tabelas, respostas dos testes, cartões). Títulos, endereços, produtos, ordem e datas iguais.
+- **Factos corrigidos:** o Olaplex Nº 7 também protege do calor (até 232 °C), serve todos os tipos de cabelo e não tem aloé; o ghd Helios pesa 780 g, e não 750 g.
+- **Verificação:** a lista `em-leitura.js` fica vazia e o `check.js` aplica as regras de linguagem a todos os guias.
+
 ## 01/01/2027 · Duas ligações
 
 - **Guia do secador:** saiu a ligação ao comparador da DECO, que deixou de abrir.

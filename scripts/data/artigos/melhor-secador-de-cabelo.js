@@ -21,7 +21,7 @@ module.exports = {
   migalha: "Secador de cabelo",
   botaoHome: "Ler o guia: os 7 melhores secadores",
   eyebrow: "Guia de compra · Aparelhos",
-  lead: "Não há um secador melhor para toda a gente: há o que serve o teu cabelo e a forma como o secas. Escolhemos a dedo sete secadores, um para cada situação, com o que cada um faz bem e onde fica aquém. A seguir, o que olhar (potência, iões, difusor, motor) e as respostas às dúvidas que mais se pesquisam.",
+  lead: "Não há um secador melhor para toda a gente: há o que serve o teu cabelo e a forma como o secas. Escolhemos a dedo sete, do mais leve, para levares na mala, ao mais potente, para muito cabelo, e explicamos o que conta na escolha: a potência, os ajustes, o peso e o difusor.",
   publicado: "2026-11-27",
   modificado: "2026-12-30", // 30/12: o Taurus Studio Glow 1500 no lugar do Remington D1500, esgotado
   confirmado: "2026-12-30",
@@ -90,11 +90,11 @@ module.exports = {
       { se: { quero: "difusor" }, produto: "cecotec-bamba-ionicare-5200-aura",
         porque: "Seca depressa, tem ar frio para fixar e traz difusor na caixa: serve nos dias de liso e nos dias de caracóis. Só tem duas velocidades; se queres afinar muito o ar, o [[remington-professional-one|Professional ONE]] dá mais opções." },
       { se: { quero: "leve", cabelo: "comprido" }, produto: "cecotec-drynova-3in1",
-        porque: "A Cecotec indica 430 g para a versão Berry. Traz um concentrador para dirigir o ar à madeixa se costumas secar o cabelo com escova." },
+        porque: "Leve na mão: a versão Berry pesa 430 g, segundo a Cecotec. Traz um concentrador para dirigires o ar à madeixa quando secas o cabelo com escova." },
       { se: { quero: "leve", cabelo: "caracois" }, produto: "cecotec-drynova-3in1",
         porque: "A versão Berry pesa 430 g segundo a Cecotec e traz difusor. Se usas sempre este acessório, conta também com o peso e o volume que acrescenta na mão." },
       { se: { quero: "leve" }, produto: "cecotec-drynova-3in1",
-        porque: "A Cecotec indica 430 g para a versão Berry. Tem quatro ajustes de temperatura e traz uma escova para dar volume à raiz." },
+        porque: "Pequeno e leve na mão: a versão Berry pesa 430 g, segundo a Cecotec. Tem quatro temperaturas e traz uma escova para dar volume à raiz." },
       // Secar depressa: muito cabelo → PROluxe; curto ou fino → Ionic Dry (o PROluxe é "mais do que precisas").
       { se: { cabelo: "comprido" }, produto: "remington-proluxe",
         porque: "Se secar o cabelo te rouba demasiado tempo de manhã, é este: o mais potente dos sete (2400 W), com motor AC e um cabo de 3 m para te mexeres à vontade em frente ao espelho." },
@@ -108,7 +108,7 @@ module.exports = {
   // A coluna de leveza usa o DryNova Berry e o Studio Glow. Potência da ficha.
   comparar: {
     titulo: "Os sete lado a lado",
-    intro: "O que vem na caixa e para que cabelo escolhemos cada secador. Toca no nome para ver a ficha.",
+    intro: "O que vem na caixa e o cabelo para que recomendamos cada secador. Toca no nome para saberes mais.",
     cabecalho: "Secador",
     colunas: [["difusor", "Difusor na caixa"], ["caracois", "Caracóis e ondas"], ["muito", "Muito cabelo"], ["liso", "Liso com escova"], ["leve", "Leve"]],
     marcas: {
@@ -120,8 +120,8 @@ module.exports = {
       "cecotec-drynova-3in1": ["difusor", "leve"],
       "taurus-studio-glow-1500": ["difusor", "leve"]
     },
-    medida: { chave: "Potência", unidade: "W", fonte: "Potência da página de cada secador na Amazon.es" },
-    nota: "O difusor é o que vem na caixa, segundo a marca; nas outras colunas, um ponto quer dizer que é para isso que o escolhemos. Mais watts não quer dizer secar melhor: o DryNova, de alta velocidade, aposta no ar e não no calor."
+    medida: { chave: "Potência", unidade: "W", fonte: "Potência indicada na página de cada secador na Amazon.es" },
+    nota: "O difusor é o que vem na caixa, segundo a marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada secador. Mais watts não quer dizer secar melhor: o DryNova, de alta velocidade, aposta num ar mais rápido em vez de mais quente."
   },
   // Secções depois das escolhas. HTML simples; o build acrescenta os ids e o índice.
   seccoes: [
@@ -149,11 +149,11 @@ module.exports = {
       id: "leve-e-potente",
       titulo: "Secador leve e potente: compara o peso e os ajustes",
       html: `
-<p>Se a meio da secagem já mudas o secador de mão, começa pelo peso. Vê se a ficha inclui o cabo e os acessórios, sobretudo se costumas secar com difusor. Se puderes experimentar o aparelho numa loja, pega nele como quando secas a nuca. Aí percebes se a pega te assenta bem e se chegas aos botões sem trocar de mão.</p>
+<p>Se a meio da secagem já mudas o secador de mão, começa pelo peso. Vê se o peso indicado inclui o cabo e os acessórios, sobretudo se costumas secar com difusor. Se puderes experimentar o aparelho numa loja, pega nele como quando secas a nuca. Aí percebes se a pega te assenta bem e se chegas aos botões sem trocar de mão.</p>
 <ul>
 <li><strong>Para usar em casa com acessórios:</strong> o [[cecotec-drynova-3in1|Cecotec DryNova 3in1 Berry]] tem <strong>430 g e 1600 W</strong> segundo a Cecotec. Traz difusor, concentrador e um acessório para dar volume à raiz.</li>
 <li><strong>Para guardar numa mala pequena:</strong> o [[taurus-studio-glow-1500|Taurus Studio Glow 1500]] tem <strong>320 g e 1400 W</strong> segundo a Taurus, e a pega dobra-se. A temperatura e a velocidade mudam no mesmo botão. Vale a pena ter isso em conta se gostas de ajustar as duas separadamente.</li>
-<li><strong>Para ajustar o calor e a velocidade separadamente:</strong> o [[remington-ionic-dry-2200|Remington Ionic Dry D3198]] tem <strong>2200 W</strong>, três temperaturas e duas velocidades. Se a leveza decidir a compra, confirma o peso na ficha da loja.</li>
+<li><strong>Para ajustar o calor e a velocidade separadamente:</strong> o [[remington-ionic-dry-2200|Remington Ionic Dry D3198]] tem <strong>2200 W</strong>, três temperaturas e duas velocidades. Se o que mais te importa é a leveza, vê primeiro os dois anteriores.</li>
 </ul>`
     },
     {
@@ -187,7 +187,7 @@ module.exports = {
       id: "deco",
       titulo: "E os testes da DECO?",
       html: `
-<p>Muita gente pesquisa "melhor secador DECO". A DECO PROteste já testou secadores em laboratório e publica os resultados no site, em parte só para assinantes. Se queres resultados de laboratório, é lá que os deves procurar.</p>
+<p>A DECO PROteste já testou secadores em laboratório e publica os resultados no site, em parte só para assinantes. Se queres resultados de laboratório, é lá que os deves procurar.</p>
 <p>Aqui fazemos outra coisa: partimos dos secadores mais vendidos, escolhemos a dedo, lemos o que cada marca publica e dizemos-te, sem rodeios, para quem serve cada um e onde fica aquém.</p>`
     },
     {

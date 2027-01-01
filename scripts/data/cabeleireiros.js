@@ -6707,7 +6707,7 @@ module.exports = [
     "telefone": "+351 912 626 942",
     "website": null,
     "instagram": null,
-    "facebook": "https://www.facebook.com/srsilvacosta@hotmail.com",
+    "facebook": null,
     "coords": [
       41.0972836,
       -7.8101801

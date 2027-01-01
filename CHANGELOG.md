@@ -2,6 +2,11 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 01/01/2027 · Duas ligações
+
+- **Guia do secador:** saiu a ligação ao comparador da DECO, que deixou de abrir.
+- **Diretório:** saiu um endereço do Facebook que mostrava um email pessoal. O `validar-dados.js` passa a recusar emails nos endereços dos salões.
+
 ## 31/12/2026 · Pesquisa do diretório
 
 - **Percebe a frase:** «cabeleireiros no porto», «salão lisboa» e «algarve» mostram os salões desse sítio, com ligação à página da cidade.

@@ -47,6 +47,7 @@ for (const c of DADOS) {
   }
   if (c.telefone && !/^\+351 [29]\d{2} \d{3} \d{3}$/.test(c.telefone)) e(`telefone com formato inesperado: ${c.telefone}`);
   for (const k of ["website", "instagram", "facebook", "booking"]) if (c[k] && !/^https?:\/\//.test(c[k])) e(`${k} não é um link`);
+  for (const k of ["website", "instagram", "facebook", "booking"]) if (/[^\/\s]@[^\/\s]+\.[a-z]/i.test(c[k] || "")) e(`${k} tem um email no endereço, que ficaria à vista na página: ${c[k]}`);
   if (c.whatsapp && !/^https:\/\/wa\.me\/351[29]\d{8}$/.test(c.whatsapp)) e("WhatsApp sem ligação direta para um número português");
   if (c.instagram && !/instagram\.com\//.test(c.instagram)) e("instagram não aponta para instagram.com");
   // Apresentação enviada pelo salão (12/12), opcional.

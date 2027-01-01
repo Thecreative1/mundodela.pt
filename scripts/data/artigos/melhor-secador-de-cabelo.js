@@ -187,7 +187,7 @@ module.exports = {
       id: "deco",
       titulo: "E os testes da DECO?",
       html: `
-<p>Muita gente pesquisa "melhor secador DECO". A DECO PROteste testa secadores em laboratório e tem um <a href="https://www.deco.proteste.pt/saude/beleza-cuidados-pele/testes/comparador-secadores-de-cabelo" rel="noopener">comparador de secadores</a> no site, com parte dos resultados só para assinantes. Se queres resultados de laboratório, é lá que os encontras.</p>
+<p>Muita gente pesquisa "melhor secador DECO". A DECO PROteste já testou secadores em laboratório e publica os resultados no site, em parte só para assinantes. Se queres resultados de laboratório, é lá que os deves procurar.</p>
 <p>Aqui fazemos outra coisa: partimos dos secadores mais vendidos, escolhemos a dedo, lemos o que cada marca publica e dizemos-te, sem rodeios, para quem serve cada um e onde fica aquém.</p>`
     },
     {

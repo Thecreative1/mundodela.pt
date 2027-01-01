@@ -87,7 +87,7 @@ module.exports = {
       "essence-extreme-gel-top-coat": ["rapida"]
     },
     volume: true,
-    nota: "As colunas seguem as indicações de cada marca: a Sally Hansen indica até 14 dias e a OPI até 11; a Rimmel indica removedor com acetona; a essence indica secagem rápida."
+    nota: "As características seguem as indicações de cada marca: a Sally Hansen indica até 14 dias e a OPI até 11; a Rimmel indica removedor com acetona; a essence indica secagem rápida."
   },
   seccoes: [
     {

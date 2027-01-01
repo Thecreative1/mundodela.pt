@@ -2,9 +2,9 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
-## 01/01/2027 · Nota das tabelas em sete guias
+## 01/01/2027 · Nota das tabelas em oito guias
 
-- **Telemóvel:** a nota por baixo da tabela «lado a lado» falava de pontos e colunas, que só existem no computador. Diz agora «assinalamos os usos…», certo nos dois ecrãs.
+- **Telemóvel:** a nota por baixo da tabela «lado a lado» falava de pontos e colunas, que só existem no computador. Diz agora «assinalamos os usos…» (no verniz gel, «as características seguem…»), certo nos dois ecrãs.
 
 ## 01/01/2027 · Os quatro guias que estavam em leitura
 

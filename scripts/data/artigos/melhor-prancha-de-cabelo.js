@@ -107,7 +107,7 @@ module.exports = {
       "remington-pro-ceramic-extra-s5525": ["temperatura", "comprido", "viagem"]
     },
     medida: { chave: "Peso", chaves: ["Peso", "Peso e voltagem"], unidade: "g", curto: true, fonte: "Pesos indicados na página de cada prancha na Amazon.es" },
-    nota: "A escolha da temperatura e a tensão universal seguem as indicações da marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada prancha. A ghd Gold trabalha sempre a 185 °C."
+    nota: "A escolha da temperatura e a tensão universal seguem as indicações da marca; quanto ao resto, assinalamos os usos para que recomendamos cada prancha. A ghd Gold trabalha sempre a 185 °C."
   },
   seccoes: [
     {

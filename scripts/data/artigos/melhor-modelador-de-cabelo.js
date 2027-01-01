@@ -120,7 +120,7 @@ module.exports = {
       "rowenta-cf2133-16": ["curto"]
     },
     medida: { chave: "Diâmetro", chaves: ["Diâmetro", "Barril"], unidade: "mm", curto: true, fonte: "Diâmetros indicados na página de cada modelador na Amazon.es" },
-    nota: "A escolha da temperatura segue as indicações da marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada modelador. O Rowenta trabalha sempre a 180 °C. Quanto mais fino o cilindro, mais pequeno o caracol; no Cecotec, a medida vai da cabeça mais fina à mais larga."
+    nota: "A escolha da temperatura segue as indicações da marca; quanto ao resto, assinalamos os usos para que recomendamos cada modelador. O Rowenta trabalha sempre a 180 °C. Quanto mais fino o cilindro, mais pequeno o caracol; no Cecotec, a medida vai da cabeça mais fina à mais larga."
   },
   seccoes: [
     {

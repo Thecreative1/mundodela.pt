@@ -98,7 +98,7 @@ module.exports = {
       "ogx-bond-protein-repair-spray": ["frizz"],
       "ghd-bodyguard": ["fino"]
     },
-    nota: "O ponto assinala os usos indicados pela marca ou aqueles para que recomendamos cada protetor. Se o aplicas no cabelo húmido ou seco depende de cada um: lê o rótulo do teu."
+    nota: "Assinalamos os usos indicados pela marca e aqueles para que recomendamos cada protetor. Se o aplicas no cabelo húmido ou seco depende de cada um: lê o rótulo do teu."
   },
   seccoes: [
     {

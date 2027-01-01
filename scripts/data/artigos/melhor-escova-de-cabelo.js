@@ -106,7 +106,7 @@ module.exports = {
       "ghd-the-all-rounder": ["polido", "secador"],
       "beter-escova-termica-ceramica-43": ["volume", "secador"]
     },
-    nota: "«Com o secador» segue as indicações da marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada escova. A esqueleto da Beter não é para usar com o secador, segundo a própria marca."
+    nota: "«Com o secador» segue as indicações da marca; quanto ao resto, assinalamos os usos para que recomendamos cada escova. A esqueleto da Beter não é para usar com o secador, segundo a própria marca."
   },
   seccoes: [
     {

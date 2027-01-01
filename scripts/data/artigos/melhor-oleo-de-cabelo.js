@@ -103,7 +103,7 @@ module.exports = {
       "wella-oil-reflections": ["brilho"]
     },
     medida: { chave: "Volume", unidade: "ml", fonte: "Volumes indicados na página de cada óleo na Amazon.es" },
-    nota: "O ponto assinala os usos indicados pela marca ou aqueles para que recomendamos cada óleo."
+    nota: "Assinalamos os usos indicados pela marca e aqueles para que recomendamos cada óleo."
   },
   seccoes: [
     {

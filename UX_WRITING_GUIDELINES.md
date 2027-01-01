@@ -24,7 +24,7 @@ Regras permanentes para **todo o texto que uma pessoa lê no site**: páginas, a
 | Erro 404 · Esta página não existe | Página não encontrada · Não encontrámos esta página |
 | Ver ficha | Ver salão |
 | É grátis. | O registo é gratuito. |
-| Um ponto quer dizer que a marca o indica na ficha | O ponto assinala os usos indicados pela marca |
+| Um ponto quer dizer que a marca o indica na ficha | Assinalamos os usos indicados pela marca (no telemóvel, a tabela mostra etiquetas, sem pontos nem colunas) |
 | Compressão JPEG e versão reduzida para telemóvel. | Fotografia redimensionada. |
 | cabeleireiro em Porto | cabeleireiro no Porto |
 

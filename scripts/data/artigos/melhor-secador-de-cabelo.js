@@ -121,7 +121,7 @@ module.exports = {
       "taurus-studio-glow-1500": ["difusor", "leve"]
     },
     medida: { chave: "Potência", unidade: "W", fonte: "Potência indicada na página de cada secador na Amazon.es" },
-    nota: "O difusor é o que vem na caixa, segundo a marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada secador. Mais watts não quer dizer secar melhor: o DryNova, de alta velocidade, aposta num ar mais rápido em vez de mais quente."
+    nota: "O difusor é o que vem na caixa, segundo a marca; quanto ao resto, assinalamos os usos para que recomendamos cada secador. Mais watts não quer dizer secar melhor: o DryNova, de alta velocidade, aposta num ar mais rápido em vez de mais quente."
   },
   // Secções depois das escolhas. HTML simples; o build acrescenta os ids e o índice.
   seccoes: [

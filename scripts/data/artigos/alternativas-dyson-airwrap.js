@@ -102,7 +102,7 @@ module.exports = {
       "revlon-salon-one-step": ["liso"]
     },
     medida: { chave: "Peso", unidade: "g", curto: true, fonte: "Peso indicado na página de cada aparelho na Amazon.es" },
-    nota: "Os caracóis automáticos e o modo secador seguem as indicações de cada marca; nas outras colunas, o ponto assinala os usos para que recomendamos cada aparelho. Repara no peso: vais segurá-lo com o braço levantado."
+    nota: "Os caracóis automáticos e o modo secador seguem as indicações de cada marca; quanto ao resto, assinalamos os usos para que recomendamos cada aparelho. Repara no peso: vais segurá-lo com o braço levantado."
   },
   seccoes: [
     {

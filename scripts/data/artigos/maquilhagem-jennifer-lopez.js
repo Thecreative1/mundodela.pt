@@ -37,7 +37,7 @@ module.exports = {
     {
       id: "base", titulo: "Começa onde queres uniformizar a pele",
       html: `<p>Aplica o teu hidratante habitual. Quando a pele já estiver confortável ao toque, põe um pouco de base nas costas da mão. Começa junto às abas do nariz e espalha para fora. Ao chegar à maçã do rosto, trabalha só com o que ficou nos dedos ou na esponja. Assim, a pele conserva alguma transparência precisamente onde vai apanhar luz.</p>
-<p>Afasta-te um passo do espelho. Se ainda vires uma zona que gostavas de cobrir, acrescenta uma pequena quantidade só aí. Se já gostas do acabamento da tua base, podes passar ao blush. Para quem prefere uma camada leve, o [[loreal-accord-parfait-serum-light|Accord Parfait Sérum com Cor da L’Oréal Paris]] é uma escolha da nossa loja. Na Amazon.es, vais vê-lo no tom Light 2–3. Para escolheres o teu, observa a transição entre o maxilar e o pescoço à luz do dia.</p>`,
+<p>Afasta-te um passo do espelho. Se ainda vires uma zona que gostavas de cobrir, acrescenta uma pequena quantidade só aí. Se já gostas do acabamento da tua <a href="../base-de-maquilhagem/">base</a>, podes passar ao <a href="../blush/">blush</a>. Para quem prefere uma camada leve, o [[loreal-accord-parfait-serum-light|Accord Parfait Sérum com Cor da L’Oréal Paris]] é uma escolha da nossa loja. Na Amazon.es, vais vê-lo no tom Light 2–3. Para escolheres o teu, observa a transição entre o maxilar e o pescoço à luz do dia.</p>`,
       produto: "loreal-accord-parfait-serum-light"
     },
     {

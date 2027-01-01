@@ -2,6 +2,12 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 01/01/2027 · Dezasseis cidades novas e pesquisa das terras à volta
+
+- **Diretório:** 135 salões em Vila Nova de Gaia, Matosinhos, Gondomar, Oliveira de Azeméis, Sintra, Cascais, Loures, Oeiras, Amadora, Odivelas, Vila Franca de Xira, Torres Vedras, Almada, Barreiro, Moita e Palmela. Ao todo, 691 salões em 100 cidades.
+- **Pesquisa:** Rio Tinto, Queluz, Ermesinde, Algés e outras 32 terras que não são concelho encaminham para a cidade mais perto. «Cacém» deixa de levar a Santiago do Cacém.
+- **Guias:** nove ligações novas entre oito guias, com as datas iguais.
+
 ## 01/01/2027 · Nota das tabelas em oito guias
 
 - **Telemóvel:** a nota por baixo da tabela «lado a lado» falava de pontos e colunas, que só existem no computador. Diz agora «assinalamos os usos…» (no verniz gel, «as características seguem…»), certo nos dois ecrãs.

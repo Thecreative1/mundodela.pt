@@ -69,7 +69,7 @@ module.exports = {
     {
       id: "posicao",
       titulo: "O sítio de onde começa a cor",
-      html: "<p>Para um rubor mais central, pousa o produto na parte mais saliente da face e esbate sem te aproximares demasiado do nariz. Para um efeito mais lateral, começa mais perto da maçã do rosto e leva ligeiramente para a têmpora. Faz a primeira aplicação num lado e olha de frente antes de repetires. Se gostas de repetir a família de cor nos lábios, o [[wet-n-wild-mega-glo-dusty-pink|Mega Glo Dusty Pink]] é um stick multiusos para esse gesto.</p>"
+      html: "<p>Para um rubor mais central, pousa o produto na parte mais saliente da face e esbate sem te aproximares demasiado do nariz. Para um efeito mais lateral, começa mais perto da maçã do rosto e leva ligeiramente para a têmpora, como no <a href='../blush-sabrina-carpenter/'>blush rosado de Sabrina Carpenter</a>. Faz a primeira aplicação num lado e olha de frente antes de repetires. Se gostas de repetir a família de cor nos lábios, o [[wet-n-wild-mega-glo-dusty-pink|Mega Glo Dusty Pink]] é um stick multiusos para esse gesto.</p>"
     }
   ],
   faq: [

@@ -69,7 +69,7 @@ module.exports = {
     {
       id: "festa",
       titulo: "O ensaio antes de um dia longo",
-      html: "<p>Se preparas um casamento ou uma festa, experimenta a base, o pó e o spray juntos num dia normal. Vê o que acontece junto ao nariz, na testa e onde o casaco toca. É mais informativo do que ler a duração anunciada para uma fórmula isolada. O [[urban-decay-all-nighter|All Nighter]] entra na seleção para quem dá prioridade à fixação ao longo do dia.</p>"
+      html: "<p>Se preparas um casamento ou <a href='../penteado-para-festa-cabelo-solto-ou-apanhado/'>uma festa</a>, experimenta a base, o pó e o spray juntos num dia normal. Vê o que acontece junto ao nariz, na testa e onde o casaco toca. É mais informativo do que ler a duração anunciada para uma fórmula isolada. O [[urban-decay-all-nighter|All Nighter]] entra na seleção para quem dá prioridade à fixação ao longo do dia.</p>"
     }
   ],
   faq: [

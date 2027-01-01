@@ -60,7 +60,7 @@ module.exports = {
     },
     {
       id: "brilho", titulo: "Pousa o gloss onde a luz bate",
-      html: `<p>Põe um pouco de gloss no centro do lábio inferior e toca levemente no superior. Se o batom já tiver o brilho que queres, podes ficar por aí. Se a cor se espalhar para os cantos, pressiona-os com um lenço de papel dobrado antes de retocares o lápis.</p>
+      html: `<p>Põe um pouco de <a href="../gloss-de-labios/">gloss</a> no centro do lábio inferior e toca levemente no superior. Se o batom já tiver o brilho que queres, podes ficar por aí. Se a cor se espalhar para os cantos, pressiona-os com um lenço de papel dobrado antes de retocares o lápis.</p>
 <p>O [[maybelline-lifter-gloss-moon|Maybelline Lifter Gloss 03 Moon]] é a opção brilhante da nossa seleção. Aplica uma pequena quantidade primeiro. Para conservar a cor exata do teu batom, também podes usar o gloss transparente que já tens. Vê os <a href="../../loja/glosses-de-labios/">glosses da loja</a> se preferires comparar acabamentos.</p>`,
       produto: "maybelline-lifter-gloss-moon"
     }

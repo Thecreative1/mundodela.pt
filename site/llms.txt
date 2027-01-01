@@ -47,7 +47,7 @@
 - [Os 7 melhores secadores de cabelo: qual é o certo para ti?](https://mundodela.pt/revista/melhor-secador-de-cabelo/): Os 7 melhores secadores de cabelo na Amazon.es: leves a partir de 320 g, potentes de 2400 W, com difusor ou de viagem. Para que cabelo serve cada um e como escolher.
 
 ## Cabeleireiros por cidade
-- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 556 salões em 84 cidades
+- [Todas as cidades, com mapa](https://mundodela.pt/cabeleireiros/): 691 salões em 100 cidades
 - [Cabeleireiros em Lisboa](https://mundodela.pt/cabeleireiros/lisboa/): 18 salões
 - [Cabeleireiros no Porto](https://mundodela.pt/cabeleireiros/porto/): 14 salões
 - [Cabeleireiros em Braga](https://mundodela.pt/cabeleireiros/braga/): 14 salões
@@ -75,6 +75,22 @@
 - [Cabeleireiros em Barcelos](https://mundodela.pt/cabeleireiros/barcelos/): 3 salões
 - [Cabeleireiros nas Caldas da Rainha](https://mundodela.pt/cabeleireiros/caldas-da-rainha/): 4 salões
 - [Cabeleireiros na Figueira da Foz](https://mundodela.pt/cabeleireiros/figueira-da-foz/): 3 salões
+- [Cabeleireiros em Vila Nova de Gaia](https://mundodela.pt/cabeleireiros/vila-nova-de-gaia/): 19 salões
+- [Cabeleireiros em Sintra](https://mundodela.pt/cabeleireiros/sintra/): 5 salões
+- [Cabeleireiros em Matosinhos](https://mundodela.pt/cabeleireiros/matosinhos/): 16 salões
+- [Cabeleireiros em Oliveira de Azeméis](https://mundodela.pt/cabeleireiros/oliveira-de-azemeis/): 3 salões
+- [Cabeleireiros em Gondomar](https://mundodela.pt/cabeleireiros/gondomar/): 7 salões
+- [Cabeleireiros em Loures](https://mundodela.pt/cabeleireiros/loures/): 10 salões
+- [Cabeleireiros em Oeiras](https://mundodela.pt/cabeleireiros/oeiras/): 7 salões
+- [Cabeleireiros em Cascais](https://mundodela.pt/cabeleireiros/cascais/): 15 salões
+- [Cabeleireiros em Almada](https://mundodela.pt/cabeleireiros/almada/): 15 salões
+- [Cabeleireiros na Amadora](https://mundodela.pt/cabeleireiros/amadora/): 4 salões
+- [Cabeleireiros em Vila Franca de Xira](https://mundodela.pt/cabeleireiros/vila-franca-de-xira/): 4 salões
+- [Cabeleireiros em Odivelas](https://mundodela.pt/cabeleireiros/odivelas/): 11 salões
+- [Cabeleireiros em Torres Vedras](https://mundodela.pt/cabeleireiros/torres-vedras/): 4 salões
+- [Cabeleireiros no Barreiro](https://mundodela.pt/cabeleireiros/barreiro/): 7 salões
+- [Cabeleireiros na Moita](https://mundodela.pt/cabeleireiros/moita/): 3 salões
+- [Cabeleireiros em Palmela](https://mundodela.pt/cabeleireiros/palmela/): 5 salões
 - [Cabeleireiros em Lousada](https://mundodela.pt/cabeleireiros/lousada/): 4 salões
 - [Cabeleireiros em Vila Verde](https://mundodela.pt/cabeleireiros/vila-verde/): 4 salões
 - [Cabeleireiros no Marco de Canaveses](https://mundodela.pt/cabeleireiros/marco-de-canaveses/): 3 salões

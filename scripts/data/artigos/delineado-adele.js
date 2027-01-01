@@ -55,7 +55,7 @@ module.exports = {
     {
       id: "linha", titulo: "Une a asa à linha das pestanas",
       html: `<p>Olha ligeiramente para baixo para veres a raiz das pestanas. Faz traços pequenos na metade exterior da pálpebra e une-os à asa. Quando voltares a olhar em frente, vê se aparece alguma interrupção. Se houver um espaço claro, preenche apenas esse ponto. Podes deixar o canto interior livre para o traço ficar mais leve.</p>
-<p>Se preferes um acabamento mate, o [[essence-24ever-ink-liner-preto|Essence 24ever Ink Liner Intense Black]] é uma alternativa económica. Escolhe uma das duas canetas para completar todo o traço. Para corrigir uma ponta demasiado longa, limpa só o excesso com um cotonete ligeiramente humedecido em desmaquilhante e deixa a pele secar antes de retocar.</p>`,
+<p>Se preferes um acabamento mate, o [[essence-24ever-ink-liner-preto|Essence 24ever Ink Liner Intense Black]] é uma alternativa económica. Escolhe uma das duas canetas para completar todo o traço. Para corrigir uma ponta demasiado longa, limpa só o excesso com um cotonete ligeiramente humedecido em <a href="../agua-micelar/">desmaquilhante</a> e deixa a pele secar antes de retocar.</p>`,
       produto: "essence-24ever-ink-liner-preto"
     },
     {

@@ -79,7 +79,7 @@ module.exports = {
       id: "vitamina-c",
       titulo: "Retinol e vitamina C: posso usar os dois?",
       html: `
-<p>Muita gente pergunta. Uma forma simples, que evita juntar demasiados ativos de uma vez, é usar a <strong>vitamina C de manhã</strong> (com protetor solar por cima) e o <strong>retinol à noite</strong>. Se a pele reagir, simplifica: um de cada vez.</p>`
+<p>Muita gente pergunta. Uma forma simples, que evita juntar demasiados ativos de uma vez, é usar a <strong><a href="../melhor-serum-vitamina-c/">vitamina C</a> de manhã</strong> (com protetor solar por cima) e o <strong>retinol à noite</strong>. Se a pele reagir, simplifica: um de cada vez.</p>`
     },
     {
       id: "supermercado-coreano",

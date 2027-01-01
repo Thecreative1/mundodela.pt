@@ -64,7 +64,7 @@ module.exports = {
     {
       id: "cor",
       titulo: "Escolher pela cor que vai ficar na boca",
-      html: "<p>Um gloss com cor deixa aparecer o que está por baixo. O [[maybelline-lifter-gloss-moon|Lifter Gloss 03 Moon]] e o [[essence-juicy-bomb-104|Juicy Bomb 104]] são escolhas para quem quer acrescentar um tom ao brilho. Para ver a diferença, experimenta primeiro sem lápis. Se gostas do resultado mas queres mais definição, acrescenta só depois um contorno esbatido.</p><p>Se vais usar <a href='../blush/'>blush</a> no mesmo dia, aproxima a cor dos lábios do rosto antes de concluíres que precisas de mais maquilhagem. Uma cor só pode fazer mais pelo conjunto do que duas escolhas que competem entre si.</p>"
+      html: "<p>Um gloss com cor deixa aparecer o que está por baixo. O [[maybelline-lifter-gloss-moon|Lifter Gloss 03 Moon]] e o [[essence-juicy-bomb-104|Juicy Bomb 104]] são escolhas para quem quer acrescentar um tom ao brilho. Para ver a diferença, experimenta primeiro sem lápis. Se gostas do resultado mas queres mais definição, acrescenta só depois <a href='../labios-nude-kim-kardashian/'>um contorno esbatido</a>.</p><p>Se vais usar <a href='../blush/'>blush</a> no mesmo dia, aproxima a cor dos lábios do rosto antes de concluíres que precisas de mais maquilhagem. Uma cor só pode fazer mais pelo conjunto do que duas escolhas que competem entre si.</p>"
     },
     {
       id: "volume",

@@ -67,11 +67,11 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **Search Console:** a quota de pedidos de indexação é baixa (em 24 h corridas, ~10 a 01/12 e menos a 09/12). Inspecionar pela caixa do topo; o link direto `inspect?…&id=` dá 404.
 - **Workflows:** `publicar.yml` (push; e de hora a hora, se a última publicação tiver mais de 4 h), `indexnow.yml` (quando um sitemap muda), `verificacao-catalogo.yml` (segundas: produtos sem stock ou fora da Amazon → aviso no GitHub), `titulos-amazon.yml` (manual), `build-agendado.yml` (25 e 26/12: tira o Natal e publica; `-f simular=AAAA-MM-DD` mostra o que mudaria). O GitHub desliga os horários de um repositório público ao fim de 60 dias sem commits.
 
-## Estado a 30/12/2026
+## Estado a 01/01/2027
 
 - **Revista:** 38 artigos (cabelo 17, maquilhagem 10, pele 9, unhas 2), incluindo a rubrica Estilo das Estrelas e o guia de prendas de Natal. Todos revistos um a um (05–08/12; o Olaplex a 10/12). Teste e "lado a lado" em 9 guias (os de cabelo e o verniz gel).
 - **Loja:** 163 produtos em 31 categorias. O campo opcional `guia` de um produto diz em que guia está o cartão dele quando não é o da categoria (escovas secadoras: o do brushing e o das alternativas ao Airwrap; secadores: o do secador e o das alternativas ao secador Dyson; óleos, máscaras e tratamentos: também o da Kérastase). `loja/` é indexável; as categorias são noindex. Cada produto aparece uma só vez na montra (o build falha se não).
-- **Diretório:** 556 salões em 84 cidades, 453 com horário (31 cidades novas a 30/12, em duas rondas). Os 64 novos sem horário releem-se a partir de 04/01. Piloto de marcação nos 4 perfis de Albufeira (05/12).
+- **Diretório:** 691 salões em 100 cidades, 552 com horário (31 cidades novas a 30/12 e 16 a 01/01, as da Grande Lisboa e do Grande Porto). Os 100 novos sem horário releem-se a partir de 04/01. Piloto de marcação nos 4 perfis de Albufeira (05/12).
 - **Contas:** domínio `mundodela.pt` no dominios.pt (TXT da Search Console e CNAME do Bing: **não apagar**); Search Console (propriedade de domínio); Bing Webmaster; IndexNow (chave em `site/6b788ee2….txt`, não apagar); GoatCounter `mundodela`; Amazon `mundodela-21` e Creators API (segredos no repositório); **Formspree `meakeywl`** (contacto, 50 envios/mês no plano grátis).
 - **Contacto:** **só o formulário `contacto/` (decisão do utilizador, 10/12)**, testado nesse dia. A caixa `contacto@mundodela.pt` fica para quando falarmos com salões ou marcas (MX + SMTP; `EMAIL_ATIVO: true`).
 - **Natal:** saiu sozinho a 25/12 (`build-agendado.yml`). De 01 a 24/12 a homepage tem o "Guia de Natal" no destaque e uma fila de prendas, e a loja tem a campanha.
@@ -102,7 +102,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - **14/12 (feita a 17/12, `DIARIO.md`):** nada mudado. **Títulos das páginas de cidade: ficam como estão** (12/12: o utilizador preferiu juntar salões e horários). Viseu está na 1.ª página (posição 10,5) com 0 cliques em 230 impressões: rever a 21/12 se o utilizador quiser voltar aos títulos. Ficaram por ler as consultas do modelador.
 - **Leitura de 21/12, feita a 30/12 (`DIARIO.md`):** Airwrap melhorou (CTR 2,8%, posição 7,3); secador e óleo mantêm a posição (18,5 e 17,2) com CTR mais baixo (0,8% e 1,6%); creme hidratante piorou (0,4%, 34,2). Revistos na linguagem a 01/01/2027, com a lista `scripts/data/em-leitura.js` vazia.
 - **A partir de 31/12:** pedir a indexação de `revista/alternativas-secador-dyson/`, `revista/melhor-depiladora/` e `revista/kerastase-qual-escolher/` (a quota de 30/12 acabou antes) e, se sobrar, de Santa Maria da Feira.
-- **A partir de 04/01:** reler os horários dos 64 salões novos que ficaram sem ele e ver na Search Console se as 31 cidades de 30/12 já foram descobertas (o mapa do site foi reenviado; os pedidos individuais acabaram na quota).
+- **A partir de 04/01:** reler os horários dos 100 salões novos que ficaram sem ele (64 de 30/12 e 36 de 01/01) e ver na Search Console se as 31 cidades de 30/12 e as 16 de 01/01 já foram descobertas (o mapa do site foi reenviado; os pedidos individuais acabaram na quota).
 - **20/01:** guia da escova secadora (posição para «escova secadora») e guia do Airwrap contra a base de 01 a 28/12 (38 cliques, CTR 2,8%, posição 7,3): se este descer sem o novo subir, estão a competir. O mesmo para o guia das alternativas ao secador Dyson: «secador tipo dyson» estava entre as posições 9,5 e 11,4 com 0 cliques, através do guia do secador.
 - **Kérastase:** ler o guia a 20/01 com os outros. Os champôs da marca são os mais procurados e ficaram só no texto: categoria de champôs apenas com pesquisa e o «sim» dele. O Genesis (antiqueda) não leva cartão de compra.
 - **Depiladoras:** ler o guia em março de 2027, antes do pico da procura (junho a setembro), e confirmar então o stock das oito. A vigiar: Philips Lumea 9000, esgotada na loja da marca a 30/12.
@@ -117,7 +117,7 @@ Site **para mulheres**: revista de beleza (cabelo, pele, unhas, maquilhagem), lo
 - Revisão de design de 03/12, pontos em aberto: filtros nas páginas de cidade; limpeza do `commerce.css` (muda o `?v=` de todas as páginas).
 - Diretório: 88 salões antigos com o código postal por conferir (`radar/2026-12-30-expansao-2.md`).
 - Diretório: 111 candidatos de Ponta Delgada, Setúbal e Évora sem segunda fonte (`trabalho/cruzados2-1212.json`); outros por confirmar (Coimbra e Braga, Jean Louis David) e mais páginas de resultados do Instagram (`DIARIO.md`).
-- **Da auditoria de 30/12, à espera de decisão dele** (`DIARIO.md`, «balanço do dia»): títulos das 48 cidades com horários em falta, «Cidades perto», pseudónimos em `autoras/`, 17 concelhos grandes sem página.
+- **Da auditoria de 30/12, à espera de decisão dele** (`DIARIO.md`, «balanço do dia»): títulos das cidades com horários em falta (63 a 01/01), «Cidades perto», pseudónimos em `autoras/`. Dos 17 concelhos grandes sem página só falta o Seixal (dois salões com segunda fonte).
 - Depois do Natal: rever o guia de prendas para o Natal seguinte (o título não tem ano).
 
 ## Estrutura

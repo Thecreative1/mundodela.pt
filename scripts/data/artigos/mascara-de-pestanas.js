@@ -59,7 +59,7 @@ module.exports = {
     {
       id: "ler-a-escova",
       titulo: "Escolhe a escova pelo gesto que fazes ao espelho",
-      html: "<p>Olha de frente para as pestanas sem máscara. Onde gostavas de ver a diferença? Se as pontas quase desaparecem, começa por uma escova que as separe bem. Se gostas do efeito de uma linha preta junto à pálpebra, procura uma escova densa para trabalhar a base. Para chegar às pestanas curtas do canto interno, uma ponta estreita dá-te mais margem junto ao nariz.</p><p>O mesmo tubo pode dar dois resultados. Experimenta primeiro uma camada da raiz até à ponta. Afasta-te do espelho e olha de frente antes de acrescentares outra. Às vezes basta uma segunda passagem nas pestanas exteriores para chegares ao efeito que querias.</p>"
+      html: "<p>Olha de frente para as pestanas sem máscara. Onde gostavas de ver a diferença? Se as pontas quase desaparecem, começa por uma escova que as separe bem. Se gostas do efeito de <a href='../delineado-adele/'>uma linha preta junto à pálpebra</a>, procura uma escova densa para trabalhar a base. Para chegar às pestanas curtas do canto interno, uma ponta estreita dá-te mais margem junto ao nariz.</p><p>O mesmo tubo pode dar dois resultados. Experimenta primeiro uma camada da raiz até à ponta. Afasta-te do espelho e olha de frente antes de acrescentares outra. Às vezes basta uma segunda passagem nas pestanas exteriores para chegares ao efeito que querias.</p>"
     },
     {
       id: "tubular",

@@ -154,7 +154,8 @@ module.exports = {
 <li><strong>Para usar em casa com acessórios:</strong> o [[cecotec-drynova-3in1|Cecotec DryNova 3in1 Berry]] tem <strong>430 g e 1600 W</strong> segundo a Cecotec. Traz difusor, concentrador e um acessório para dar volume à raiz.</li>
 <li><strong>Para guardar numa mala pequena:</strong> o [[taurus-studio-glow-1500|Taurus Studio Glow 1500]] tem <strong>320 g e 1400 W</strong> segundo a Taurus, e a pega dobra-se. A temperatura e a velocidade mudam no mesmo botão. Vale a pena ter isso em conta se gostas de ajustar as duas separadamente.</li>
 <li><strong>Para ajustar o calor e a velocidade separadamente:</strong> o [[remington-ionic-dry-2200|Remington Ionic Dry D3198]] tem <strong>2200 W</strong>, três temperaturas e duas velocidades. Se o que mais te importa é a leveza, vê primeiro os dois anteriores.</li>
-</ul>`
+</ul>
+<p>Queres comparar só os mais leves? Vê os <a href="../secador-leve-e-potente/">seis secadores com menos de 500 g</a>.</p>`
     },
     {
       id: "difusor-caracois",

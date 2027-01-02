@@ -258,7 +258,7 @@ module.exports = [
       ["Motor", "digital, 110 000 rpm"],
       ["Ajustes", "3 velocidades e 3 temperaturas, com jato de ar frio e modo Gentle Dry (ar quente e frio alternados)"],
       ["Acessórios", "concentrador de 6 mm e difusor, magnéticos, e bolsa"],
-      ["Peso", "300 g, segundo a Bellissima"],
+      ["Peso", "300 g sem cabo nem acessórios, segundo a Bellissima"],
       ["Filtro", "grelha de trás amovível, para limpar"]
     ],
     compraSe: "tanto secas liso como deixas os caracóis e queres um secador pequeno, que se lembre do teu ajuste.",
@@ -343,6 +343,71 @@ module.exports = [
     compraSe: "é mesmo este que queres, secas o cabelo quase todos os dias e vais usar os acessórios.",
     evitaSe: "procuras sobretudo um secador pequeno e rápido: há outros com a mesma ideia, do [[cecotec-drynova-3in1|Cecotec DryNova]] ao [[ghd-speed|ghd Speed]]. Se tens caracóis, procura a edição para cabelo encaracolado.",
     fonte: { data: "2026-12-30", vendedor: "Amazon (Creators API)", marca: "https://www.dyson.pt/cuidado-do-cabelo/secador-de-cabelo/supersonic/liso-ondulado-azul-prussia-cobre" }
+  },
+  {
+    slug: "taurus-alize-2200-lite",
+    asin: "B0F2WLS1YK",
+    nome: "Taurus Alize 2200 Lite",
+    categoria: "secadores",
+    guia: "secador-leve-e-potente",
+    papel: "O essencial, sem pesar",
+    porque: "Pesa 325 g, segundo a Taurus, e chega aos 2200 W. É simples de propósito: duas velocidades, duas temperaturas e um botão de ar frio. Ligas, secas e arrumas.",
+    factos: [
+      ["Potência", "2200 W"],
+      ["Motor", "DC"],
+      ["Peso", "325 g, segundo a Taurus"],
+      ["Ajustes", "2 velocidades e 2 temperaturas, com botão de ar frio"],
+      ["Acessórios", "concentrador"],
+      ["Filtro", "amovível, para limpar"],
+      ["Cabo", "1,8 m, com argola para pendurar"]
+    ],
+    compraSe: "queres um secador leve para todos os dias, sem botões a mais, para cabelo liso, curto ou pelos ombros.",
+    evitaSe: "secas caracóis com difusor: este vem só com concentrador. O [[cecotec-drynova-3in1|Cecotec DryNova]] traz os dois.",
+    fonte: { data: "2027-01-01", vendedor: "Amazon (Creators API)", marca: "https://taurus-home.com/en/products/alize-2200-lite" }
+  },
+  {
+    slug: "parlux-alyon",
+    asin: "B087L5RH1R",
+    nome: "Parlux Alyon, azul-noite",
+    categoria: "secadores",
+    guia: "secador-leve-e-potente",
+    papel: "Para muito cabelo, como no salão",
+    porque: "Um secador de cabeleireiro para ter em casa: 2250 W, muito ar e um cabo de mais de três metros. Quatro temperaturas deixam-te baixar o calor no fim, quando o cabelo já só precisa de forma.",
+    factos: [
+      ["Potência", "2250 W"],
+      ["Motor", "AC profissional, feito para durar até 3000 horas, segundo a Parlux"],
+      ["Ar", "84 m³ por hora"],
+      ["Ajustes", "2 velocidades e 4 temperaturas, com botão de ar frio"],
+      ["Acessórios", "dois concentradores de tamanhos diferentes"],
+      ["Peso", "450 g, na ficha do produto na Amazon.es"],
+      ["Limpeza", "peça na entrada de ar que apanha os cabelos e se limpa à mão"],
+      ["Cabo", "3,30 m"]
+    ],
+    compraSe: "tens muito cabelo, secas com escova redonda e queres um aparelho de cabeleireiro para muitos anos.",
+    evitaSe: "precisas de difusor ou secas o cabelo de vez em quando: é mais secador do que precisas. O [[cecotec-drynova-3in1|Cecotec DryNova]] traz difusor e ocupa menos espaço.",
+    fonte: { data: "2027-01-01", vendedor: "Amazon (Creators API)", marca: "https://www.parlux.it/en/products/parlux-alyon" }
+  },
+  {
+    slug: "valera-silent-jet-7500-light",
+    asin: "B00PSFE4YK",
+    nome: "Valera Swiss Silent Jet 7500 Light",
+    categoria: "secadores",
+    guia: "secador-leve-e-potente",
+    papel: "Mais silencioso, com difusor",
+    porque: "Para as manhãs em que a casa ainda dorme: a Valera desenhou-o para fazer menos barulho e anuncia 59 dB(A), com 2000 W. Traz difusor e um concentrador que não aquece por fora, para o poderes trocar a meio.",
+    factos: [
+      ["Potência", "2000 W"],
+      ["Ruído", "59 dB(A), segundo a Valera"],
+      ["Peso", "450 g sem o cabo, segundo a Valera"],
+      ["Ajustes", "6 combinações de calor e ar, com botão de ar frio"],
+      ["Acessórios", "dois concentradores (6 e 7,5 cm) e difusor"],
+      ["Iões", "sim (gerador de iões)"],
+      ["Filtro", "de metal, amovível"],
+      ["Cabo", "3 m, com ponta giratória para não torcer"]
+    ],
+    compraSe: "secas o cabelo cedo ou tarde, não gostas de barulho ou alternas entre liso e caracóis.",
+    evitaSe: "queres um secador pequeno para a mala: este tem tamanho de cabeleireiro e cabo de 3 m. Para viajar, o [[taurus-studio-glow-1500|Taurus Studio Glow 1500]].",
+    fonte: { data: "2027-01-01", vendedor: "Amazon (Creators API)" }
   },
   {
     slug: "revlon-uniqone-all-in-one",

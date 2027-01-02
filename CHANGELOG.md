@@ -2,6 +2,13 @@
 
 Só o que foi mesmo implementado, do mais recente para o mais antigo. O porquê de cada decisão está no [`DIARIO.md`](DIARIO.md); antes de 13/12/2026, ver o diário e o histórico do Git.
 
+## 02/01/2027 · Guia do secador leve e potente
+
+- **Guia novo:** `revista/secador-leve-e-potente/`, com seis secadores abaixo dos 500 g, o peso com e sem cabo, o que dizem os watts e os decibéis, como secar sem cansar o braço e o que ver na segurança.
+- **Loja:** três produtos novos em `loja/secadores/` (Taurus Alize 2200 Lite, Parlux Alyon e Valera Swiss Silent Jet 7500 Light).
+- **Ligações:** uma frase no fim da parte dos leves, no guia do secador. Data desse guia igual.
+- **Bellissima Ceramisonic:** a ficha diz agora que os 300 g são sem cabo nem acessórios, como explica a marca.
+
 ## 01/01/2027 · Dezasseis cidades novas e pesquisa das terras à volta
 
 - **Diretório:** 135 salões em Vila Nova de Gaia, Matosinhos, Gondomar, Oliveira de Azeméis, Sintra, Cascais, Loures, Oeiras, Amadora, Odivelas, Vila Franca de Xira, Torres Vedras, Almada, Barreiro, Moita e Palmela. Ao todo, 691 salões em 100 cidades.
